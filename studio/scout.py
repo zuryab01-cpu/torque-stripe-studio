@@ -13,7 +13,7 @@ def get(u, **k):
     for i in range(3):
         try:
             r = requests.get(u, headers=UA, timeout=40, **k)
-            if r.status_code in (429, 503): time.sleep(8 * (i + 1)); continue
+            if r.status_code in (429, 503): time.sleep(6 * (i + 1)); continue
             return r
         except requests.RequestException: time.sleep(2 * (i + 1))
     return None
@@ -25,7 +25,7 @@ def mixkit(q):
         r = get(f"https://mixkit.co/free-stock-video/discover/{slug}/")
         if r is not None and r.ok:
             for u, i in re.findall(r'href="(/free-stock-video/[a-z0-9-]+-(\d+)/)"', r.text): out.setdefault(i, dict(id=f"mk:{i}", title=re.sub(r"-\d+/$", "", u.split("/")[2]).replace("-", " "), page="https://mixkit.co" + u, small=f"https://assets.mixkit.co/videos/{i}/{i}-360.mp4", url=f"https://assets.mixkit.co/videos/{i}/{i}-1080.mp4", alt=f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4", maker="Mixkit", license="Mixkit Free License"))
-        if len(out) > 60: break
+        if len(out) > 45: break
     return list(out.values())
 
 
@@ -124,9 +124,9 @@ def sounds(names, keep=4):
             r = get("https://api.openverse.org/v1/audio/", params=dict(q=qq, license="cc0,by", page_size=20, source="freesound")); time.sleep(3.1)
             for h in (r.json().get("results", []) if r is not None and r.ok else []):
                 if 300 < (h.get("duration") or 0) < 90000: L.setdefault(h["id"], h)
-            if len(L) >= 14: break
+            if len(L) >= 7: break
         A, M = [], []
-        for h in list(L.values())[:14]:
+        for h in list(L.values())[:10]:
             f = T / f"a_{h['id']}.mp3"
             if not f.exists():
                 r = get(h["url"])

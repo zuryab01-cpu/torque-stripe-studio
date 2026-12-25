@@ -1,1 +1,1 @@
-scout 2
+["shots", "sounds", "music"]
