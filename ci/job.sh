@@ -1,6 +1,6 @@
 set -e
 mkdir -p out
-pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 pip install -q open_clip_torch "transformers<5" librosa pillow requests numpy soundfile
 sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null || true
 (python -u ci/music_scout.py > out/music.log 2>&1 || true) &
