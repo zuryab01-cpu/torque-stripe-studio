@@ -1,0 +1,9 @@
+{
+  "channel": "Torque Stripe",
+  "line": "The small mark that shows something has moved.",
+  "voice": { "engine": "gemini", "name": "Riko", "backup": "Charon", "model": "gemini-3.8-flash-tts", "takes": 8, "blend": { "am_fenrir": 0.7, "am_onyx": 0.3 }, "speed": 0.97 },
+  "video": { "fps": 30, "crf": 20 },
+  "loudness": -14,
+  "minutes": 15,
+  "duck_db": 9.5
+}
