@@ -37,8 +37,9 @@ def cutlist(P):
 def uncut(ep_dir):
     """film.txt + cut.txt = the plan the picture is drawn from."""
     from . import plan, story; D = Path(ep_dir); meta, S = story.read(D / "film.txt"); story.shots(S); M = json.loads((D / "media.json").read_text()); by = {s["id"]: s for s in S}; K = [(s["id"], m) for s in S for l in s["lines"] for m in l["marks"]]; C = json.loads((D / "picks.json").read_text()).get("clips", {}) if (D / "picks.json").exists() else {}; P = dict(meta=meta, scenes=[], shots=[], texts=[], sounds=[], words=[], shakes=[])
-    for ln in (D / "cut.txt").read_text().splitlines():
-        w = ln.split()
+    L = (D / "cut.txt").read_text().splitlines(); fix = {tuple(q.split()[:2]): q for q in (D / "fix.txt").read_text().splitlines() if q.strip()} if (D / "fix.txt").exists() else {}  # fix.txt: corrected lines after the check
+    for ln in L:
+        ln = fix.get(tuple(ln.split()[:2]), ln); w = ln.split()
         if not w: continue
         if w[0] == "dur": P["dur"] = float(w[1])
         elif w[0] == "scene": P["scenes"].append(dict(id=w[1], start=float(w[2]), end=float(w[3]), feel=by[w[1]].get("feel"), music=by[w[1]].get("music")))
