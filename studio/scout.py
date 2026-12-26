@@ -46,8 +46,11 @@ def key(site):
 def pixabay(q):
     k = key("pixabay")
     if not k: return []
-    r = get("https://pixabay.com/api/videos/", params=dict(key=k, q=" ".join([w for w in q.split() if w not in STOP])[:95], per_page=30, safesearch="true")); out = []
-    for h in (r.json().get("hits", []) if r is not None and r.ok else []): v = h["videos"]; b = v["large"] if v.get("large", {}).get("url") and v["large"]["height"] <= 1100 else v["medium"]; out.append(dict(id=f"pb:{h['id']}", title=h["tags"], page=h["pageURL"], small=v["tiny"]["url"], url=b["url"], maker=h["user"] + " on Pixabay", license="Pixabay Content License"))
+    W = [w for w in q.split() if w not in STOP]; H = {}; out = []
+    for z in dict.fromkeys((" ".join(W)[:95], " ".join(W[:3]), " ".join(W[:2]))):  # fewer words when many words find nothing
+        r = get("https://pixabay.com/api/videos/", params=dict(key=k, q=z, per_page=30, safesearch="true")); [H.setdefault(h["id"], h) for h in (r.json().get("hits", []) if r is not None and r.ok else [])]
+        if len(H) >= 8: break
+    for h in H.values(): v = h["videos"]; b = v["large"] if v.get("large", {}).get("url") and v["large"]["height"] <= 1100 else v["medium"]; out.append(dict(id=f"pb:{h['id']}", title=h["tags"], page=h["pageURL"], small=v["tiny"]["url"], url=b["url"], maker=h["user"] + " on Pixabay", license="Pixabay Content License"))
     return out
 
 
