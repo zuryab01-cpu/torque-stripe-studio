@@ -14,7 +14,7 @@ def client():
         key = os.getenv("GEMINI_API_KEY")
         if not key: raise SystemExit("GEMINI_API_KEY is missing. Get a free key at aistudio.google.com and add it under Settings > Secrets and variables > Actions.")
         from google import genai; from google.genai import types
-        _c = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=180_000))
+        _c = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=600_000, api_version="v1beta", retry_options=types.HttpRetryOptions(attempts=1)))
     return _c
 
 

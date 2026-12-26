@@ -112,7 +112,8 @@ FEEL = {"hook": "Low, close and urgent, as if he can hardly believe it himself. 
 
 
 def _speak(text, feel, voice):
-    """One acted take from the free Gemini voice. Returns samples, rate."""
+    """One acted take from the free Gemini voice. text may be a list of (words, feeling): each part is then acted in its own way. Returns samples, rate."""
+    parts = [{"type": "text", "text": spoken(t), "annotations": [{"type": "speech_metadata", "style": f"{BASE_STYLE} {FEEL.get(k, k)}"}]} for t, k in (text if isinstance(text, list) else [(text, feel)])]
     import base64, io; from . import gemini; c = gemini.client(); v = voice
     try:  # voices outside the 30 basic ones have an id in the voice library
         hit = [q for q in (c.voices.list(search=voice, page_size=50).voices or []) if (q.display_name or "").lower() == voice.lower()]; v = hit[0].id if hit else voice
@@ -121,7 +122,7 @@ def _speak(text, feel, voice):
     for a in range(4):
         for name in dict.fromkeys((v, CFG["voice"].get("backup", "Charon"))):
             try:
-                r = c.interactions.create(model=CFG["voice"].get("model", "gemini-3.8-flash-tts"), input=[{"type": "user_input", "content": [{"type": "text", "text": spoken(text), "annotations": [{"type": "speech_metadata", "style": f"{BASE_STYLE} {FEEL.get(feel, feel)}"}]}]}], response_format={"type": "audio"}, generation_config={"speech_config": [{"voice": name}]})
+                r = c.interactions.create(model=CFG["voice"].get("model", "gemini-3.8-flash-tts"), input=[{"type": "user_input", "content": parts}], response_format={"type": "audio"}, generation_config={"speech_config": [{"voice": name}]})
                 x, sr = sf.read(io.BytesIO(base64.b64decode(r.output_audio.data)), dtype="float32", always_2d=True); print(f"[voice] {name}: {len(x) / sr:.0f}s", flush=True); return x.mean(1), sr
             except Exception as e:
                 last = str(e)
@@ -164,7 +165,7 @@ def takes(ep_dir):
         feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); T = [l["text"] for s in g for l in s["lines"] if l["text"]]
         if not os.getenv("GEMINI_API_KEY"):  # no key: the calm backup voice, free and without limits
             sf.write(f, np.concatenate([np.concatenate([synth(l["text"], PACE.get(s.get("feel"), .94) * float(meta.get("speed", 1))), np.zeros(int(.45 * SR), np.float32)]) for s in g for l in s["lines"] if l["text"]]), SR, subtype="PCM_16"); continue
-        x, sr = _speak("\n\n".join(l["text"] for s in g for l in s["lines"] if l["text"]), feel if feel in FEEL else "tense", CFG["voice"].get("name", "Riko")); sf.write(f, x, sr, subtype="PCM_16"); time.sleep(21)  # three takes a minute are free
+        x, sr = _speak([("\n\n".join(l["text"] for l in s["lines"] if l["text"]), s.get("feel") if s.get("feel") in FEEL else "tense") for s in g], feel, CFG["voice"].get("name", "Riko")); sf.write(f, x, sr, subtype="PCM_16"); time.sleep(21)  # three takes a minute are free
 
 
 def perform(ep, ep_dir):
