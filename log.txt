@@ -1,0 +1,512 @@
+setup: ready
+[hear] take1-11ce04.wav: 245s, 582 words, 143 a minute, every word found: True, longest pauses: [(1.8, 'serious / now', 25), (1.8, 'times / so', 68), (1.5, 'photo / nasa', 63), (1.4, 'yes / willie', 171)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:08",
+      "script": "It says that his own agency is making the wrong choice.",
+      "heard": "It says that his own agency is making the wrong choice."
+    },
+    {
+      "time": "01:21",
+      "script": "And he had one of those jobs you never think about.",
+      "heard": "And he had one of those jobs you never think about."
+    },
+    {
+      "time": "02:39",
+      "script": "As a little boy, he had already made up his mind.",
+      "heard": "As a little boy, he had already made up his mind."
+    }
+  ],
+  "names": [
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "ROD-nee RO-chuh"
+    },
+    {
+      "name": "Rick Husband",
+      "how_it_sounds": "rick HUSB-und"
+    },
+    {
+      "name": "Willie McCool",
+      "how_it_sounds": "WILL-ee mc-COOL"
+    },
+    {
+      "name": "Michael Anderson",
+      "how_it_sounds": "MY-kul AN-der-sun"
+    },
+    {
+      "name": "Kalpana Chawla",
+      "how_it_sounds": "kal-PUH-nuh CHAW-luh"
+    },
+    {
+      "name": "David Brown",
+      "how_it_sounds": "DAY-vid brown"
+    },
+    {
+      "name": "Laurel Clark",
+      "how_it_sounds": "LOR-ul klark"
+    },
+    {
+      "name": "Ilan Ramon",
+      "how_it_sounds": "EE-lon ruh-MON"
+    },
+    {
+      "name": "Petr Ginz",
+      "how_it_sounds": "PET-er ghinz"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a poignant and steady performance, capturing the gravity and solemnity of the tragic event.",
+  "usable": true
+}
+[hear] take2-6bcefc.wav: 306s, 803 words, 158 a minute, every word found: True, longest pauses: [(1.9, 'safe / and', 194), (1.7, 'scars / think', 182), (1.5, 'luck / so', 250), (1.3, 'nothing / then', 155)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [], "names": [{"name": "Kalpana", "how_it_sounds": "cal-PA-na"}, {"name": "Wayne Hale", "how_it_sounds": "WAYNE hail"}, {"name": "Atlantis", "how_it_sounds": "at-LAN-tis"}, {"name": "Columbia", "how_it_sounds": "co-LUM-bi-a"}], "glitches": [], "acting": "The narration is well-paced and engaging, delivering a serious and dramatic tone fitting for the historical event.", "usable": true}
+[hear] take3-cdfab8.wav: 175s, 452 words, 155 a minute, every word found: True, longest pauses: [(1.2, 'before / so', 93), (1.2, 'wing / he', 121), (1.2, 'day / later', 19), (1.1, 'flies / back', 45)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:30",
+      "script": "looked at the evidence,",
+      "heard": "looked at the evidence,"
+    }
+  ],
+  "names": [
+    {
+      "name": "Crater",
+      "how_it_sounds": "Cray-ter"
+    },
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "Rodney Rocha"
+    },
+    {
+      "name": "NASA",
+      "how_it_sounds": "NASA"
+    },
+    {
+      "name": "Boeing",
+      "how_it_sounds": "Boeing"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator's delivery is engaging and evokes the tension of the events, although the performance feels a bit theatrical at times.",
+  "usable": true
+}
+[hear] take4-125aaa.wav: 192s, 493 words, 154 a minute, every word found: True, longest pauses: [(1.5, 'sand / years', 158), (1.5, 'ambulance / that', 181), (1.2, 'falling / and', 151), (1.2, 'felt / imagine', 162)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-flash-lite-latest {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Atlantis",
+      "how_it_sounds": "uh-lan-tuhs"
+    },
+    {
+      "name": "Wayne Hale",
+      "how_it_sounds": "weyn heyl"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "kuh-luhm-bee-uh"
+    },
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "rod-nee roh-chuh"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a compelling and emotional performance, effectively capturing the tension and gravity of the historical event.",
+  "usable": true
+}
+[hear] take5-f69a63.wav: 143s, 331 words, 139 a minute, every word found: True, longest pauses: [(1.8, 'it / he', 32), (1.7, 'all / when', 39), (1.6, 'bosses / i', 45), (1.6, 'said / and', 30)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:01",
+        "script": "Now we're back at that desk.",
+        "heard": "Now we're back at that desk."
+      },
+      {
+        "time": "00:03",
+        "script": "He writes it all down.",
+        "heard": "He writes it all down."
+      },
+      {
+        "time": "00:05",
+        "script": "Everything he's been trying to say.",
+        "heard": "Everything he's been trying to say."
+      },
+      {
+        "time": "00:08",
+        "script": "In my humble technical opinion, this is the wrong answer.",
+        "heard": "In my humble technical opinion, this is the wrong answer."
+      },
+      {
+        "time": "00:12",
+        "script": "Bordering on irresponsible.",
+        "heard": "Bordering on irresponsible."
+      },
+      {
+        "time": "00:15",
+        "script": "Severe enough damage could present grave hazards.",
+        "heard": "Severe enough damage could present grave hazards."
+      },
+      {
+        "time": "00:19",
+        "script": "If it's not safe, say so.",
+        "heard": "If it's not safe, say so."
+      },
+      {
+        "time": "00:22",
+        "script": "Yes. It's that serious.",
+        "heard": "Yes. It's that serious."
+      },
+      {
+        "time": "00:26",
+        "script": "My finger hovered over the send key, he said. And I did not send it.",
+        "heard": "My finger hovered over the send key, he said. And I did not send it."
+      },
+      {
+        "time": "00:34",
+        "script": "He printed it out. He showed it to somebody he worked with. And that was all.",
+        "heard": "He printed it out. He showed it to somebody he worked with. And that was all."
+      },
+      {
+        "time": "00:41",
+        "script": "When they asked him why, he said he didn't want to jump over his bosses.",
+        "heard": "When they asked him why, he said he didn't want to jump over his bosses."
+      },
+      {
+        "time": "00:46",
+        "script": "I felt pretty alone, he said. And kind of crazy.",
+        "heard": "I felt pretty alone, he said. And kind of crazy."
+      },
+      {
+        "time": "00:52",
+        "script": "Now be honest. You asked. You begged. And they told you no. Everybody around you seems calm. Maybe you're wrong. You have a job. You have a boss. Do you press send?",
+        "heard": "Now be honest. You asked. You begged. And they told you no. Everybody around you seems calm. Maybe you're wrong. You have a job. You have a boss. Do you press send?"
+      },
+      {
+        "time": "01:09",
+        "script": "And up there? Up there, they're having the time of their lives. Two teams, red and blue, working around the clock. They made the weakest flame that has ever burned. A tiny ball of fire, floating in the dark. Fifty times weaker than a birthday candle.",
+        "heard": "And up there? Up there, they're having the time of their lives. Two teams, red and blue, working around the clock. They made the weakest flame that has ever burned. A tiny ball of fire, floating in the dark. Fifty times weaker than a birthday candle."
+      },
+      {
+        "time": "01:26",
+        "script": "They had ants, and spiders, and a silkworm, sent up by kids from schools in six countries. They flew over cities at night. And one day, they flew right over Israel. Ilan's home. You could see all of it in one look.",
+        "heard": "They had ants, and spiders, and a silkworm, sent up by kids from schools in six countries. They flew over cities at night. And one day, they flew right over Israel. Ilan's home. You could see all of it in one look."
+      },
+      {
+        "time": "01:43",
+        "script": "They did flips. Laurel gave tours for the camera. Kalpana had her arms deep inside a machine. And David always had his camera.",
+        "heard": "They did flips. Laurel gave tours for the camera. Kalpana had her arms deep inside a machine. And David always had his camera."
+      },
+      {
+        "time": "01:53",
+        "script": "On the very first day, he had even filmed the orange tank, as it fell away from them. He sent a few seconds of it down to Earth. The rest was still up there, with him, on tape. Nobody asked him for it.",
+        "heard": "On the very first day, he had even filmed the orange tank, as it fell away from them. He sent a few seconds of it down to Earth. The rest was still up there, with him, on tape. Nobody asked him for it."
+      },
+      {
+        "time": "02:07",
+        "script": "And on the second day, something floated away from the ship. Slowly. Out into the dark. Nobody saw it. A military radar recorded it, and nobody looked at the recording until after. It was most likely a piece of the wing.",
+        "heard": "And on the second day, something floated away from the ship. Slowly. Out into the dark. Nobody saw it. A military radar recorded it, and nobody looked at the recording until after. It was most likely a piece of the wing."
+      }
+    ],
+    "names": [
+      {
+        "name": "Ilan",
+        "how_it_sounds": "ee-lahn"
+      },
+      {
+        "name": "Laurel",
+        "how_it_sounds": "lor-el"
+      },
+      {
+        "name": "Kalpana",
+        "how_it_sounds": "kal-pah-nah"
+      },
+      {
+        "name": "David",
+        "how_it_sounds": "day-vid"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers a thoughtful and engaging performance that captures the gravity and emotional weight of the story.",
+    "usable": true
+  }
+]
+[hear] take6-07a34f.wav: 254s, 623 words, 147 a minute, every word found: True, longest pauses: [(1.9, 'entry / they', 31), (1.7, "interview / it's", 9), (1.2, 'cloud / but', 44), (1.2, 'it / the', 39)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "0:58",
+      "script": "They're standing along the hallway.",
+      "heard": "They're standing along the hallway."
+    },
+    {
+      "time": "1:33",
+      "script": "And in the official notes of that meeting?",
+      "heard": "And in the official notes of that meeting,"
+    },
+    {
+      "time": "1:55",
+      "script": "He still wanted the picture.",
+      "heard": "He still wanted the picture."
+    }
+  ],
+  "names": [
+    {
+      "name": "Houston",
+      "how_it_sounds": "Hyu-stuhn"
+    },
+    {
+      "name": "Rick",
+      "how_it_sounds": "Rik"
+    },
+    {
+      "name": "Willie",
+      "how_it_sounds": "Wil-ee"
+    },
+    {
+      "name": "Rodney",
+      "how_it_sounds": "Rod-nee"
+    },
+    {
+      "name": "Boeing",
+      "how_it_sounds": "Boh-ing"
+    },
+    {
+      "name": "Virginia",
+      "how_it_sounds": "Ver-jin-yuh"
+    },
+    {
+      "name": "NASA",
+      "how_it_sounds": "Na-suh"
+    },
+    {
+      "name": "Challenger",
+      "how_it_sounds": "Chal-en-jer"
+    },
+    {
+      "name": "Apollo One",
+      "how_it_sounds": "Uh-pol-oh Wuhn"
+    },
+    {
+      "name": "Laurel Clark",
+      "how_it_sounds": "Lor-uhl Klahrk"
+    },
+    {
+      "name": "Wind Point",
+      "how_it_sounds": "Wind Poynt"
+    },
+    {
+      "name": "Wisconsin",
+      "how_it_sounds": "Wis-kon-sin"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the harrowing historical text with a calm, steady voice that builds quiet tension throughout.",
+  "usable": true
+}
+[hear] take7-ce1e05.wav: 406s, 818 words, 121 a minute, every word found: True, longest pauses: [(3.5, 'now / she', 191), (2.3, 'people / two', 231), (2.3, 'one / and', 364), (2.2, 'survivors / and', 182)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:25",
+      "script": "sensors in the",
+      "heard": "sensors in the"
+    },
+    {
+      "time": "01:21",
+      "script": "lost four",
+      "heard": "lost four"
+    },
+    {
+      "time": "01:52",
+      "script": "not copy your last call.",
+      "heard": "did not copy your last call."
+    },
+    {
+      "time": "02:37",
+      "script": "big clock",
+      "heard": "big clock"
+    },
+    {
+      "time": "02:45",
+      "script": "Michael Anderson",
+      "heard": "Michael Anderson"
+    },
+    {
+      "time": "02:51",
+      "script": "Laurel Clark",
+      "heard": "Laurel Clark"
+    },
+    {
+      "time": "03:48",
+      "script": "More than twenty-five",
+      "heard": "More than twenty-five"
+    },
+    {
+      "time": "04:14",
+      "script": "drew the",
+      "heard": "drew the"
+    },
+    {
+      "time": "05:07",
+      "script": "Four days",
+      "heard": "Four days"
+    },
+    {
+      "time": "06:16",
+      "script": "Do you remember",
+      "heard": "Do you remember"
+    }
+  ],
+  "names": [
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "Rod-nee Roe-chuh"
+    },
+    {
+      "name": "Rick",
+      "how_it_sounds": "Rick"
+    },
+    {
+      "name": "Rick Husband",
+      "how_it_sounds": "Rick Huz-buhnd"
+    },
+    {
+      "name": "Willie McCool",
+      "how_it_sounds": "Wil-ee Muh-cool"
+    },
+    {
+      "name": "Michael Anderson",
+      "how_it_sounds": "My-kuhl An-der-suhn"
+    },
+    {
+      "name": "Kalpana Chawla",
+      "how_it_sounds": "Kuhl-puh-nuh Chaw-luh"
+    },
+    {
+      "name": "David Brown",
+      "how_it_sounds": "Day-vid Brown"
+    },
+    {
+      "name": "Laurel Clark",
+      "how_it_sounds": "Lorr-uhl Clark"
+    },
+    {
+      "name": "Ilan Ramon",
+      "how_it_sounds": "Ee-lahn Ruh-mohn"
+    },
+    {
+      "name": "Buzz Mier",
+      "how_it_sounds": "Buhz My-er"
+    },
+    {
+      "name": "Charles Krenek",
+      "how_it_sounds": "Chahrz Kren-ek"
+    },
+    {
+      "name": "Scott Hubbard",
+      "how_it_sounds": "Skott Hub-uhrd"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a deeply poignant and emotionally resonant performance that captures the solemn weight of the tragedy.",
+  "usable": true
+}
+[hear] take8-53dfdb.wav: 288s, 728 words, 152 a minute, every word found: True, longest pauses: [(1.8, 'something / the', 9), (1.5, 'it / the', 146), (1.4, 'held / or', 32), (1.4, 'ice / nobody', 30)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:14",
+      "script": "honestly.",
+      "heard": ""
+    },
+    {
+      "time": "00:26",
+      "script": "with pieces of metal, and bags of water that freeze to ice.",
+      "heard": "with pieces of metal, and bags of water that freeze to ice."
+    },
+    {
+      "time": "01:28",
+      "script": "Linda Ham.",
+      "heard": "Linda Ham."
+    },
+    {
+      "time": "01:43",
+      "script": "Nobody ever brought the request to her.",
+      "heard": "nobody ever brought the request to her."
+    },
+    {
+      "time": "02:05",
+      "script": "says that in her seat,",
+      "heard": "says that in her seat,"
+    },
+    {
+      "time": "02:09",
+      "script": "And a year later, he wrote a letter to everybody he worked with.",
+      "heard": "that a year later, he wrote a letter to everybody he worked with."
+    },
+    {
+      "time": "02:21",
+      "script": "If you need a scapegoat, start with me.",
+      "heard": "If you need a scapegoat, start with me."
+    },
+    {
+      "time": "02:43",
+      "script": "It used to be: prove to me that it's safe.",
+      "heard": "It used to be prove to me that it's safe."
+    },
+    {
+      "time": "02:51",
+      "script": "And when managers said, we never heard the engineers were worried, the report answered them in one line.",
+      "heard": "And when managers said, we never heard the engineers were worried, the report answered them in one line."
+    },
+    {
+      "time": "03:19",
+      "script": "a big piece of foam came off. Again.",
+      "heard": "a big piece of foam came off. Again."
+    },
+    {
+      "time": "03:32",
+      "script": "they looked.",
+      "heard": "they looked."
+    },
+    {
+      "time": "04:15",
+      "script": "One of my regrets, he said,",
+      "heard": "One of my regrets, he said,"
+    }
+  ],
+  "names": [
+    {
+      "name": "Atlantis",
+      "how_it_sounds": "a-LAN-tis"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "co-LUM-bi-a"
+    },
+    {
+      "name": "Linda Ham",
+      "how_it_sounds": "LIN-da ham"
+    },
+    {
+      "name": "Wayne Hale",
+      "how_it_sounds": "wayne hail"
+    },
+    {
+      "name": "Rodney",
+      "how_it_sounds": "ROD-nee"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the harrowing tale with a gripping, empathetic gravity that makes the space tragedy feel profoundly personal.",
+  "usable": true
+}
