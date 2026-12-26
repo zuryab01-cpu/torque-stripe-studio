@@ -27,6 +27,35 @@ def timeline(ep_dir, work, picks):
     P["shots"] = [{k: v for k, v in q.items() if v not in (None, "")} | ({"clip": {k: q["clip"][k] for k in ("id", "url", "alt", "t", "dur", "page", "maker", "license", "title") if k in q["clip"]}} if q.get("clip") else {}) for q in P["shots"]]; return P
 
 
+def cutlist(P):
+    """The finished cut as a short readable list. GitHub needs only this and film.txt to draw the picture; the voice can stay at home."""
+    L = [f"dur {P['dur']}"] + [f"scene {s['id']} {s['start']:.2f} {s['end']:.2f}" for s in P["scenes"]]
+    for q in P["shots"]: c = q.get("clip"); L.append(f"{q.get('m', q['k'])} {q['start']:g} {q['end']:g} {q.get('tr') or '-'} {q.get('sub') or 0}" + (f" {c['id']} {c['t']:g} {c['dur']:g}" if c else ""))
+    L += [f"text {q['m']} {q['start']:g} {q['end']:g}" for q in P["texts"]] + ["shake " + " ".join(f"{t:g}/{a}" for t, a in P["shakes"])]; return "\n".join(L) + "\n"
+
+
+def uncut(ep_dir):
+    """film.txt + cut.txt = the plan the picture is drawn from."""
+    from . import plan, story; D = Path(ep_dir); meta, S = story.read(D / "film.txt"); story.shots(S); M = json.loads((D / "media.json").read_text()); by = {s["id"]: s for s in S}; K = [(s["id"], m) for s in S for l in s["lines"] for m in l["marks"]]; C = json.loads((D / "picks.json").read_text()).get("clips", {}) if (D / "picks.json").exists() else {}; P = dict(meta=meta, scenes=[], shots=[], texts=[], sounds=[], words=[], shakes=[]); seen = set()
+    for ln in (D / "cut.txt").read_text().splitlines():
+        w = ln.split()
+        if not w: continue
+        if w[0] == "dur": P["dur"] = float(w[1])
+        elif w[0] == "scene": P["scenes"].append(dict(id=w[1], start=float(w[2]), end=float(w[3]), feel=by[w[1]].get("feel"), music=by[w[1]].get("music")))
+        elif w[0] == "shake": P["shakes"] = [(float(a), int(b)) for a, b in (z.split("/") for z in w[1:])]
+        elif w[0] == "text": s, m = K[int(w[1])]; P["texts"].append(dict(plan.entry(m, m["k"], s)[0], start=float(w[2]), end=float(w[3])))
+        else:
+            if w[0] == "title": e = dict(k="title", a=[by["title"]["text"], by["title"].get("sub", "")], key="title", scene="title")
+            elif w[0] == "end": e = dict(k="end", a=[by["end"].get("next", "")], key="end", scene="end")
+            else: s, m = K[int(w[0])]; e = plan.entry(m, m["k"], s)[0]; e["key"] = m.get("key", w[0])
+            e.update(start=float(w[1]), end=float(w[2]), tr=None if w[3] == "-" else w[3], sub=int(w[4]), n=len(P["shots"]))
+            if len(w) > 5: i = w[5].split(":")[1]; e["clip"] = dict(id=w[5], t=float(w[6]), dur=float(w[7]), url=C.get(w[5]) or f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4")
+            if e["k"] in ("p", "f"): e["credit"] = M[e["a"][0].split("@")[0]]["credit"]
+            elif e["k"] in ("s", "old") and e["scene"] not in seen: e["credit"] = "Reconstruction"; seen.add(e["scene"])
+            P["shots"].append({k: v for k, v in e.items() if v not in (None, "")})
+    return P
+
+
 def get(url, to, alt=None):
     from .scout import get as g
     if to.exists() and to.stat().st_size > 20000: return to
@@ -98,9 +127,9 @@ def join(picture, work, out):
 
 
 if __name__ == "__main__":
-    cmd, ep = sys.argv[1], Path(sys.argv[2]); work = ROOT / "work" / ep.name; work.mkdir(parents=True, exist_ok=True); from . import look; T = ep / "timeline.txt"
-    if cmd in ("plan", "all"): T.write_text(json.dumps(timeline(ep, work, json.loads((ep / "picks.json").read_text())), separators=(",", ":")))
-    P = json.loads(T.read_text()); S = sources(P, ep) if cmd != "plan" else {}
+    cmd, ep = sys.argv[1], Path(sys.argv[2]); work = ROOT / "work" / ep.name; work.mkdir(parents=True, exist_ok=True); from . import look; T = work / "plan.json"
+    if cmd in ("plan", "all"): P = timeline(ep, work, json.loads((ep / "picks.json").read_text())); T.write_text(json.dumps(P)); (ep / "cut.txt").write_text(cutlist(P))
+    P = json.loads(T.read_text()) if T.exists() else uncut(ep); S = sources(P, ep) if cmd != "plan" else {}
     if cmd in ("picture", "all"): look.film(P, S, work, work / "picture.mp4", crf=int(os.getenv("CRF", 21)), span=[float(v) for v in os.environ["SPAN"].split(",")] if os.getenv("SPAN") else None); print("picture done")
     if cmd in ("sound", "all"): soundtrack(P, ep, work, S)
     if cmd in ("join", "all"): join(work / "picture.mp4", work, work / "film.mp4"); review(P, work / "film.mp4", work / "check"); print("film done")
