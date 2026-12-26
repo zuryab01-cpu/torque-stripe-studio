@@ -32,9 +32,9 @@
 "url": "https://images-assets.nasa.gov/image/KSC-2009-3829/KSC-2009-3829~large.jpg",
 "credit": "NASA photo, June 24, 2009"
 },
-"sts109landing": {
-"url": "https://archive.org/download/HSF-mov-sts109landing/sts109landing.mp4",
-"credit": "NASA film, 2002"
+"KSC-2011-5771": {
+"url": "https://images-assets.nasa.gov/image/KSC-2011-5771/KSC-2011-5771~large.jpg",
+"credit": "NASA photo, July 21, 2011"
 },
 "belly114": {
 "url": "https://archive.org/download/HSF-mov-sts114fd3_msb_a/sts114fd3_msb_a.mp4",
@@ -294,6 +294,10 @@
 "url": "https://govinfo.library.unt.edu/caib/images/photos/materials_testing/models/download/Shuttle-stack-1.jpg",
 "credit": "CAIB photo by Rick Stiles, 2003"
 },
+"caib49": {
+"url": "https://govinfo.library.unt.edu/caib/images/photos/materials_testing/et94_dissection/download/BipodRamp-ET94-Mea.jpg",
+"credit": "CAIB photo by Rick Stiles, 2003"
+},
 "caib48": {
 "url": "https://govinfo.library.unt.edu/caib/images/photos/materials_testing/et94_dissection/download/BipodRamp-ET94-Far.jpg",
 "credit": "CAIB photo by Rick Stiles, 2003"
@@ -365,6 +369,10 @@
 "url": "https://archive.org/download/HSF-mov-sts112fd03b/sts112fd03b.mp4",
 "credit": "NASA film, 2002",
 "pre": "crop=iw*0.97:ih*0.97"
+},
+"KSC-2011-1474": {
+"url": "https://images-assets.nasa.gov/image/KSC-2011-1474/KSC-2011-1474~large.jpg",
+"credit": "NASA photo, February 17, 2011"
 },
 "caib53": {
 "url": "https://govinfo.library.unt.edu/caib/images/photos/caib_activities/20030325/download/Lewbach3.jpg",
@@ -774,10 +782,6 @@
 "JSC2001E21560": {
 "url": "https://images-assets.nasa.gov/image/JSC2001E21560/JSC2001E21560~orig.jpg",
 "credit": "NASA photo, July 16, 2001"
-},
-"caib363": {
-"url": "https://govinfo.library.unt.edu/caib/images/photos/materials_testing/impact_test_20030707/download/Press-VIPs.jpg",
-"credit": "CAIB photo by Rick Stiles, 2003"
 },
 "0202816": {
 "url": "https://images-assets.nasa.gov/image/0202816/0202816~orig.jpg",

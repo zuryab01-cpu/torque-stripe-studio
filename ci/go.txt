@@ -1,2 +1,2 @@
-["make test"]
+["make"]
 004-columbia
