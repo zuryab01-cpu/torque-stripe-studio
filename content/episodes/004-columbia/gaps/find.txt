@@ -1,0 +1,60 @@
+# Second list for the Columbia film: what the first searches did not find. Run with ["real gaps"], results on report-real-gaps.
+photo: STS-107 flight controllers Mission Control
+photo: STS-107 flight director console
+photo: White Flight Control Room shuttle
+photo: Mission Evaluation Room Johnson Space Center
+photo: JSC2003-E flight control room Columbia
+photo: Leroy Cain flight director
+photo: Wayne Hale
+photo: Linda Ham
+photo: Ron Dittemore
+photo: Sean O'Keefe Columbia February 2003
+photo: STS-107 crew walkout Operations and Checkout Building
+photo: STS-107 breakfast crew quarters
+photo: STS-107 countdown demonstration test
+photo: STS-107 onboard earth sunrise moon
+photo: STS-107 blue team red team
+photo: Atlantis Orbiter Processing Facility January 2003
+photo: Atlantis Vehicle Assembly Building January 2003
+photo: STS-114 external tank separation foam
+photo: STS-114 rendezvous pitch maneuver underside Discovery
+photo: orbiter boom sensor system wing inspection orbit
+photo: shuttle underside tiles from space station
+photo: spacewalk shuttle payload bay wing
+photo: shuttle tile technician Orbiter Processing Facility
+photo: shuttle landing Kennedy crowd waiting countdown clock
+photo: Shuttle Landing Facility runway empty
+photo: shuttle reentry plasma window
+photo: Johnson Space Center aerial Houston
+photo: Columbia flight data recorder OEX
+photo: Columbia search Texas forest firefighters
+photo: Columbia debris Barksdale
+photo: Columbia debris storage Vehicle Assembly Building
+photo: STS-1 Columbia missing tiles orbit
+photo: Maui telescope shuttle Air Force
+photo: Columbia Accident Investigation Board
+photo: STS-107 lightning sprite
+photo: Arlington Columbia memorial
+photo: space shuttle Atlantis final landing 2011
+photo: STS-121 launch
+photo: launch on need rescue shuttle pad Endeavour Atlantis
+photo: Kennedy Space Center flag half staff
+photo: external tank foam spray Michoud
+photo: external tank bipod fitting
+film: identifier:HSF-mov-*foam*
+film: identifier:HSF-mov-*panel*
+film: identifier:HSF-mov-*rcc*
+film: identifier:HSF-mov-*caib*
+film: identifier:HSF-mov-*sts114*
+film: identifier:HSF-mov-*sts112*
+film: identifier:HSF-mov-*107*
+film: identifier:HSF-mov-*mcc*
+film: identifier:HSF-mov-*entry*
+film: identifier:HSF-mov-*landing* AND 2003
+film: Columbia accident investigation
+film: STS-107 foam strike
+film: STS-107 debris recovery
+film: shuttle mission control flight controllers
+film: STS-114 return to flight
+film: shuttle entry plasma cockpit
+film: STS-107 mission highlights
