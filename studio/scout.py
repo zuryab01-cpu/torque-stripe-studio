@@ -9,11 +9,16 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
 STOP = set("a an the of in on at with to and or for from by close up slow motion looking".split())
 
 
+_t = {}
+
+
 def get(u, **k):
+    h = u.split("/")[2]; gap = {"mixkit.co": .5, "api.openverse.org": 3.1}.get(h, 0)
     for i in range(3):
+        if gap: w = _t.get(h, 0) + gap - time.time(); _t[h] = max(time.time(), _t.get(h, 0) + gap); time.sleep(max(0, w))
         try:
-            r = requests.get(u, headers=UA, timeout=40, **k)
-            if r.status_code in (429, 503): time.sleep(6 * (i + 1)); continue
+            r = requests.get(u, headers=UA, timeout=25, **k)
+            if r.status_code in (429, 503): print("wait", r.status_code, h, flush=True); time.sleep(10 * (i + 1)); continue
             return r
         except requests.RequestException: time.sleep(2 * (i + 1))
     return None
@@ -21,11 +26,11 @@ def get(u, **k):
 
 def mixkit(q):
     W = [w for w in re.findall(r"[a-z]+", q.lower()) if w not in STOP]; out = {}
-    for slug in dict.fromkeys(["-".join(W), "-".join(W[:3]), "-".join(W[:2]), "-".join(W[-2:]), *W[:3]]):
+    for slug in dict.fromkeys(["-".join(W[:3]), "-".join(W[:2]), "-".join(W[-2:]), W[0], W[-1]]):
         r = get(f"https://mixkit.co/free-stock-video/discover/{slug}/")
         if r is not None and r.ok:
-            for u, i in re.findall(r'href="(/free-stock-video/[a-z0-9-]+-(\d+)/)"', r.text): out.setdefault(i, dict(id=f"mk:{i}", title=re.sub(r"-\d+/$", "", u.split("/")[2]).replace("-", " "), page="https://mixkit.co" + u, small=f"https://assets.mixkit.co/videos/{i}/{i}-360.mp4", url=f"https://assets.mixkit.co/videos/{i}/{i}-1080.mp4", alt=f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4", maker="Mixkit", license="Mixkit Free License"))
-        if len(out) > 45: break
+            for u, i in re.findall(r'href="(/free-stock-video/[a-z0-9-]+-(\d+)/)"', r.text): out.setdefault(i, dict(id=f"mk:{i}", title=re.sub(r"-\d+/$", "", u.split("/")[2]).replace("-", " "), page="https://mixkit.co" + u, small=f"https://assets.mixkit.co/videos/{i}/{i}-360.mp4", url=f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4", maker="Mixkit", license="Mixkit Free License"))
+        if len(out) > 40: break
     return list(out.values())
 
 
@@ -79,12 +84,12 @@ def frames(c, k=6):
 BAD = ["a cartoon or 3d animation", "a vertical phone video", "a smiling person in a bright commercial", "green screen", "text and graphics on screen"]
 
 
-def footage(S, keep=5):
+def footage(S, keep=5, part=(0, 1)):
     """For each stock mark: the best clips, scored on what is really in the picture."""
-    from . import story; Q = [s for s in story.shots(S) if s["k"] in ("s", "old")]; bad = etext(BAD); out = {}
+    from . import story; Q = [s for s in story.shots(S) if s["k"] in ("s", "old")][part[0]::part[1]]; bad = etext(BAD); out = {}
     def find(s): L = {}; [L.setdefault(c["id"], c) for q in s["a"] for f in (pixabay, pexels, mixkit) for c in f(q)]; return list(L.values())
-    with ThreadPoolExecutor(6) as ex: C = list(ex.map(find, Q))
-    for s, L in zip(Q, C):
+    for s in Q:
+        L = find(s)
         if not L: out[s["key"]] = []; continue
         q = etext([f"a video of {a}" for a in s["a"]]); q0 = q[0]; tt = (etext([c["title"] for c in L]) @ q.T).max(1); L = [L[i] for i in np.argsort(-tt)[:14]]
         with ThreadPoolExecutor(8) as ex: F = list(ex.map(frames, L))
@@ -121,7 +126,7 @@ def sounds(names, keep=4):
     for q in names:
         L = {}
         for qq in dict.fromkeys([q, " ".join(q.split()[:2]), " ".join(q.split()[-2:])]):
-            r = get("https://api.openverse.org/v1/audio/", params=dict(q=qq, license="cc0,by", page_size=20, source="freesound")); time.sleep(3.1)
+            r = get("https://api.openverse.org/v1/audio/", params=dict(q=qq, license="cc0,by", page_size=20, source="freesound"))
             for h in (r.json().get("results", []) if r is not None and r.ok else []):
                 if 300 < (h.get("duration") or 0) < 90000: L.setdefault(h["id"], h)
             if len(L) >= 7: break
