@@ -9,28 +9,31 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
 STOP = set("a an the of in on at with to and or for from by close up slow motion looking".split())
 
 
-_t = {}
+_t, _page = {}, {}
 
 
 def get(u, **k):
-    h = u.split("/")[2]; gap = {"mixkit.co": .5, "api.openverse.org": 3.1}.get(h, 0)
+    """One polite request. Free sites set a speed limit: stay well under it and wait as long as they ask. Never spread one search over many machines."""
+    h = u.split("/")[2]; gap = {"mixkit.co": 4, "api.openverse.org": 3.5}.get(h, 0)
     for i in range(3):
         if gap: w = _t.get(h, 0) + gap - time.time(); _t[h] = max(time.time(), _t.get(h, 0) + gap); time.sleep(max(0, w))
         try:
             r = requests.get(u, headers=UA, timeout=25, **k)
-            if r.status_code in (429, 503): print("wait", r.status_code, h, flush=True); time.sleep(10 * (i + 1)); continue
+            if r.status_code in (429, 503): print("wait", r.status_code, h, flush=True); time.sleep(min(300, int(r.headers.get("retry-after") or 0) if (r.headers.get("retry-after") or "").isdigit() else 60) + 5); continue
             return r
         except requests.RequestException: time.sleep(2 * (i + 1))
     return None
 
 
-def mixkit(q):
+def page(u):
+    if u not in _page: r = get(u); _page[u] = r.text if r is not None and r.ok else ""
+    return _page[u]
+
+
+def mixkit(q, first=True):
     W = [w for w in re.findall(r"[a-z]+", q.lower()) if w not in STOP]; out = {}
-    for slug in dict.fromkeys(["-".join(W[:3]), "-".join(W[:2]), "-".join(W[-2:]), W[0], W[-1]]):
-        r = get(f"https://mixkit.co/free-stock-video/discover/{slug}/")
-        if r is not None and r.ok:
-            for u, i in re.findall(r'href="(/free-stock-video/[a-z0-9-]+-(\d+)/)"', r.text): out.setdefault(i, dict(id=f"mk:{i}", title=re.sub(r"-\d+/$", "", u.split("/")[2]).replace("-", " "), page="https://mixkit.co" + u, small=f"https://assets.mixkit.co/videos/{i}/{i}-360.mp4", url=f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4", maker="Mixkit", license="Mixkit Free License"))
-        if len(out) > 40: break
+    for slug in dict.fromkeys(["-".join(W[:3]), "-".join(W[-2:])] if first else ["-".join(W[:2])]):
+        for u, i in re.findall(r'href="(/free-stock-video/[a-z0-9-]+-(\d+)/)"', page(f"https://mixkit.co/free-stock-video/discover/{slug}/")): out.setdefault(i, dict(id=f"mk:{i}", title=re.sub(r"-\d+/$", "", u.split("/")[2]).replace("-", " "), page="https://mixkit.co" + u, small=f"https://assets.mixkit.co/videos/{i}/{i}-360.mp4", url=f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4", maker="Mixkit", license="Mixkit Free License"))
     return list(out.values())
 
 
@@ -87,7 +90,7 @@ BAD = ["a cartoon or 3d animation", "a vertical phone video", "a smiling person 
 def footage(S, keep=5, part=(0, 1)):
     """For each stock mark: the best clips, scored on what is really in the picture."""
     from . import story; Q = [s for s in story.shots(S) if s["k"] in ("s", "old")][part[0]::part[1]]; bad = etext(BAD); out = {}
-    def find(s): L = {}; [L.setdefault(c["id"], c) for q in s["a"] for f in (pixabay, pexels, mixkit) for c in f(q)]; return list(L.values())
+    def find(s): L = {}; [L.setdefault(c["id"], c) for n, q in enumerate(s["a"]) for f in (pixabay, pexels, lambda z: mixkit(z, n == 0)) for c in f(q)]; return list(L.values())
     for s in Q:
         L = find(s)
         if not L: out[s["key"]] = []; continue
@@ -100,12 +103,17 @@ def footage(S, keep=5, part=(0, 1)):
         R.sort(key=lambda r: -r["score"]); ok = []
         for r in R:
             if r["id"].startswith("mk:"):
-                h = get(r["page"])
-                if h is None or "Restricted License" in re.sub(r"<footer.*", "", h.text, flags=re.S) and "Stock Video Free License" not in h.text: continue
+                if sum(z.get("ok", False) for z in ok) < 2: r["ok"] = free(r)
+                if r.get("ok") is False: continue
             ok.append(r)
             if len(ok) >= keep: break
         out[s["key"]] = ok; print(s["key"], s["a"][0][:50], [(r["id"], r["score"]) for r in ok[:3]], flush=True)
     return Q, out
+
+
+def free(r):
+    """Mixkit marks some clips Restricted. Those are never used."""
+    h = page(r["page"]); return bool(h) and not ("Restricted License" in re.sub(r"<footer.*", "", h, flags=re.S) and "Stock Video Free License" not in h)
 
 
 def sheet(Q, R, path, per=24, cols=3):
@@ -125,11 +133,11 @@ def sounds(names, keep=4):
     import torch; from transformers import ClapModel, ClapProcessor; m = ClapModel.from_pretrained("laion/clap-htsat-unfused").eval(); pr = ClapProcessor.from_pretrained("laion/clap-htsat-unfused"); out = {}
     for q in names:
         L = {}
-        for qq in dict.fromkeys([q, " ".join(q.split()[:2]), " ".join(q.split()[-2:])]):
+        for qq in dict.fromkeys([q, " ".join(q.split()[-2:]), " ".join(q.split()[:2])]):
             r = get("https://api.openverse.org/v1/audio/", params=dict(q=qq, license="cc0,by", page_size=20, source="freesound"))
             for h in (r.json().get("results", []) if r is not None and r.ok else []):
                 if 300 < (h.get("duration") or 0) < 90000: L.setdefault(h["id"], h)
-            if len(L) >= 7: break
+            if len(L) >= 5: break
         A, M = [], []
         for h in list(L.values())[:10]:
             f = T / f"a_{h['id']}.mp3"

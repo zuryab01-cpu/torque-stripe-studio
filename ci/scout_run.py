@@ -2,7 +2,7 @@
 import json, sys, shutil, re
 from pathlib import Path
 sys.path.insert(0, "."); from studio import story, scout
-what, ep = sys.argv[1], Path("content/episodes/003-dont-launch"); part = (int(sys.argv[2]), int(sys.argv[3])); m, S = story.read(ep / "film.txt"); O = Path("out"); O.mkdir(exist_ok=True)
+what, ep = sys.argv[1], Path("content/episodes/003-dont-launch"); part = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1); m, S = story.read(ep / "film.txt"); O = Path("out"); O.mkdir(exist_ok=True)
 POOL = {"p-hit": "cinematic impact hit", "p-boom": "deep cinematic boom", "p-door slam": "heavy metal door slam reverb", "p-metal": "metal hit reverb", "p-reverse": "reverse cymbal swell", "p-riser": "tension riser", "p-sub": "sub bass drop", "p-glitch": "glitch static burst", "p-tv": "old tv turn off", "p-projector": "film projector running", "p-tape": "cassette tape recorder button", "p-camera": "old camera shutter", "p-fire": "fire whoosh flame", "p-film burn": "fire crackle burning paper", "p-paper": "paper sheet movement", "p-typewriter key": "typewriter keys"}
 if what == "shots":
     Q, R = scout.footage(S, part=part); scout.sheet(Q, R, "out/shots"); json.dump({k: [{a: b for a, b in r.items() if a != "_im"} for r in v] for k, v in R.items()}, open("out/shots.json", "w"), indent=0)
