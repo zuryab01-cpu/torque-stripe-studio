@@ -1,12 +1,8 @@
-pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
-pip install -q open_clip_torch pillow requests numpy
-sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null; date
-timeout 170 python -u - <<'P'
-import faulthandler, sys, time; faulthandler.dump_traceback_later(45, repeat=True); sys.path.insert(0, '.'); t = time.time()
-from studio import scout, story; from pathlib import Path
-g = scout.get
-def get(u, **k):
-    a = time.time(); r = g(u, **k); print(round(time.time() - t, 1), round(time.time() - a, 1), r is not None and r.status_code, u[-70:], flush=True); return r
-scout.get = get; m, S = story.read(Path('content/episodes/003-dont-launch/film.txt')); print(round(time.time() - t, 1), 'read', flush=True)
-scout.footage(S, part=(3, 30))
+pip install -q requests numpy
+python -u - <<'P'
+import re, requests, time
+U = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36'}
+t = re.sub(r'\s+', ' ', requests.get('https://mixkit.co/free-sound-effects/clock/', headers=U, timeout=30).text); M = [m.start() for m in re.finditer(r'\.mp3', t)]; print(len(t), M[:8]); print(t[M[2] - 700:M[3] + 200])
+time.sleep(5)
+t = requests.get('https://mixkit.co/license/', headers=U, timeout=30).text; t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)); I = [m.start() for m in re.finditer('Sound Effects', t)]; print(len(t), I); [print('>>', t[i:i + 1500]) for i in I[:4]]
 P
