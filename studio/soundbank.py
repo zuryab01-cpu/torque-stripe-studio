@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
 from . import scout, story
-PAGES = "clock wind car phone rain ice fire paper door typewriter radio camera heartbeat explosion train sea underwater water birds crowd party school children footsteps writing rocket space impact boom riser cinematic glitch static transition suspense drum metal thunder office printer table glass engine tape projector night city horror trailer swoosh reverse".split()
+PAGES = "clock wind car phone rain ice fire paper door typewriter radio camera heartbeat explosion train sea underwater water birds crowd party school children footsteps writing rocket space impact boom cinematic glitch static transition suspense drum metal thunder office book bell table glass engine tape projector night city horror trailer swoosh tv vinyl ambience helicopter drawer whoosh".split()
 POOL = {"p-hit": "cinematic impact hit", "p-boom": "deep cinematic boom", "p-door slam": "heavy metal door slam with echo", "p-metal": "metal hit with reverb", "p-reverse": "reversed swell", "p-riser": "tension riser building up", "p-sub": "deep sub bass drop", "p-glitch": "glitch static burst", "p-tv": "old tv static turning off", "p-projector": "film projector running", "p-tape": "cassette tape recorder button", "p-camera": "old camera shutter", "p-fire": "fire whoosh", "p-film burn": "burning crackle", "p-paper": "paper sheet movement", "p-typewriter key": "typewriter keys", "p-whoosh": "cinematic whoosh passing by", "p-horror": "dark horror hit", "p-drum": "single big drum hit", "p-thunder": "thunder strike"}
 
 
@@ -14,10 +14,9 @@ def bank(O):
     B = {}
     for i, s in enumerate(PAGES):
         t = scout.page(f"https://mixkit.co/free-sound-effects/{s}/"); n = 0
-        if i == 0: (O / "sample.txt").write_text(re.sub(r"\s+", " ", t)[:60000])
         for m in re.finditer(r"https://assets\.mixkit\.co/[^\"' ]*?/(\d+)/[^\"' ]*?\.mp3", t):
-            near = t[max(0, m.start() - 900):m.end() + 1500]; k = m.start() - max(0, m.start() - 900); T = [(abs(q.start() - k), html.unescape(q.group(1)).strip()) for q in re.finditer(r'(?:title"[^>]*>\s*(?:<a[^>]*>\s*)?|name-value="|data-[a-z-]*title[a-z-]*="|aria-label="(?:Play|Download) )([A-Z][^<"]{3,80})', near)]
-            if m.group(1) not in B: B[m.group(1)] = dict(id=f"mx{m.group(1)}", title=min(T)[1] if T else "", url=m.group(0), subject=s, maker="Mixkit", license="Mixkit Sound Effects Free License", page=f"https://mixkit.co/free-sound-effects/{s}/"); n += 1
+            T = re.search(r'item-grid-card__title">\s*(?:<a[^>]*>\s*)?([^<]+)', t[m.end():m.end() + 3000]); T = html.unescape(T.group(1)).strip() if T else ""
+            if m.group(1) not in B: B[m.group(1)] = dict(id=f"mx{m.group(1)}", title=T, url=m.group(0), subject=s, maker="Mixkit", license="Mixkit Sound Effects Free License", page=f"https://mixkit.co/free-sound-effects/{s}/"); n += 1
         print(s, n, flush=True)
     return list(B.values())
 
@@ -47,6 +46,6 @@ def find(B, names, keep=3, look=9):
 
 
 if __name__ == "__main__":
-    ep, O = Path(sys.argv[1]), Path(sys.argv[2]); (O / "s").mkdir(parents=True, exist_ok=True); m, S = story.read(ep / "film.txt"); X = list(dict.fromkeys([k["a"][0] for s in S for l in s["lines"] for k in l["marks"] if k["k"] == "x"] + ["distant explosion"])); B = bank(O); print(len(B), "sounds", B[:3])
-    A = find(B, X, 3); P = find(B, list(POOL.values()), 7, 14); lic = re.sub(r"<[^>]+>", " ", scout.page("https://mixkit.co/license/")); i = lic.find("Sound Effects Free License"); print("LICENCE", re.sub(r"\s+", " ", lic[i:i + 2500])); json.dump({"foley": A, "pool": {k: P[v] for k, v in POOL.items()}}, open(O / "sounds.txt", "w"), indent=0)
+    ep, O = Path(sys.argv[1]), Path(sys.argv[2]); (O / "s").mkdir(parents=True, exist_ok=True); m, S = story.read(ep / "film.txt"); X = list(dict.fromkeys([k["a"][0] for s in S for l in s["lines"] for k in l["marks"] if k["k"] == "x"] + ["distant explosion"])); B = bank(O); print(len(B), "sounds")
+    A = find(B, X, 3); P = find(B, list(POOL.values()), 7, 14); json.dump({"foley": A, "pool": {k: P[v] for k, v in POOL.items()}}, open(O / "sounds.txt", "w"), indent=0)
     for z in {z["id"]: z for v in [*A.values(), *P.values()] for z in v}.values(): shutil.copy(scout.T / f"a_{z['id']}.mp3", O / "s")
