@@ -34,6 +34,8 @@ def build(ep_dir, work):
         for i, l in enumerate(s["lines"]):
             tx = l["text"]; raw = tx.split(); cnt = [len(words(q)) for q in raw]; cum = [0]
             for c in cnt: cum.append(cum[-1] + c)
+            show = []
+            for q, c in zip(raw, cnt): show += [q] + [""] * (c - 1) if c else []
             y, w, p0, n = A.get((s["id"], i), (None, [], 0, 0)); g = w[p0:p0 + n]
             def cutat(j):  # a quiet place just before word j of this line
                 a = g[j - 1][2] if j > 0 else (w[p0 - 1][2] if p0 else max(0, g[0][1] - .4)); b = g[j][1] if j < n else (w[p0 + n][1] if p0 + n < len(w) else g[-1][2] + .5); m = (a + b) / 2
@@ -43,7 +45,7 @@ def build(ep_dir, work):
             def speak(j):
                 nonlocal pos, T
                 if j <= pos or not n: return
-                a, b = cutat(pos)[0], cutat(j)[0]; seg = y[int(a * SR):int(b * SR)].copy(); k = min(len(seg) // 2, int(.012 * SR)); seg[:k] *= np.linspace(0, 1, k); seg[-k:] *= np.linspace(1, 0, k); vo.append((T, seg)); [W.append(dict(w=q[0], t=round(T + q[1] - a, 3), e=round(T + q[2] - a, 3), scene=s["id"])) for q in g[pos:j]]; T += b - a; pos = j
+                a, b = cutat(pos)[0], cutat(j)[0]; seg = y[int(a * SR):int(b * SR)].copy(); k = min(len(seg) // 2, int(.012 * SR)); seg[:k] *= np.linspace(0, 1, k); seg[-k:] *= np.linspace(1, 0, k); vo.append((T, seg)); [W.append(dict(w=q[0], d=show[z], t=round(T + q[1] - a, 3), e=round(T + q[2] - a, 3), scene=s["id"])) for z, q in zip(range(pos, j), g[pos:j])]; T += b - a; pos = j
             onset = lambda: T + (g[pos][1] - cutat(pos)[0] - .07 if n and pos < n else 0)
             for m in l["marks"]:
                 mc += 1
@@ -65,8 +67,11 @@ def build(ep_dir, work):
     sf.write(work / "vo.wav", v, SR, subtype="FLOAT"); sec = lambda q: f"{int(q // 3600):02}:{int(q % 3600 // 60):02}:{int(q % 60):02},{int(q % 1 * 1000):03}"; out = []; j = 0
     while j < len(W):  # captions of up to 8 words, broken at real pauses
         e = j + 1
-        while e < len(W) and e - j < 8 and W[e]["t"] - W[e - 1]["e"] < .45: e += 1
-        out.append(f"{len(out) + 1}\n{sec(W[j]['t'])} --> {sec(W[e - 1]['e'] + .15)}\n{' '.join(q['w'] for q in W[j:e])}\n"); j = e
+        while e < len(W) and e - j < 8 and W[e]["t"] - W[e - 1]["e"] < .45 and not (e - j > 3 and W[e - 1]["d"][-1:] in tuple(".?!")): e += 1
+        for k in (1, 2, 3):  # never leave one or two words alone
+            if e - j >= 7 and e + k <= len(W) and W[e + k - 1]["d"][-1:] in tuple(".?!") and all(W[z]["t"] - W[z - 1]["e"] < .45 for z in range(e, e + k)): e += k; break
+        while e < len(W) and not W[e]["d"]: e += 1  # never split a number
+        out.append(f"{len(out) + 1}\n{sec(W[j]['t'])} --> {sec(min(W[e - 1]['e'] + .3, W[e]['t'] if e < len(W) else 1e9))}\n{' '.join(q['d'] for q in W[j:e] if q['d'])}\n"); j = e
     (work / "captions.srt").write_text("\n".join(out)); return dict(meta=meta, dur=round(T, 3), scenes=sc, shots=P, texts=Z, sounds=X, words=W)
 
 

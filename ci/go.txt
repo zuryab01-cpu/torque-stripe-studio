@@ -1,2 +1,2 @@
-["picture"]
+["check"]
 003-dont-launch
