@@ -1,0 +1,3595 @@
+1
+00:00:00,500 --> 00:00:01,679
+It's a Wednesday,
+
+2
+00:00:01,970 --> 00:00:02,980
+in Houston.
+
+3
+00:00:03,669 --> 00:00:06,240
+A NASA engineer is sitting at his computer,
+
+4
+00:00:06,240 --> 00:00:08,520
+and he has just written an email.
+
+5
+00:00:09,130 --> 00:00:12,770
+It says that his own agency is making the wrong choice.
+
+6
+00:00:13,359 --> 00:00:15,450
+It says the word irresponsible.
+
+7
+00:00:16,129 --> 00:00:17,609
+And it ends like this.
+
+8
+00:00:18,370 --> 00:00:20,760
+Remember the safety posters everywhere?
+
+9
+00:00:20,940 --> 00:00:22,800
+If it's not safe, say so?
+
+10
+00:00:23,469 --> 00:00:24,250
+Yes.
+
+11
+00:00:24,550 --> 00:00:25,940
+It's that serious.
+
+12
+00:00:27,059 --> 00:00:29,850
+Now his finger is over the send key.
+
+13
+00:00:30,670 --> 00:00:33,459
+And high above his head, right now,
+
+14
+00:00:33,729 --> 00:00:36,439
+seven people are flying around the Earth.
+
+15
+00:00:37,060 --> 00:00:38,750
+Once every ninety minutes.
+
+16
+00:00:39,329 --> 00:00:40,419
+They're floating.
+
+17
+00:00:40,859 --> 00:00:41,859
+They're laughing.
+
+18
+00:00:42,920 --> 00:00:44,960
+And there is a hole in the left
+
+19
+00:00:44,960 --> 00:00:46,229
+wing of their ship.
+
+20
+00:00:47,149 --> 00:00:48,169
+They don't know it.
+
+21
+00:00:48,670 --> 00:00:51,579
+Nobody on Earth knows it, not for sure.
+
+22
+00:00:52,200 --> 00:00:54,079
+But this man is afraid of
+
+23
+00:00:54,520 --> 00:00:56,250
+it. And he wants only one thing.
+
+24
+00:00:56,609 --> 00:00:58,729
+He wants somebody to look.
+
+25
+00:00:59,250 --> 00:01:01,359
+Just point a camera at that wing.
+
+26
+00:01:01,670 --> 00:01:02,959
+One photo.
+
+27
+00:01:04,180 --> 00:01:06,670
+NASA has already been asked for that photo.
+
+28
+00:01:07,230 --> 00:01:08,200
+Three times.
+
+29
+00:01:09,670 --> 00:01:11,259
+So he looks at his email.
+
+30
+00:01:12,390 --> 00:01:13,929
+And he doesn't press send.
+
+31
+00:01:21,599 --> 00:01:23,759
+His name is Rodney Rocha.
+
+32
+00:01:24,409 --> 00:01:25,950
+He was in his early fifties.
+
+33
+00:01:26,280 --> 00:01:28,280
+Soft-spoken, people said.
+
+34
+00:01:28,680 --> 00:01:31,159
+And he had one of those jobs you never think about.
+
+35
+00:01:31,549 --> 00:01:34,500
+He was the chief engineer for the ship's heat shield.
+
+36
+00:01:34,680 --> 00:01:35,709
+The armor.
+
+37
+00:01:36,329 --> 00:01:38,859
+Because going up is only half of it.
+
+38
+00:01:39,239 --> 00:01:41,289
+Somebody has to bring you home.
+
+39
+00:01:41,810 --> 00:01:42,980
+And coming home, a
+
+40
+00:01:43,409 --> 00:01:45,219
+shuttle hits the air at more than twenty
+
+41
+00:01:45,219 --> 00:01:46,959
+times the speed of sound.
+
+42
+00:01:47,409 --> 00:01:48,969
+The air in front of the wings gets
+
+43
+00:01:48,969 --> 00:01:51,219
+as hot as three thousand degrees.
+
+44
+00:01:51,560 --> 00:01:53,179
+That's hot enough to melt steel.
+
+45
+00:01:53,790 --> 00:01:55,060
+And under its skin,
+
+46
+00:01:55,420 --> 00:01:57,359
+the shuttle is made of aluminum.
+
+47
+00:01:57,560 --> 00:01:58,780
+Like a soda can.
+
+48
+00:01:59,500 --> 00:02:01,390
+So they covered it in armor.
+
+49
+00:02:01,849 --> 00:02:03,789
+Black tiles on the belly.
+
+50
+00:02:04,069 --> 00:02:05,090
+Tens of thousands of them.
+
+51
+00:02:05,090 --> 00:02:05,530
+And
+
+52
+00:02:06,019 --> 00:02:08,250
+along the front edge of each wing, where
+
+53
+00:02:08,250 --> 00:02:09,590
+the fire hits first,
+
+54
+00:02:09,860 --> 00:02:12,400
+twenty-two curved gray panels.
+
+55
+00:02:13,000 --> 00:02:15,110
+They look like thick pieces of pottery, and
+
+56
+00:02:15,310 --> 00:02:16,680
+they're made of carbon.
+
+57
+00:02:17,069 --> 00:02:18,890
+Hard, and light.
+
+58
+00:02:19,509 --> 00:02:21,290
+As long as that armor is whole,
+
+59
+00:02:21,750 --> 00:02:22,920
+everybody goes home.
+
+60
+00:02:23,590 --> 00:02:25,469
+But how big a hole can it take?
+
+61
+00:02:26,180 --> 00:02:27,600
+NASA had done the math.
+
+62
+00:02:28,030 --> 00:02:29,850
+In the panels that get the hottest,
+
+63
+00:02:30,009 --> 00:02:31,939
+the ship could survive a hole a quarter
+
+64
+00:02:31,939 --> 00:02:33,140
+of an inch wide.
+
+65
+00:02:33,569 --> 00:02:34,930
+That's the size of a pea.
+
+66
+00:02:36,199 --> 00:02:37,760
+On January sixteenth,
+
+67
+00:02:37,969 --> 00:02:41,189
+seven people trusted that armor with their lives.
+
+68
+00:02:41,800 --> 00:02:43,000
+Let me introduce them.
+
+69
+00:02:43,620 --> 00:02:45,650
+Rick Husband, the commander.
+
+70
+00:02:46,150 --> 00:02:48,760
+As a little boy, he had already made up his mind.
+
+71
+00:02:49,020 --> 00:02:49,930
+Astronaut.
+
+72
+00:02:50,180 --> 00:02:51,180
+So he applied to NASA.
+
+73
+00:02:51,180 --> 00:02:51,680
+And
+
+74
+00:02:51,960 --> 00:02:53,020
+they said no.
+
+75
+00:02:53,620 --> 00:02:54,510
+He applied again.
+
+76
+00:02:54,939 --> 00:02:55,750
+And again.
+
+77
+00:02:56,419 --> 00:02:57,560
+The fourth time,
+
+78
+00:02:57,879 --> 00:02:58,800
+they said yes.
+
+79
+00:02:59,419 --> 00:03:01,450
+Willie McCool, the pilot.
+
+80
+00:03:01,900 --> 00:03:05,060
+Second in his class at the Naval Academy. A runner.
+
+81
+00:03:05,189 --> 00:03:06,110
+Three sons.
+
+82
+00:03:06,729 --> 00:03:07,760
+Michael Anderson.
+
+83
+00:03:08,360 --> 00:03:09,780
+When he was three years old, somebody gave
+
+84
+00:03:09,780 --> 00:03:10,710
+him a toy airplane.
+
+85
+00:03:10,710 --> 00:03:11,100
+And
+
+86
+00:03:11,580 --> 00:03:12,540
+that was it.
+
+87
+00:03:13,159 --> 00:03:14,280
+Kalpana Chawla, from
+
+88
+00:03:14,919 --> 00:03:17,660
+a town in India, with a small flying club.
+
+89
+00:03:17,969 --> 00:03:19,030
+She learned to fly.
+
+90
+00:03:19,229 --> 00:03:20,469
+She became an engineer.
+
+91
+00:03:20,960 --> 00:03:22,900
+And this was her second trip to space.
+
+92
+00:03:23,520 --> 00:03:24,630
+David Brown.
+
+93
+00:03:25,159 --> 00:03:26,200
+A Navy doctor,
+
+94
+00:03:26,500 --> 00:03:28,350
+who then became a Navy pilot.
+
+95
+00:03:28,949 --> 00:03:30,180
+And before all of that?
+
+96
+00:03:30,569 --> 00:03:32,820
+He was an acrobat in a circus.
+
+97
+00:03:33,439 --> 00:03:34,530
+Laurel Clark.
+
+98
+00:03:35,080 --> 00:03:36,020
+A doctor, too.
+
+99
+00:03:36,680 --> 00:03:38,140
+She had worked on submarines.
+
+100
+00:03:38,759 --> 00:03:40,430
+And she had a little boy at home.
+
+101
+00:03:41,060 --> 00:03:41,840
+He was eight.
+
+102
+00:03:42,560 --> 00:03:43,750
+And Ilan Ramon. A
+
+103
+00:03:44,430 --> 00:03:45,560
+fighter pilot, and
+
+104
+00:03:45,849 --> 00:03:47,750
+the first astronaut from Israel.
+
+105
+00:03:48,590 --> 00:03:50,590
+His mother had survived Auschwitz.
+
+106
+00:03:51,310 --> 00:03:53,920
+And with him he carried a copy of a drawing.
+
+107
+00:03:54,569 --> 00:03:56,060
+The Earth, seen from the Moon.
+
+108
+00:03:56,060 --> 00:03:56,430
+It
+
+109
+00:03:57,090 --> 00:03:58,920
+was made by a fourteen-year-old boy,
+
+110
+00:03:59,569 --> 00:04:00,540
+locked in a ghetto.
+
+111
+00:04:01,129 --> 00:04:02,500
+His name was Petr Ginz.
+
+112
+00:04:03,129 --> 00:04:04,600
+He was murdered in Auschwitz.
+
+113
+00:04:05,250 --> 00:04:05,980
+And now,
+
+114
+00:04:06,669 --> 00:04:07,820
+sixty years later,
+
+115
+00:04:08,530 --> 00:04:10,280
+his drawing was going to space.
+
+116
+00:04:11,800 --> 00:04:13,680
+At nine seventeen in the morning,
+
+117
+00:04:13,960 --> 00:04:15,189
+they close the hatch.
+
+118
+00:04:15,750 --> 00:04:17,120
+Rick was the first one in.
+
+119
+00:04:17,550 --> 00:04:19,050
+Kalpana was the last.
+
+120
+00:04:19,560 --> 00:04:21,220
+Laurel waves to a camera.
+
+121
+00:04:34,439 --> 00:04:35,670
+The sky is clear.
+
+122
+00:04:36,209 --> 00:04:37,740
+People hold up their cameras.
+
+123
+00:04:38,279 --> 00:04:39,500
+NASA would call it
+
+124
+00:04:40,019 --> 00:04:41,210
+a perfect launch.
+
+125
+00:04:42,129 --> 00:04:42,689
+But
+
+126
+00:04:42,959 --> 00:04:44,650
+look at the big orange tank.
+
+127
+00:04:45,160 --> 00:04:45,960
+Up here,
+
+128
+00:04:46,389 --> 00:04:47,720
+where it's bolted to the ship.
+
+129
+00:04:48,250 --> 00:04:50,280
+Eighty-one seconds after liftoff,
+
+130
+00:04:50,490 --> 00:04:51,680
+something breaks off.
+
+131
+00:04:52,500 --> 00:04:53,790
+It's a piece of foam.
+
+132
+00:04:53,949 --> 00:04:55,900
+About as big as a large cooler.
+
+133
+00:04:56,319 --> 00:04:57,310
+It falls,
+
+134
+00:04:57,769 --> 00:05:00,040
+and the left wing runs straight into it.
+
+135
+00:05:00,490 --> 00:05:02,740
+At five hundred miles an hour.
+
+136
+00:05:03,759 --> 00:05:05,079
+The crew feels nothing.
+
+137
+00:05:05,519 --> 00:05:07,090
+Nobody on the ground notices.
+
+138
+00:05:07,569 --> 00:05:08,650
+Eight minutes later,
+
+139
+00:05:09,029 --> 00:05:10,319
+Columbia is in orbit.
+
+140
+00:05:11,790 --> 00:05:12,740
+The next morning, a
+
+141
+00:05:13,250 --> 00:05:15,930
+small group sits down to watch the launch films.
+
+142
+00:05:16,389 --> 00:05:17,329
+That's their job.
+
+143
+00:05:17,790 --> 00:05:19,020
+Frame by frame.
+
+144
+00:05:19,480 --> 00:05:21,129
+One camera was out of focus.
+
+145
+00:05:21,579 --> 00:05:23,470
+Its lens hadn't been taken care of.
+
+146
+00:05:23,800 --> 00:05:25,740
+Another one lost the ship in the sky.
+
+147
+00:05:26,279 --> 00:05:28,759
+The best one was seventeen miles away.
+
+148
+00:05:29,379 --> 00:05:30,530
+But then they see it.
+
+149
+00:05:30,970 --> 00:05:32,020
+Something big
+
+150
+00:05:32,430 --> 00:05:33,360
+and light,
+
+151
+00:05:33,930 --> 00:05:35,199
+hitting the left wing.
+
+152
+00:05:35,769 --> 00:05:36,430
+And then, a
+
+153
+00:05:36,920 --> 00:05:37,720
+cloud.
+
+154
+00:05:38,540 --> 00:05:40,720
+They had never seen a piece that big,
+
+155
+00:05:41,139 --> 00:05:42,680
+that late in a launch.
+
+156
+00:05:43,189 --> 00:05:44,420
+And here's the problem.
+
+157
+00:05:44,920 --> 00:05:46,199
+They can see it hit.
+
+158
+00:05:46,620 --> 00:05:48,360
+But they can't see what it did.
+
+159
+00:05:49,079 --> 00:05:50,329
+So they do the smart thing.
+
+160
+00:05:50,790 --> 00:05:51,949
+They pick up the phone.
+
+161
+00:05:52,389 --> 00:05:53,670
+The head of the film group calls a
+
+162
+00:05:53,670 --> 00:05:55,770
+shuttle manager named Wayne Hale.
+
+163
+00:05:56,139 --> 00:05:57,050
+And he asks:
+
+164
+00:05:57,470 --> 00:05:59,780
+Can the military take a picture of that wing?
+
+165
+00:06:00,199 --> 00:06:03,329
+Because they have cameras that can photograph a ship in orbit.
+
+166
+00:06:03,910 --> 00:06:05,050
+And Hale says
+
+167
+00:06:05,279 --> 00:06:06,189
+he'll look into it.
+
+168
+00:06:06,910 --> 00:06:08,230
+That's request number one.
+
+169
+00:06:08,769 --> 00:06:10,500
+It's only the second day of the flight.
+
+170
+00:06:10,939 --> 00:06:12,910
+Columbia has two more weeks in space.
+
+171
+00:06:12,910 --> 00:06:15,139
+There is so much time.
+
+172
+00:06:16,709 --> 00:06:17,199
+Now,
+
+173
+00:06:17,509 --> 00:06:18,769
+you might be thinking what a lot of
+
+174
+00:06:18,769 --> 00:06:20,329
+people at NASA were thinking.
+
+175
+00:06:20,819 --> 00:06:21,710
+It's foam.
+
+176
+00:06:22,079 --> 00:06:24,000
+How much can foam really do?
+
+177
+00:06:24,720 --> 00:06:26,660
+So let's look at that tank.
+
+178
+00:06:27,050 --> 00:06:29,530
+It's as tall as a fifteen-story building.
+
+179
+00:06:30,050 --> 00:06:31,829
+And it's full of fuel that's colder than
+
+180
+00:06:31,829 --> 00:06:33,689
+anything you have ever touched.
+
+181
+00:06:34,209 --> 00:06:36,550
+More than four hundred degrees below zero.
+
+182
+00:06:37,170 --> 00:06:38,090
+Without a coat,
+
+183
+00:06:38,329 --> 00:06:40,259
+that tank would be covered in ice.
+
+184
+00:06:40,709 --> 00:06:41,189
+So
+
+185
+00:06:41,500 --> 00:06:42,379
+they gave it a coat.
+
+186
+00:06:42,959 --> 00:06:43,650
+Foam.
+
+187
+00:06:44,120 --> 00:06:45,379
+It's a lot like the spray foam you
+
+188
+00:06:45,379 --> 00:06:46,920
+can buy in a hardware store.
+
+189
+00:06:47,329 --> 00:06:48,670
+It weighs almost nothing.
+
+190
+00:06:49,240 --> 00:06:51,370
+But what about the armor it's falling on?
+
+191
+00:06:51,769 --> 00:06:53,910
+Those black tiles are so soft that if
+
+192
+00:06:53,910 --> 00:06:56,870
+you press your thumbnail into one, it leaves a mark.
+
+193
+00:06:57,730 --> 00:07:00,340
+So when they designed the shuttle, there was a rule.
+
+194
+00:07:00,350 --> 00:07:03,610
+Nothing is allowed to fall off that tank. Nothing.
+
+195
+00:07:04,430 --> 00:07:06,139
+Then came the very first flight.
+
+196
+00:07:06,329 --> 00:07:07,449
+Nineteen eighty-one.
+
+197
+00:07:07,990 --> 00:07:09,780
+And the ship was Columbia.
+
+198
+00:07:10,339 --> 00:07:11,769
+She came home, and they had to replace
+
+199
+00:07:11,769 --> 00:07:13,910
+more than three hundred tiles.
+
+200
+00:07:15,079 --> 00:07:16,759
+So they fixed the foam.
+
+201
+00:07:17,149 --> 00:07:17,770
+Right?
+
+202
+00:07:18,060 --> 00:07:18,530
+No.
+
+203
+00:07:18,910 --> 00:07:19,970
+They flew again.
+
+204
+00:07:20,329 --> 00:07:22,139
+And foam fell off again.
+
+205
+00:07:22,430 --> 00:07:24,189
+On more than eight out of every ten
+
+206
+00:07:24,189 --> 00:07:27,009
+flights where they had pictures, foam came off.
+
+207
+00:07:27,220 --> 00:07:29,040
+On average, a shuttle came home with a
+
+208
+00:07:29,040 --> 00:07:31,300
+hundred and forty-three little scars.
+
+209
+00:07:32,019 --> 00:07:34,040
+Think of a man who drives through a red light.
+
+210
+00:07:34,240 --> 00:07:35,259
+Nothing happens.
+
+211
+00:07:35,529 --> 00:07:36,579
+So he does it again.
+
+212
+00:07:36,910 --> 00:07:37,810
+And again. And
+
+213
+00:07:38,050 --> 00:07:39,900
+after twenty years, what does he say?
+
+214
+00:07:40,439 --> 00:07:42,120
+He says red lights are safe.
+
+215
+00:07:42,939 --> 00:07:45,360
+And one piece was worse than all the others.
+
+216
+00:07:45,779 --> 00:07:46,550
+Right here,
+
+217
+00:07:46,730 --> 00:07:48,110
+where the tank holds on to the nose
+
+218
+00:07:48,110 --> 00:07:50,960
+of the ship, there's a ramp made of foam.
+
+219
+00:07:50,990 --> 00:07:52,160
+It's shaped by hand.
+
+220
+00:07:52,550 --> 00:07:53,960
+And it kept breaking off.
+
+221
+00:07:54,300 --> 00:07:55,480
+Nineteen eighty-three.
+
+222
+00:07:55,699 --> 00:07:56,780
+Nineteen ninety.
+
+223
+00:07:57,000 --> 00:07:57,980
+Ninety-two.
+
+224
+00:07:58,149 --> 00:07:58,949
+Twice.
+
+225
+00:07:59,160 --> 00:08:00,139
+Ninety-four.
+
+226
+00:08:00,480 --> 00:08:03,889
+And on four of those five flights, the ship was Columbia.
+
+227
+00:08:05,259 --> 00:08:07,560
+And once, it almost went very wrong.
+
+228
+00:08:07,829 --> 00:08:11,020
+December, nineteen eighty-eight. The shuttle Atlantis.
+
+229
+00:08:11,629 --> 00:08:14,449
+Something breaks off during launch, and hits the tiles.
+
+230
+00:08:14,839 --> 00:08:17,560
+And on that flight, Mission Control did the simple thing.
+
+231
+00:08:17,829 --> 00:08:19,370
+They asked the crew to look.
+
+232
+00:08:19,899 --> 00:08:21,650
+There was a camera on the robot arm.
+
+233
+00:08:22,089 --> 00:08:23,800
+And the commander looked, and he said the
+
+234
+00:08:23,800 --> 00:08:26,370
+ship looked like it had been blasted by a shotgun.
+
+235
+00:08:26,759 --> 00:08:28,509
+Seven hundred and seven dents.
+
+236
+00:08:28,889 --> 00:08:30,730
+And one tile was gone completely.
+
+237
+00:08:31,649 --> 00:08:32,839
+What may have saved them
+
+238
+00:08:33,120 --> 00:08:34,620
+was a thick metal plate,
+
+239
+00:08:34,850 --> 00:08:37,120
+that just happened to be behind that one tile.
+
+240
+00:08:37,700 --> 00:08:38,339
+Luck.
+
+241
+00:08:39,259 --> 00:08:41,399
+So fourteen years before Columbia,
+
+242
+00:08:41,870 --> 00:08:45,000
+NASA knew exactly what to do when something hits the ship.
+
+243
+00:08:45,620 --> 00:08:46,399
+You look.
+
+244
+00:08:47,759 --> 00:08:50,819
+Now it's October, two thousand two.
+
+245
+00:08:51,370 --> 00:08:53,179
+Three months before Columbia.
+
+246
+00:08:53,679 --> 00:08:54,899
+Atlantis again.
+
+247
+00:08:55,490 --> 00:08:58,189
+And that same ramp breaks off again.
+
+248
+00:08:58,720 --> 00:09:00,659
+A piece about as long as your foot.
+
+249
+00:09:00,659 --> 00:09:01,789
+As big as a loaf of bread.
+
+250
+00:09:01,789 --> 00:09:02,179
+It
+
+251
+00:09:02,840 --> 00:09:05,159
+hits the bottom of a booster, and leaves
+
+252
+00:09:05,159 --> 00:09:07,789
+a hole in the coating three inches deep.
+
+253
+00:09:08,509 --> 00:09:09,679
+So they had a meeting.
+
+254
+00:09:10,309 --> 00:09:11,719
+And they had two choices.
+
+255
+00:09:12,279 --> 00:09:14,449
+Stop, and fix the foam.
+
+256
+00:09:14,950 --> 00:09:15,799
+Or fly.
+
+257
+00:09:16,600 --> 00:09:18,209
+And this is what they wrote.
+
+258
+00:09:18,740 --> 00:09:20,909
+The tank is safe to fly.
+
+259
+00:09:20,929 --> 00:09:23,389
+No new concerns. No added risk.
+
+260
+00:09:24,309 --> 00:09:26,250
+They did give somebody homework:
+
+261
+00:09:26,519 --> 00:09:28,629
+find out why the foam falls off.
+
+262
+00:09:29,139 --> 00:09:30,459
+It was due in December.
+
+263
+00:09:31,019 --> 00:09:32,329
+Then the date slipped.
+
+264
+00:09:32,809 --> 00:09:34,740
+Until after Columbia's flight.
+
+265
+00:09:36,159 --> 00:09:37,089
+Why the hurry?
+
+266
+00:09:37,539 --> 00:09:39,149
+Because of the space station.
+
+267
+00:09:39,879 --> 00:09:42,500
+NASA had promised to finish the main part
+
+268
+00:09:42,500 --> 00:09:43,939
+of it by one date.
+
+269
+00:09:44,190 --> 00:09:46,740
+February nineteenth, two thousand four.
+
+270
+00:09:47,200 --> 00:09:49,240
+And that date was everywhere.
+
+271
+00:09:49,659 --> 00:09:53,059
+They even sent managers a screen saver for their computers.
+
+272
+00:09:53,220 --> 00:09:55,699
+A clock, counting down to that day.
+
+273
+00:09:56,419 --> 00:09:58,649
+Later, the top managers were asked:
+
+274
+00:09:58,990 --> 00:10:00,809
+did that put too much pressure on people?
+
+275
+00:10:01,389 --> 00:10:02,399
+They said no.
+
+276
+00:10:02,700 --> 00:10:04,740
+The people doing the work said yes.
+
+277
+00:10:04,960 --> 00:10:07,209
+And the investigators looked at the evidence,
+
+278
+00:10:07,419 --> 00:10:08,859
+and they believed the workers.
+
+279
+00:10:09,779 --> 00:10:11,329
+Keep that clock in your head.
+
+280
+00:10:11,690 --> 00:10:14,190
+Because the next shuttle was already waiting.
+
+281
+00:10:14,190 --> 00:10:14,549
+It
+
+282
+00:10:14,730 --> 00:10:16,919
+was supposed to fly on March first.
+
+283
+00:10:17,159 --> 00:10:20,279
+And if somebody said out loud that foam is dangerous...
+
+284
+00:10:20,279 --> 00:10:22,069
+then nobody flies.
+
+285
+00:10:23,740 --> 00:10:24,849
+Back to that Friday.
+
+286
+00:10:25,580 --> 00:10:26,370
+It's late, and
+
+287
+00:10:26,610 --> 00:10:28,199
+a long weekend is starting.
+
+288
+00:10:28,549 --> 00:10:30,179
+Monday is Martin Luther King Day.
+
+289
+00:10:30,799 --> 00:10:32,870
+In the engineering room, a manager writes in
+
+290
+00:10:32,870 --> 00:10:34,629
+the log: No rush.
+
+291
+00:10:34,730 --> 00:10:36,309
+It's okay to wait until Monday.
+
+292
+00:10:37,129 --> 00:10:38,500
+But some of the engineers
+
+293
+00:10:38,809 --> 00:10:39,599
+didn't wait.
+
+294
+00:10:40,090 --> 00:10:41,429
+They came in on Saturday.
+
+295
+00:10:41,820 --> 00:10:43,570
+They took the video, and they worked out
+
+296
+00:10:43,570 --> 00:10:46,159
+how big that foam was, and how fast.
+
+297
+00:10:46,519 --> 00:10:48,149
+And they were almost exactly right.
+
+298
+00:10:48,769 --> 00:10:52,120
+Then they put those numbers into a computer program called Crater.
+
+299
+00:10:52,610 --> 00:10:55,289
+It tells you how deep something will dig into the tiles.
+
+300
+00:10:55,769 --> 00:10:56,919
+But there was a problem.
+
+301
+00:10:57,529 --> 00:10:59,459
+Crater was made for little things.
+
+302
+00:10:59,769 --> 00:11:02,269
+Bits of ice, about as big as an ice cube.
+
+303
+00:11:02,769 --> 00:11:03,719
+This foam
+
+304
+00:11:03,940 --> 00:11:06,309
+was four hundred times bigger.
+
+305
+00:11:06,509 --> 00:11:06,899
+And
+
+306
+00:11:07,340 --> 00:11:09,500
+the man running the program had used it
+
+307
+00:11:09,500 --> 00:11:11,329
+only two times before.
+
+308
+00:11:12,049 --> 00:11:13,029
+So what did it say?
+
+309
+00:11:13,649 --> 00:11:16,919
+It said the damage goes deeper than the tile is thick.
+
+310
+00:11:17,210 --> 00:11:18,679
+All the way through the armor.
+
+311
+00:11:19,179 --> 00:11:21,839
+But everybody knew the program liked to exaggerate.
+
+312
+00:11:22,269 --> 00:11:23,769
+So they put that answer aside.
+
+313
+00:11:25,240 --> 00:11:27,729
+On Sunday, Rodney Rocha can't let it go.
+
+314
+00:11:28,169 --> 00:11:31,289
+He knows there is one very easy way to find out.
+
+315
+00:11:31,789 --> 00:11:34,370
+So he sends an email to the shuttle engineering office.
+
+316
+00:11:34,850 --> 00:11:36,740
+Has anybody asked the crew to look?
+
+317
+00:11:37,059 --> 00:11:39,779
+Can somebody up there just go and look at the wing?
+
+318
+00:11:40,500 --> 00:11:41,679
+He waits for an answer.
+
+319
+00:11:42,360 --> 00:11:43,299
+He never got one.
+
+320
+00:11:44,970 --> 00:11:46,049
+On Tuesday,
+
+321
+00:11:46,309 --> 00:11:48,919
+the damage team sits down together.
+
+322
+00:11:49,179 --> 00:11:52,439
+NASA, Boeing, and the company that runs the shuttle.
+
+323
+00:11:53,240 --> 00:11:55,750
+And everybody around that table agrees on one thing.
+
+324
+00:11:56,320 --> 00:11:58,179
+They can sit here and calculate for the
+
+325
+00:11:58,179 --> 00:11:59,319
+rest of the week.
+
+326
+00:11:59,590 --> 00:12:00,949
+But without a picture,
+
+327
+00:12:01,230 --> 00:12:02,139
+they're guessing.
+
+328
+00:12:02,860 --> 00:12:04,479
+Somebody has to ask for it.
+
+329
+00:12:05,000 --> 00:12:06,149
+And they pick Rodney.
+
+330
+00:12:06,909 --> 00:12:10,139
+That afternoon, he writes to his bosses in engineering.
+
+331
+00:12:10,799 --> 00:12:13,009
+The damage could be anything, he says.
+
+332
+00:12:13,379 --> 00:12:14,289
+Acceptable.
+
+333
+00:12:14,580 --> 00:12:15,609
+Not acceptable.
+
+334
+00:12:16,129 --> 00:12:17,059
+Or horrible.
+
+335
+00:12:17,769 --> 00:12:18,899
+And then he writes this.
+
+336
+00:12:19,470 --> 00:12:20,899
+Can we petition,
+
+337
+00:12:21,179 --> 00:12:23,729
+beg, for help from outside?
+
+338
+00:12:24,750 --> 00:12:25,899
+Think about that word.
+
+339
+00:12:26,559 --> 00:12:28,199
+This is a careful man,
+
+340
+00:12:28,570 --> 00:12:31,949
+in a big organization, in a work email.
+
+341
+00:12:32,639 --> 00:12:33,529
+And he writes:
+
+342
+00:12:33,929 --> 00:12:34,599
+beg.
+
+343
+00:12:36,120 --> 00:12:40,199
+That same morning, the managers of the mission had met, too.
+
+344
+00:12:40,879 --> 00:12:43,649
+The rules said they should meet every single day.
+
+345
+00:12:44,029 --> 00:12:45,709
+But it was a holiday weekend.
+
+346
+00:12:45,980 --> 00:12:47,689
+So this was only the second time.
+
+347
+00:12:48,309 --> 00:12:50,079
+And when the foam comes up,
+
+348
+00:12:50,230 --> 00:12:52,299
+the manager in charge says this.
+
+349
+00:12:52,980 --> 00:12:55,159
+There is not much we can do about it.
+
+350
+00:12:55,200 --> 00:12:57,639
+So it's not really a factor during the flight.
+
+351
+00:12:58,559 --> 00:13:01,359
+Most of her questions, the investigators found,
+
+352
+00:13:01,649 --> 00:13:03,569
+were about the next flight.
+
+353
+00:13:03,950 --> 00:13:04,929
+Atlantis.
+
+354
+00:13:05,080 --> 00:13:06,149
+March first.
+
+355
+00:13:06,860 --> 00:13:08,769
+Later that morning, she looked up the paper
+
+356
+00:13:08,769 --> 00:13:10,690
+that said the foam was safe.
+
+357
+00:13:10,690 --> 00:13:11,969
+The one from October.
+
+358
+00:13:12,480 --> 00:13:14,500
+And she could see that it was weak.
+
+359
+00:13:15,080 --> 00:13:17,799
+She wrote to her boss: The rationale was
+
+360
+00:13:17,799 --> 00:13:19,899
+lousy then, and still is.
+
+361
+00:13:21,019 --> 00:13:24,379
+So the paper that said, don't worry about foam?
+
+362
+00:13:24,769 --> 00:13:26,639
+Even she didn't trust it.
+
+363
+00:13:27,019 --> 00:13:29,449
+And seven people were still up there.
+
+364
+00:13:31,120 --> 00:13:31,829
+And then,
+
+365
+00:13:31,990 --> 00:13:33,089
+for a moment,
+
+366
+00:13:33,440 --> 00:13:34,959
+it almost works.
+
+367
+00:13:35,690 --> 00:13:39,789
+By now there are three requests, going through three different doors.
+
+368
+00:13:40,399 --> 00:13:41,620
+Early on Wednesday,
+
+369
+00:13:41,929 --> 00:13:44,949
+Wayne Hale picks up the phone and calls the military.
+
+370
+00:13:45,299 --> 00:13:48,409
+Within an hour, people at Strategic Command are working on it.
+
+371
+00:13:48,750 --> 00:13:49,980
+Which cameras do we have?
+
+372
+00:13:49,980 --> 00:13:51,689
+Where will Columbia be?
+
+373
+00:13:51,980 --> 00:13:54,329
+Somebody is finally going to look.
+
+374
+00:13:55,049 --> 00:13:56,559
+And then the phone rings again.
+
+375
+00:13:57,139 --> 00:13:57,870
+Stop.
+
+376
+00:13:58,309 --> 00:13:59,919
+NASA doesn't need it anymore.
+
+377
+00:14:00,539 --> 00:14:02,039
+From yes to no,
+
+378
+00:14:02,320 --> 00:14:03,740
+it took ninety minutes.
+
+379
+00:14:05,059 --> 00:14:05,579
+So
+
+380
+00:14:05,980 --> 00:14:08,359
+what happened in those ninety minutes?
+
+381
+00:14:08,360 --> 00:14:12,990
+The manager in charge had heard that somebody wanted pictures.
+
+382
+00:14:13,299 --> 00:14:15,169
+So she asked: who?
+
+383
+00:14:15,429 --> 00:14:16,399
+Who needs this?
+
+384
+00:14:16,789 --> 00:14:18,089
+Is it a requirement?
+
+385
+00:14:18,659 --> 00:14:19,779
+She called around.
+
+386
+00:14:20,029 --> 00:14:23,069
+And nobody told her: yes, this is required.
+
+387
+00:14:23,789 --> 00:14:26,329
+But there was one group she did not ask.
+
+388
+00:14:26,870 --> 00:14:29,099
+The engineers who were studying the wing.
+
+389
+00:14:29,700 --> 00:14:31,609
+She asked who wanted the picture.
+
+390
+00:14:31,919 --> 00:14:33,259
+She didn't ask why.
+
+391
+00:14:34,279 --> 00:14:35,959
+And there's one more thing.
+
+392
+00:14:36,480 --> 00:14:38,639
+Not one person in that chain of command
+
+393
+00:14:38,639 --> 00:14:41,909
+was cleared to know how good those cameras really are.
+
+394
+00:14:42,450 --> 00:14:44,779
+So the people who said the pictures wouldn't help...
+
+395
+00:14:45,230 --> 00:14:46,629
+had no way of knowing that.
+
+396
+00:14:47,850 --> 00:14:50,320
+A little before noon, an email lands in
+
+397
+00:14:50,320 --> 00:14:51,709
+front of Rodney Rocha.
+
+398
+00:14:52,320 --> 00:14:55,469
+We are not requesting any outside imaging help.
+
+399
+00:14:57,139 --> 00:14:59,329
+He could not believe it.
+
+400
+00:14:59,870 --> 00:15:02,279
+He picked up the phone and called his manager.
+
+401
+00:15:02,940 --> 00:15:05,100
+As Rodney tells it, the manager said he
+
+402
+00:15:05,100 --> 00:15:08,439
+was not going to be Chicken Little about this.
+
+403
+00:15:08,909 --> 00:15:10,669
+You know, the one who runs around yelling
+
+404
+00:15:10,669 --> 00:15:12,109
+that the sky is falling.
+
+405
+00:15:13,019 --> 00:15:16,279
+And Rodney shot back: This program is acting
+
+406
+00:15:16,279 --> 00:15:19,149
+like an ostrich, with its head in the sand.
+
+407
+00:15:20,169 --> 00:15:22,939
+Years later, he found a way to explain how it felt.
+
+408
+00:15:23,850 --> 00:15:25,960
+Imagine you're at work, and you hear a
+
+409
+00:15:25,960 --> 00:15:28,379
+car crash, right outside your window.
+
+410
+00:15:28,899 --> 00:15:31,569
+And your boss says: Tell me how bad it is.
+
+411
+00:15:32,070 --> 00:15:34,689
+So you say, okay, I'll go look out the window.
+
+412
+00:15:35,129 --> 00:15:36,539
+And your boss says: No.
+
+413
+00:15:37,019 --> 00:15:39,000
+You may not look out the window.
+
+414
+00:15:39,200 --> 00:15:41,799
+First, you tell me if we need an ambulance.
+
+415
+00:15:43,320 --> 00:15:44,509
+That was the trap.
+
+416
+00:15:45,129 --> 00:15:47,269
+To get the picture, they had to prove
+
+417
+00:15:47,269 --> 00:15:49,120
+the damage was dangerous.
+
+418
+00:15:49,649 --> 00:15:51,829
+And to prove the damage was dangerous,
+
+419
+00:15:52,350 --> 00:15:53,479
+they needed the picture.
+
+420
+00:15:55,200 --> 00:15:55,929
+So
+
+421
+00:15:56,240 --> 00:15:57,769
+now we're back at that desk.
+
+422
+00:15:58,399 --> 00:15:59,669
+He writes it all down.
+
+423
+00:16:00,419 --> 00:16:02,059
+Everything he's been trying to say.
+
+424
+00:16:03,230 --> 00:16:06,939
+In my humble technical opinion, this is the wrong answer.
+
+425
+00:16:07,419 --> 00:16:09,429
+Bordering on irresponsible.
+
+426
+00:16:10,600 --> 00:16:13,639
+Severe enough damage could present grave hazards.
+
+427
+00:16:14,299 --> 00:16:16,419
+If it's not safe, say so.
+
+428
+00:16:17,440 --> 00:16:18,099
+Yes.
+
+429
+00:16:18,509 --> 00:16:19,819
+It's that serious.
+
+430
+00:16:20,940 --> 00:16:21,779
+My finger
+
+431
+00:16:22,190 --> 00:16:23,609
+hovered over the send key,
+
+432
+00:16:24,429 --> 00:16:25,139
+he said.
+
+433
+00:16:26,440 --> 00:16:27,709
+And I did not send it.
+
+434
+00:16:29,029 --> 00:16:30,120
+He printed it out.
+
+435
+00:16:30,799 --> 00:16:32,529
+He showed it to somebody he worked with.
+
+436
+00:16:33,639 --> 00:16:34,559
+And that was all.
+
+437
+00:16:35,929 --> 00:16:37,289
+When they asked him why,
+
+438
+00:16:37,870 --> 00:16:40,059
+he said he didn't want to jump over his bosses.
+
+439
+00:16:40,980 --> 00:16:42,329
+I felt pretty alone,
+
+440
+00:16:43,009 --> 00:16:43,699
+he said.
+
+441
+00:16:44,509 --> 00:16:45,669
+And kind of crazy.
+
+442
+00:16:46,590 --> 00:16:47,569
+Now be honest.
+
+443
+00:16:48,639 --> 00:16:49,549
+You asked.
+
+444
+00:16:50,259 --> 00:16:51,089
+You begged.
+
+445
+00:16:51,909 --> 00:16:52,990
+And they told you no.
+
+446
+00:16:53,980 --> 00:16:55,849
+Everybody around you seems calm.
+
+447
+00:16:56,549 --> 00:16:57,629
+Maybe you're wrong. You
+
+448
+00:16:58,419 --> 00:16:59,389
+have a job.
+
+449
+00:17:00,029 --> 00:17:01,009
+You have a boss.
+
+450
+00:17:01,789 --> 00:17:02,919
+Do you press send?
+
+451
+00:17:05,190 --> 00:17:06,049
+And up there?
+
+452
+00:17:06,920 --> 00:17:08,740
+Up there, they're having the time of their lives.
+
+453
+00:17:09,299 --> 00:17:10,210
+Two teams,
+
+454
+00:17:10,529 --> 00:17:11,509
+red and blue,
+
+455
+00:17:11,940 --> 00:17:13,119
+working around the clock.
+
+456
+00:17:13,839 --> 00:17:16,139
+They made the weakest flame that has ever burned.
+
+457
+00:17:16,660 --> 00:17:19,500
+A tiny ball of fire, floating in the dark.
+
+458
+00:17:20,119 --> 00:17:22,460
+Fifty times weaker than a birthday candle.
+
+459
+00:17:23,079 --> 00:17:26,159
+They had ants, and spiders, and a silkworm,
+
+460
+00:17:26,529 --> 00:17:29,029
+sent up by kids from schools in six countries.
+
+461
+00:17:29,720 --> 00:17:31,450
+They flew over cities at night.
+
+462
+00:17:32,109 --> 00:17:33,000
+And one day,
+
+463
+00:17:33,279 --> 00:17:34,930
+they flew right over Israel.
+
+464
+00:17:35,589 --> 00:17:36,599
+Ilan's home.
+
+465
+00:17:37,309 --> 00:17:39,019
+You could see all of it in one look.
+
+466
+00:17:39,740 --> 00:17:40,950
+They did flips.
+
+467
+00:17:41,410 --> 00:17:43,180
+Laurel gave tours for the camera.
+
+468
+00:17:43,819 --> 00:17:46,140
+Kalpana had her arms deep inside a machine.
+
+469
+00:17:46,140 --> 00:17:46,680
+And
+
+470
+00:17:47,230 --> 00:17:49,009
+David always had his camera.
+
+471
+00:17:49,630 --> 00:17:51,200
+On the very first day, he had even
+
+472
+00:17:51,200 --> 00:17:54,019
+filmed the orange tank, as it fell away from them.
+
+473
+00:17:54,809 --> 00:17:56,730
+He sent a few seconds of it down to Earth.
+
+474
+00:17:57,259 --> 00:17:58,720
+The rest was still up there,
+
+475
+00:17:59,299 --> 00:17:59,960
+with him,
+
+476
+00:18:00,400 --> 00:18:01,159
+on tape.
+
+477
+00:18:01,859 --> 00:18:02,990
+Nobody asked him for it.
+
+478
+00:18:04,009 --> 00:18:05,190
+And on the second day,
+
+479
+00:18:05,789 --> 00:18:07,599
+something floated away from the ship.
+
+480
+00:18:08,170 --> 00:18:08,990
+Slowly.
+
+481
+00:18:09,710 --> 00:18:10,720
+Out into the dark.
+
+482
+00:18:11,420 --> 00:18:12,430
+Nobody saw it. A
+
+483
+00:18:13,009 --> 00:18:14,839
+military radar recorded it,
+
+484
+00:18:15,410 --> 00:18:17,509
+and nobody looked at the recording until after.
+
+485
+00:18:18,210 --> 00:18:19,799
+It was most likely a piece of the wing.
+
+486
+00:18:21,319 --> 00:18:25,139
+On Thursday night, Houston finally tells the crew.
+
+487
+00:18:25,779 --> 00:18:27,289
+Not because they were worried.
+
+488
+00:18:27,920 --> 00:18:30,809
+Because a reporter might ask about it in an interview.
+
+489
+00:18:31,430 --> 00:18:32,460
+It's an email
+
+490
+00:18:32,650 --> 00:18:33,889
+to Rick and Willie.
+
+491
+00:18:34,740 --> 00:18:37,299
+You guys are doing a fantastic job, it says.
+
+492
+00:18:37,950 --> 00:18:40,559
+There's just one thing we want you to know about.
+
+493
+00:18:41,289 --> 00:18:43,029
+It is not even worth mentioning.
+
+494
+00:18:43,730 --> 00:18:46,579
+Some debris came off, and it hit the left wing.
+
+495
+00:18:47,019 --> 00:18:48,349
+But we've seen this before.
+
+496
+00:18:48,349 --> 00:18:48,759
+And
+
+497
+00:18:49,329 --> 00:18:52,119
+there is absolutely no concern for entry.
+
+498
+00:18:53,240 --> 00:18:54,639
+They sent the video, too.
+
+499
+00:18:55,440 --> 00:18:57,769
+And Rick passed it on to the rest of the crew.
+
+500
+00:18:58,509 --> 00:19:00,049
+So the seven of them had it.
+
+501
+00:19:00,920 --> 00:19:01,859
+The foam.
+
+502
+00:19:02,259 --> 00:19:03,089
+The wing.
+
+503
+00:19:03,640 --> 00:19:04,799
+The white cloud.
+
+504
+00:19:05,700 --> 00:19:07,910
+But the email didn't say that some engineers
+
+505
+00:19:07,910 --> 00:19:09,589
+were begging for a picture.
+
+506
+00:19:11,460 --> 00:19:12,519
+Friday morning.
+
+507
+00:19:13,319 --> 00:19:15,099
+The engineers present what they have.
+
+508
+00:19:15,960 --> 00:19:17,500
+And so many people come,
+
+509
+00:19:17,819 --> 00:19:19,329
+that there are no chairs left.
+
+510
+00:19:19,559 --> 00:19:21,349
+They're standing along the hallway.
+
+511
+00:19:21,900 --> 00:19:23,490
+That tells you something, doesn't it?
+
+512
+00:19:24,210 --> 00:19:25,480
+They show their numbers.
+
+513
+00:19:25,910 --> 00:19:28,139
+They say how uncertain it all is.
+
+514
+00:19:28,660 --> 00:19:29,629
+And at the end,
+
+515
+00:19:30,160 --> 00:19:31,569
+they say what the numbers say.
+
+516
+00:19:32,319 --> 00:19:33,480
+No burn-through.
+
+517
+00:19:33,960 --> 00:19:35,470
+No danger to the flight.
+
+518
+00:19:36,390 --> 00:19:37,389
+One hour later,
+
+519
+00:19:37,930 --> 00:19:39,149
+the managers meet.
+
+520
+00:19:39,809 --> 00:19:42,039
+And one man tells them about all of it.
+
+521
+00:19:42,599 --> 00:19:43,919
+In a few sentences.
+
+522
+00:19:44,529 --> 00:19:46,460
+The manager in charge sums it up.
+
+523
+00:19:47,049 --> 00:19:50,109
+No burn-through means no catastrophic damage.
+
+524
+00:19:50,539 --> 00:19:52,230
+No issue for this mission.
+
+525
+00:19:52,680 --> 00:19:54,430
+Nothing we're going to do differently.
+
+526
+00:19:55,250 --> 00:19:57,169
+And in the official notes of that meeting?
+
+527
+00:19:57,910 --> 00:19:59,700
+The foam is not even mentioned.
+
+528
+00:20:01,369 --> 00:20:02,659
+Now I have to be fair,
+
+529
+00:20:02,910 --> 00:20:04,279
+because this part matters.
+
+530
+00:20:04,970 --> 00:20:06,079
+That weekend,
+
+531
+00:20:06,240 --> 00:20:08,879
+Rodney called the Boeing engineers one more time.
+
+532
+00:20:09,470 --> 00:20:10,990
+They were sure of their work.
+
+533
+00:20:11,660 --> 00:20:12,750
+And he accepted it.
+
+534
+00:20:13,269 --> 00:20:15,159
+He wrote to his managers himself:
+
+535
+00:20:15,609 --> 00:20:17,700
+There is no safety of flight issue.
+
+536
+00:20:18,720 --> 00:20:20,119
+He still wanted the picture.
+
+537
+00:20:20,390 --> 00:20:21,389
+Most of them did.
+
+538
+00:20:21,890 --> 00:20:23,109
+But he had no proof.
+
+539
+00:20:23,640 --> 00:20:24,730
+And without proof,
+
+540
+00:20:25,170 --> 00:20:26,009
+he let it go.
+
+541
+00:20:26,609 --> 00:20:28,409
+He was never the hero from a movie.
+
+542
+00:20:29,119 --> 00:20:30,190
+He was one of us.
+
+543
+00:20:31,930 --> 00:20:34,319
+But it didn't go quiet everywhere.
+
+544
+00:20:35,140 --> 00:20:36,180
+In Virginia,
+
+545
+00:20:36,509 --> 00:20:40,369
+a landing gear expert at another NASA center sees the video.
+
+546
+00:20:41,160 --> 00:20:43,089
+And he's worried about the wheels.
+
+547
+00:20:43,799 --> 00:20:45,380
+What if the heat gets inside, and they
+
+548
+00:20:45,380 --> 00:20:47,389
+come down with one leg missing?
+
+549
+00:20:48,150 --> 00:20:49,869
+He writes to a man he knows in Houston.
+
+550
+00:20:49,869 --> 00:20:50,319
+If
+
+551
+00:20:50,940 --> 00:20:53,220
+somebody he loved was on board, he says,
+
+552
+00:20:53,660 --> 00:20:55,400
+he would tell them to jump out before
+
+553
+00:20:55,400 --> 00:20:56,909
+he let them land like that.
+
+554
+00:20:57,829 --> 00:20:58,899
+The next day,
+
+555
+00:20:59,140 --> 00:21:00,220
+he writes again.
+
+556
+00:21:00,920 --> 00:21:02,839
+Is anybody still working on this?
+
+557
+00:21:03,289 --> 00:21:06,049
+Or are people just crossing their fingers, and
+
+558
+00:21:06,049 --> 00:21:07,279
+hoping for the best?
+
+559
+00:21:07,990 --> 00:21:09,490
+And the answer comes back.
+
+560
+00:21:10,029 --> 00:21:11,990
+I have not heard anything new.
+
+561
+00:21:13,660 --> 00:21:16,569
+That same day, up in space, the crew
+
+562
+00:21:16,569 --> 00:21:18,279
+stops working for a moment.
+
+563
+00:21:18,700 --> 00:21:20,549
+It is January twenty-eighth.
+
+564
+00:21:20,970 --> 00:21:23,009
+Seventeen years since Challenger.
+
+565
+00:21:23,109 --> 00:21:23,519
+And
+
+566
+00:21:24,099 --> 00:21:25,629
+Rick Husband speaks.
+
+567
+00:21:26,339 --> 00:21:27,869
+It is today, he says,
+
+568
+00:21:28,230 --> 00:21:30,450
+that we remember and honor the crews of
+
+569
+00:21:30,450 --> 00:21:32,740
+Apollo One and Challenger.
+
+570
+00:21:33,309 --> 00:21:35,279
+They made the ultimate sacrifice.
+
+571
+00:21:36,099 --> 00:21:36,789
+And then
+
+572
+00:21:37,339 --> 00:21:39,529
+seven people float in silence.
+
+573
+00:21:40,430 --> 00:21:41,089
+For
+
+574
+00:21:41,500 --> 00:21:43,000
+the ones who didn't come home.
+
+575
+00:21:45,269 --> 00:21:46,319
+One day later,
+
+576
+00:21:46,789 --> 00:21:48,269
+one more chance comes.
+
+577
+00:21:48,950 --> 00:21:51,240
+Somebody at NASA headquarters says the military is
+
+578
+00:21:51,240 --> 00:21:53,129
+still ready to take that picture.
+
+579
+00:21:53,869 --> 00:21:55,159
+And headquarters says:
+
+580
+00:21:55,500 --> 00:21:56,109
+fine.
+
+581
+00:21:56,470 --> 00:21:57,879
+But only if you have the time.
+
+582
+00:21:58,170 --> 00:21:59,609
+Only if it doesn't get in the way.
+
+583
+00:22:00,180 --> 00:22:01,369
+Low priority.
+
+584
+00:22:02,089 --> 00:22:03,450
+Three requests.
+
+585
+00:22:03,920 --> 00:22:05,269
+Sixteen days.
+
+586
+00:22:05,980 --> 00:22:07,579
+No picture was ever taken.
+
+587
+00:22:09,849 --> 00:22:10,950
+On the last night,
+
+588
+00:22:11,319 --> 00:22:12,799
+Laurel Clark writes home.
+
+589
+00:22:13,329 --> 00:22:14,389
+To her family, and
+
+590
+00:22:14,640 --> 00:22:15,519
+her friends.
+
+591
+00:22:16,190 --> 00:22:17,450
+Hello, she says,
+
+592
+00:22:17,619 --> 00:22:20,769
+from above our magnificent planet Earth.
+
+593
+00:22:21,359 --> 00:22:24,230
+She has seen lightning spread over the Pacific.
+
+594
+00:22:24,569 --> 00:22:26,279
+She has seen the city lights,
+
+595
+00:22:26,450 --> 00:22:28,569
+and the sunlight on the edge of the world.
+
+596
+00:22:29,119 --> 00:22:30,819
+And every orbit, she says,
+
+597
+00:22:31,180 --> 00:22:34,039
+we fly over a little different part of the Earth.
+
+598
+00:22:34,759 --> 00:22:37,119
+She even saw Wind Point, Wisconsin.
+
+599
+00:22:37,519 --> 00:22:38,720
+That's close to home.
+
+600
+00:22:39,279 --> 00:22:40,670
+She sends the letter to all the people
+
+601
+00:22:40,670 --> 00:22:42,089
+she knows and loves.
+
+602
+00:22:42,630 --> 00:22:43,669
+And she writes:
+
+603
+00:22:44,299 --> 00:22:45,629
+I feel blessed.
+
+604
+00:22:47,549 --> 00:22:50,480
+It's a beautiful Saturday morning in Florida.
+
+605
+00:22:51,079 --> 00:22:53,430
+The families are waiting next to the runway.
+
+606
+00:22:53,589 --> 00:22:55,319
+The kids are running around,
+
+607
+00:22:55,539 --> 00:22:56,829
+under the bleachers.
+
+608
+00:22:57,559 --> 00:22:59,579
+And there's a huge clock,
+
+609
+00:22:59,839 --> 00:23:01,349
+counting down to the landing.
+
+610
+00:23:02,339 --> 00:23:03,849
+Nine sixteen.
+
+611
+00:23:04,569 --> 00:23:07,649
+In Houston, Rodney Rocha has come in early.
+
+612
+00:23:08,259 --> 00:23:10,299
+He later told The New York Times why.
+
+613
+00:23:10,920 --> 00:23:13,539
+He was there to watch the sensors in the wings.
+
+614
+00:23:14,460 --> 00:23:18,930
+Over the Indian Ocean, Columbia fires her engines, and slows down.
+
+615
+00:23:19,599 --> 00:23:20,899
+There's no way back now.
+
+616
+00:23:22,160 --> 00:23:24,509
+For half an hour, she just falls,
+
+617
+00:23:25,140 --> 00:23:27,849
+and then she touches the first thin air.
+
+618
+00:23:28,670 --> 00:23:31,289
+Outside the windows, the air starts to glow.
+
+619
+00:23:31,789 --> 00:23:32,669
+That's normal.
+
+620
+00:23:33,440 --> 00:23:34,779
+But on the left wing,
+
+621
+00:23:35,109 --> 00:23:36,690
+behind panel eight,
+
+622
+00:23:37,240 --> 00:23:39,109
+the fire has found the hole.
+
+623
+00:23:40,230 --> 00:23:42,220
+It's still dark over California.
+
+624
+00:23:42,650 --> 00:23:45,299
+People are out in their yards, with cameras.
+
+625
+00:23:45,950 --> 00:23:49,119
+And they see something they have never seen before.
+
+626
+00:23:50,589 --> 00:23:52,589
+Little bright pieces,
+
+627
+00:23:52,890 --> 00:23:54,220
+falling off behind her.
+
+628
+00:23:55,309 --> 00:23:56,470
+The crew doesn't know.
+
+629
+00:23:57,109 --> 00:23:58,299
+Houston doesn't know.
+
+630
+00:23:59,569 --> 00:24:02,379
+In Mission Control, a man looks at his screen.
+
+631
+00:24:03,359 --> 00:24:05,009
+F Y I, he says.
+
+632
+00:24:05,380 --> 00:24:09,039
+I've just lost four temperature sensors, on the left side.
+
+633
+00:24:09,609 --> 00:24:10,619
+Four of them.
+
+634
+00:24:11,250 --> 00:24:12,430
+Within seconds.
+
+635
+00:24:13,349 --> 00:24:14,909
+And Rodney sees it, too.
+
+636
+00:24:15,890 --> 00:24:17,079
+He would say later: I
+
+637
+00:24:17,519 --> 00:24:19,619
+started getting the sick feeling.
+
+638
+00:24:20,740 --> 00:24:22,279
+She crosses into Texas.
+
+639
+00:24:23,150 --> 00:24:24,339
+Then the tires go.
+
+640
+00:24:25,150 --> 00:24:27,849
+The pressure in the left tires just disappears.
+
+641
+00:24:28,900 --> 00:24:30,029
+Houston calls them.
+
+642
+00:24:30,910 --> 00:24:32,519
+Columbia, Houston.
+
+643
+00:24:32,849 --> 00:24:34,980
+We see your tire pressure messages, and we
+
+644
+00:24:34,980 --> 00:24:36,690
+did not copy your last call.
+
+645
+00:24:37,809 --> 00:24:39,129
+And Rick answers.
+
+646
+00:24:39,890 --> 00:24:40,710
+Roger.
+
+647
+00:24:44,029 --> 00:24:45,470
+And then there's only static.
+
+648
+00:24:47,190 --> 00:24:48,769
+Columbia, Houston.
+
+649
+00:24:49,230 --> 00:24:50,139
+Comm check.
+
+650
+00:24:51,440 --> 00:24:52,960
+Columbia, Houston.
+
+651
+00:24:53,450 --> 00:24:54,279
+Comm check.
+
+652
+00:24:56,750 --> 00:24:58,419
+Then a man's cell phone rings.
+
+653
+00:24:59,029 --> 00:25:00,669
+It's somebody who is watching TV.
+
+654
+00:25:00,869 --> 00:25:01,289
+And
+
+655
+00:25:02,109 --> 00:25:03,970
+the man puts down the phone, and
+
+656
+00:25:04,259 --> 00:25:05,950
+he walks over to the flight director.
+
+657
+00:25:07,069 --> 00:25:08,180
+Lock the doors,
+
+658
+00:25:08,369 --> 00:25:09,659
+the flight director says.
+
+659
+00:25:10,279 --> 00:25:11,730
+That's what they say when it's over.
+
+660
+00:25:12,329 --> 00:25:13,470
+Nobody leaves.
+
+661
+00:25:13,950 --> 00:25:15,059
+Nobody calls out.
+
+662
+00:25:16,380 --> 00:25:17,339
+In Florida,
+
+663
+00:25:17,529 --> 00:25:18,970
+the families are still waiting.
+
+664
+00:25:19,559 --> 00:25:21,559
+There should have been a sound by now.
+
+665
+00:25:22,200 --> 00:25:24,500
+There should have been a dot in the sky.
+
+666
+00:25:24,799 --> 00:25:25,190
+And
+
+667
+00:25:26,019 --> 00:25:28,299
+the big clock goes down to zero.
+
+668
+00:25:29,069 --> 00:25:30,539
+And then it starts counting up.
+
+669
+00:25:33,210 --> 00:25:34,279
+Rick Husband.
+
+670
+00:25:35,009 --> 00:25:36,190
+Willie McCool.
+
+671
+00:25:36,759 --> 00:25:37,909
+Michael Anderson.
+
+672
+00:25:38,440 --> 00:25:39,779
+Kalpana Chawla.
+
+673
+00:25:40,400 --> 00:25:41,460
+David Brown.
+
+674
+00:25:42,000 --> 00:25:43,099
+Laurel Clark.
+
+675
+00:25:43,640 --> 00:25:44,869
+Ilan Ramon.
+
+676
+00:25:46,589 --> 00:25:49,419
+The President said it in two short lines.
+
+677
+00:25:50,500 --> 00:25:52,519
+The Columbia is lost.
+
+678
+00:25:53,190 --> 00:25:54,619
+There are no survivors.
+
+679
+00:25:56,140 --> 00:25:58,049
+And Rodney Rocha called his wife.
+
+680
+00:25:58,829 --> 00:25:59,700
+He said:
+
+681
+00:26:00,460 --> 00:26:02,960
+I want you to say some prayers for us right now.
+
+682
+00:26:05,630 --> 00:26:07,649
+She came down over East Texas.
+
+683
+00:26:08,240 --> 00:26:10,740
+In the woods, in the fields,
+
+684
+00:26:11,099 --> 00:26:12,509
+in people's yards.
+
+685
+00:26:13,250 --> 00:26:14,509
+Cattle ran. A
+
+686
+00:26:15,609 --> 00:26:19,069
+fisherman saw a piece of her splash into a lake.
+
+687
+00:26:20,180 --> 00:26:21,220
+And for weeks,
+
+688
+00:26:21,720 --> 00:26:23,659
+people walked through that forest,
+
+689
+00:26:24,099 --> 00:26:25,069
+looking for her.
+
+690
+00:26:25,819 --> 00:26:26,980
+Side by side,
+
+691
+00:26:27,309 --> 00:26:28,409
+ten feet apart.
+
+692
+00:26:29,230 --> 00:26:30,690
+Through swamps, and
+
+693
+00:26:31,160 --> 00:26:32,980
+thorns, and snakes.
+
+694
+00:26:33,930 --> 00:26:35,180
+Firefighters.
+
+695
+00:26:35,640 --> 00:26:36,789
+Volunteers.
+
+696
+00:26:37,440 --> 00:26:38,720
+The National Guard.
+
+697
+00:26:39,509 --> 00:26:41,909
+More than twenty-five thousand people.
+
+698
+00:26:42,730 --> 00:26:44,240
+Two of them never went home.
+
+699
+00:26:44,940 --> 00:26:46,970
+Their helicopter went down in the trees.
+
+700
+00:26:48,109 --> 00:26:49,149
+Buzz Mier,
+
+701
+00:26:49,680 --> 00:26:50,990
+and Charles Krenek.
+
+702
+00:26:51,690 --> 00:26:53,409
+They died looking for Columbia.
+
+703
+00:26:55,079 --> 00:26:56,710
+And piece by piece,
+
+704
+00:26:57,170 --> 00:26:58,190
+she came back.
+
+705
+00:26:58,819 --> 00:27:00,500
+To a hangar in Florida,
+
+706
+00:27:00,890 --> 00:27:03,609
+not far from the runway where she was supposed to land.
+
+707
+00:27:04,920 --> 00:27:07,559
+They drew the shape of the ship on the floor.
+
+708
+00:27:08,009 --> 00:27:10,690
+And they put every piece where it belonged.
+
+709
+00:27:11,289 --> 00:27:13,470
+Eighty-four thousand pieces.
+
+710
+00:27:14,190 --> 00:27:17,059
+Then, near a small town called Hemphill,
+
+711
+00:27:17,609 --> 00:27:19,139
+somebody finds a box.
+
+712
+00:27:19,779 --> 00:27:20,839
+It's a recorder.
+
+713
+00:27:21,269 --> 00:27:22,190
+An old one.
+
+714
+00:27:22,720 --> 00:27:24,650
+Columbia was the first shuttle to fly in
+
+715
+00:27:24,650 --> 00:27:27,829
+space, so she was full of extra sensors.
+
+716
+00:27:28,230 --> 00:27:29,329
+The others weren't.
+
+717
+00:27:30,200 --> 00:27:33,409
+It had fallen from almost forty miles up.
+
+718
+00:27:33,950 --> 00:27:36,720
+And the tape was almost perfect.
+
+719
+00:27:37,440 --> 00:27:41,359
+It told them where the heat got in, second by second.
+
+720
+00:27:41,779 --> 00:27:44,180
+And the pieces told the same story.
+
+721
+00:27:44,799 --> 00:27:45,629
+Left wing.
+
+722
+00:27:46,230 --> 00:27:47,180
+Front edge.
+
+723
+00:27:47,789 --> 00:27:48,879
+Panel eight.
+
+724
+00:27:49,900 --> 00:27:52,159
+Exactly where the white cloud was.
+
+725
+00:27:53,730 --> 00:27:56,409
+But a lot of people at NASA still couldn't believe it.
+
+726
+00:27:56,869 --> 00:27:59,190
+Four days after the accident, the head of
+
+727
+00:27:59,190 --> 00:28:01,889
+the shuttle program said so to the whole world.
+
+728
+00:28:02,390 --> 00:28:04,420
+It just doesn't make sense to us, he
+
+729
+00:28:04,420 --> 00:28:08,089
+said, that a piece of foam could be the root cause.
+
+730
+00:28:08,910 --> 00:28:09,899
+And he meant it.
+
+731
+00:28:10,460 --> 00:28:12,789
+The foam weighed about a pound and a half.
+
+732
+00:28:13,109 --> 00:28:14,859
+You could hold it in one hand.
+
+733
+00:28:15,579 --> 00:28:17,970
+So the investigators said: Fine.
+
+734
+00:28:18,359 --> 00:28:19,359
+Let's find out.
+
+735
+00:28:20,099 --> 00:28:21,099
+They built a gun.
+
+736
+00:28:21,099 --> 00:28:21,500
+A
+
+737
+00:28:22,029 --> 00:28:24,059
+long one, that shoots with air.
+
+738
+00:28:24,730 --> 00:28:27,599
+They took a real panel eight, from a real shuttle.
+
+739
+00:28:27,599 --> 00:28:27,980
+It
+
+740
+00:28:28,349 --> 00:28:30,379
+had flown twenty-six times.
+
+741
+00:28:30,819 --> 00:28:32,440
+And they put it in a frame, at
+
+742
+00:28:32,700 --> 00:28:34,669
+the same angle as on that morning.
+
+743
+00:28:35,380 --> 00:28:36,819
+Then they load the foam.
+
+744
+00:28:37,160 --> 00:28:39,129
+Same kind. Same weight.
+
+745
+00:28:39,319 --> 00:28:40,309
+Same speed.
+
+746
+00:28:41,490 --> 00:28:42,879
+There are reporters there.
+
+747
+00:28:43,200 --> 00:28:44,359
+Engineers.
+
+748
+00:28:44,750 --> 00:28:45,889
+Astronauts.
+
+749
+00:28:46,289 --> 00:28:48,889
+Everybody is looking at that gray panel.
+
+750
+00:28:50,259 --> 00:28:50,950
+Three.
+
+751
+00:28:52,140 --> 00:28:52,750
+Two.
+
+752
+00:28:53,799 --> 00:28:54,490
+One.
+
+753
+00:28:56,910 --> 00:28:58,180
+And people gasped.
+
+754
+00:28:59,680 --> 00:29:00,940
+There was a hole in it,
+
+755
+00:29:01,589 --> 00:29:03,440
+the size of a pizza.
+
+756
+00:29:04,559 --> 00:29:07,809
+Sixteen inches across. Do you remember how big
+
+757
+00:29:07,809 --> 00:29:09,460
+a hole she could survive?
+
+758
+00:29:10,670 --> 00:29:12,109
+A quarter of an inch.
+
+759
+00:29:13,430 --> 00:29:14,419
+Scott Hubbard,
+
+760
+00:29:14,640 --> 00:29:17,559
+the scientist who ran the test, walked up to the hole.
+
+761
+00:29:18,609 --> 00:29:21,680
+We believe we have found the smoking gun, he said.
+
+762
+00:29:23,150 --> 00:29:24,849
+He was glad that they had the answer.
+
+763
+00:29:24,849 --> 00:29:25,269
+And
+
+764
+00:29:26,230 --> 00:29:27,200
+he was sad.
+
+765
+00:29:28,220 --> 00:29:29,809
+Because that hole wasn't
+
+766
+00:29:29,960 --> 00:29:31,250
+hard to see.
+
+767
+00:29:32,900 --> 00:29:34,359
+You could put your head through it.
+
+768
+00:29:35,930 --> 00:29:37,109
+One photo.
+
+769
+00:29:39,230 --> 00:29:40,289
+So now
+
+770
+00:29:40,630 --> 00:29:42,589
+the question that hurts the most.
+
+771
+00:29:43,049 --> 00:29:45,579
+If they had taken that picture,
+
+772
+00:29:46,339 --> 00:29:48,539
+could anybody have done something?
+
+773
+00:29:49,359 --> 00:29:52,119
+The investigators asked NASA to work it out,
+
+774
+00:29:52,380 --> 00:29:53,319
+honestly.
+
+775
+00:29:53,720 --> 00:29:55,049
+And this is what they found.
+
+776
+00:29:55,920 --> 00:29:58,019
+Two of the astronauts could have gone outside,
+
+777
+00:29:58,019 --> 00:29:59,299
+and looked at the wing.
+
+778
+00:29:59,650 --> 00:30:00,899
+That part was easy.
+
+779
+00:30:01,609 --> 00:30:03,869
+They could have tried to fill the hole,
+
+780
+00:30:04,369 --> 00:30:07,109
+with pieces of metal, and bags of water
+
+781
+00:30:07,109 --> 00:30:08,579
+that freeze to ice.
+
+782
+00:30:09,720 --> 00:30:11,379
+Nobody knows if that would have held.
+
+783
+00:30:12,099 --> 00:30:12,779
+Or...
+
+784
+00:30:13,410 --> 00:30:14,359
+Atlantis.
+
+785
+00:30:14,869 --> 00:30:15,909
+Remember Atlantis?
+
+786
+00:30:16,509 --> 00:30:18,409
+She was already being prepared.
+
+787
+00:30:19,079 --> 00:30:21,640
+If everybody had worked day and night, she
+
+788
+00:30:21,640 --> 00:30:23,859
+could have been ready on February tenth.
+
+789
+00:30:24,559 --> 00:30:26,750
+And if the crew of Columbia had slept
+
+790
+00:30:26,750 --> 00:30:30,000
+more, and moved less, they had enough clean
+
+791
+00:30:30,000 --> 00:30:31,879
+air until the fifteenth.
+
+792
+00:30:32,349 --> 00:30:33,399
+Five days.
+
+793
+00:30:34,319 --> 00:30:36,119
+Four astronauts fly up.
+
+794
+00:30:36,589 --> 00:30:40,490
+The two ships meet, face to face, with their doors open.
+
+795
+00:30:40,799 --> 00:30:44,019
+And one by one, seven people float across.
+
+796
+00:30:45,039 --> 00:30:48,569
+The report calls it challenging, but feasible.
+
+797
+00:30:49,529 --> 00:30:50,779
+It is not a promise.
+
+798
+00:30:51,240 --> 00:30:52,730
+A lot had to go right.
+
+799
+00:30:53,170 --> 00:30:55,329
+And they had to know in the first week.
+
+800
+00:30:56,200 --> 00:30:57,289
+It was a chance.
+
+801
+00:30:57,940 --> 00:30:59,440
+And nobody ever got to take it.
+
+802
+00:31:01,509 --> 00:31:03,139
+I want to tell you the other side, too.
+
+803
+00:31:03,539 --> 00:31:06,879
+Because the manager who ran those meetings is a real person.
+
+804
+00:31:07,420 --> 00:31:08,839
+Her name is Linda Ham.
+
+805
+00:31:09,500 --> 00:31:11,160
+That summer, she sat down in front of
+
+806
+00:31:11,160 --> 00:31:12,139
+the reporters,
+
+807
+00:31:12,299 --> 00:31:13,369
+and she answered.
+
+808
+00:31:14,089 --> 00:31:16,700
+These people are our friends, she said.
+
+809
+00:31:16,930 --> 00:31:18,109
+They're our neighbors.
+
+810
+00:31:18,539 --> 00:31:19,589
+We run with them.
+
+811
+00:31:20,309 --> 00:31:22,319
+Her own husband was an astronaut.
+
+812
+00:31:22,960 --> 00:31:25,519
+She said that nobody ever brought the request to her.
+
+813
+00:31:25,950 --> 00:31:27,750
+That she looked for who was asking,
+
+814
+00:31:28,250 --> 00:31:29,480
+and she couldn't find them.
+
+815
+00:31:30,109 --> 00:31:31,339
+And that some of the people who wanted
+
+816
+00:31:31,339 --> 00:31:34,460
+those pictures were sitting in her meetings, and never said it.
+
+817
+00:31:35,029 --> 00:31:36,180
+And if they had known?
+
+818
+00:31:36,920 --> 00:31:39,680
+We certainly would have pursued rescue, she said.
+
+819
+00:31:40,029 --> 00:31:41,089
+There's no doubt.
+
+820
+00:31:42,109 --> 00:31:43,089
+Wayne Hale,
+
+821
+00:31:43,240 --> 00:31:45,220
+the man who made that phone call,
+
+822
+00:31:45,599 --> 00:31:46,990
+says that in her seat,
+
+823
+00:31:47,420 --> 00:31:48,649
+he would have done the same.
+
+824
+00:31:49,279 --> 00:31:50,849
+And a year later, he wrote a letter
+
+825
+00:31:50,849 --> 00:31:52,399
+to everybody he worked with.
+
+826
+00:31:53,180 --> 00:31:55,649
+I had the opportunity and the information,
+
+827
+00:31:56,150 --> 00:31:57,750
+and I failed to make use of it.
+
+828
+00:31:58,289 --> 00:31:59,769
+He was the one who tried.
+
+829
+00:32:00,269 --> 00:32:01,129
+And he wrote:
+
+830
+00:32:01,549 --> 00:32:02,909
+If you need a scapegoat,
+
+831
+00:32:03,130 --> 00:32:04,119
+start with me.
+
+832
+00:32:05,789 --> 00:32:07,779
+So whose fault was it?
+
+833
+00:32:08,950 --> 00:32:12,700
+The investigators wrote two hundred and forty-eight pages.
+
+834
+00:32:13,259 --> 00:32:14,099
+And they said:
+
+835
+00:32:14,559 --> 00:32:16,710
+it's tempting to think that if you replace
+
+836
+00:32:16,710 --> 00:32:17,750
+a few people,
+
+837
+00:32:17,990 --> 00:32:19,250
+you've solved the problem.
+
+838
+00:32:19,990 --> 00:32:20,819
+You haven't.
+
+839
+00:32:21,539 --> 00:32:24,079
+They said the problem was the way the whole place worked.
+
+840
+00:32:24,680 --> 00:32:25,609
+It used to be:
+
+841
+00:32:25,759 --> 00:32:27,599
+prove to me that it's safe.
+
+842
+00:32:28,150 --> 00:32:31,129
+And slowly, over the years, it had become:
+
+843
+00:32:31,200 --> 00:32:32,809
+prove to me that it's not.
+
+844
+00:32:33,930 --> 00:32:36,089
+And when managers said, we never heard the
+
+845
+00:32:36,089 --> 00:32:37,539
+engineers were worried,
+
+846
+00:32:38,099 --> 00:32:40,250
+the report answered them in one line.
+
+847
+00:32:41,039 --> 00:32:43,329
+That was partly because they weren't asking.
+
+848
+00:32:44,089 --> 00:32:45,099
+Or listening.
+
+849
+00:32:46,420 --> 00:32:50,750
+Another commission had written almost the same thing, after Challenger.
+
+850
+00:32:51,559 --> 00:32:53,129
+Seventeen years.
+
+851
+00:32:53,630 --> 00:32:55,269
+And they were back in the same room.
+
+852
+00:32:57,140 --> 00:32:58,609
+It took two and a half years before
+
+853
+00:32:58,609 --> 00:32:59,799
+a shuttle flew again.
+
+854
+00:33:00,400 --> 00:33:01,460
+And on that flight,
+
+855
+00:33:01,849 --> 00:33:03,789
+a big piece of foam came off.
+
+856
+00:33:04,359 --> 00:33:05,210
+Again.
+
+857
+00:33:05,950 --> 00:33:06,980
+It missed.
+
+858
+00:33:07,529 --> 00:33:09,109
+But this time, they saw it right away,
+
+859
+00:33:09,109 --> 00:33:09,970
+and they said:
+
+860
+00:33:10,519 --> 00:33:11,279
+Stop.
+
+861
+00:33:12,009 --> 00:33:14,009
+Nobody flies until this is fixed.
+
+862
+00:33:14,730 --> 00:33:15,779
+And from then on,
+
+863
+00:33:16,009 --> 00:33:16,859
+they looked.
+
+864
+00:33:17,440 --> 00:33:19,200
+On every flight, there was a camera on
+
+865
+00:33:19,200 --> 00:33:22,269
+a long arm, that checked the wings, piece by piece.
+
+866
+00:33:22,670 --> 00:33:24,980
+Almost always, there was another ship standing by,
+
+867
+00:33:24,980 --> 00:33:26,200
+ready to come and get them.
+
+868
+00:33:26,829 --> 00:33:28,639
+And if an engineer had a bad feeling,
+
+869
+00:33:29,109 --> 00:33:30,220
+he could just say it.
+
+870
+00:33:30,940 --> 00:33:31,970
+After that one,
+
+871
+00:33:32,299 --> 00:33:34,399
+they flew twenty-one more times.
+
+872
+00:33:34,950 --> 00:33:37,220
+And every single one of those crews
+
+873
+00:33:37,660 --> 00:33:38,619
+came home.
+
+874
+00:33:40,690 --> 00:33:41,609
+And Rodney?
+
+875
+00:33:42,250 --> 00:33:43,440
+He stayed at NASA.
+
+876
+00:33:43,970 --> 00:33:47,389
+And he told his story, again and again, to young engineers.
+
+877
+00:33:48,119 --> 00:33:49,639
+You, he told them.
+
+878
+00:33:49,970 --> 00:33:52,659
+You alone may make a huge difference,
+
+879
+00:33:52,869 --> 00:33:54,149
+just by standing up.
+
+880
+00:33:54,569 --> 00:33:54,980
+But
+
+881
+00:33:55,670 --> 00:33:57,639
+when he talks about what he regrets,
+
+882
+00:33:58,099 --> 00:33:59,569
+he talks about a door.
+
+883
+00:34:00,240 --> 00:34:01,990
+One of my regrets, he said,
+
+884
+00:34:02,250 --> 00:34:04,579
+is that I didn't break the door down.
+
+885
+00:34:04,950 --> 00:34:06,440
+Go to the very top.
+
+886
+00:34:06,710 --> 00:34:07,700
+Demand it.
+
+887
+00:34:08,340 --> 00:34:09,370
+Would that have worked?
+
+888
+00:34:09,949 --> 00:34:11,090
+I guess I'll never know.
+
+889
+00:34:13,159 --> 00:34:14,800
+What is left of Columbia
+
+890
+00:34:15,250 --> 00:34:16,490
+is in a quiet room,
+
+891
+00:34:16,659 --> 00:34:18,080
+at the Kennedy Space Center.
+
+892
+00:34:18,719 --> 00:34:20,170
+Engineers still go there,
+
+893
+00:34:20,869 --> 00:34:21,780
+to look at her.
+
+894
+00:34:22,699 --> 00:34:24,580
+And that email he never sent?
+
+895
+00:34:25,050 --> 00:34:27,660
+It's on page one hundred and fifty-seven of the report.
+
+896
+00:34:28,099 --> 00:34:29,720
+Now the whole world can read it.
+
+897
+00:34:31,239 --> 00:34:33,320
+He only wanted somebody to look.
+
+898
+00:34:34,619 --> 00:34:35,930
+If it's not safe...
+
+899
+00:34:36,460 --> 00:34:37,250
+say so.
