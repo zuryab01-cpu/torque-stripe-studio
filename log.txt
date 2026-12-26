@@ -1,0 +1,16 @@
+setup: ready
+[voice] take 2: launch to october, 795 words, tense
+[voice] en-us-riko: 306s
+[voice] take 3: clock to tuesday, 452 words, tense
+[voice] en-us-riko: 175s
+[voice] take 4: factor to window, 493 words, anger
+[voice] en-us-riko: 192s
+[voice] take 5: sendkey to orbit, 331 words, hope
+[voice] en-us-riko: 143s
+[voice] take 6: worth to email2, 620 words, tense
+[voice] en-us-riko: 254s
+[voice] take 7: february to shot, 815 words, dread
+[voice] en-us-riko: 406s
+[voice] take 8: rescue to last, 725 words, tense
+[voice] en-us-riko: 288s
+voice: ready
