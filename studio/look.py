@@ -64,9 +64,9 @@ def zoom(im, z, dx=0.0, dy=0.0, rot=0.0):
     M = cv2.getRotationMatrix2D((W / 2, H / 2), rot, z); M[0, 2] += dx; M[1, 2] += dy; return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
 
 
-def recon(im, tint, f, lum):
+def recon(im, tint, f, lum, old=False):
     """stock footage: dark, drained, scan lines, soft bloom, dust, a breath of flicker"""
-    g = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR); k = .92 if tint == "soft" else .8; im = cv2.addWeighted(im, .62, g, .38, 0); ex = min(1.35, max(.42, (.34 if tint == "soft" else .27) / max(.05, lum))) * (1 + .025 * math.sin(f * 1.7) + .015 * math.sin(f * 5.3)); im = cv2.convertScaleAbs(im, alpha=ex); im = cv2.LUT(im, TINT[tint]); im = bloom(im, .3, 110)
+    g = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR); k = .92 if tint == "soft" else .8; im = cv2.addWeighted(im, .25 if old else .62, g, .75 if old else .38, 0); ex = min(1.75, max(.5, (.38 if tint == "soft" else .33) / max(.05, lum))) * (1 + .025 * math.sin(f * 1.7) + .015 * math.sin(f * 5.3)); im = cv2.convertScaleAbs(im, alpha=ex); im = cv2.LUT(im, TINT[tint]); im = bloom(im, .3, 110)
     if tint != "soft": b = im.copy(); b[:, 3:, 2] = im[:, :-3, 2]; b[:, :-3, 0] = im[:, 3:, 0]; im = b
     im = cv2.multiply(im, G("mask")[2 if tint == "soft" else 0], scale=1 / 255); r = rs(f // 2 * 7 + 3); d = G("dust")[r.randint(14)]; d = d[::-1] if r.rand() < .5 else d; return cv2.add(im, cv2.convertScaleAbs(d, alpha=k * (.75 if r.rand() < .7 else .25)))
 
@@ -337,8 +337,9 @@ def frame(e, S, i, f, credit):
     k = e["k"]; im = S.raw(i); q = i / max(1, (e["end"] - e["start"]) * FPS)
     if k in ("s", "old"):
         if isinstance(S, Black): return im
-        if S.lum is None: S.lum = float(im[::8, ::8].mean()) / 255
-        im = zoom(im, 1.015 + (.05 * q if e["n"] % 2 else .05 * (1 - q)), 0, 0); return framed(im, f, True) if k == "old" or (e["clip"]["id"].startswith("ia:") and e["n"] % 3) else recon(im, tint(e["scene"]), f, S.lum)
+        ia = e["clip"]["id"].startswith("ia:")
+        if S.lum is None: S.lum = float(im[::8, ::8].mean()) / 255; S.hi = float((im[::8, ::8].max(2) > 205).mean())
+        im = zoom(im, 1.015 + (.05 * q if e["n"] % 2 else .05 * (1 - q)), 0, 0); return framed(cv2.convertScaleAbs(im, alpha=min(2.0, .27 / max(.05, S.lum))) if S.lum < .22 else im, f, True) if k == "old" or (ia and (e["n"] % 3 or S.hi > .1)) else recon(im, tint(e["scene"]), f, S.lum, ia)
     if k == "p": return put(clear(im, f), credit(e), 0, 0) if False else clear(im, f)
     if k == "f": im = cv2.LUT(im, CLEAR); return cv2.multiply(zoom(im, 1.01 + .03 * q), G("mask")[1], scale=1 / 255)
     if k == "cards": r = rs(f // 2 + 9); return cv2.add(cv2.multiply(im, G("mask")[0], scale=1 / 255), cv2.convertScaleAbs(G("dust")[r.randint(14)], alpha=.45))
