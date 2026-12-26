@@ -1,5 +1,6 @@
 title: They Begged NASA for One Photo. The Crew Was Still in Space.
 topic: Space Shuttle Columbia, January 2003
+speed: 0.92
 say: Rocha = Roacha, Chawla = Chahvla, Ilan = Eelahn, Petr = Peter, Ginz = Gheents, Krenek = Crennick
 
 == open | feel hook | music composed dread

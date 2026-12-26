@@ -14,6 +14,9 @@ _k = None
 SAY = {}  # film.txt may hold a line such as "say: Rocha = Roacha, Ilan = Eelahn": how a name sounds. Captions keep the right spelling.
 
 
+PACE = dict(hook=.93, curious=.98, tense=.94, anger=.94, dread=.86, grief=.85, hope=.94, last=.82)  # the backup voice cannot act, so at least it slows down where the story does
+
+
 def spoken(t):
     for a, b in SAY.items(): t = re.sub(rf"\b{re.escape(a)}\b", b, t)
     return t
@@ -150,14 +153,14 @@ def takes(ep_dir):
     W = lambda g: sum(len(l["text"].split()) for s in g for l in s["lines"])
     most = max(7, sum(map(W, G)) // 650 + 1)  # about four minutes each, so the voice stays steady
     while len(G) > most: k = min(range(len(G) - 1), key=lambda k: W(G[k]) + W(G[k + 1])); G[k:k + 2] = [G[k] + G[k + 1]]
-    import hashlib; N = [f"take{i + 1}-{hashlib.md5(json.dumps([spoken(l['text']) for s in g for l in s['lines']]).encode()).hexdigest()[:6]}.wav" for i, g in enumerate(G)]  # a changed text gets a new recording
+    import hashlib; N = [f"take{i + 1}-{hashlib.md5(json.dumps([spoken(l['text']) for s in g for l in s['lines']]).encode()).hexdigest()[:6]}{'' if os.getenv('GEMINI_API_KEY') else 'b'}.wav" for i, g in enumerate(G)]  # a changed text gets a new recording
     (D / "takes.json").write_text(json.dumps([{"file": n, "scenes": [s["id"] for s in g]} for n, g in zip(N, G)]))
     for i, g in enumerate(G):
         f = D / N[i]
         if f.exists(): continue
         feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); T = [l["text"] for s in g for l in s["lines"] if l["text"]]
         if not os.getenv("GEMINI_API_KEY"):  # no key: the calm backup voice, free and without limits
-            sf.write(f, np.concatenate([np.concatenate([synth(q), np.zeros(int(.45 * SR), np.float32)]) for q in T]), SR, subtype="PCM_16"); continue
+            sf.write(f, np.concatenate([np.concatenate([synth(l["text"], PACE.get(s.get("feel"), .94) * float(meta.get("speed", 1))), np.zeros(int(.45 * SR), np.float32)]) for s in g for l in s["lines"] if l["text"]]), SR, subtype="PCM_16"); continue
         x, sr = _speak("\n\n".join(l["text"] for s in g for l in s["lines"] if l["text"]), feel if feel in FEEL else "tense", CFG["voice"].get("name", "Riko")); sf.write(f, x, sr, subtype="PCM_16"); time.sleep(21)  # three takes a minute are free
 
 
