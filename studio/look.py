@@ -84,9 +84,21 @@ def framed(im, f, bw=False, w=1500, h=844):
 
 
 # ------------------------------------------------------------------ pictures
+def bars(p, t, d):
+    """Black borders burnt into an old film: (top, bottom, left, right) to cut away."""
+    c = cv2.VideoCapture(str(p)); m = None
+    for k in (.1, .35, .6, .85):
+        c.set(0, 1000 * (t + d * k)); ok, im = c.read()
+        if ok: g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY); m = g if m is None else np.maximum(m, g)
+    if m is None: return None
+    h, w = m.shape; r = np.where(np.percentile(m, 80, axis=1) > 26)[0]; q = np.where(np.percentile(m, 80, axis=0) > 26)[0]
+    if len(r) < h * .5 or len(q) < w * .5: return (0, h, int(w * .01), int(w * .99))
+    return (max(0, r[0] + 3 if r[0] > 4 else r[0]), min(h, r[-1] - 2 if r[-1] < h - 5 else h), max(0, q[0] + 3 if q[0] > 3 else 0), min(w, q[-1] - 2 if q[-1] < w - 4 else w))
+
+
 class Video:
-    def __init__(s, path, t, n, sp=1.0, fy=.5, pre=None, crop=True):
-        s.path, s.t, s.n, s.sp, s.fy, s.pre = path, t, n, sp, fy, pre; s.c = cv2.VideoCapture(str(path)); s.fps = s.c.get(5) or 30; s.tot = int(s.c.get(7)); s.c.set(0, max(0, t) * 1000); s.k = -1; s.im = None; s.crop = crop; s.lum = None
+    def __init__(s, path, t, n, sp=1.0, fy=.5, box=None, pre=None, crop=True):
+        s.box = box; s.path, s.t, s.n, s.sp, s.fy, s.pre = path, t, n, sp, fy, pre; s.c = cv2.VideoCapture(str(path)); s.fps = s.c.get(5) or 30; s.tot = int(s.c.get(7)); s.c.set(0, max(0, t) * 1000); s.k = -1; s.im = None; s.crop = crop; s.lum = None
     def raw(s, i):
         want = int(i / FPS * s.fps * s.sp)
         while s.k < want:
@@ -94,7 +106,7 @@ class Video:
             if not ok: break
             s.k += 1; s.im = im
         if s.im is None: return np.zeros((H, W, 3), np.uint8)
-        im = s.im
+        im = s.im if not s.box else s.im[s.box[0]:s.box[1], s.box[2]:s.box[3]]
         if s.pre: im = s.pre(im)
         if not s.crop: return im
         h, w = im.shape[:2]; z = max(W / w, H / h); ch, cw = min(h, int(round(H / z))), min(w, int(round(W / z))); y = int(min(max(s.fy * h - ch / 2, 0), h - ch)); x = (w - cw) // 2; im = im[y:y + ch, x:x + cw]; return im if im.shape[:2] == (H, W) else cv2.resize(im, (W, H), interpolation=cv2.INTER_LINEAR if z < 1.4 else cv2.INTER_CUBIC)
@@ -309,9 +321,11 @@ def source(e, src):
     if k in ("s", "old"):
         c = e.get("clip")
         if not c: return Black(n)
-        p = src[c["id"]]; d = c["dur"]; need = n / FPS; t = max(0, min(c["t"] - min(1.2, need * .3), d - need - .1)); v = Video(p, t, n, min(1.0, max(.5, (d - .15) / need)) if d < need + .2 else 1.0); return v
+        p = src[c["id"]]; d = c["dur"]; need = n / FPS
+        if c["id"].startswith("ia:"): return Video(p, c["t"], n, min(1.0, max(.45, d / need)), .36, bars(p, c["t"], d))  # old film: a cut-free stretch that starts exactly at t
+        t = max(0, min(c["t"] - min(1.2, need * .3), d - need - .1)); v = Video(p, t, n, min(1.0, max(.5, (d - .15) / need)) if d < need + .2 else 1.0); return v
     if k == "p": pr = (a + ["in"])[1]; q = re.findall(r"[\d.]+", a[2]) if len(a) > 2 else []; fx, fy = (float(q[0]), float(q[1])) if len(q) > 1 else (.5, .45); z = float(a[3]) if len(a) > 3 else 1.0; return Photo(src[a[0]], n, "in" if e.get("sub") else pr, fx, fy, z * (1.45 if e.get("sub") else 1))
-    if k == "f": i, t = a[0].split("@"); fy = float(a[1]) if len(a) > 1 else .5; return Video(src[i], float(t), n, float(e.get("sp", 1)), fy, vhs)
+    if k == "f": i, t = a[0].split("@"); fy = float(a[1]) if len(a) > 1 else .5; return Video(src[i], float(t), n, float(e.get("sp", 1)), fy, None, vhs)
     if k == "cards": return Cards([src[i] for i in a[0].split()], n)
     if k == "d": return Doc(a, n)
     if k == "map": return Map(a, n)
@@ -324,7 +338,7 @@ def frame(e, S, i, f, credit):
     if k in ("s", "old"):
         if isinstance(S, Black): return im
         if S.lum is None: S.lum = float(im[::8, ::8].mean()) / 255
-        im = zoom(im, 1.015 + (.05 * q if e["n"] % 2 else .05 * (1 - q)), 0, 0); return framed(im, f, True) if k == "old" else recon(im, tint(e["scene"]), f, S.lum)
+        im = zoom(im, 1.015 + (.05 * q if e["n"] % 2 else .05 * (1 - q)), 0, 0); return framed(im, f, True) if k == "old" or (e["clip"]["id"].startswith("ia:") and e["n"] % 3) else recon(im, tint(e["scene"]), f, S.lum)
     if k == "p": return put(clear(im, f), credit(e), 0, 0) if False else clear(im, f)
     if k == "f": im = cv2.LUT(im, CLEAR); return cv2.multiply(zoom(im, 1.01 + .03 * q), G("mask")[1], scale=1 / 255)
     if k == "cards": r = rs(f // 2 + 9); return cv2.add(cv2.multiply(im, G("mask")[0], scale=1 / 255), cv2.convertScaleAbs(G("dust")[r.randint(14)], alpha=.45))
