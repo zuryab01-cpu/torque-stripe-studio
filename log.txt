@@ -1,0 +1,238 @@
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          13           0           1          14
+memory used MB 1804
+setup: ready
+[voice] take 1: open to thenight1, 701 words, tense
+[0;93m2026-12-26 16:03:34.194885882 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[voice] downloading kokoro-v1.0.onnx
+[voice] downloading voices-v1.0.bin
+memory used MB 2105
+memory used MB 2186
+[voice] take 2: theroom1 to bob2, 851 words, anger
+memory used MB 1790
+memory used MB 2192
+[voice] take 3: warnings2 to launch2, 775 words, tense
+memory used MB 2232
+memory used MB 2241
+[voice] take 4: names2 to bob3, 478 words, curious
+memory used MB 2227
+[voice] take 5: warnings3 to launch3, 775 words, tense
+memory used MB 2245
+memory used MB 2243
+[voice] take 6: names3 to bob4, 478 words, curious
+memory used MB 2241
+[voice] take 7: warnings4 to launch4, 775 words, tense
+memory used MB 2264
+memory used MB 2271
+[voice] take 8: names4 to bob5, 478 words, curious
+memory used MB 2275
+[voice] take 9: warnings5 to thenight5, 402 words, tense
+memory used MB 2264
+[voice] take 10: theroom5 to last5, 706 words, anger
+memory used MB 2264
+memory used MB 2266
+voice: ready
+[plan] take1-d7fcc1.wav: 224s, 707 words, aligned True
+[plan] take2-cf4a2b.wav: 266s, 856 words, aligned True
+[plan] take3-2aaee0.wav: 250s, 784 words, aligned True
+[plan] take4-d078d6.wav: 147s, 480 words, aligned True
+[plan] take5-2aaee0.wav: 250s, 784 words, aligned True
+[plan] take6-d078d6.wav: 147s, 480 words, aligned True
+memory used MB 1651
+[plan] take7-2aaee0.wav: 250s, 784 words, aligned True
+[plan] take8-d078d6.wav: 147s, 480 words, aligned True
+[plan] take9-874a8c.wav: 131s, 408 words, aligned True
+[plan] take10-f00542.wav: 221s, 711 words, aligned True
+[real] downloading[real] downloading S85-41239
+ S84-39408[real] downloading
+[real] downloading S86-30460
+ S85-36539
+[real] downloading S86-25964
+[real] downloading S86-38627
+[real] downloading S85-41443
+[real] downloading S85-44507
+[real] downloading S86-25180
+[real] downloading s26-s-102
+[real] downloading 51L
+[real] downloading 7997301
+[real] downloading S88-34564
+[real] downloading 51g-s-100
+[real] downloading S86-25199
+[real] downloading 51F-S-157
+[real] downloading 51f-s-038
+[real] downloading s85-40820
+[real] downloading 51L-10147
+[real] downloading 51l-s-029
+[real] downloading 51l-s-157
+[real] downloading 86pc0081
+[real] downloading 51L-S-002
+[real] downloading S86-29996
+[real] downloading S86-30504
+[real] downloading S86-30503
+[real] downloading S86-28750
+[real] downloading S86-38989
+[film] 28 sources ready
+[photo] downloading the depth model
+[0;93m2026-12-26 16:20:56.192335235 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-26 16:21:00.418442639 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+memory used MB 5659
+[0;93m2026-12-26 16:21:39.501548582 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part002 done
+[look] part001 done
+[look] part000 done
+[look] part003 done
+memory used MB 5851
+[look] part006 done
+[look] part007 done
+[look] part005 done
+[look] part004 done
+[look] part010 done
+[look] part011 done
+memory used MB 5995
+[look] part014 done
+[look] part009 done
+[0;93m2026-12-26 16:23:36.712099144 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part008 done
+[look] part013 done
+memory used MB 6370
+[look] part012 done
+[look] part015 done
+[look] part018 done
+memory used MB 6552
+[look] part017 done
+[look] part016 done
+[look] part022 done
+memory used MB 7071
+[look] part019 done
+[look] part021 done
+[look] part026 done
+[look] part020 done
+[look] part023 done
+[look] part024 done
+[look] part030 done
+memory used MB 6741
+[look] part025 done
+[look] part029 done
+[look] part034 done
+[look] part027 done
+memory used MB 6767
+[look] part028 done
+[look] part038 done
+[look] part033 done
+[look] part031 done
+[look] part037 done
+[look] part032 done
+[look] part035 done
+memory used MB 6719
+[look] part036 done
+[look] part042 done
+[look] part041 done
+[look] part040 done
+memory used MB 6571
+[look] part046 done
+[look] part039 done
+[look] part045 done
+[look] part044 done
+[look] part050 done
+memory used MB 6624
+[look] part048 done
+[look] part049 done
+[look] part043 done
+[look] part054 done
+[look] part047 done
+[look] part053 done
+memory used MB 6612
+[look] part058 done
+[look] part057 done
+[look] part052 done
+[look] part061 done
+memory used MB 6610
+[look] part051 done
+[look] part062 done
+[look] part056 done
+[look] part055 done
+[look] part060 done
+memory used MB 6600
+[look] part059 done
+[look] part066 done
+[look] part065 done
+[look] part064 done
+[look] part070 done
+memory used MB 7006
+[look] part063 done
+[look] part069 done
+Process Process-3:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/look.py", line 366, in _lane
+    if d and c - d * s <= t < c + d * (1 - s): p = (t - c + d * s) / d; im = trans(k, pic(a, f), pic(b, f), p, b); break
+                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/look.py", line 295, in trans
+    if k == "flash": return cv2.addWeighted(S, 1 - .92 * hi ** 1.4, np.full_like(S, (228, 242, 255)), .92 * hi ** 1.4, 0)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(5.1.0) :-1: error: (-5:Bad argument) in function 'addWeighted'
+> Overload resolution failed:
+>  - must be real number, not complex
+>  - must be real number, not complex
+
+[look] part068 done
+[look] part073 done
+memory used MB 5237
+[look] part077 done
+[look] part072 done
+[look] part067 done
+[look] part071 done
+[look] part081 done
+[look] part085 done
+memory used MB 5236
+[look] part076 done
+[look] part075 done
+[look] part080 done
+[look] part084 done
+[look] part079 done
+memory used MB 5273
+[look] part083 done
+[look] part089 done
+[look] part088 done
+Process Process-2:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/look.py", line 366, in _lane
+    if d and c - d * s <= t < c + d * (1 - s): p = (t - c + d * s) / d; im = trans(k, pic(a, f), pic(b, f), p, b); break
+                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/look.py", line 295, in trans
+    if k == "flash": return cv2.addWeighted(S, 1 - .92 * hi ** 1.4, np.full_like(S, (228, 242, 255)), .92 * hi ** 1.4, 0)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(5.1.0) :-1: error: (-5:Bad argument) in function 'addWeighted'
+> Overload resolution failed:
+>  - must be real number, not complex
+>  - must be real number, not complex
+
+[look] part087 done
+memory used MB 4131
+[look] part092 done
+[look] part091 done
+[look] part095 done
+[look] part096 done
+memory used MB 4056
+[look] part099 done
+[look] part100 done
+[look] part104 done
+[look] part103 done
+[look] part107 done
+[look] part108 done
+memory used MB 4114
+[look] part111 done
+[look] part112 done
+[look] part115 done
+[look] part119 done
+[look] part116 done
+memory used MB 2721
+[look] part120 done
+the picture did not finish
