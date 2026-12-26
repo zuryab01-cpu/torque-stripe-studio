@@ -125,7 +125,7 @@ def free(r):
     h = page(r["page"]); return bool(h) and not ("Restricted License" in re.sub(r"<footer.*", "", h, flags=re.S) and "Stock Video Free License" not in h)
 
 
-def sheet(Q, R, path, per=24, cols=3, n=3):
+def sheet(Q, R, path, per=24, cols=2, n=5):
     """The review sheet: every spoken phrase with its candidates under it."""
     from PIL import Image, ImageDraw, ImageFont; F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 13); P = []
     for a in range(0, len(Q), per):

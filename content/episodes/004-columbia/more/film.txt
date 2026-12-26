@@ -1,0 +1,203 @@
+title: more
+
+== open_1_2 | feel tense | music none
+[s: office desk night lamp | computer monitor glow dark]open.1.2.
+
+== open_1_3 | feel tense | music none
+[s: monitor light keyboard dark | text on monitor]open.1.3.
+
+== open_4_3 | feel tense | music none
+[s: man silhouette dark | hands folded worried]open.4.3.
+
+== open_5_2 | feel tense | music none
+[s: mouse cursor screen | computer mouse hand]open.5.2.
+
+== launch_5_2 | feel tense | music none
+[s: cooler box | styrofoam box]launch.5.2.
+
+== nextday_3_1 | feel tense | music none
+[s: audience cinema screen | people silhouettes screen]nextday.3.1.
+
+== nextday_3_2 | feel tense | music none
+[s: eye reflection screen | eye close up]nextday.3.2.
+
+== nextday_4_1 | feel tense | music none
+[s: landline phone | telephone hand]nextday.4.1.
+
+== foam_3_2 | feel tense | music none
+[s: finger clay | finger dough press]foam.3.2.
+
+== clock_1_5 | feel tense | music none
+[s: old computer | crt monitor]clock.1.5.
+
+== weekend_4_1 | feel tense | music none
+[s: warning screen red | eye wide open]weekend.4.1.
+
+== weekend_4_3 | feel tense | music none
+[s: crumpled paper | paper trash]weekend.4.3.
+
+== sunday_1_1 | feel tense | music none
+[s: house window night | living room lamp]sunday.1.1.
+
+== sunday_2_1 | feel tense | music none
+[s: cursor blinking | loading screen]sunday.2.1.
+
+== tuesday_2_1 | feel tense | music none
+[s: hand raised | raising hand]tuesday.2.1.
+
+== tuesday_3_1 | feel tense | music none
+[s: man walking building | office building tall]tuesday.3.1.
+
+== factor_2_1 | feel tense | music none
+[s: conference microphone | speaker telephone]factor.2.1.
+
+== factor_3_4 | feel tense | music none
+[s: reading documents | papers glasses desk]factor.3.4.
+
+== ninety_1_1 | feel tense | music none
+[s: dialing phone | telephone keypad]ninety.1.1.
+
+== ninety_2_1 | feel tense | music none
+[s: telephone ringing | red telephone]ninety.2.1.
+
+== ninety_3_1 | feel tense | music none
+[s: business people walking blurred | business silhouettes]ninety.3.1.
+
+== ninety_3_2 | feel tense | music none
+[s: woman phone silhouette | woman talking telephone]ninety.3.2.
+
+== ninety_3_3 | feel tense | music none
+[s: telephone cables | switchboard]ninety.3.3.
+
+== ninety_5_3 | feel tense | music none
+[s: closed door | padlock]ninety.5.3.
+
+== ninety_6_1 | feel tense | music none
+[s: email inbox | email icon]ninety.6.1.
+
+== window_1_2 | feel tense | music none
+[s: telephone cord | telephone receiver]window.1.2.
+
+== window_1_5 | feel tense | music none
+[s: fist table | telephone hang up]window.1.5.
+
+== window_2_1 | feel tense | music none
+[s: window rain office | window blinds light]window.2.1.
+
+== window_2_4 | feel tense | music none
+[s: office chair empty | person window silhouette]window.2.4.
+
+== sendkey_1_1 | feel tense | music none
+[s: desk lamp night | lamp desk dark]sendkey.1.1.
+
+== sendkey_1_3 | feel tense | music none
+[s: warning sign | danger sign]sendkey.1.3.
+
+== sendkey_3_2 | feel tense | music none
+[s: handing paper | two people documents]sendkey.3.2.
+
+== sendkey_3_3 | feel tense | music none
+[s: drawer | folder desk]sendkey.3.3.
+
+== sendkey_5_3 | feel tense | music none
+[s: father child hand | family walking park]sendkey.5.3.
+
+== friday_1_1 | feel tense | music none
+[s: presentation audience | conference audience]friday.1.1.
+
+== friday_2_2 | feel tense | music none
+[s: chart graph paper | laser pointer]friday.2.2.
+
+== friday_3_2 | feel tense | music none
+[s: meeting hands table | business meeting hands]friday.3.2.
+
+== friday_3_3 | feel tense | music none
+[s: taking notes | writing notebook]friday.3.3.
+
+== fair_1_1 | feel tense | music none
+[s: scales justice | balance scale]fair.1.1.
+
+== fair_1_2 | feel tense | music none
+[s: house evening light | kitchen night]fair.1.2.
+
+== fair_2_1 | feel tense | music none
+[s: camera aperture | telescope]fair.2.1.
+
+== fair_2_2 | feel tense | music none
+[s: light bulb off | lamp switch]fair.2.2.
+
+== fingers_1_2 | feel tense | music none
+[s: aircraft landing gear | airplane wheel landing]fingers.1.2.
+
+== fingers_2_2 | feel tense | music none
+[s: typewriter | new message computer]fingers.2.2.
+
+== offer_1_1 | feel tense | music none
+[s: telephone office | phone desk]offer.1.1.
+
+== offer_1_2 | feel tense | music none
+[s: washington monument | capitol building]offer.1.2.
+
+== offer_1_3 | feel tense | music none
+[s: government building | american flag]offer.1.3.
+
+== february_2_1 | feel tense | music none
+[s: coffee cup morning desk | parking lot dawn]february.2.1.
+
+== february_2_2 | feel tense | music none
+[s: data graph screen | monitors graphs]february.2.2.
+
+== houston_1_2 | feel tense | music none
+[s: graph line falling | sensor data screen]houston.1.2.
+
+== houston_2_1 | feel tense | music none
+[s: man silhouette monitor | eye monitor]houston.2.1.
+
+== houston_3_2 | feel tense | music none
+[s: airplane tire | tire flat]houston.3.2.
+
+== doors_1_1 | feel tense | music none
+[s: old mobile phone | flip phone]doors.1.1.
+
+== doors_2_2 | feel tense | music none
+[s: empty chair | empty chairs room]doors.2.2.
+
+== names_3_1 | feel tense | music none
+[s: telephone home | woman window sad]names.3.1.
+
+== texas_1_4 | feel tense | music none
+[s: boots mud walking | swamp forest]texas.1.4.
+
+== texas_1_3 | feel tense | music none
+[s: legs walking forest | hiking woods group]texas.1.3.
+
+== texas_2_1 | feel tense | music none
+[s: helicopter forest | helicopter sky]texas.2.1.
+
+== doubt_1_1 | feel tense | music none
+[s: press conference | microphones news]doubt.1.1.
+
+== doubt_2_1 | feel tense | music none
+[s: kitchen scale | weighing scale]doubt.2.1.
+
+== rescue_1_2 | feel tense | music none
+[s: hourglass sand | hourglass]rescue.1.2.
+
+== managers_2_3 | feel tense | music none
+[s: archive files | searching papers]managers.2.3.
+
+== managers_2_4 | feel tense | music none
+[s: meeting silhouette | empty meeting room]managers.2.4.
+
+== managers_3_3 | feel tense | music none
+[s: rotary phone | old telephone]managers.3.3.
+
+== culture_3_1 | feel tense | music none
+[s: megaphone | ear close up]culture.3.1.
+
+== door_1_2 | feel tense | music none
+[s: lecture hall | students listening]door.1.2.
+
+== clock_3_1 | feel tense | music none
+[s: pocket watch | clock gears]clock.3.1.
+
