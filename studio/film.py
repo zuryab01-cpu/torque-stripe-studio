@@ -11,12 +11,12 @@ FPS = 30
 
 def timeline(ep_dir, work, picks):
     """The complete plan: words, pictures, texts, sounds, moves and shakes."""
-    from . import plan, sound; P = plan.angles(plan.build(ep_dir, work), picks.get("shots", {})); M = json.loads((Path(ep_dir) / "media.json").read_text()); seen = set()
+    from . import plan, sound; P = plan.angles(plan.build(ep_dir, work), picks.get("shots", {})); M = json.loads((Path(ep_dir) / "media.json").read_text())
     for i, q in enumerate(P["shots"]):
         q["n"] = i; q["start"], q["end"] = round(q["start"], 3), round(q["end"], 3)
         if q["k"] == "p": q["credit"] = M[q["a"][0]]["credit"]
         elif q["k"] == "f": q["credit"] = M[q["a"][0].split("@")[0]]["credit"]
-        elif q["k"] in ("s", "old") and q["scene"] not in seen: q["credit"] = "Reconstruction"; seen.add(q["scene"])
+        elif q["k"] in ("s", "old"): q["credit"] = "Archive film" if (q.get("clip") or {}).get("id", "").startswith("ia:") else "Reconstruction"
         if q.get("burst"): P["sounds"].append(dict(k="x", a=["distant explosion"], start=round(q["start"] + float(q["burst"]), 3)))
     P = sound.assign(P); T = P["texts"]
     for a in T:
@@ -36,7 +36,7 @@ def cutlist(P):
 
 def uncut(ep_dir):
     """film.txt + cut.txt = the plan the picture is drawn from."""
-    from . import plan, story; D = Path(ep_dir); meta, S = story.read(D / "film.txt"); story.shots(S); M = json.loads((D / "media.json").read_text()); by = {s["id"]: s for s in S}; K = [(s["id"], m) for s in S for l in s["lines"] for m in l["marks"]]; C = json.loads((D / "picks.json").read_text()).get("clips", {}) if (D / "picks.json").exists() else {}; P = dict(meta=meta, scenes=[], shots=[], texts=[], sounds=[], words=[], shakes=[]); seen = set()
+    from . import plan, story; D = Path(ep_dir); meta, S = story.read(D / "film.txt"); story.shots(S); M = json.loads((D / "media.json").read_text()); by = {s["id"]: s for s in S}; K = [(s["id"], m) for s in S for l in s["lines"] for m in l["marks"]]; C = json.loads((D / "picks.json").read_text()).get("clips", {}) if (D / "picks.json").exists() else {}; P = dict(meta=meta, scenes=[], shots=[], texts=[], sounds=[], words=[], shakes=[])
     for ln in (D / "cut.txt").read_text().splitlines():
         w = ln.split()
         if not w: continue
@@ -51,7 +51,7 @@ def uncut(ep_dir):
             e.update(start=float(w[1]), end=float(w[2]), tr=None if w[3] == "-" else w[3], sub=int(w[4]), n=len(P["shots"]))
             if len(w) > 5: i = w[5].split(":")[1]; e["clip"] = dict(id=w[5], t=float(w[6]), dur=float(w[7]), url=C.get(w[5]) or f"https://assets.mixkit.co/videos/{i}/{i}-720.mp4")
             if e["k"] in ("p", "f"): e["credit"] = M[e["a"][0].split("@")[0]]["credit"]
-            elif e["k"] in ("s", "old") and e["scene"] not in seen: e["credit"] = "Reconstruction"; seen.add(e["scene"])
+            elif e["k"] in ("s", "old"): e["credit"] = "Archive film" if (e.get("clip") or {}).get("id", "").startswith("ia:") else "Reconstruction"
             P["shots"].append({k: v for k, v in e.items() if v not in (None, "")})
     return P
 
@@ -107,15 +107,15 @@ def recorded(P, ep_dir, S):
 
 def soundtrack(P, ep_dir, work, S):
     """Voice, places, effects, real recordings and music. sounds.json and music.json say which files."""
-    from . import sound, music; import soundfile as sf; D = Path(ep_dir); F = json.loads((D / "sounds.json").read_text()) if (D / "sounds.json").exists() else {"foley": {}, "pool": {}}; M = json.loads((D / "music.json").read_text()); A = CACHE / "sfx"; bad = set(F.get("skip", [])); pool = {}
+    from . import sound, music; import soundfile as sf; D = Path(ep_dir); F = json.loads((D / "sounds.json").read_text()) if (D / "sounds.json").exists() else {"foley": {}, "pool": {}}; M = json.loads((D / "music.json").read_text()); A = CACHE / "sfx"; kit = {q["id"]: q["file"] for q in json.loads((sound.KIT / "sounds.json").read_text())["sounds"]}; pool = {}
     file = lambda q: get(q["url"], A / f"a_{q['id']}.mp3") if not (A / f"a_{q['id']}.mp3").exists() else A / f"a_{q['id']}.mp3"
-    def sync(f): x = sound.trim(sound.read(f, 8)); e = np.convolve(np.abs(x).max(1)[::48], np.ones(20) / 20, "same"); return round(float(e.argmax()) / 1000, 3) if len(e) else 0
+    def sync(f): x = sound.trim(sound.read(f, 11)); e = np.convolve(np.abs(x).max(1)[::48], np.ones(20) / 20, "same"); return round(float(e.argmax()) / 1000, 3) if len(e) else 0
     for k, L in F["pool"].items():
-        for i, q in enumerate(z for z in L if z["id"] not in bad): f = file(q); pool[f"{k}-{i + 1}"] = dict(file=f, sync=sync(f))
+        for i, q in enumerate(L): f = file(q); pool[f"{k}-{i + 1}"] = dict(file=f, sync=sync(f))
     pack = ROOT / "assets" / "pack.json"  # the owner's own sound pack, if it is on this machine
     for k, v in (json.loads(pack.read_text()) if pack.exists() else {}).items():
         if (CACHE / "pack" / v["file"]).exists(): pool[k] = dict(file=CACHE / "pack" / v["file"], sync=v["sync"])
-    foley = {k: file(next(z for z in L if z["id"] not in bad)) for k, L in F["foley"].items() if any(z["id"] not in bad for z in L)}; mu = {}
+    foley = {k: (sound.KIT / kit[z["kit"]] if z.get("kit") else file(z), z.get("lp")) for k, z in F["foley"].items()}; mu = {}
     for k, v in M.items(): f = CACHE / "music" / f"m_{k}.ogg"; mu[k] = dict(v, file=f, at=0) if f.exists() else dict(v, file=get(v["url"], CACHE / "music" / (k + Path(v["url"]).suffix)))
     t = next(q for q in P["scenes"] if q["id"] == "title"); x = music.compose(dict(dur=t["end"] + 3, scenes=[dict(start=.5, dur=t["start"], mood="dread", words=[]), dict(start=t["start"] + .5, dur=t["end"] - t["start"] + .6, mood="title", words=[])]), work); sf.write(work / "opening.wav", x, SR); mu["composed dread"] = dict(file=work / "opening.wav", at=0, gain=1)
     miss = sorted({e["a"][0] for e in P["sounds"]} - set(foley)); print("[sound] missing:", miss) if miss else None

@@ -3,13 +3,19 @@ Layers: voice, real recorded sound, places (car, wind, room), effects, music tha
 import json, re, subprocess, random
 from pathlib import Path
 import numpy as np, soundfile as sf
+from scipy.signal import butter, sosfilt
 from .config import ROOT, SR, CACHE
 KIT = ROOT / "assets" / "sfx"
 ROLE = {  # which sounds may play for which job
-    "whip": r"^(whoosh-(fast|medium)|swish|swipe-(fast|medium)|zip-|move-(zoom|spin|spring)|r-move-[123]$|r-speed)", "rgb": r"^(digital-(glitch|breach|corrupt|scramble|interference|signal|static|hacker|blip)|r-move-warp|p-glitch)", "punch": r"^(impact-(light|medium)|click-(clap|snap|latch|rocker)|mechanical-(latch|lock|switch)|foley-(wood|card)|r-click|p-hit)", "burn": r"^(p-film burn|p-fire|reverse-whoosh-(medium|long)-soft|whoosh-slow)", "ink": r"^(shimmer-(medium|long)-soft|reverse-whoosh-(short|medium)-soft|foley-fabric|appear-(dissolve|materialise)|p-reverse)", "dip": r"^(bass-(rumble|sub)|faller-[12]s-soft|boom-(hit|drop)-soft|impact-deep-soft|p-sub)",
-    "slats": r"^(r-wipe|mechanical-(slider|ratchet)|p-metal|foley-(plastic|glass)-slide)", "through": r"^(transform-(stretch|grow|morph)|riser-1s|zip-out|move-zoom|r-riser$|p-riser)", "flash": r"^(mechanical-shutter|p-camera)", "tvoff": r"^(digital-power-down|click-toggle-off|p-tv|digital-static)", "roll": r"^(p-projector|p-tape|mechanical-ratchet|digital-radio)", "slide": r"^(props-page|foley-(paper|card)-slide|swipe-slow|p-paper)", "spin": r"^(move-spin|whoosh-medium|r-speed)", "fade": r"^(shimmer-long-soft|tone-ding-low|sting-airy|p-reverse)",
-    "hit": r"^(impact-(deep|heavy)|boom-hit|cinematic-(drum-big|metal-big|slam-big)|bass-808|r-impact|p-hit|p-boom|p-door slam)", "bighit": r"^(boom-(hit|drop)-strong|cinematic-(drum-massive|metal-massive|slam-massive|thunder)|p-boom|p-hit)", "quote": r"^(sting-(minimal|airy)|impact-deep-soft|bass-sub-drop-short|p-sub|p-reverse)", "number": r"^(data-(countup-short|number-land|tick)|r-count|digital-(process|scan)|tone-step)", "type": r"^(keyboard-(typing|letter)|p-typewriter key|r-type)", "doc": r"^(props-page|foley-paper|props-book|p-paper)", "mark": r"^(writing-(highlighter|marker))", "cards": r"^(whoosh-slow|shimmer-(short|medium)|p-camera|foley-card)", "map": r"^(digital-(scan|blip|process)|tone-|data-(tick|chart)|r-button)", "rise": r"^(riser-[24]s|reverse-whoosh-long|r-riser|p-riser)"}
+    "whip": r"^(p-whoosh|whoosh-(fast|medium)|swish|swipe-(fast|medium)|zip-|move-(zoom|spin|spring)|r-move-[123]$|r-speed)", "rgb": r"^(digital-(glitch|breach|corrupt|scramble|interference|signal|static|hacker|blip)|r-move-warp|p-glitch)", "punch": r"^(impact-(light|medium)|click-(clap|snap|latch|rocker)|mechanical-(latch|lock|switch)|foley-(wood|card)|r-click|p-hit)", "burn": r"^(p-film burn|p-fire|reverse-whoosh-(medium|long)-soft|whoosh-slow)", "ink": r"^(shimmer-(medium|long)-soft|reverse-whoosh-(short|medium)-soft|foley-fabric|appear-(dissolve|materialise)|p-reverse)", "dip": r"^(bass-(rumble|sub)|faller-[12]s-soft|boom-(hit|drop)-soft|impact-deep-soft|p-sub)",
+    "slats": r"^(r-wipe|mechanical-(slider|ratchet)|p-metal|foley-(plastic|glass)-slide)", "through": r"^(p-whoosh|transform-(stretch|grow|morph)|riser-1s|zip-out|move-zoom|r-riser$|p-riser)", "flash": r"^(mechanical-shutter|p-camera)", "tvoff": r"^(digital-power-down|click-toggle-off|p-tv|digital-static)", "roll": r"^(p-projector|p-tape|mechanical-ratchet|digital-radio)", "slide": r"^(props-page|foley-(paper|card)-slide|swipe-slow|p-paper)", "spin": r"^(move-spin|whoosh-medium|r-speed)", "fade": r"^(shimmer-long-soft|tone-ding-low|sting-airy|p-reverse)",
+    "hit": r"^(impact-(deep|heavy)|boom-hit|cinematic-(drum-big|metal-big|slam-big)|bass-808|r-impact|p-hit|p-boom|p-door slam|p-drum)", "bighit": r"^(p-drum|p-horror|boom-(hit|drop)-strong|cinematic-(drum-massive|metal-massive|slam-massive|thunder)|p-boom|p-hit)", "quote": r"^(p-horror|sting-(minimal|airy)|impact-deep-soft|bass-sub-drop-short|p-sub|p-reverse)", "number": r"^(data-(countup-short|number-land|tick)|r-count|digital-(process|scan)|tone-step)", "type": r"^(keyboard-(typing|letter)|p-typewriter key|r-type)", "doc": r"^(props-page|foley-paper|props-book|p-paper)", "mark": r"^(writing-(highlighter|marker))", "cards": r"^(whoosh-slow|shimmer-(short|medium)|p-camera|foley-card)", "map": r"^(digital-(scan|blip|process)|tone-|data-(tick|chart)|r-button)", "rise": r"^(riser-[24]s|reverse-whoosh-long|r-riser|p-riser)"}
 DB = dict(whip=-22, rgb=-23, punch=-22, burn=-21, ink=-25, dip=-18, slats=-21, through=-21, flash=-20, tvoff=-21, roll=-23, slide=-22, spin=-21, fade=-27, hit=-15, bighit=-11.5, quote=-19, number=-23, type=-27, doc=-22, mark=-24, cards=-22, map=-24, rise=-21, foley=-19, bed=-31)
+
+
+def lufs(p):
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(p), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1]), float(re.findall(r"Peak:\s+(-?[\d.inf]+) dBFS", e)[-1])
 
 
 def read(p, sec=None):
@@ -41,7 +47,12 @@ class Library:
         for j in fam: s.last[j] = max(s.last.get(j, -999), t - gap / 2)  # brothers of this sound rest too
         return i
     def get(s, i, rate=1.0):
-        q = s.S[i]; x = trim(read(q["file"], 8)); return (speed(x, rate) if abs(rate - 1) > .01 else x), q.get("sync", 0) / rate
+        q = s.S[i]; x = trim(read(q["file"], 11)); return (speed(x, rate) if abs(rate - 1) > .01 else x), q.get("sync", 0) / rate
+
+
+def window(x, sy, role):
+    """A long sound may arrive early and ring out, but it never stays over the voice."""
+    pre, post = dict(bighit=(1.8, 5.5), hit=(.5, 2.8), rise=(5, .4), quote=(1.0, 3.2), dip=(.8, 3.2), burn=(.8, 2), fade=(1.2, 2.2), ink=(1, 1.6), type=(.1, 1.4), cards=(.5, 2)).get(role, (.55, 1.5)); a = max(0, int((sy - pre) * SR)); b = min(len(x), int((sy + post) * SR)); x = x[a:b].copy(); i, o = min(len(x) // 3, int(.12 * SR)) if a else 1, min(len(x) // 3, int((.9 if post > 2 else .35) * SR)) if b < len(x) + a else 1; x[:i] *= np.linspace(0, 1, i)[:, None]; x[-o:] *= np.linspace(1, 0, o)[:, None]; return x, sy - a / SR
 
 
 def cues(plan):
@@ -73,7 +84,7 @@ def mix(plan, work, lib, foley, music, real=None):
         m = min(len(x), N - p)
         if m > 0: buf[p:p + m] += x[:m]
     for t, role, g in cues(plan):
-        i = lib.pick(role, t); x, sy = lib.get(i, r.uniform(.9, 1.12) if role not in ("type", "number", "mark") else r.uniform(.96, 1.05)); x = level(x, DB[role] + g)
+        i = lib.pick(role, t); x, sy = lib.get(i, r.uniform(.9, 1.12) if role not in ("type", "number", "mark") else r.uniform(.96, 1.05)); x, sy = window(x, sy, role); x = level(x, DB[role] + g)
         if role == "type": x = x[:int(1.3 * SR)].copy(); x[-4000:] *= np.linspace(1, 0, min(4000, len(x)))[-len(x[-4000:]):, None]
         if role in ("hit", "bighit", "quote", "dip"): x = tail(x, 2.4 if role == "bighit" else 1.5, .3 if role == "bighit" else .2, len(log))
         pan = r.uniform(-.25, .25) if role in ("whip", "punch", "map", "slide", "rgb") else 0; x = x * np.array([1 - max(0, pan), 1 + min(0, pan)], np.float32); add(fx, t - sy, x); log.append((round(t, 2), role, i))
@@ -81,7 +92,7 @@ def mix(plan, work, lib, foley, music, real=None):
     for e in plan["sounds"]:
         f = foley.get(e["a"][0])
         if not f: continue
-        x = trim(read(f, 30), .02); t = e["start"]; j = max(i for i, q in enumerate(P) if q["start"] <= t + .12); end = P[j]["end"]
+        f, lp = f; x = trim(read(f, 30), .02); x = sosfilt(butter(3, lp, fs=SR, output="sos"), x, axis=0).astype(np.float32) if lp else x; t = e["start"]; j = max(i for i, q in enumerate(P) if q["start"] <= t + .12); end = P[j]["end"]
         while j + 1 < len(P) and (P[j + 1].get("sub") or 0) and P[j + 1]["start"] - end < .1: j += 1; end = P[j]["end"]
         L = end - t
         if len(x) / SR > 3.2 or re.search(r"wind|driving|clock|ocean|rain|room|hum|heartbeat|crowd|classroom|train|birds|static", e["a"][0]):  # a place: runs under the shot and fades away
@@ -100,7 +111,7 @@ def mix(plan, work, lib, foley, music, real=None):
         if not m or m not in music: continue
         q = music[m]; x = read(q["file"])[int(q.get("at", 0) * SR):]; n = int((b - a + 1.8) * SR)
         while len(x) < n: x = np.concatenate([x, x])
-        x = x[:n].copy(); e = np.sqrt((x ** 2).mean()) + 1e-6; x *= 10 ** ((-23 + q.get("gain", 0)) / 20) / e; i, o = int(q.get("in", .9) * SR), int(1.8 * SR); x[:i] *= np.linspace(0, 1, i)[:, None] ** .7; x[-o:] *= np.linspace(1, 0, o)[:, None]; add(mu, a - .5, x)
+        x = x[:n].copy(); e = np.sqrt((x ** 2).mean()) + 1e-6; x *= 10 ** ((-21 + q.get("gain", 0)) / 20) / e; i, o = int(q.get("in", .9) * SR), int(1.8 * SR); x[:i] *= np.linspace(0, 1, i)[:, None] ** .7; x[-o:] *= np.linspace(1, 0, o)[:, None]; add(mu, a - .5, x)
     hop = 480; e = np.sqrt(np.add.reduceat(vo ** 2, np.arange(0, N, hop)) / hop); on = (e > .012).astype(float); g = np.zeros(len(on)); v = 0
     for i, q in enumerate(on): v += (q - v) * (.3 if q > v else .018); g[i] = v
     duck = 10 ** (-(9.5 * g) / 20); hush = np.ones(len(on)); T = np.arange(len(on)) * hop / SR
@@ -109,7 +120,7 @@ def mix(plan, work, lib, foley, music, real=None):
     for a, b in plan.get("hush", []): hush *= 1 - np.clip(np.minimum((T - a + .3) / .3, (b + .6 - T) / .9), 0, 1)
     env = np.interp(np.arange(N), np.arange(len(on)) * hop, duck * hush); bd = np.interp(np.arange(N), np.arange(len(on)) * hop, 10 ** (-(4 * g) / 20)); rl = np.zeros(N, np.float32)
     for t, x in real or []: p = int(t * SR); m = min(len(x), N - p); rl[p:p + m] += x[:m]
-    st = mu * env[:, None] + bed * bd[:, None] + fx * .95 + (tail(np.repeat(vo[:, None], 2, 1), .5, .05, 5)[:N] * 1.0) + rl[:, None] * .9; raw = work / "raw.wav"; sf.write(raw, st, SR, subtype="FLOAT"); from .mix import lufs; i0, _ = lufs(raw); gain = -14 - i0; out = work / "mix.wav"
+    st = mu * env[:, None] + bed * bd[:, None] + fx * .95 + (tail(np.repeat(vo[:, None], 2, 1), .5, .05, 5)[:N] * 1.0) + rl[:, None] * .9; raw = work / "raw.wav"; sf.write(raw, st, SR, subtype="FLOAT"); i0, _ = lufs(raw); gain = -14 - i0; out = work / "mix.wav"
     for _ in range(3):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.74:attack=2:release=70:level=false", "-ar", str(SR), "-c:a", "pcm_s24le", str(out)], check=True); i1, pk = lufs(out)
         if abs(i1 + 14) < .3: break
