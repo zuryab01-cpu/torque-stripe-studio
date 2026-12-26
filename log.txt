@@ -1,0 +1,35 @@
+PIXABAY_API_KEY: not set (optional)
+PEXELS_API_KEY: not set (optional)
+GEMINI_API_KEY: not set (optional)
+setup: ready
+[voice] take 1: open to open, 16 words, hook
+[0;93m2026-12-26 15:56:27.821654553 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[voice] downloading kokoro-v1.0.onnx
+[voice] downloading voices-v1.0.bin
+[voice] take 2: body to body, 21 words, tense
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-e0a6e4aa311cc130435d
+voice: ready
+[plan] take1-8d8340.wav: 6s, 16 words, aligned True
+[plan] take2-63e206.wav: 7s, 21 words, aligned True
+[real] downloading[real] downloading  51L-10147S85-41239
+
+[film] 3 sources ready
+[photo] downloading the depth model
+[0;93m2026-12-26 15:56:38.304397424 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-26 15:56:39.869589131 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part003 done
+[look] part007 done
+[look] part000 done
+[0;93m2026-12-26 15:56:48.847982000 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part001 done
+[look] part002 done
+[look] part004 done
+[look] part005 done
+[look] part008 done
+[look] part006 done
+picture done
+[sound] {'lufs': -14.1, 'peak': -2.4, 'voice_over_music_db': np.float64(15.7), 'sounds': 14, 'different': 14, 'most_used': [('keyboard-letter-medium', 1), ('cinematic-metal-big', 1), ('foley-card-slide', 1)], 'per_minute': 34.2}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-check/thumbnail-1.jpg')]
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-45c72490a9831b416109
+film: ready

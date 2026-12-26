@@ -1,0 +1,30 @@
+TITLE
+Setup check
+
+OTHER TITLES TO TEST
+Second title
+
+DESCRIPTION (copy everything from here down to TAGS)
+A test film.
+
+0:00 Open
+0:12 Body
+
+SOURCES
+NASA
+
+MUSIC
+"Interloper" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+REAL FILM AND PHOTOS: NASA, public domain
+S85-41239, 51L-10147
+
+ARCHIVE FILM: public domain, from the Prelinger Archives at archive.org
+
+OTHER FOOTAGE AND SOUND EFFECTS: Mixkit (mixkit.co), sfx-kit by Wyzowl
+
+TAGS
+test
+
+BEFORE YOU PUBLISH
+- Delete this film.
