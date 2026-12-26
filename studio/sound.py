@@ -118,14 +118,18 @@ def mix(plan, work, lib, foley, music, real=None):
     for q in P:
         if q["k"] == "black": hush *= 1 - np.clip(np.minimum((T - q["start"] + .35) / .3, (q["end"] + .5 - T) / .8), 0, 1)
     for a, b in plan.get("hush", []): hush *= 1 - np.clip(np.minimum((T - a + .3) / .3, (b + .6 - T) / .9), 0, 1)
-    env = np.interp(np.arange(N), np.arange(len(on)) * hop, duck * hush); bd = np.interp(np.arange(N), np.arange(len(on)) * hop, 10 ** (-(4 * g) / 20)); rl = np.zeros(N, np.float32)
+    rl = np.zeros(N, np.float32); H = np.arange(len(on)) * hop; bq = 10 ** (-(4 * g) / 20); lead = SR; sv = sm = 0.0; sn = 0; raw = work / "raw.wav"; step = 30 * SR
     for t, x in real or []: p = int(t * SR); m = min(len(x), N - p); rl[p:p + m] += x[:m]
-    st = mu * env[:, None] + bed * bd[:, None] + fx * .95 + (tail(np.repeat(vo[:, None], 2, 1), .5, .05, 5)[:N] * 1.0) + rl[:, None] * .9; raw = work / "raw.wav"; sf.write(raw, st, SR, subtype="FLOAT"); i0, _ = lufs(raw); gain = -14 - i0; out = work / "mix.wav"
+    with sf.SoundFile(raw, "w", SR, 2, subtype="FLOAT") as out_f:  # half a minute at a time, so an hour-long film fits in memory
+        for p in range(0, N, step):
+            q = min(N, p + step); k = np.arange(p, q); env = np.interp(k, H, duck * hush).astype(np.float32)[:, None]; bd = np.interp(k, H, bq).astype(np.float32)[:, None]; b = max(0, p - lead); v2 = tail(np.repeat(vo[b:q, None], 2, 1), .5, .05, 5)[p - b:q - b]; mq = mu[p:q] * env
+            out_f.write(mq + bed[p:q] * bd + fx[p:q] * .95 + v2 + rl[p:q, None] * .9); z = np.repeat(on[p // hop:q // hop + 1] > .5, hop)[:q - p]; sv += float((vo[p:q][:len(z)][z].astype(np.float64) ** 2).sum()); sm += float((mq[:len(z)][z].astype(np.float64) ** 2).sum()) / 2; sn += int(z.sum())
+    i0, _ = lufs(raw); gain = -14 - i0; out = work / "mix.wav"
     for _ in range(3):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.74:attack=2:release=70:level=false", "-ar", str(SR), "-c:a", "pcm_s24le", str(out)], check=True); i1, pk = lufs(out)
         if abs(i1 + 14) < .3: break
         gain += -14 - i1
-    (work / "sounds.json").write_text(json.dumps(log, indent=0)); a = on[: len(g)] > .5; idx = np.repeat(a, hop)[:N]; vr = np.sqrt((vo[idx] ** 2).mean()); mr = np.sqrt(((mu * env[:, None])[idx] ** 2).mean()) + 1e-9; from collections import Counter; c = Counter(q[2] for q in log); R = dict(lufs=i1, peak=pk, voice_over_music_db=round(20 * np.log10(vr / mr), 1), sounds=len(log), different=len(c), most_used=c.most_common(3), per_minute=round(len(log) / plan["dur"] * 60, 1)); print("[sound]", R); return R
+    (work / "sounds.json").write_text(json.dumps(log, indent=0)); vr = np.sqrt(sv / max(1, sn)); mr = np.sqrt(sm / max(1, sn)) + 1e-9; from collections import Counter; c = Counter(q[2] for q in log); R = dict(lufs=i1, peak=pk, voice_over_music_db=round(20 * np.log10(vr / mr), 1), sounds=len(log), different=len(c), most_used=c.most_common(3), per_minute=round(len(log) / plan["dur"] * 60, 1)); print("[sound]", R); return R
 
 
 def assign(plan, seed=5):

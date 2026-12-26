@@ -135,15 +135,17 @@ def split(x, sr, texts):
     cuts.append(len(x) / sr); return [(x[int(a * sr):int(b * sr)], round(nx - b1, 2) if nx else 0) for a, b, (_, b1), nx in zip(cuts, cuts[1:], B, [q[0] for q in B[1:]] + [None])]
 
 
-def takes(ep_dir, most=7):
+def takes(ep_dir):
     """Records film.txt with the free Gemini voice: one take for each stretch of the same feeling. Finished takes are kept, so it can go on tomorrow if the daily limit is reached."""
     from . import story; D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); S = [s for s in story.read(Path(ep_dir) / "film.txt")[1] if any(l["text"] for l in s["lines"])]; G = []
     for s in S: G[-1].append(s) if G and G[-1][-1].get("feel") == s.get("feel") else G.append([s])
     W = lambda g: sum(len(l["text"].split()) for s in g for l in s["lines"])
+    most = max(7, sum(map(W, G)) // 650 + 1)  # about four minutes each, so the voice stays steady
     while len(G) > most: k = min(range(len(G) - 1), key=lambda k: W(G[k]) + W(G[k + 1])); G[k:k + 2] = [G[k] + G[k + 1]]
-    (D / "takes.json").write_text(json.dumps([{"file": f"take{i + 1}.wav", "scenes": [s["id"] for s in g]} for i, g in enumerate(G)]))
+    import hashlib; N = [f"take{i + 1}-{hashlib.md5(json.dumps([l['text'] for s in g for l in s['lines']]).encode()).hexdigest()[:6]}.wav" for i, g in enumerate(G)]  # a changed text gets a new recording
+    (D / "takes.json").write_text(json.dumps([{"file": n, "scenes": [s["id"] for s in g]} for n, g in zip(N, G)]))
     for i, g in enumerate(G):
-        f = D / f"take{i + 1}.wav"
+        f = D / N[i]
         if f.exists(): continue
         feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); T = [l["text"] for s in g for l in s["lines"] if l["text"]]
         if not os.getenv("GEMINI_API_KEY"):  # no key: the calm backup voice, free and without limits

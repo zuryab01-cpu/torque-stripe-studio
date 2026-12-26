@@ -1,0 +1,16 @@
+# Real pictures for the Columbia film. Add lines when the script needs more.
+photo: STS-107 crew portrait
+photo: STS-107 launch Columbia
+photo: STS-107 crew in orbit SPACEHAB
+photo: Columbia debris hangar reconstruction
+photo: Columbia debris recovery Texas
+photo: STS-107 mission control
+photo: external tank foam bipod ramp
+photo: reinforced carbon-carbon panel impact test
+photo: STS-107 memorial
+photo: Mission Control Houston February 1 2003
+film: STS-107 launch
+film: STS-107 Columbia crew
+film: Columbia accident investigation
+film: foam impact test wing leading edge
+film: STS-107

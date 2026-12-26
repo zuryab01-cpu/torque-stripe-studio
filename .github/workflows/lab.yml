@@ -17,7 +17,7 @@ jobs:
   lab:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix: { job: "${{ fromJSON(needs.plan.outputs.jobs) }}" }
@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Work
-        run: mkdir -p out && set -- $JOB && timeout 5400 bash "ci/$1.sh" $2 $3 > out/log.txt 2>&1
+        run: mkdir -p out && set -- $JOB && timeout 20400 bash "ci/$1.sh" $2 $3 > out/log.txt 2>&1
       - name: Report
         if: always()
         run: |
