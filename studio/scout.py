@@ -116,14 +116,14 @@ def free(r):
     h = page(r["page"]); return bool(h) and not ("Restricted License" in re.sub(r"<footer.*", "", h, flags=re.S) and "Stock Video Free License" not in h)
 
 
-def sheet(Q, R, path, per=24, cols=3):
+def sheet(Q, R, path, per=24, cols=3, n=3):
     """The review sheet: every spoken phrase with its candidates under it."""
     from PIL import Image, ImageDraw, ImageFont; F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 13); P = []
     for a in range(0, len(Q), per):
-        B = Q[a:a + per]; w, h = 3 * 200 + 8, 113 + 34; I = Image.new("RGB", (w * cols, h * -(-len(B) // cols)), "#111"); D = ImageDraw.Draw(I)
+        B = Q[a:a + per]; w, h = n * 200 + 8, 113 + 34; I = Image.new("RGB", (w * cols, h * -(-len(B) // cols)), "#111"); D = ImageDraw.Draw(I)
         for i, s in enumerate(B):
             x, y = i % cols * w, i // cols * h; D.text((x + 3, y + 2), f"{s['key']}  {s['say'][:62]}", fill="#fff", font=F); D.text((x + 3, y + 17), s["a"][0][:70], fill="#ffb000", font=F)
-            for j, r in enumerate(R.get(s["key"], [])[:3]): I.paste(Image.fromarray(r["_im"]).resize((198, 111)), (x + j * 200, y + 34)); D.text((x + j * 200 + 3, y + 130), f"{j + 1} {r['score']:.2f}", fill="#0f0", font=F)
+            for j, r in enumerate(R.get(s["key"], [])[:n]): I.paste(Image.fromarray(r["_im"]).resize((198, 111)), (x + j * 200, y + 34)); D.text((x + j * 200 + 3, y + 130), f"{j + 1} {r['score']:.2f}", fill="#0f0", font=F)
         p = Path(f"{path}-{a // per + 1}.jpg"); I.save(p, quality=72); P.append(p)
     return P
 
