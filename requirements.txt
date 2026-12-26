@@ -1,10 +1,12 @@
 numpy
 scipy
-opencv-contrib-python-headless
-onnxruntime
-pillow
-soundfile
-requests
+mido
+kokoro-onnx
 pocketsphinx
+soundfile
+onnxruntime
+opencv-contrib-python-headless
+pillow
+requests
 google-genai
 playwright

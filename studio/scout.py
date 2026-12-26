@@ -18,7 +18,7 @@ def get(u, **k):
     for i in range(3):
         if gap: w = _t.get(h, 0) + gap - time.time(); _t[h] = max(time.time(), _t.get(h, 0) + gap); time.sleep(max(0, w))
         try:
-            r = requests.get(u, headers=UA, timeout=25, **k)
+            r = requests.get(u, headers={**UA, "Referer": f"https://{h}/"}, timeout=25, **k)
             if r.status_code in (429, 503): print("wait", r.status_code, h, flush=True); time.sleep(min(300, int(r.headers.get("retry-after") or 0) if (r.headers.get("retry-after") or "").isdigit() else 60) + 5); continue
             return r
         except requests.RequestException: time.sleep(2 * (i + 1))

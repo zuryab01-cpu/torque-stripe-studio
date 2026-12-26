@@ -4,7 +4,7 @@ engine "gemini": an acted voice with real emotion, free with the same Gemini key
 engine "kokoro": calm narrator voice, no key, no limits.
 Your own recordings always win: one file per line in <episode>/voice/<scene>_<n>.wav (001-based).
 Every line gets word times, so pictures and sounds can land on an exact word."""
-import json, re, subprocess, time, urllib.request
+import json, os, re, subprocess, time, urllib.request
 from pathlib import Path
 import numpy as np, soundfile as sf
 from .config import CFG, CACHE, SR
@@ -145,7 +145,10 @@ def takes(ep_dir, most=7):
     for i, g in enumerate(G):
         f = D / f"take{i + 1}.wav"
         if f.exists(): continue
-        feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); x, sr = _speak("\n\n".join(l["text"] for s in g for l in s["lines"] if l["text"]), feel if feel in FEEL else "tense", CFG["voice"].get("name", "Riko")); sf.write(f, x, sr, subtype="PCM_16"); time.sleep(21)  # three takes a minute are free
+        feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); T = [l["text"] for s in g for l in s["lines"] if l["text"]]
+        if not os.getenv("GEMINI_API_KEY"):  # no key: the calm backup voice, free and without limits
+            sf.write(f, np.concatenate([np.concatenate([synth(q), np.zeros(int(.45 * SR), np.float32)]) for q in T]), SR, subtype="PCM_16"); continue
+        x, sr = _speak("\n\n".join(l["text"] for s in g for l in s["lines"] if l["text"]), feel if feel in FEEL else "tense", CFG["voice"].get("name", "Riko")); sf.write(f, x, sr, subtype="PCM_16"); time.sleep(21)  # three takes a minute are free
 
 
 def perform(ep, ep_dir):

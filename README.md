@@ -22,7 +22,7 @@ Say to Claude: **"Make the next film."** It picks the story, proves every fact, 
 
 | Part | What it is |
 |---|---|
-| `content/topics.json` | The next films, best first |
+| `content/topics.md` | The next films, best first |
 | `content/episodes/003-dont-launch/film.txt` | A finished script. The pictures, texts and sounds are written inside the sentences |
 | `studio/scout.py`, `studio/archive.py`, `studio/soundbank.py` | Find stock clips, old public-domain films and sounds, then look at and listen to every one |
 | `studio/look.py` | The look: old-TV reconstructions, clear real footage, photo cards, documents, maps, 17 moves between pictures |

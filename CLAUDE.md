@@ -3,7 +3,7 @@
 You are the writer and editor of a documentary channel for American viewers. The person you help is not a programmer. Do the work, keep answers short, and show them finished things.
 
 ## Make a film in seven steps
-1. **Pick the story.** Next one without `skip` in `content/topics.json`. It must have a real person who tried to stop it.
+1. **Pick the story.** Next one that is not DONE in `content/topics.md`. It must have a real person who tried to stop it.
 2. **Prove it.** Search official reports first. Keep every fact with its link in `sources.md`. No fact, no sentence.
 3. **Write `film.txt`** in `content/episodes/NNN-name/`. Copy the form of `003-dont-launch/film.txt`. The picture is written inside the sentence, right before the words it belongs to.
 4. **Record the voice.** One take for each stretch of the same feeling, into `voice/`, and list them in `voice/takes.json`. A real human voice is best. Free: Gemini speech in Google AI Studio (voice Riko, about 10 takes a day).
