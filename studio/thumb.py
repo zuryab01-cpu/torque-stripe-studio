@@ -8,7 +8,7 @@ import cv2, numpy as np
 from .config import CACHE
 
 URL = "https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx"
-FONT = Path(__file__).resolve().parent.parent / "engine" / "fonts"
+FONT = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 
 
 def cutout(src):
@@ -45,8 +45,8 @@ def html(t, src):
     for w in t["words"]:
         bx = w.get("box"); st = f'left:{w["x"]}px;top:{w["y"]}px;font-size:{w["sz"]}px;transform:rotate({w.get("rot", 0)}deg);transform-origin:0 50%;'; bg = {"red": "#E8121A", "yellow": "#FFE100", "white": "#fff", "black": "#0a0a0a"}.get(bx)
         H.append(f'<div class="w" style="{st}' + (f'background:{bg};color:{"#0a0a0a" if bx in ("yellow", "white") else "#fff"};padding:.02em .16em .05em;box-shadow:0 10px 30px rgba(0,0,0,.55)' if bx else f'color:{w.get("c", "#fff")};-webkit-text-stroke:{w["sz"] * .09:.0f}px #000;paint-order:stroke fill;filter:drop-shadow(0 8px 12px rgba(0,0,0,.6))') + f'">{w["t"].upper()}</div>')
-    f = base64.b64encode((FONT / "anton.woff2").read_bytes()).decode()
-    return f'<!doctype html><style>@font-face{{font-family:A;src:url(data:font/woff2;base64,{f})}}*{{margin:0}}body{{width:1280px;height:720px;overflow:hidden;background:#000;position:relative}}body>*{{position:absolute}}.w{{font-family:A;line-height:1.12;letter-spacing:.005em;white-space:nowrap}}</style>' + "".join(H)
+    f = base64.b64encode((FONT / "Anton.ttf").read_bytes()).decode()
+    return f'<!doctype html><style>@font-face{{font-family:A;src:url(data:font/ttf;base64,{f})}}*{{margin:0}}body{{width:1280px;height:720px;overflow:hidden;background:#000;position:relative}}body>*{{position:absolute}}.w{{font-family:A;line-height:1.12;letter-spacing:.005em;white-space:nowrap}}</style>' + "".join(H)
 
 
 def make(ep, ep_dir, work, out, extra=None):

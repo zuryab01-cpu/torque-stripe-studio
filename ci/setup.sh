@@ -7,6 +7,7 @@ G=https://raw.githubusercontent.com/google/fonts/main/ofl
 font() { [ -s "assets/fonts/$2" ] || curl -sSfgL --retry 3 "$G/$1" -o "assets/fonts/$2"; }
 font jost/Jost%5Bwght%5D.ttf Jost.ttf
 font playfairdisplay/PlayfairDisplay-Italic%5Bwght%5D.ttf PlayfairDisplay-Italic.ttf
+font anton/Anton-Regular.ttf Anton.ttf
 font caveat/Caveat%5Bwght%5D.ttf Caveat.ttf
 font courierprime/CourierPrime-Regular.ttf CourierPrime-Regular.ttf
 font courierprime/CourierPrime-Bold.ttf CourierPrime-Bold.ttf
