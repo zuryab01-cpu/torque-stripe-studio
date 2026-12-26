@@ -1,13 +1,8 @@
 set -e
 sudo apt-get install -y -qq ffmpeg >/dev/null
-K=https://incompetech.com/music/royalty-free/mp3-royaltyfree
 S=https://www.scottbuckley.com.au/library/wp-content/uploads
-get() { curl -sSL -A 'Mozilla/5.0' -o /tmp/m.mp3 "$4"; ffmpeg -v error -y -ss $2 -t $3 -i /tmp/m.mp3 -c:a libvorbis -q:a 6 out/m_$1.ogg; echo $1; }
-get mystery 0 60 $K/Decisions.mp3
-get investigation 45 110 $K/Interloper.mp3
-get pressure 10 70 $K/Crypto.mp3
-get pressure2 45 80 $K/Echoes%20of%20Time%20v2.mp3
-get cold 0 72 $K/Deep%20Noise.mp3
+UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36'
+get() { for i in 1 2 3; do curl -sSL -A "$UA" -e https://www.scottbuckley.com.au/library/ -o /tmp/m.mp3 -w '%{http_code} %{size_download}\n' "$4"; ffmpeg -v error -y -ss $2 -t $3 -i /tmp/m.mp3 -c:a libvorbis -q:a 6 out/m_$1.ogg && break; head -c 200 /tmp/m.mp3; sleep 8; done; echo $1; }
 get elegy 60 40 $S/2019/07/sb_monomyth_6_thespacesbetween.mp3
 get investigation2 60 60 $S/2024/05/Echoes.mp3
 get sorrow 40 50 $S/2019/07/sb_monomyth_12_therestoration.mp3
