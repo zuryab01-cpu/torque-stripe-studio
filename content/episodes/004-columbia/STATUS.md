@@ -3,23 +3,19 @@
 Read `CLAUDE.md` in the main folder first. Change this file when you finish a step.
 
 ## Finished
-- **Real pictures, first search.** The crew, the launch, all 15 days in orbit and the debris hangar, looked at one by one. The best ones are listed below. Links are in `found.txt` on the branch `report-real`: copy the entries you use into `media.json`, same form.
-- **Tools for long films.** Sound is mixed in small pieces, so length is no longer a memory problem.
-- **Leads for the story** (below), with links.
+- **Research.** The whole official report, and the people's own words. Every fact with its page or link is in `sources.md`.
+- **Script.** `film.txt`, about 4,800 words, about 35 minutes. Checked line by line against the sources. Do not change spoken words without checking `sources.md`.
+- **Music, description, thumbnails plan, sounds.** `music.json`, `about.json`, `thumbs.json`, `sounds.json`.
+- **NASA pictures.** Placed in the script. `media.json` holds the links.
+- **Two repairs in the studio.** A transition that stopped long films (`studio/look.py`), and a line `say:` in film.txt for the sound of names (`studio/voice.py`).
 
-## Ready on GitHub branches
-- `report-caib`: `report.txt` is the full official report as text: check every fact by searching in it. `rocha.txt` is Rodney Rocha's own case study. `caib-1.jpg` to `caib-4.jpg` are sheets of the board's 168 photos, with links in `caib.json`. `figures-1.jpg` and `fig/` are pictures from inside the report. For the board's photos the credit must be "CAIB photo by Rick Stiles, 2003" when the text in `caib.json` says so.
-- Best of the board's photos: the wing panel after the July 7 test `caib344` to `caib348` and `caib354` to `caib357`, the gas gun `caib446` to `caib448`, the panel in its frame `caib449` to `caib454` (an earlier test), a model of the foam ramp `caib514` and `caib515`, foam blocks `caib512`, a black tile `caib510`.
-- `report-real`: both picture searches together. Also has the memorial film, Columbia's earlier landing, more of the crew, mission control, Texas and STS-114. It was started again at 9:25 PM Pakistan time on December 26 and takes about 15 minutes. If `found.txt` has no `HSF-mov-sts107fd01c`, the new one is not there yet.
-
-## Still running
-- `report-long`: a test with a film of about 43 minutes. Until it is replaced, the branch shows an old failed try. Read the end of its `log.txt` before you build a film of that length.
-
-## Not started
-Script, `sources.md`, stock clips, sounds, music choice, voice, thumbnails, build, checks.
+## Running or next
+- `report-real-gaps`: a last search for mission control and other missing pictures (list in `gaps/find.txt`).
+- `report-shots`: stock clips for the marks `[s: ...]`. Then choose them in `picks.json`.
+- Then `["make"]`, look at every check sheet, fix, build again.
 
 ## Voice
-`GEMINI_API_KEY` is needed in the repository secrets for the acted voice (Riko). Only the owner can add it. Without it the film gets the calm backup voice. If the key is missing, build with the backup voice and say so clearly.
+On December 26 the keys `GEMINI_API_KEY`, `PIXABAY_API_KEY` and `PEXELS_API_KEY` were not set. So the film has the calm backup voice, and stock clips come from Mixkit only. Only the owner can add keys (Settings, Secrets and variables, Actions). With the Gemini key, run `["make"]` again and the acted voice Riko records the same words.
 
 ## Leads. The main ones were found in report.txt, but check the exact words again before they go into the script
 - Launch: January 16, 2003, 10:39 AM Eastern. Foam from the tank broke off 81.7 seconds later and hit the left wing.
