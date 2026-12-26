@@ -14,7 +14,7 @@ _t, _page = {}, {}
 
 def get(u, **k):
     """One polite request. Free sites set a speed limit: stay well under it and wait as long as they ask. Never spread one search over many machines."""
-    h = u.split("/")[2]; gap = {"mixkit.co": 4, "api.openverse.org": 3.5}.get(h, 0)
+    h = u.split("/")[2]; gap = {"mixkit.co": 4, "api.openverse.org": 3.5, "pixabay.com": .7}.get(h, 0)
     for i in range(3):
         if gap: w = _t.get(h, 0) + gap - time.time(); _t[h] = max(time.time(), _t.get(h, 0) + gap); time.sleep(max(0, w))
         try:
@@ -37,8 +37,14 @@ def mixkit(q, first=True):
     return list(out.values())
 
 
+def key(site):
+    """A key may sit under the other name. Pixabay keys are digits, a dash and hex. Anything else is a Pexels key. Never print a key."""
+    V = [v.strip() for v in (os.getenv("PIXABAY_API_KEY"), os.getenv("PEXELS_API_KEY")) if v and v.strip()]
+    return next((v for v in V if bool(re.fullmatch(r"\d+-[0-9a-f]{16,}", v)) == (site == "pixabay")), None)
+
+
 def pixabay(q):
-    k = os.getenv("PIXABAY_API_KEY")
+    k = key("pixabay")
     if not k: return []
     r = get("https://pixabay.com/api/videos/", params=dict(key=k, q=" ".join([w for w in q.split() if w not in STOP])[:95], per_page=30, safesearch="true")); out = []
     for h in (r.json().get("hits", []) if r is not None and r.ok else []): v = h["videos"]; b = v["large"] if v.get("large", {}).get("url") and v["large"]["height"] <= 1100 else v["medium"]; out.append(dict(id=f"pb:{h['id']}", title=h["tags"], page=h["pageURL"], small=v["tiny"]["url"], url=b["url"], maker=h["user"] + " on Pixabay", license="Pixabay Content License"))
@@ -46,7 +52,7 @@ def pixabay(q):
 
 
 def pexels(q):
-    k = os.getenv("PEXELS_API_KEY")
+    k = key("pexels")
     if not k: return []
     r = requests.get("https://api.pexels.com/videos/search", params=dict(query=q, per_page=25, orientation="landscape"), headers={"Authorization": k}, timeout=40); out = []
     for v in (r.json().get("videos", []) if r.ok else []): F = sorted((f for f in v["video_files"] if f.get("height")), key=lambda f: f["height"]); out.append(dict(id=f"px:{v['id']}", title=v["url"].rstrip("/").split("/")[-1].replace("-", " "), page=v["url"], small=F[0]["link"], url=next((f["link"] for f in F if f["height"] >= 1080), F[-1]["link"]), maker=v["user"]["name"] + " on Pexels", license="Pexels License"))
@@ -90,7 +96,7 @@ BAD = ["a cartoon or 3d animation", "a vertical phone video", "a smiling person 
 def footage(S, keep=5, part=(0, 1)):
     """For each stock mark: the best clips, scored on what is really in the picture."""
     from . import story; Q = [s for s in story.shots(S) if s["k"] in ("s", "old")][part[0]::part[1]]; bad = etext(BAD); out = {}
-    def find(s): L = {}; [L.setdefault(c["id"], c) for n, q in enumerate(s["a"]) for f in (pixabay, pexels, lambda z: mixkit(z, n == 0)) for c in f(q)]; return list(L.values())
+    def find(s): L = {}; [L.setdefault(c["id"], c) for n, q in enumerate(s["a"]) for f in ((pixabay, pexels) if os.getenv("KEYED") else (pixabay, pexels, lambda z: mixkit(z, n == 0))) for c in f(q)]; return list(L.values())  # KEYED: only the fast sites with a key
     for s in Q:
         L = find(s)
         if not L: out[s["key"]] = []; continue
@@ -128,5 +134,8 @@ def sheet(Q, R, path, per=24, cols=3, n=3):
     return P
 
 
+if __name__ == "__main__" and sys.argv[1] == "keys":  # python -m studio.scout keys: says which free sites answer, never the key
+    for n, f in (("Pixabay", pixabay), ("Pexels", pexels)): print(n + ":", f"{len(f('man typing at night'))} clips" if key(n.lower()) else "no key")
+    print("Gemini:", "key set" if os.getenv("GEMINI_API_KEY") else "no key"); sys.exit()
 if __name__ == "__main__":  # python -m studio.scout EPISODE_DIR OUT_DIR
     from . import story; ep, O = Path(sys.argv[1]), Path(sys.argv[2]); O.mkdir(exist_ok=True); m, S = story.read(ep / "film.txt"); Q, R = footage(S); sheet(Q, R, O / "shots"); (O / "shots.json").write_text(json.dumps({k: [{a: b for a, b in r.items() if a != "_im"} for r in v] for k, v in R.items()}, indent=0))

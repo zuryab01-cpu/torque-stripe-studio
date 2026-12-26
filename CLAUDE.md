@@ -31,7 +31,7 @@ Say a car, show a car. Say a phone, show a phone. A new picture every 2 to 4 sec
 - A script nobody has read. Two films in one day.
 
 ## Keys (Settings > Secrets and variables > Actions)
-`PIXABAY_API_KEY` and `PEXELS_API_KEY` give far more footage (both free). `GEMINI_API_KEY` records the voice by itself. Everything works without them, only with less choice.
+`PIXABAY_API_KEY` and `PEXELS_API_KEY` give far more footage (both free). A key saved under the other name works too: the studio looks at its shape. `["keys"]` says which sites answer, `["shots keyed"]` searches only those and is quick. `GEMINI_API_KEY` records the voice by itself. Everything works without them, only with less choice.
 
 ## Long films (20 to 45 minutes)
 - Plan 130 to 140 spoken words for a minute: 40 minutes is about 5,400 words. Length must come from story, never from repeating. If the proven facts carry only 25 minutes, make 25 minutes.
