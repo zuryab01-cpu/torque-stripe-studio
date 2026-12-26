@@ -1,2 +1,2 @@
-["shots keyed"]
-004-columbia/more
+["make test"]
+004-columbia
