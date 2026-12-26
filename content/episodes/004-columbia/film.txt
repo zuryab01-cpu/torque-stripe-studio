@@ -1,5 +1,6 @@
 title: They Begged NASA for One Photo. The Crew Was Still in Space.
 topic: Space Shuttle Columbia, January 2003
+say: Rocha = Roacha, Chawla = Chahvla, Ilan = Eelahn, Petr = Peter, Ginz = Gheents, Krenek = Crennick
 
 == open | feel hook | music composed dread
 [s: man typing on computer keyboard at night office | hands typing on keyboard dark][t: January 22, 2003 / Houston, Texas][x: keyboard typing fast]It's a Wednesday, in Houston. [s: man working at computer in dark office | man looking at computer screen at night]A NASA engineer is sitting at his computer, and he has just written an email. [s: man reading computer screen close up face glow | tired man looking at screen]It says that his own agency is making the wrong choice. [s: close up of computer screen with text | email on computer screen]It says the word irresponsible. And it ends like this. [d: Remember the NASA safety posters everywhere around stating, If it's not safe, say so? Yes, it's that serious. || Rodney Rocha, January 22, 2003, never sent || Yes, it's that serious.]Remember the safety posters everywhere? If it's not safe, say so? [~.4]Yes. It's that serious. [~.8]
@@ -10,7 +11,7 @@ topic: Space Shuttle Columbia, January 2003
 == title | dur 6 | text One photo | sub The last flight of Columbia
 
 == rocha | feel curious | music mystery
-[t: Rodney Rocha / engineer, Johnson Space Center][s: engineer walking in office corridor | man walking in long hallway]His name is Rodney Rocha. He was fifty-two years old. Soft-spoken, people said. [p: caib510 | left | .5 .5]And he had one of those jobs you never think about. [p: caib504 | in | .5 .5]He was the chief engineer for the ship's heat shield. [p: KSC-2009-3829 | left | .5 .5]The armor. [~.3]
+[t: Rodney Rocha / engineer, Johnson Space Center][s: engineer walking in office corridor | man walking in long hallway]His name is Rodney Rocha. He was in his early fifties. Soft-spoken, people said. [p: caib510 | left | .5 .5]And he had one of those jobs you never think about. [p: caib504 | in | .5 .5]He was the chief engineer for the ship's heat shield. [p: KSC-2009-3829 | left | .5 .5]The armor. [~.3]
 [f: sts109landing@137 | .5]Because going up is only half of it. Somebody has to bring you home. [p: 0301002 | right | .5 .6]And coming home, a shuttle hits the air at more than twenty times the speed of sound. [s: blacksmith red hot metal glowing | glowing hot metal steel][x: fire furnace roar]The air in front of the wings gets as hot as three thousand degrees. [s: molten metal pouring foundry | melting metal]That's hot enough to melt steel. [p: KSC-02pd1103 | arc | .5 .5]And under its skin, the shuttle is made of aluminum. [s: aluminum soda can crushed in hand | soda can close up][x: aluminum can crush]Like a soda can. [~.4]
 [p: 04pd2592 | in | .6 .4]So they covered it in armor. [p: caib508 | in | .5 .5]Black tiles on the belly. Tens of thousands of them. [p: KSC-2009-3832 | left | .5 .5]And along the front edge of each wing, where the fire hits first, [p: KSC-2010-1086 | right | .5 .5]twenty-two curved gray panels. [p: caib494 | in | .5 .5]They look like thick pieces of pottery, and they're made of carbon. [p: caib509 | arc | .5 .5]Hard, and light. [~.3]
 [p: STS114-S-028 | up | .5 .5]As long as that armor is whole, everybody goes home. But how big a hole can it take? [p: KSC-2009-3833 | in | .5 .5]NASA had done the math. In the panels that get the hottest, [s: measuring with ruler close up | tape measure close up][k: A quarter of an inch.]the ship could survive a hole a quarter of an inch wide. [~.5]That's the size of a pea. [~.6]
@@ -27,7 +28,7 @@ topic: Space Shuttle Columbia, January 2003
 
 == launch | feel tense | music pressure
 [f: fd01a@98 | .5][x: heavy metal door slam]At nine seventeen in the morning, they close the hatch. [f: fd01a@24 | .5]Rick was the first one in. [p: KSC-03pp0144 | in | .55 .3]Kalpana was the last. [p: KSC-03pp0145 | arc | .4 .3]Laurel waves to a camera. [~.4]
-[t: 10:39 AM][f: fd01b@32 | .5 | dur 1.5][f: fd01b@20 | .5 | dur 2.0][x: rocket ignition][f: fd01c@8 | .5 | dur 4.5][x: rocket launch roar][f: fd01c@15 | .5 | dur 4.5]
+[t: 10:39 AM][f: fd01b@30.6 | .5 | dur 1.5][f: fd01b@20 | .5 | dur 2.0][x: rocket ignition][f: fd01c@8 | .5 | dur 4.5][x: rocket launch roar][f: fd01c@15 | .5 | dur 4.5]
 [p: 0300307 | up | .5 .5]The sky is clear. [p: KSC-03pd0127 | up | .5 .5]People hold up their cameras. [f: fd01c@28 | .5]NASA would call it a perfect launch. [~.6]
 [f: fd01c@50 | .5][t: 81 seconds]But look at the big orange tank. [p: caib528 | in | .5 .45 | 1.2]Up here, where it's bolted to the ship. [~.4][black]Eighty-one seconds after liftoff, something breaks off. [~.5]
 [p: caib515 | in | .5 .5]It's a piece of foam. [s: picnic cooler box | blue cooler ice box outdoors][k: As big as a large cooler.]About as big as a large cooler. [p: caib530 | right | .5 .5]It falls, and the left wing runs straight into it. [p: caib529 | fast | .5 .5][x: heavy impact thud]At five hundred miles an hour. [~.7]
@@ -104,7 +105,7 @@ topic: Space Shuttle Columbia, January 2003
 [s: man face close up looking at camera serious | eyes looking at camera close up]Now be honest. [~.3]You asked. You begged. And they told you no. [s: people working in open office blurred | busy office people]Everybody around you seems calm. Maybe you're wrong. [s: family photo on desk frame | picture frame on desk]You have a job. You have a boss. [~.4][s: finger pressing enter key | computer keyboard key close up][black]Do you press send? [~1.6]
 
 == orbit | feel hope | music wonder2
-[f: fd11d@118 | .5][t: Columbia / 175 miles up]And up there? [~.3][f: fd05c@44 | .5]Up there, they're having the time of their lives. [f: fd03b@10 | .5]Two teams, red and blue, working around the clock. [f: fd04c@8 | .5]They made the weakest flame that has ever burned. A tiny ball of fire, [f: hl@312 | .5]floating in the dark. [s: single candle on birthday cake | candle flame close up]Fifty times weaker than a birthday candle. [~.3]
+[f: fd11d@118 | .5][t: Columbia / 175 miles up]And up there? [~.3][f: fd05c@38 | .5]Up there, they're having the time of their lives. [f: fd03b@10 | .5]Two teams, red and blue, working around the clock. [f: fd04c@8 | .5]They made the weakest flame that has ever burned. A tiny ball of fire, [f: hl@312 | .5]floating in the dark. [s: single candle on birthday cake | candle flame close up]Fifty times weaker than a birthday candle. [~.3]
 [f: fd05b@20 | .5]They had ants, and spiders, and a silkworm, [f: fd07a@15 | .5]sent up by kids from schools in six countries. [f: fd13a@22 | .5]They flew over cities at night. [f: fd11a@66 | .5]And one day, they flew right over Israel. Ilan's home. [f: fd11a@85 | .5]You could see all of it in one look. [~.4]
 [f: fd11b@93 | .5]They did flips. [f: fd08c@33 | .5]Laurel gave tours for the camera. [f: fd13b@50 | .5]Kalpana had her arms deep inside a machine. [f: fd10a@17 | .5]And David always had his camera. [~.3]
 [f: fd02b@40 | .5]On the very first day, he had even filmed the orange tank, as it fell away from them. [s: small video camera in hand | camcorder in hands]He sent a few seconds of it down to Earth. [f: fd10a@8 | .5]The rest was still up there, with him, on tape. [~.3][f: fd10a@22 | .5]Nobody asked him for it. [~.7]
@@ -135,7 +136,7 @@ topic: Space Shuttle Columbia, January 2003
 [f: fd12a@60 | .5]Three requests. Sixteen days. [~.4][black][k: No picture was ever taken.]No picture was ever taken. [~1.6]
 
 == email2 | feel grief | music tender
-[t: Friday, January 31 / the last night in space][f: fd15c@2 | .5]On the last night, Laurel Clark writes home. To her family, and her friends. [f: fd04b@22 | .5]Hello, she says, [d: Hello from above our magnificent planet Earth. || Laurel Clark, January 31, 2003 || our magnificent planet Earth]from above our magnificent planet Earth. [~.5][f: fd13a@40 | .5]She has seen lightning spread over the Pacific. [f: fd05c@60 | .5]She has seen the city lights, and the sunlight on the edge of the world. [f: fd15c@44 | .5]And every orbit, she says, we fly over a little different part of the Earth. [~.4]
+[t: Friday, January 31 / the last night in space][f: fd15c@2 | .5]On the last night, Laurel Clark writes home. To her family, and her friends. [f: fd04b@22 | .5]Hello, she says, [d: Hello from above our magnificent planet Earth. || Laurel Clark, January 31, 2003 || our magnificent planet Earth]from above our magnificent planet Earth. [~.5][f: fd13a@40 | .5]She has seen lightning spread over the Pacific. [f: hl@652 | .5]She has seen the city lights, and the sunlight on the edge of the world. [f: fd15c@44 | .5]And every orbit, she says, we fly over a little different part of the Earth. [~.4]
 [f: clark@75 | .4]She even saw Wind Point, Wisconsin. That's close to home. [f: clark@95 | .4]She sends the letter to all the people she knows and loves. [~.4][f: fd15c@64 | .5]And she writes: [p: S107E05006 | in | .5 .4][k: "I feel blessed."]I feel blessed. [~1.4]
 
 == february | feel dread | music dark
@@ -211,5 +212,5 @@ topic: Space Shuttle Columbia, January 2003
 == last | feel last | music last
 [p: KSC-03pd2621 | in | .5 .5]What is left of Columbia is in a quiet room, at the Kennedy Space Center. [f: vabroom@298 | .5]Engineers still go there, to look at her. [~.6]
 [s: opening thick report book page | turning pages of book dark]And that email he never sent? [~.4]It's on page one hundred and fifty-seven of the report. [s: person reading book page close up | light on paper page dark]Now the whole world can read it. [~1.2]
-[f: fd14a@20 | .5]He only wanted somebody to look. [~1.6][f: fd05c@66 | .5][k: If it's not safe, say so.]If it's not safe... [~.6]say so. [~3.0]
+[f: fd14a@20 | .5]He only wanted somebody to look. [~1.6][f: fd05c@26 | .5][k: If it's not safe, say so.]If it's not safe... [~.6]say so. [~3.0]
 == end | dur 8 | next The test they explained away

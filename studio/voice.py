@@ -11,6 +11,14 @@ from .config import CFG, CACHE, SR
 
 BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 _k = None
+SAY = {}  # film.txt may hold a line such as "say: Rocha = Roacha, Ilan = Eelahn": how a name sounds. Captions keep the right spelling.
+
+
+def spoken(t):
+    for a, b in SAY.items(): t = re.sub(rf"\b{re.escape(a)}\b", b, t)
+    return t
+
+
 norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower())
 
 
@@ -50,12 +58,12 @@ def polish(a, sr):
 
 
 def synth(text, speed=1.0):
-    a, sr = _model().create(text, voice=_style(), speed=CFG["voice"]["speed"] * speed, lang="en-us")
+    a, sr = _model().create(spoken(text), voice=_style(), speed=CFG["voice"]["speed"] * speed, lang="en-us")
     return polish(_trim(np.asarray(a, np.float32), sr), sr)
 
 
 _dec = None
-LEXICON = {"scobee": "S K OW B IY", "onizuka": "OW N IH Z UW K AH", "resnik": "R EH Z N IH K", "mcauliffe": "M AH K AO L IH F", "mcnair": "M AH K N EH R", "thiokol": "TH AY AH K AO L", "boisjoly": "B OW ZH AH L EY", "ebeling": "EH B AH L IH NG"}  # names the dictionary lacks; an episode adds more in "say_as"
+LEXICON = {"scobee": "S K OW B IY", "onizuka": "OW N IH Z UW K AH", "resnik": "R EH Z N IH K", "mcauliffe": "M AH K AO L IH F", "mcnair": "M AH K N EH R", "thiokol": "TH AY AH K AO L", "boisjoly": "B OW ZH AH L EY", "ebeling": "EH B AH L IH NG", "rocha": "R OW CH AH", "chawla": "CH AA V L AH", "ilan": "IY L AA N", "petr": "P IY T ER", "ginz": "G IY N T S", "krenek": "K R EH N IH K", "mier": "M IH R"}  # names the dictionary lacks; an episode adds more in "say_as"
 
 
 G2P = [("tion", "SH AH N"), ("igh", "AY"), ("sch", "SH"), ("tch", "CH"), ("eau", "OW"), ("th", "TH"), ("sh", "SH"), ("ch", "CH"), ("ph", "F"), ("ck", "K"), ("wh", "W"), ("qu", "K W"), ("ng", "NG"), ("ee", "IY"), ("ea", "IY"), ("oo", "UW"), ("ou", "AW"), ("ow", "OW"), ("oa", "OW"), ("ai", "EY"), ("ay", "EY"), ("ei", "AY"), ("ie", "IY"), ("oi", "OY"), ("oy", "OY"), ("au", "AO"), ("aw", "AO"), ("er", "ER"), ("ir", "ER"), ("ur", "ER"), ("ar", "AA R"), ("or", "AO R"), ("x", "K S")]
@@ -110,7 +118,7 @@ def _speak(text, feel, voice):
     for a in range(4):
         for name in dict.fromkeys((v, CFG["voice"].get("backup", "Charon"))):
             try:
-                r = c.interactions.create(model=CFG["voice"].get("model", "gemini-3.8-flash-tts"), input=[{"type": "user_input", "content": [{"type": "text", "text": text, "annotations": [{"type": "speech_metadata", "style": f"{BASE_STYLE} {FEEL.get(feel, feel)}"}]}]}], response_format={"type": "audio"}, generation_config={"speech_config": [{"voice": name}]})
+                r = c.interactions.create(model=CFG["voice"].get("model", "gemini-3.8-flash-tts"), input=[{"type": "user_input", "content": [{"type": "text", "text": spoken(text), "annotations": [{"type": "speech_metadata", "style": f"{BASE_STYLE} {FEEL.get(feel, feel)}"}]}]}], response_format={"type": "audio"}, generation_config={"speech_config": [{"voice": name}]})
                 x, sr = sf.read(io.BytesIO(base64.b64decode(r.output_audio.data)), dtype="float32", always_2d=True); return x.mean(1), sr
             except Exception as e:
                 last = str(e)
@@ -137,12 +145,12 @@ def split(x, sr, texts):
 
 def takes(ep_dir):
     """Records film.txt with the free Gemini voice: one take for each stretch of the same feeling. Finished takes are kept, so it can go on tomorrow if the daily limit is reached."""
-    from . import story; D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); S = [s for s in story.read(Path(ep_dir) / "film.txt")[1] if any(l["text"] for l in s["lines"])]; G = []
+    from . import story; D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); meta, S = story.read(Path(ep_dir) / "film.txt"); SAY.update(tuple(z.strip() for z in q.split("=", 1)) for q in meta.get("say", "").split(",") if "=" in q); S = [s for s in S if any(l["text"] for l in s["lines"])]; G = []
     for s in S: G[-1].append(s) if G and G[-1][-1].get("feel") == s.get("feel") else G.append([s])
     W = lambda g: sum(len(l["text"].split()) for s in g for l in s["lines"])
     most = max(7, sum(map(W, G)) // 650 + 1)  # about four minutes each, so the voice stays steady
     while len(G) > most: k = min(range(len(G) - 1), key=lambda k: W(G[k]) + W(G[k + 1])); G[k:k + 2] = [G[k] + G[k + 1]]
-    import hashlib; N = [f"take{i + 1}-{hashlib.md5(json.dumps([l['text'] for s in g for l in s['lines']]).encode()).hexdigest()[:6]}.wav" for i, g in enumerate(G)]  # a changed text gets a new recording
+    import hashlib; N = [f"take{i + 1}-{hashlib.md5(json.dumps([spoken(l['text']) for s in g for l in s['lines']]).encode()).hexdigest()[:6]}.wav" for i, g in enumerate(G)]  # a changed text gets a new recording
     (D / "takes.json").write_text(json.dumps([{"file": n, "scenes": [s["id"] for s in g]} for n, g in zip(N, G)]))
     for i, g in enumerate(G):
         f = D / N[i]
