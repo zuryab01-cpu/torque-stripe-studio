@@ -1,15 +1,30 @@
-# Real pictures for the Columbia film. Add lines when the script needs more.
-photo: STS-107 crew portrait
-photo: STS-107 launch Columbia
-photo: STS-107 crew in orbit SPACEHAB
-photo: Columbia debris hangar reconstruction
-photo: Columbia debris recovery Texas
-photo: STS-107 mission control
-photo: STS-107 memorial
-photo: space shuttle external tank bipod
-photo: shuttle wing leading edge panel
-photo: Johnson Space Center flag flowers Columbia
-film: identifier:HSF-mov-sts107*
-film-id: STS-107_Flight-Day-Highlights
-film-id: HSF-mov-chawla
-film: Columbia accident investigation board
+# Second search for the Columbia film. The first one found the crew, the launch, all 15 days in orbit and the debris hangar.
+film-id: HSF-mov-107memorial
+film-id: HSF-mov-sts109landing
+film-id: HSF-mov-109launch
+film-id: HSF-mov-anderson
+film-id: HSF-mov-husband
+film-id: HSF-mov-mccool
+film-id: HSF-mov-clark
+film-id: HSF-mov-brown
+film-id: HSF-mov-ramon
+photo: Columbia debris search Texas 2003
+photo: Columbia debris Nacogdoches
+photo: Columbia debris arrives Kennedy Space Center February 2003
+photo: shuttle landing facility STS-107 February 1 2003
+photo: mission control center shuttle flight control room 2003
+photo: flight director mission control STS-107
+photo: STS-112 launch Atlantis
+photo: Atlantis orbiter processing facility January 2003
+photo: STS-114 launch Discovery 2005
+photo: Rick Husband
+photo: William McCool
+photo: Laurel Clark astronaut
+photo: David Brown astronaut
+photo: Michael Anderson astronaut
+photo: Ilan Ramon
+photo: Kalpana Chawla
+photo: Columbia landing STS-109
+photo: Columbia first launch STS-1 1981
+film: STS-1 launch Columbia 1981
+film: STS-114 launch external tank camera foam
