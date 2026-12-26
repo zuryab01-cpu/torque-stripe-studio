@@ -10,14 +10,17 @@ _s = None
 W, H = 1920, 1080
 
 
+def model():
+    p = CACHE / "depth" / "depth_anything_v2_vits.onnx"; p.parent.mkdir(parents=True, exist_ok=True)
+    if not p.exists(): print("[photo] downloading the depth model"); t = p.with_suffix(".part"); urllib.request.urlretrieve(URL, t); t.rename(p)
+    return p
+
+
 def _net():
     global _s
     if _s is None:
         import onnxruntime as ort
-        p = CACHE / "depth" / "depth_anything_v2_vits.onnx"; p.parent.mkdir(parents=True, exist_ok=True)
-        if not p.exists():
-            print("[photo] downloading the depth model"); t = p.with_suffix(".part"); urllib.request.urlretrieve(URL, t); t.rename(p)
-        _s = ort.InferenceSession(str(p), providers=["CPUExecutionProvider"])
+        _s = ort.InferenceSession(str(model()), providers=["CPUExecutionProvider"])
     return _s
 
 

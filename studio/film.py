@@ -130,6 +130,6 @@ if __name__ == "__main__":
     cmd, ep = sys.argv[1], Path(sys.argv[2]); work = ROOT / "work" / ep.name; work.mkdir(parents=True, exist_ok=True); from . import look; T = work / "plan.json"
     if cmd in ("plan", "all"): P = timeline(ep, work, json.loads((ep / "picks.json").read_text())); T.write_text(json.dumps(P)); (ep / "cut.txt").write_text(cutlist(P))
     P = json.loads(T.read_text()) if T.exists() else uncut(ep); S = sources(P, ep) if cmd != "plan" else {}
-    if cmd in ("picture", "all"): look.film(P, S, work, work / "picture.mp4", crf=int(os.getenv("CRF", 21)), span=[float(v) for v in os.environ["SPAN"].split(",")] if os.getenv("SPAN") else None); print("picture done")
+    if cmd in ("picture", "all"): from . import photo; photo.model(); look.film(P, S, work, work / "picture.mp4", crf=int(os.getenv("CRF", 21)), span=[float(v) for v in os.environ["SPAN"].split(",")] if os.getenv("SPAN") else None); print("picture done")
     if cmd in ("sound", "all"): soundtrack(P, ep, work, S)
     if cmd in ("join", "all"): join(work / "picture.mp4", work, work / "film.mp4"); review(P, work / "film.mp4", work / "check"); print("film done")
