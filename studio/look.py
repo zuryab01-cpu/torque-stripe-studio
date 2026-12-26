@@ -363,7 +363,7 @@ def _lane(plan, src, lanes, work, crf, only=None):
             for a, b in ((j - 1, j), (j, j + 1)):
                 if a < 0 or b >= len(P): continue
                 k = P[b].get("tr"); d = LEN.get(k, 0); c = P[b]["start"]; s = SIDE.get(k, .5)
-                if d and c - d * s <= t < c + d * (1 - s): p = (t - c + d * s) / d; im = trans(k, pic(a, f), pic(b, f), p, b); break
+                if d and c - d * s <= t < c + d * (1 - s): p = min(1.0, max(0.0, (t - c + d * s) / d)); im = trans(k, pic(a, f), pic(b, f), p, b); break
             if im is None: im = pic(j, f)
             e = P[j]; q = t - e["start"]; im = im if im.flags["C_CONTIGUOUS"] and im.flags["WRITEABLE"] else im.copy()
             if e["k"] == "title": titlecard(im, q, e["a"], e["end"] - e["start"])
