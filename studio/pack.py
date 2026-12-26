@@ -1,8 +1,16 @@
 """Writes youtube.txt: titles, description, chapters and every credit the licences ask for.
 python -m studio.pack content/episodes/003-dont-launch"""
-import json, sys
+import json, re, sys
 from pathlib import Path
 from .config import ROOT
+
+
+def credits(L):
+    """One line for each musician instead of one for each track, so a long film stays under the 5,000 characters YouTube allows."""
+    G = {}
+    for c in dict.fromkeys(L):
+        m = re.match(r"""^(["'])(.+)\1 (?:by )?(.+)$""", c); G.setdefault(m[3] if m else c, []).append(f'"{m[2]}"' if m else None)
+    return [f"{', '.join(v)} by {k}" if v[0] else k for k, v in G.items()]
 
 
 def text(ep, P):
@@ -12,7 +20,8 @@ def text(ep, P):
         c = q.get("clip")
         if c: (old if c["id"].startswith("ia:") else stock)[c["id"]] = next(r for L in PK.values() for r in L if r["id"] == c["id"])
     by = {s["id"]: s["start"] for s in P["scenes"]}; ch = [f"{t(0 if i == 0 else by[k])} {n}" for i, (k, n) in enumerate(A["chapters"].items())]; mu = list(dict.fromkeys(s["music"] for s in P["scenes"] if s.get("music") in MU))
-    out = ["TITLE", A["titles"][0], "", "OTHER TITLES TO TEST", *A["titles"][1:], "", "DESCRIPTION (copy everything from here down to TAGS)", A["about"], "", *ch, "", "SOURCES", *A["sources"], "", "MUSIC", *[MU[m]["credit"] for m in mu], "", "REAL FILM AND PHOTOS: NASA, public domain", ", ".join(real), "", "ARCHIVE FILM: public domain, from the Prelinger Archives at archive.org", *[f"{r['title']}: {r['page']}" for r in old.values()], "", "OTHER FOOTAGE AND SOUND EFFECTS: Mixkit (mixkit.co), sfx-kit by Wyzowl", "", "TAGS", ", ".join(A["tags"]), "", "BEFORE YOU PUBLISH", *["- " + x for x in A["before"]]]
+    out = ["TITLE", A["titles"][0], "", "OTHER TITLES TO TEST", *A["titles"][1:], "", "DESCRIPTION (copy everything from here down to TAGS)", A["about"], "", *ch, "", "SOURCES", *A["sources"], "", "MUSIC", *credits([MU[m]["credit"] for m in mu]), "", "REAL FILM AND PHOTOS: NASA, public domain", "", *(["ARCHIVE FILM: public domain, from the Prelinger Archives at archive.org", *[f"{r['title']}: {r['page']}" for r in old.values()], ""] if old else []), "OTHER FOOTAGE AND SOUND EFFECTS: Mixkit (mixkit.co), sfx-kit by Wyzowl", "", "TAGS", ", ".join(A["tags"]), "", "BEFORE YOU PUBLISH", *["- " + x for x in A["before"]], "", "LIST OF THE REAL PICTURES (for your records, not for YouTube)", ", ".join(real)]
+    n = len("\n".join(out[out.index("DESCRIPTION (copy everything from here down to TAGS)") + 1:out.index("TAGS")]).strip()); print("description:", n, "characters", "TOO LONG for YouTube" if n > 5000 else "", file=sys.stderr)
     return "\n".join(out) + "\n"
 
 
