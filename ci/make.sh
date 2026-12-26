@@ -1,5 +1,6 @@
 # The whole film on GitHub: voice, plan, picture, sound, thumbnails, description. The finished film waits under Releases as a draft only the owner can see.
 set -e
+if [ "$1" = test ]; then export NORELEASE=1; fi  # "make test" builds everything but makes no draft
 . ci/voice.sh
 E=content/episodes/$EPISODE; W=work/$EPISODE
 python -u -m studio.film all "$E"
