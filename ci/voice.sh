@@ -1,4 +1,5 @@
 # Records the voice, and keeps every finished take in a private draft called EPISODE-voice, so it can go on tomorrow when the free limit is reached.
+case "$1" in [0-9]*) export TAKES=$1;; esac  # "voice 1" records one new take and stops, to hear whether it works
 . ci/setup.sh
 set +e
 V=content/episodes/$EPISODE/voice; mkdir -p "$V"

@@ -122,7 +122,7 @@ def _speak(text, feel, voice):
         for name in dict.fromkeys((v, CFG["voice"].get("backup", "Charon"))):
             try:
                 r = c.interactions.create(model=CFG["voice"].get("model", "gemini-3.8-flash-tts"), input=[{"type": "user_input", "content": [{"type": "text", "text": spoken(text), "annotations": [{"type": "speech_metadata", "style": f"{BASE_STYLE} {FEEL.get(feel, feel)}"}]}]}], response_format={"type": "audio"}, generation_config={"speech_config": [{"voice": name}]})
-                x, sr = sf.read(io.BytesIO(base64.b64decode(r.output_audio.data)), dtype="float32", always_2d=True); return x.mean(1), sr
+                x, sr = sf.read(io.BytesIO(base64.b64decode(r.output_audio.data)), dtype="float32", always_2d=True); print(f"[voice] {name}: {len(x) / sr:.0f}s", flush=True); return x.mean(1), sr
             except Exception as e:
                 last = str(e)
                 if "PerDay" in last or "per day" in last.lower(): raise SystemExit("The free acted voice is used up for today. The parts already recorded are kept. Run this again after midnight Pacific time.")
@@ -155,9 +155,12 @@ def takes(ep_dir):
     while len(G) > most: k = min(range(len(G) - 1), key=lambda k: W(G[k]) + W(G[k + 1])); G[k:k + 2] = [G[k] + G[k + 1]]
     import hashlib; N = [f"take{i + 1}-{hashlib.md5(json.dumps([spoken(l['text']) for s in g for l in s['lines']]).encode()).hexdigest()[:6]}{'' if os.getenv('GEMINI_API_KEY') else 'b'}.wav" for i, g in enumerate(G)]  # a changed text gets a new recording
     (D / "takes.json").write_text(json.dumps([{"file": n, "scenes": [s["id"] for s in g]} for n, g in zip(N, G)]))
+    new = 0
     for i, g in enumerate(G):
         f = D / N[i]
         if f.exists(): continue
+        if new >= int(os.getenv("TAKES", 99)): raise SystemExit(f"[voice] stopped after {new} new take(s), as asked")
+        new += 1
         feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); T = [l["text"] for s in g for l in s["lines"] if l["text"]]
         if not os.getenv("GEMINI_API_KEY"):  # no key: the calm backup voice, free and without limits
             sf.write(f, np.concatenate([np.concatenate([synth(l["text"], PACE.get(s.get("feel"), .94) * float(meta.get("speed", 1))), np.zeros(int(.45 * SR), np.float32)]) for s in g for l in s["lines"] if l["text"]]), SR, subtype="PCM_16"); continue
