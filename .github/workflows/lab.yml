@@ -1,4 +1,4 @@
-name: Lab
+name: Studio
 on:
   push:
     branches: [main]
@@ -7,11 +7,13 @@ permissions: { contents: write }
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { jobs: "${{ steps.j.outputs.jobs }}" }
+    outputs: { jobs: "${{ steps.j.outputs.jobs }}", ep: "${{ steps.j.outputs.ep }}" }
     steps:
       - uses: actions/checkout@v4
       - id: j
-        run: echo "jobs=$(head -1 ci/go.txt)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "jobs=$(sed -n 1p ci/go.txt)" >> "$GITHUB_OUTPUT"
+          echo "ep=$(sed -n 2p ci/go.txt)" >> "$GITHUB_OUTPUT"
   lab:
     needs: plan
     runs-on: ubuntu-latest
@@ -25,6 +27,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GH_TOKEN: ${{ github.token }}
       JOB: ${{ matrix.job }}
+      EPISODE: ${{ needs.plan.outputs.ep }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

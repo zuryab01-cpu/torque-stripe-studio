@@ -4,7 +4,7 @@ import json, subprocess
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from .config import CACHE, SR
-from .timeline import when
+from .music import when
 from . import photo
 
 # old video: trim the messy edges, calm the noise and the purple cast, keep the period look

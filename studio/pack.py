@@ -1,0 +1,20 @@
+"""Writes youtube.txt: titles, description, chapters and every credit the licences ask for.
+python -m studio.pack content/episodes/003-dont-launch"""
+import json, sys
+from pathlib import Path
+from .config import ROOT
+
+
+def text(ep, P):
+    M = json.loads((ep / "media.json").read_text()); MU = json.loads((ep / "music.json").read_text()); PK = json.loads((ep / "picks.json").read_text())["shots"]; A = json.loads((ep / "about.json").read_text()); t = lambda s: f"{int(s // 60)}:{int(s % 60):02}"; real, old, stock = {}, {}, {}
+    for q in P["shots"]:
+        for i in ([q["a"][0]] if q["k"] == "p" else [q["a"][0].split("@")[0]] if q["k"] == "f" else q["a"][0].split() if q["k"] == "cards" else []): real[i] = M[i]
+        c = q.get("clip")
+        if c: (old if c["id"].startswith("ia:") else stock)[c["id"]] = next(r for L in PK.values() for r in L if r["id"] == c["id"])
+    by = {s["id"]: s["start"] for s in P["scenes"]}; ch = [f"{t(0 if i == 0 else by[k])} {n}" for i, (k, n) in enumerate(A["chapters"].items())]; mu = list(dict.fromkeys(s["music"] for s in P["scenes"] if s.get("music") in MU))
+    out = ["TITLE", A["titles"][0], "", "OTHER TITLES TO TEST", *A["titles"][1:], "", "DESCRIPTION (copy everything from here down to TAGS)", A["about"], "", *ch, "", "SOURCES", *A["sources"], "", "MUSIC", *[MU[m]["credit"] for m in mu], "", "REAL FILM AND PHOTOS: NASA, public domain", ", ".join(real), "", "ARCHIVE FILM: public domain, from the Prelinger Archives at archive.org", *[f"{r['title']}: {r['page']}" for r in old.values()], "", "OTHER FOOTAGE AND SOUND EFFECTS: Mixkit (mixkit.co), sfx-kit by Wyzowl", "", "TAGS", ", ".join(A["tags"]), "", "BEFORE YOU PUBLISH", *["- " + x for x in A["before"]]]
+    return "\n".join(out) + "\n"
+
+
+if __name__ == "__main__":
+    ep = Path(sys.argv[1]); P = json.loads((ROOT / "work" / ep.name / "plan.json").read_text()); s = text(ep, P); (ROOT / "work" / ep.name / "youtube.txt").write_text(s); print(s)

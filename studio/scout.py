@@ -1,5 +1,5 @@
-"""Finds stock footage and sounds for every mark in film.txt. No key needed (Mixkit, Openverse). Better with free keys (PIXABAY_API_KEY, PEXELS_API_KEY).
-A small picture model (CLIP) looks at frames of each clip and a small sound model (CLAP) listens to each sound, so what is chosen really shows and sounds like the words."""
+"""Finds stock footage for every mark in film.txt. No key needed (Mixkit). Better with free keys (PIXABAY_API_KEY, PEXELS_API_KEY).
+A small picture model (CLIP) looks at frames of each clip, so what is chosen really shows the words."""
 import json, os, re, subprocess, sys, time, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -128,26 +128,5 @@ def sheet(Q, R, path, per=24, cols=3, n=3):
     return P
 
 
-def sounds(names, keep=4):
-    """Openverse holds Freesound's library. Only CC0 and CC BY. CLAP listens and ranks."""
-    import torch; from transformers import ClapModel, ClapProcessor; m = ClapModel.from_pretrained("laion/clap-htsat-unfused").eval(); pr = ClapProcessor.from_pretrained("laion/clap-htsat-unfused"); out = {}
-    for q in names:
-        L = {}
-        for qq in dict.fromkeys([q, " ".join(q.split()[-2:]), " ".join(q.split()[:2])]):
-            r = get("https://api.openverse.org/v1/audio/", params=dict(q=qq, license="cc0,by", page_size=20, source="freesound"))
-            for h in (r.json().get("results", []) if r is not None and r.ok else []):
-                if 300 < (h.get("duration") or 0) < 90000: L.setdefault(h["id"], h)
-            if len(L) >= 5: break
-        A, M = [], []
-        for h in list(L.values())[:10]:
-            f = T / f"a_{h['id']}.mp3"
-            if not f.exists():
-                r = get(h["url"])
-                if r is None or not r.ok: continue
-                f.write_bytes(r.content)
-            raw = subprocess.run(["ffmpeg", "-v", "error", "-t", "10", "-i", str(f), "-ac", "1", "-ar", "48000", "-f", "f32le", "-"], capture_output=True).stdout; x = np.frombuffer(raw, np.float32)
-            if len(x) > 9000: A.append(x); M.append((h, f))
-        if not A: out[q] = []; print("no sound for", q); continue
-        with torch.no_grad(): i = pr(text=[f"the sound of {q}"], audios=A, sampling_rate=48000, return_tensors="pt", padding=True); s = m(**i).logits_per_audio[:, 0].numpy()
-        o = np.argsort(-s)[:keep]; out[q] = [dict(id=M[k][0]["id"], title=M[k][0]["title"], maker=M[k][0].get("creator"), license=(M[k][0]["license"] + " " + (M[k][0].get("license_version") or "")).upper(), page=M[k][0]["foreign_landing_url"], url=M[k][0]["url"], sec=round(M[k][0]["duration"] / 1000, 1), score=round(float(s[k]), 2)) for k in o]; print("sfx", q, [(z["title"][:30], z["sec"], z["score"]) for z in out[q][:2]], flush=True)
-    return out
+if __name__ == "__main__":  # python -m studio.scout EPISODE_DIR OUT_DIR
+    from . import story; ep, O = Path(sys.argv[1]), Path(sys.argv[2]); O.mkdir(exist_ok=True); m, S = story.read(ep / "film.txt"); Q, R = footage(S); sheet(Q, R, O / "shots"); (O / "shots.json").write_text(json.dumps({k: [{a: b for a, b in r.items() if a != "_im"} for r in v] for k, v in R.items()}, indent=0))

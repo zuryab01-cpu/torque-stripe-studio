@@ -1,6 +1,6 @@
 """Original score, composed by code for each film from the moods in the script. Nothing is sampled from any song,
 so there is nothing for Content ID to match. Instruments: FluidR3 GM (MIT licence) through FluidSynth, plus synths made here."""
-import subprocess, os, random
+import subprocess, os, random, re
 import numpy as np, soundfile as sf
 from pathlib import Path
 from scipy.signal import fftconvolve, butter, sosfilt
@@ -50,9 +50,17 @@ def pulse(S, t0, t1, lev=1.0, mar=False, bass=True, shaker=True):
         i += 1; t += B / 2
 
 
+def when(s, h):
+    if "at" in h: base = h["at"] if h["at"] >= 0 else s["dur"] + h["at"]
+    else:
+        m = [w for w in s["words"] if w["w"] == re.sub(r"[^a-z0-9']", "", h["on"].lower())]
+        if not m: raise SystemExit(f"scene {s['id']}: cue word '{h['on']}' is not spoken")
+        w = m[min(h.get("n", 0), len(m) - 1)]; base = w["e"] if h.get("end") else w["t"]
+    return base + h.get("dt", 0)
+
+
 def compose(ep, work):
     dur = ep["dur"]; S, D = Score(), Score(); n = int(dur * SR); sub = np.zeros(n, np.float32); tt = np.arange(n) / SR
-    from .timeline import when
     def drone(a, b, lev, f=36.71, fi=1.0, fo=.6):
         i, j = int(a * SR), min(n, int(b * SR)); 
         if j <= i: return

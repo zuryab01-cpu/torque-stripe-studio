@@ -1,0 +1,10 @@
+numpy
+scipy
+opencv-contrib-python-headless
+onnxruntime
+pillow
+soundfile
+requests
+pocketsphinx
+google-genai
+playwright

@@ -135,6 +135,19 @@ def split(x, sr, texts):
     cuts.append(len(x) / sr); return [(x[int(a * sr):int(b * sr)], round(nx - b1, 2) if nx else 0) for a, b, (_, b1), nx in zip(cuts, cuts[1:], B, [q[0] for q in B[1:]] + [None])]
 
 
+def takes(ep_dir, most=7):
+    """Records film.txt with the free Gemini voice: one take for each stretch of the same feeling. Finished takes are kept, so it can go on tomorrow if the daily limit is reached."""
+    from . import story; D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); S = [s for s in story.read(Path(ep_dir) / "film.txt")[1] if any(l["text"] for l in s["lines"])]; G = []
+    for s in S: G[-1].append(s) if G and G[-1][-1].get("feel") == s.get("feel") else G.append([s])
+    W = lambda g: sum(len(l["text"].split()) for s in g for l in s["lines"])
+    while len(G) > most: k = min(range(len(G) - 1), key=lambda k: W(G[k]) + W(G[k + 1])); G[k:k + 2] = [G[k] + G[k + 1]]
+    (D / "takes.json").write_text(json.dumps([{"file": f"take{i + 1}.wav", "scenes": [s["id"] for s in g]} for i, g in enumerate(G)]))
+    for i, g in enumerate(G):
+        f = D / f"take{i + 1}.wav"
+        if f.exists(): continue
+        feel = max(g, key=lambda s: W([s])).get("feel") or "tense"; print(f"[voice] take {i + 1}: {g[0]['id']} to {g[-1]['id']}, {W(g)} words, {feel}", flush=True); x, sr = _speak("\n\n".join(l["text"] for s in g for l in s["lines"] if l["text"]), feel if feel in FEEL else "tense", CFG["voice"].get("name", "Riko")); sf.write(f, x, sr, subtype="PCM_16"); time.sleep(21)  # three takes a minute are free
+
+
 def perform(ep, ep_dir):
     """Records the whole script with the acted voice, one take for each stretch of the same feeling, and saves one file per line. Takes that exist are kept."""
     D = Path(ep_dir) / "voice"; L = [(s["id"], n + 1, l if isinstance(l, dict) else {"text": l}, s.get("feel") or "tense") for s in ep["scenes"] for n, l in enumerate(s.get("say", []))]
