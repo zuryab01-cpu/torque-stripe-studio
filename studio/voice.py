@@ -182,3 +182,18 @@ def perform(ep, ep_dir):
         feel = max({q[3] for q in g}, key=lambda f: W([q for q in g if q[3] == f])); T = [l.get("tts") or l["text"] for _, _, l, _ in g]; print(f"[voice] recording {g[0][0]} to {g[-1][0]}, {W(g)} words, {feel}", flush=True); x, sr = _speak("\n\n".join(T), feel, CFG["voice"].get("name", "Riko"))
         for (i, n, _, _), (z, gap) in zip(g, split(x, sr, T)): sf.write(D / f"{i}_{n}.wav", z, sr, subtype="PCM_16"); P[f"{i}_{n}"] = gap
         pf.write_text(json.dumps(P, indent=1)); time.sleep(21)  # three takes a minute are free
+
+
+def hear(ep_dir):
+    """Listens to every recorded take: does each word follow the script, how fast is it, and what does a second listener (free Gemini) say about names, slips and strange sounds."""
+    from . import story, gemini; from google.genai import types; D = Path(ep_dir) / "voice"; meta, S = story.read(Path(ep_dir) / "film.txt"); by = {s["id"]: s for s in S}
+    for t in json.loads((D / "takes.json").read_text()):
+        f = D / t["file"]
+        if not f.exists(): print("[hear] not recorded yet:", t["file"]); continue
+        text = "\n".join(l["text"] for i in t["scenes"] for l in by[i]["lines"] if l["text"]); x, sr = sf.read(f, dtype="float32", always_2d=True); y = polish(x.mean(1), sr); w, ok = align(y, text); gap = sorted(((b[1] - a[2], a[0], b[0], round(a[2])) for a, b in zip(w, w[1:])), reverse=True)[:4]
+        print(f"[hear] {t['file']}: {len(y) / SR:.0f}s, {len(w)} words, {len(w) / (len(y) / SR) * 60:.0f} a minute, every word found: {ok}, longest pauses: {[(round(g[0], 1), g[1] + ' / ' + g[2], g[3]) for g in gap]}", flush=True)
+        m = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "1", "-b:a", "48k", "-f", "mp3", "-"], capture_output=True, check=True).stdout
+        q = "Listen to this narration and compare it with the script. Answer in JSON with these keys: missing_or_changed_words (list of {time, script, heard}), names (list of {name, how_it_sounds}), glitches (list of {time, what}: noises, repeats, a different voice, cut words, sudden loudness), acting (one honest sentence), usable (true or false). Script:\n" + text
+        for name in gemini.MODELS["look"]:
+            try: r = gemini.client().models.generate_content(model=name, contents=[q, types.Part.from_bytes(data=m, mime_type="audio/mp3")], config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0)); print("[hear]", name, r.text, flush=True); break
+            except Exception as e: print("[hear]", name, str(e)[:140], flush=True)
