@@ -1,2 +1,2 @@
-["real", "check", "long"]
+["real", "long"]
 004-columbia

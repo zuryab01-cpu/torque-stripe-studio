@@ -2,6 +2,7 @@
 Write what you need in EPISODE/find.txt, one search per line:
 photo: Columbia STS-107 crew
 film: STS-107 launch
+film: identifier:HSF-mov-sts107*      (a whole archive.org series)
 film-id: an archive.org name, to see one film closely
 python -m studio.nasa EPISODE_DIR OUT_DIR  ->  numbered sheets (photos-*.jpg, films-*.jpg) and found.txt, ready to copy into media.json"""
 import io, json, re, subprocess, sys, time, urllib.parse
@@ -39,11 +40,13 @@ def item(i):
     """The best mp4 of one archive.org film."""
     J = js(f"https://archive.org/metadata/{i}"); M = J.get("metadata", {}); V = [f for f in J.get("files", []) if f["name"].lower().endswith(".mp4") and "512kb" not in f["name"].lower() and int(f.get("size", 0)) < 1.6e9]
     if not V: return None
-    v = max(V, key=lambda f: (int(f.get("height") or 0), -int(f["size"]))); return dict(key=key(i), url=f"https://archive.org/download/{i}/{urllib.parse.quote(v['name'])}", credit="NASA film" + (f", {str(M.get('date', M.get('year', '')))[:4]}" if M.get("date") or M.get("year") else ""), title=str(M.get("title", ""))[:110], page=f"https://archive.org/details/{i}", licence=str(M.get("licenseurl", "")) or str(M.get("rights", ""))[:120], maker=str(M.get("creator", ""))[:80])
+    v = max(V, key=lambda f: (int(f.get("height") or 0), -int(f["size"]))); return dict(key=key(i), url=f"https://archive.org/download/{i}/{urllib.parse.quote(v['name'])}", credit=("NASA film" if "nasa" in (str(M.get("creator", "")) + str(M.get("collection", ""))).lower() else "Archive film") + "".join(re.findall(r"^((?:19|20)\d\d)", str(M.get("date") or M.get("year") or ""))[:1] and [", " + str(M.get("date") or M.get("year"))[:4]]), title=str(M.get("title", ""))[:110], page=f"https://archive.org/details/{i}", licence=str(M.get("licenseurl", "")) or str(M.get("rights", ""))[:120], maker=str(M.get("creator", ""))[:80])
 
 
 def films(q, n=4):
     out = []
+    if ":" in q or "*" in q:  # a whole archive.org series, such as identifier:HSF-mov-sts107*
+        r = js("https://archive.org/advancedsearch.php?" + urllib.parse.urlencode([("q", q), ("fl[]", "identifier"), ("sort[]", "identifier asc"), ("rows", 60), ("output", "json")])); return [z for z in (item(d["identifier"]) for d in r.get("response", {}).get("docs", [])) if z]
     for it in js("https://images-api.nasa.gov/search?" + urllib.parse.urlencode(dict(q=q, media_type="video", page_size=20))).get("collection", {}).get("items", [])[:n]:
         d = it["data"][0]; u = asset(d["nasa_id"], ("~large.mp4", "~orig.mp4", "~medium.mp4", ".mp4"))
         if u: out.append(dict(key=key(d["nasa_id"]), url=u, credit="NASA film" + (", " + day(d.get("date_created")) if day(d.get("date_created")) else ""), title=d.get("title", "")[:110], about=re.sub(r"\s+", " ", d.get("description", ""))[:260]))
