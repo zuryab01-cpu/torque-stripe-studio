@@ -1,0 +1,4 @@
+setup: ready
+[voice] take 1: open to crew, 578 words, curious
+[voice] en-us-riko: 245s
+[voice] stopped after 1 new take(s), as asked
