@@ -57,16 +57,16 @@ def uncut(ep_dir):
     return P
 
 
-def get(url, to, alt=None):
+def get(url, to, alt=None, least=20000):
     from .scout import get as g
-    if to.exists() and to.stat().st_size > 20000: return to
+    if to.exists() and to.stat().st_size > least: return to
     to.parent.mkdir(parents=True, exist_ok=True)
     for u in filter(None, (url, alt)):
         r = g(u, stream=True)
         if r is None or not r.ok: continue
         t = to.with_suffix(".part")
         with open(t, "wb") as f: [f.write(b) for b in r.iter_content(1 << 20)]
-        if t.stat().st_size > 20000: t.rename(to); return to
+        if t.stat().st_size > least: t.rename(to); return to
     raise SystemExit(f"could not download {url}")
 
 
@@ -109,7 +109,7 @@ def recorded(P, ep_dir, S):
 def soundtrack(P, ep_dir, work, S):
     """Voice, places, effects, real recordings and music. sounds.json and music.json say which files."""
     from . import sound, music; import soundfile as sf; D = Path(ep_dir); F = json.loads((D / "sounds.json").read_text()) if (D / "sounds.json").exists() else {"foley": {}, "pool": {}}; M = json.loads((D / "music.json").read_text()); A = CACHE / "sfx"; kit = {q["id"]: q["file"] for q in json.loads((sound.KIT / "sounds.json").read_text())["sounds"]}; pool = {}
-    file = lambda q: get(q["url"], A / f"a_{q['id']}.mp3") if not (A / f"a_{q['id']}.mp3").exists() else A / f"a_{q['id']}.mp3"
+    file = lambda q: get(q["url"], A / f"a_{q['id']}.mp3", least=1500) if not (A / f"a_{q['id']}.mp3").exists() else A / f"a_{q['id']}.mp3"
     def sync(f): x = sound.trim(sound.read(f, 11)); e = np.convolve(np.abs(x).max(1)[::48], np.ones(20) / 20, "same"); return round(float(e.argmax()) / 1000, 3) if len(e) else 0
     for k, L in F["pool"].items():
         for i, q in enumerate(L): f = file(q); pool[f"{k}-{i + 1}"] = dict(file=f, sync=sync(f))
@@ -133,6 +133,6 @@ if __name__ == "__main__":
     if cmd == "voice": sys.exit()
     if cmd in ("plan", "all"): P = timeline(ep, work, json.loads((ep / "picks.json").read_text())); T.write_text(json.dumps(P)); (ep / "cut.txt").write_text(cutlist(P))
     P = json.loads(T.read_text()) if T.exists() else uncut(ep); S = sources(P, ep) if cmd != "plan" else {}
-    if cmd in ("picture", "all"): from . import photo; photo.model(); look.film(P, S, work, work / "picture.mp4", crf=int(os.getenv("CRF", 21)), span=[float(v) for v in os.environ["SPAN"].split(",")] if os.getenv("SPAN") else None); print("picture done")
+    if cmd in ("picture", "all"): from . import photo; photo.model(); look.film(P, S, work, work / "picture.mp4", crf=int(os.getenv("CRF", 21)), span=[float(v) for v in os.environ["SPAN"].split(",")] if os.getenv("SPAN") else None); review(P, work / "picture.mp4", work / "check"); print("picture done")
     if cmd in ("sound", "all"): soundtrack(P, ep, work, S)
-    if cmd in ("join", "all"): join(work / "picture.mp4", work, work / "film.mp4"); review(P, work / "film.mp4", work / "check"); print("film done")
+    if cmd in ("join", "all"): join(work / "picture.mp4", work, work / "film.mp4"); print("film done")

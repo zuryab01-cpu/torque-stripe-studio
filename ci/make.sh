@@ -3,6 +3,7 @@ set -e
 if [ "$1" = test ]; then export NORELEASE=1; fi  # "make test" builds everything but makes no draft
 . ci/voice.sh
 E=content/episodes/$EPISODE; W=work/$EPISODE
+trap 'cp $W/check-*.jpg out/ 2>/dev/null || true' EXIT  # the sheets come even when a later step fails
 python -u -m studio.film all "$E"
 [ -f "$E/thumbs.json" ] && python -m studio.thumb "$E"
 [ -f "$E/about.json" ] && python -m studio.pack "$E" > /dev/null

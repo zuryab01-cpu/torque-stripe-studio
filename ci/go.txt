@@ -1,2 +1,2 @@
-["voice","make test"]
+["make test"]
 004-columbia
