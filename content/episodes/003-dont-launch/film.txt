@@ -79,4 +79,4 @@ topic: The Challenger launch decision, January 1986
 == last | feel last | music last
 [s: old black telephone on a table dark | telephone close up]The night before the launch, they asked those engineers to prove that it wasn't safe to fly. [~.8]
 [p: S86-38989 | out | .5 .42][k: 73 seconds.]The proof took seventy-three seconds. [~3.0]
-== end | dur 8 | next The photo NASA never asked for
+== end | dur 8 | next They asked for one photo
