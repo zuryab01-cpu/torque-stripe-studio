@@ -1,18 +1,18 @@
-# Columbia film: where it stands (December 26, 2026)
+# Columbia film: where it stands (December 28, 2026)
 
 Read `CLAUDE.md` in the main folder first. Change this file when you finish a step.
 
-## Finished
-- **Research.** The whole official report, and the people's own words. Every fact with its page or link is in `sources.md`.
-- **Script.** `film.txt`, about 4,800 words, about 35 minutes. Checked line by line against the sources. Do not change spoken words without checking `sources.md`.
-- **Music, description, thumbnails plan, sounds.** `music.json`, `about.json`, `thumbs.json`, `sounds.json`.
-- **Pictures.** About 210 real NASA and accident board pictures (`media.json`) and about 180 stock clips, each chosen by eye (`picks.json`).
-- **Voice.** The acted voice (Riko) is recorded for the final words and kept in the private release `004-columbia-voice`. The build uses it again for free. If you change a spoken word, that part must be recorded again.
-- **Repairs in the studio.** A transition that stopped long films (`studio/look.py`), a line `say:` in film.txt for the sound of names (`studio/voice.py`), the acted voice, short sounds, and a Pixabay key that sits under the name `PEXELS_API_KEY`.
-- **Film.** Built three times. Every check sheet was looked at and weak pictures were swapped. The newest draft called `004-columbia` under Releases is the one to watch. Only the owner can see it.
+The old film (34:48, Riko voice) is still under Releases. The longer film below, in the Vincent voice, is not built yet.
+
+## Finished for the longer film
+- **Script.** `film.txt`, about 6,000 words, about 42 minutes. Ten new scenes: ship, slide, dontknow, lastday, sensor, common, crossing (the old second half of houston), hemphill, diary, nothing. Every fact is in `sources.md`. The spoken words are final.
+- **Emotion.** About 60 marks `[e: ...]`, only on the big moments.
+- **Real pictures** for the new scenes are in `media.json`.
 
 ## Next
-- The owner watches it. Nothing goes to YouTube before that.
+1. **Voice.** Vincent, from this text (`voice: Vincent` at the top).
+2. **Stock clips** for the 65 new `[s: ...]` marks. All the other picks are kept in `picks.json`. Keys without a clip: scenes ship, slide, dontknow, lastday, sensor, common, hemphill, diary, nothing.
+3. **Build**, look at every check sheet, then a private draft. Nothing goes to YouTube.
 
 ## Leads. The main ones were found in report.txt, but check the exact words again before they go into the script
 - Launch: January 16, 2003, 10:39 AM Eastern. Foam from the tank broke off 81.7 seconds later and hit the left wing.

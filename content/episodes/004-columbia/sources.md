@@ -68,7 +68,20 @@ CREW = https://www.cbsnews.com/news/columbias-last-crew and https://www.foxnews.
 - "I didn't break the door down ... I guess I'll never know": NOVA. To young engineers: https://ntrs.nasa.gov/citations/20150009327
 - Columbia's pieces in the Vehicle Assembly Building: NASA captions of KSC-03pd2620 and KSC-03pd2621, NASA film KSC-20230124.
 
+## Added on December 28 for the longer film
+- ship: first orbiter, heavier than the others, no docking system, 28th flight: R 11, 28. First flight and landing, April 1981: R 23. The board's words are "slightly heavier".
+- slide: the page, its words, "significant" five times, and that a manager might not see the danger: R 191. The slide says 640 times larger; the board later found about 400 times.
+- dontknow: Wayne Hale on his own blog, "After ten years: working on the wrong problem", reprinted at https://blog.chron.com/sciguy/?p=16401 and told at https://www.mprnews.org/story/2013/02/01/if-space-shuttle-is-doomed-do-you-tell-the-crew . Only Hale tells it. So the film gives the other man no name. Hale's own word is TPS, which is the heat shield.
+- lastday: tests after hours, two flat tires, good results sent widely and bad ones to a few: R 164 to 165. Last managers' meeting and what was said: R 166.
+- sensor: strain in the left wing at 8:48:39, higher than on earlier flights of Columbia, only written on the recorder: R 38. California coast at 8:53:26: R 38.
+- common: "is there anything common to them?", "no commonality", "I don't see anything out of the ordinary": R 42. State lines: R 39.
+- hemphill: 3,000 meals a day, beds, no payment, the man and his only chicken, the T-shirts: https://csmonitor.com/2003/0626/p03s01-ussc.html
+- diary: worms alive in six canisters: https://www.cbsnews.com/news/worms-survived-space-shuttle-crash and https://www.space.com/19538-columbia-shuttle-disaster-worms-survive.html . 37 pages near Palestine, Texas, a year to restore, about four more to read, the blessing, private at Rona Ramon's wish: https://www.cbsnews.com/news/diary-survives-37-mile-fall-to-earth and https://www.space.com/4975-israeli-astronaut-diary-display-jerusalem.html
+- nothing: no docking: R 11, 28. Same risk for Atlantis, weather, crews available: R 173 to 174. "We are never ever going to say that there is nothing we can do": Hale's blog, as above.
+
 ## Could not be checked at the original
 - The New York Times story was read in a university copy and in long quotations, not on the paper's own site.
 - The talk between Rocha and his manager is told only by Rocha. The manager's version was not found.
 - Rocha's age, 52, is from September 2003. In January he may have been 51 or 52.
+- The talk about "better not to know" is told only by Wayne Hale, ten years later. His blog was read in a full reprint.
+- The story of the old man and his chicken comes from one newspaper, which does not give his name.
