@@ -2,17 +2,20 @@
 
 Read `CLAUDE.md` in the main folder first. Change this file when you finish a step.
 
-The old film (34:48, Riko voice) is still under Releases. The longer film below, in the Vincent voice, is not built yet.
+The longer film is finished: 40:46, Vincent voice, private draft under Releases named `004-columbia` (the newest). The owner has not watched it yet. The 34:48 version is kept there too, under an older name. Nothing is on YouTube.
 
-## Finished for the longer film
-- **Script.** `film.txt`, about 6,000 words, about 42 minutes. Ten new scenes: ship, slide, dontknow, lastday, sensor, common, crossing (the old second half of houston), hemphill, diary, nothing. Every fact is in `sources.md`. The spoken words are final.
-- **Emotion.** About 60 marks `[e: ...]`, only on the big moments.
-- **Real pictures** for the new scenes are in `media.json`.
+## Finished
+- **Script.** `film.txt`, about 6,000 words. Every fact is in `sources.md`.
+- **Voice.** Vincent, ten parts, recorded by hand. Each part was checked word by word against the text.
+- **Pictures.** All check sheets were looked at. No clip or photo is used more than twice.
+- **Thumbnails, title, description, captions** are in the same draft.
+
+## Could not be checked
+- Nobody has listened to the whole mixed film from start to finish.
+- Two stories rest on one source each: the "better not to know" talk (Wayne Hale's blog) and the old man and his chicken in Hemphill.
 
 ## Next
-1. **Voice.** Vincent, from this text (`voice: Vincent` at the top).
-2. **Stock clips** for the 65 new `[s: ...]` marks. All the other picks are kept in `picks.json`. Keys without a clip: scenes ship, slide, dontknow, lastday, sensor, common, hemphill, diary, nothing.
-3. **Build**, look at every check sheet, then a private draft. Nothing goes to YouTube.
+The owner watches it. If something should change, edit `film.txt` or `picks.json` and build again. A change to the spoken words needs a new recording of that part.
 
 ## Leads. The main ones were found in report.txt, but check the exact words again before they go into the script
 - Launch: January 16, 2003, 10:39 AM Eastern. Foam from the tank broke off 81.7 seconds later and hit the left wing.
