@@ -1,0 +1,1298 @@
+{
+"S85-40177": {
+"url": "https://images-assets.nasa.gov/image/S85-40177/S85-40177~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "CREW TRAINING - STS-33/51L - JSC",
+"about": "Candid views of the STS-33/51L Crew during study periods in their offices, 09/09/1985. Astronauts Michael J. Smith, STS-51L Pilot, and Ronald E. McNair, STS-51L Mission Specialist, are photographed in conversation while in training at JSC. JSC, HOUSTON, TX"
+},
+"S85-40175": {
+"url": "https://images-assets.nasa.gov/image/S85-40175/S85-40175~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "CREW TRAINING - STS-33/51L - JSC",
+"about": "Candid views of the STS-33/51L Crew during study periods in their offices on 09/09/1985. Astronauts Michael J. Smith (right), STS 51L Pilot, and Francis R. (Dick) Scobee, 51L Mission Commander, are photographed in conversation while in training. JSC, HOUSTON, "
+},
+"S85-42474": {
+"url": "https://images-assets.nasa.gov/image/S85-42474/S85-42474~large.jpg",
+"credit": "NASA photo, October 16, 1985",
+"title": "CREW TRAINING - STS-33/51L (ZERO-G)",
+"about": "S85-42474 (16 Oct. 1985) --- A KC-135 aircraft provides a brief period of weightlessness as a preview for a teacher, in training to fly onboard a space shuttle for the Teacher-in-Space Project, and her backup. Sharon Christa McAuliffe (center frame), STS-51L p"
+},
+"S85-42473": {
+"url": "https://images-assets.nasa.gov/image/S85-42473/S85-42473~large.jpg",
+"credit": "NASA photo, October 16, 1985",
+"title": "CREW TRAINING - STS-33/51L (ZERO-G)",
+"about": "S85-42473 (16 Oct. 1985) --- Sharon Christa McAuliffe, a teacher-citizen observer on STS-51L, smiles before participating in some zero-G rehearsals for her upcoming flight. She is seated near the controls of the KC-135 aircraft, flying for the Johnson Space Ce"
+},
+"S85-40508": {
+"url": "https://images-assets.nasa.gov/image/S85-40508/S85-40508~large.jpg",
+"credit": "NASA photo, September 19, 1985",
+"title": "Crew Training - STS-33/51L - JSC",
+"about": "S85-40508 (23 Sept. 1985) --- Two women representing the Teacher-in-Space project undergo training in preparation for the STS-51L mission in two photographs made in Johnson Space Center trainers. Sharon Christa McAuliffe, named as prime crew citizen observer o"
+},
+"S85-40074": {
+"url": "https://images-assets.nasa.gov/image/S85-40074/S85-40074~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "Teacher in Space - STS-33/51L",
+"about": "Views of STS-33/51L crew personnel Prime McAuliffe and Backup Morgan at the ILC Facility during clothing selection and Building #37 during food sampling, and with the rest of the STS-33/51L crew. 40074: \"Teacher-in-Space\" Participant Barbara Morgan (right) is "
+},
+"S85-44459": {
+"url": "https://images-assets.nasa.gov/image/S85-44459/S85-44459~large.jpg",
+"credit": "NASA photo, August 9, 1985",
+"title": "CREW TRAINING - STS-33/51L",
+"about": "S85-44459 (19 Nov. 1985) --- Sharon Christa McAuliffe, seated behind 51-L pilot Michael J. Smith, prepares to strap herself into the mission specialists position in the Shuttle Mission Simulator (SMS) as part of her training for the 51-L mission. Photo credit:"
+},
+"S85-40173": {
+"url": "https://images-assets.nasa.gov/image/S85-40173/S85-40173~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "CREW TRAINING - STS-33/51-L",
+"about": "S85-40173 (5 Sept. 1985) --- In Johnson Space Center\u2019s (JSC) Astronaut Office, astronaut F. Richard (Dick) Scobee, STS-51L mission commander, takes a break from training for his upcoming space mission. EDITOR\u2019S NOTE: The STS-51L crew members lost their lives i"
+},
+"S85-40030": {
+"url": "https://images-assets.nasa.gov/image/S85-40030/S85-40030~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "Payload Specialist (PS) Christa McAuliffe - Briefing - Launch/Entry Helmets - JSC",
+"about": "S85-40030 (November 1985) --- Payload specialist Sharon Christa McAuliffe is briefed on launch/entry helmets by crew systems technician Alan M. Rochford in the Johnson Space Center\u2019s crew systems lab. McAuliffe is one of seven crew members in training for STS-"
+},
+"S85-40031": {
+"url": "https://images-assets.nasa.gov/image/S85-40031/S85-40031~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "Payload Specialist Christa McAuliffe Briefing - Launch/Entry Helmets - JSC",
+"about": "S85-40031 (November 1985) --- Payload specialist Sharon Christa McAuliffe is briefed on launch/entry helmets by crew systems technician Alan M. Rochford in the Johnson Space Center\u2019s crew systems lab. McAuliffe is one of seven crew members in training for STS-"
+},
+"S85-40029": {
+"url": "https://images-assets.nasa.gov/image/S85-40029/S85-40029~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "Payload specialist Christa McAuliffe briefed on launch/entry helmets",
+"about": "S85-40029 (November 1985) --- Payload specialist Sharon Christa McAuliffe is briefed on launch/entry helmets by crew systems technician Alan M. Rochford in the Johnson Space Center\u2019s crew systems lab. McAuliffe is one of seven crew members in training for STS-"
+},
+"S85-41248": {
+"url": "https://images-assets.nasa.gov/image/S85-41248/S85-41248~large.jpg",
+"credit": "NASA photo, September 27, 1985",
+"title": "Crew Training - STS-33/51L (Photography)",
+"about": "View of STS-33/51L Prime Teacher, Christa McAuliffe (left foreground) and Barbara Morgan (second left), both \"Teacher in Space\" Trainees, review film shot while training with Arriflex camera. 1. McAuliffe, S. Christa - Photography 2. Morgan, Barbara - Photogra"
+},
+"S85-42470": {
+"url": "https://images-assets.nasa.gov/image/S85-42470/S85-42470~large.jpg",
+"credit": "NASA photo, October 16, 1985",
+"title": "Crew Training - STS-33/51L (Zero-G)",
+"about": "S85-42470 (16 Oct. 1985) --- Sharon Christa McAuliffe, right, and Barbara R. Morgan, participating in the Teacher-in-Space Project, team up with Bob Mayfield, a JSC aerospace educations specialist, to preview some experiments in zero-G. A KC-135 aircraft flies"
+},
+"S85-40176": {
+"url": "https://images-assets.nasa.gov/image/S85-40176/S85-40176~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "CREW TRAINING - STS-33/51L - JSC",
+"about": "Candid views of the STS-33/51L Crew during study periods in their offices on 09/09/1985. Portrait of Astronaut Judith A. Resnik, seated in her office. JSC, HOUSTON, TX"
+},
+"S86-25196": {
+"url": "https://images-assets.nasa.gov/image/S86-25196/S86-25196~large.jpg",
+"credit": "NASA photo, January 8, 1986",
+"title": "Teacher in Space Christa McAuliffe on the KC-135 for zero-G training",
+"about": "S86-25196 (January 1986) --- Sharon Christa McAuliffe, STS-51L citizen observer/payload specialist, gets a preview of microgravity during a special flight aboard NASA?s KC-135 ?zero gravity? aircraft. McAuliffe will represent the Teacher-in-Space Project aboar"
+},
+"S85-40174": {
+"url": "https://images-assets.nasa.gov/image/S85-40174/S85-40174~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "CREW TRAINING - STS-33/51-L",
+"about": "S85-40174 (5 Sept. 1985) --- In Johnson Space Center\u2019s (JSC) Astronaut Office, astronaut Michael J. Smith, STS-51L pilot, looks over part of the flight plan for his upcoming space mission. EDITOR\u2019S NOTE: The STS-51L crew members lost their lives in the space s"
+},
+"S86-25183": {
+"url": "https://images-assets.nasa.gov/image/S86-25183/S86-25183~large.jpg",
+"credit": "NASA photo, January 8, 1986",
+"title": "Christa McAuliffe using Sky-genie during emergency egress training",
+"about": "S86-25183 (for release January 1986) --- Sharon Christa McAuliffe, STS-51L payload specialist representing the Teacher-in-Space Project, descends from a mock-up of the space shuttle using a sky-genie device during an emergency training session in the Johnson S"
+},
+"S86-25192": {
+"url": "https://images-assets.nasa.gov/image/S86-25192/S86-25192~large.jpg",
+"credit": "NASA photo, January 8, 1986",
+"title": "Teacher in Space Christa McAuliffe on the KC-135 for zero-G training",
+"about": "S86-25192 (January 1986) --- Two payload specialists in training for the STS-51L mission, and a payload specialist from STS-61C share a ?zero-gravity? flight aboard a KC-135 aircraft over the Gulf of Mexico. Left to right are United States Representative Bill "
+},
+"S85-44253": {
+"url": "https://images-assets.nasa.gov/image/S85-44253/S85-44253~large.jpg",
+"credit": "NASA photo, January 1, 1985",
+"title": "Official Portrait - STS-51L Crewmembers",
+"about": "S85-44253 (November 1985) --- Five astronauts and two payload specialists make up the crew, scheduled to fly aboard the space shuttle Challenger in January of 1986. Crew members are (left to right, front row) astronauts Michael J. Smith, Francis R. (Dick) Scob"
+},
+"S86-25254": {
+"url": "https://images-assets.nasa.gov/image/S86-25254/S86-25254~large.jpg",
+"credit": "NASA photo, January 9, 1986",
+"title": "Payload specialists in training for STS 51-L in mockup & integration lab",
+"about": "S86-25254 (January 1986) --- Payload specialists in training for STS-51L take a break in shuttle emergency egress training at the Johnson Space Center's (JSC) Shuttle Mock-up and Integration Laboratory. Left to right are Gregory Jarvis of Hughes, Sharon Christ"
+},
+"S86-25191": {
+"url": "https://images-assets.nasa.gov/image/S86-25191/S86-25191~large.jpg",
+"credit": "NASA photo, January 8, 1986",
+"title": "Teacher in Space Christa McAuliffe on the KC-135 for zero-G training",
+"about": "S86-25191 (for release January 1986) --- The two representatives of the Teacher-in-Space Project continue their training program at the Johnson Space Center with an additional flight aboard NASA?s KC-135 ?zero gravity? aircraft. Sharon Christa McAuliffe, left,"
+},
+"S85-46694": {
+"url": "https://images-assets.nasa.gov/image/S85-46694/S85-46694~large.jpg",
+"credit": "NASA photo, December 26, 1985",
+"title": "Christa McAuliffe and Barbara Morgan pose for photos after training",
+"about": "S85-46694 (26 Dec. 1985) --- Sharon Christa McAuliffe (right) and Barbara R. Morgan, Teacher-in-Space payload specialist and backup, respectively, pause from a break in launch and entry readiness training to pose for NASA photographer. The crew compartment tra"
+},
+"S85-46693": {
+"url": "https://images-assets.nasa.gov/image/S85-46693/S85-46693~large.jpg",
+"credit": "NASA photo, December 26, 1985",
+"title": "Christa McAuliffe and Barbara Morgan pose for photos after training",
+"about": "S85-46693 (26 Dec. 1985) --- Sharon Christa McAuliffe (right), the Teacher-in-Space payload specialist assigned to the STS-51L mission, and her backup, Barbara R. Morgan pose for photos after training in the shuttle mock-up and integration laboratory at JSC. T"
+},
+"S86-25293": {
+"url": "https://images-assets.nasa.gov/image/S86-25293/S86-25293~large.jpg",
+"credit": "NASA photo, January 9, 1986",
+"title": "Barbara Morgan and Christa McAuliffe watch the STS 61-A launch of Challenger",
+"about": "S86-25293 (30 Oct. 1985) --- Barbara R. Morgan and Sharon Christa McAuliffe (right) are pictured during a visit to NASA's Kennedy Space Center (KSC) Launch Complex 39 to witness the launch of the space shuttle Challenger. McAuliffe is scheduled to launch aboar"
+},
+"S86-25294": {
+"url": "https://images-assets.nasa.gov/image/S86-25294/S86-25294~large.jpg",
+"credit": "NASA photo, January 9, 1986",
+"title": "Barbara Morgan and Christa McAuliffe watch the STS 61-A launch of Challenger",
+"about": "S86-25294 (30 Oct. 1985) --- Barbara R. Morgan and Sharon Christa McAuliffe (right) are pictured during a visit to NASA's Kennedy Space Center (KSC) Launch Complex 39 to witness the launch of the space shuttle Challenger. McAuliffe is scheduled to launch aboar"
+},
+"51l-s-108": {
+"url": "https://images-assets.nasa.gov/image/51l-s-108/51l-s-108~large.jpg",
+"credit": "NASA photo, January 31, 1986",
+"title": "Barbara Morgan, 51-L backup payload specialist, at Memorial service",
+"about": "51L-S-108 (31 Jan. 1986) --- Barbara R. Morgan, 51-L backup payload specialist to Christa McAuliffe, with others on the stage at the Memorial service for the Challenger Seven at JSC. Photo credit: NASA"
+},
+"S85-40669": {
+"url": "https://images-assets.nasa.gov/image/S85-40669/S85-40669~large.jpg",
+"credit": "NASA photo, September 20, 1985",
+"title": "Teacher-in-Space Trainees - Arriflex Motion Picture Camera",
+"about": "S85-40669 (18 Sept. 1985) --- The two teachers, Sharon Christa McAuliffe (left) and Barbara R. Morgan have hands-on experience with an Arriflex motion picture camera following a briefing on space photography. The two began training Sept. 10, 1985 with the STS-"
+},
+"S85-42472": {
+"url": "https://images-assets.nasa.gov/image/S85-42472/S85-42472~large.jpg",
+"credit": "NASA photo, October 16, 1985",
+"title": "CREW TRAINING - STS-33/51L (ZERO-G)",
+"about": "S85-42472 (16 Oct. 1985) --- Teacher-in-Space trainees on the KC-135 for zero-G training. Sharon Christa McAuliffe, right, and Barbara R. Morgan, play leap-frog in the temporary weightlessness of the KC-135. Photo credit: NASA"
+},
+"S85-40670": {
+"url": "https://images-assets.nasa.gov/image/S85-40670/S85-40670~large.jpg",
+"credit": "NASA photo, September 20, 1985",
+"title": "\"Teacher in Space\" Trainees - Arriflex Motion Picture Camera",
+"about": "S85-40670 (18 Sept. 1985) --- The two teachers, Sharon Christa McAuliffe and Barbara R. Morgan (out of frame) have hands-on experience with an Arriflex motion picture camera following a briefing on space photography. The two began training Sept. 10, 1985 with "
+},
+"S85-39978": {
+"url": "https://images-assets.nasa.gov/image/S85-39978/S85-39978~large.jpg",
+"credit": "NASA photo, September 25, 1985",
+"title": "Teacher in Space Participants testing space food in orientation session",
+"about": "S85-39978 (10 Sept. 1985) --- Sharon Christa McAuliffe, left, appears to be deciding what she thinks of a piece of space food she tastes during a session of interfacing with space shuttle life sciences. Barbara R. Morgan samples an apricot. The two are in earl"
+},
+"61a-s-135": {
+"url": "https://images-assets.nasa.gov/image/61a-s-135/61a-s-135~large.jpg",
+"credit": "NASA photo, November 5, 1985",
+"title": "School teachers McAulliffe and Morgan in mission control for STS 61-A",
+"about": "61A-S-135 (5 Nov 1985) --- Two school teachers in training at the Johnson Space Center got their first ?real time? exposure to a Space Shuttle mission as they monitor activity aboard the Spacelab D-1 science module from the mission control center. Sharon Chris"
+},
+"S85-41443": {
+"url": "https://images-assets.nasa.gov/image/S85-41443/S85-41443~large.jpg",
+"credit": "NASA photo, October 3, 1985",
+"title": "CREW TRAINING - STS-33/51-L (T-38)",
+"about": "S85-41443 (12 Dec. 1985) --- Assigned STS-51L mission crew members, and a backup, are pictured at Ellington Air Field following brief flights in NASA's T-38 jet trainers. Left to right are Barbara R. Morgan, Michael J. Smith, an unidentified visitor, S. Christ"
+},
+"51L-10166": {
+"url": "https://images-assets.nasa.gov/image/51L-10166/51L-10166~large.jpg",
+"credit": "NASA photo, March 4, 1986",
+"title": "Members of the Presidential commission on Challenger accident arrive at KSC",
+"about": "51L-10166 (4 March 1986) --- Members of the Presidential Commission on the space shuttle Challenger accident arrive at the Launch Control Center at Kennedy Space Center (KSC). Commission members present are Robert Hotz (center) and Dr. Sally Ride. Others pictu"
+},
+"S86-28750": {
+"url": "https://images-assets.nasa.gov/image/S86-28750/S86-28750~large.jpg",
+"credit": "NASA photo, March 5, 1986",
+"title": "Presidential commission investigating Challenger accident at JSC",
+"about": "S86-28750 (5 March 1986) --- Two JSC officials and two members of the Presidential Commission on the Space Shuttle Challenger Accident meet in the Executive Conference Room of JSC\u2019s Project Management Building. Left to right are JSC Deputy Director Robert C. G"
+},
+"S86-28751": {
+"url": "https://images-assets.nasa.gov/image/S86-28751/S86-28751~large.jpg",
+"credit": "NASA photo, March 5, 1986",
+"title": "Presidential commission investigating Challenger accident at JSC",
+"about": "S86-28751 (5 March 1986) --- Two NASA officials talk with members of the Presidential Commission on the Space Shuttle Challenger Accident in the Executive Conference Room of JSC\u2019s Project Management Building. Left to right are JSC Deputy Director Robert C. Goe"
+},
+"S86-28749": {
+"url": "https://images-assets.nasa.gov/image/S86-28749/S86-28749~large.jpg",
+"credit": "NASA photo, March 5, 1986",
+"title": "Presidential commission investigating Challenger accident at JSC",
+"about": "S86-28749 (5 March 1986) --- Two JSC officials chat prior to a meeting with members of the Presidential Commission on the Space Shuttle Challenger Accident, while one of the commissioners studies his notes. Pictured left to right in the foreground are Richard "
+},
+"s86-28888": {
+"url": "https://images-assets.nasa.gov/image/s86-28888/s86-28888~large.jpg",
+"credit": "NASA photo, March 7, 1986",
+"title": "PRESIDENTIAL COMMISSION - STS-33/51L - KSC",
+"about": "S86-28888 (14 Feb. 1986) --- NASA astronaut Robert Crippen points out Discovery tile work in the Vehicle Assembly Building to the Presidential Commission on the Space Shuttle Challenger Accident. The commission was taken to the facility on Feb. 14, 1986 as par"
+},
+"S86-28889": {
+"url": "https://images-assets.nasa.gov/image/S86-28889/S86-28889~large.jpg",
+"credit": "NASA photo, March 7, 1986",
+"title": "PRESIDENTIAL COMMISSION - STS-33/51L - KSC",
+"about": "S86-28889 (14 Feb. 1986) --- Kennedy Space Center Director Richard Smith points out a portion of a solid rocket booster segment to astronaut Sally Ride and to the chairman of the Presidential Commission on the Space Shuttle Challenger Accident, William P. Roge"
+},
+"S86-30504": {
+"url": "https://images-assets.nasa.gov/image/S86-30504/S86-30504~large.jpg",
+"credit": "NASA photo, April 16, 1986",
+"title": "Tests - STS-33/51L (Debris)",
+"about": "S86-30504 (16 April 1986) --- A 4,000 pound, 11' x 20' piece of the aft center segment tang joint of the space shuttle Challenger's right-hand solid rocket booster is off loaded from the Stena Workhorse after its recovery on April 13, 1986. The burned out area"
+},
+"S86-30503": {
+"url": "https://images-assets.nasa.gov/image/S86-30503/S86-30503~large.jpg",
+"credit": "NASA photo, April 16, 1986",
+"title": "Tests - STS-33/51L (Debris)",
+"about": "S86-30503 (16 April 1986) --- A 4,000 pound, 11' x 20' piece of the aft center segment tang joint of the space shuttle Challenger's right-hand solid rocket booster is off loaded from the Stena Workhorse after its recovery on April 13, 1986. The burned out area"
+},
+"51l-s-127": {
+"url": "https://images-assets.nasa.gov/image/51l-s-127/51l-s-127~large.jpg",
+"credit": "NASA photo, January 31, 1986",
+"title": "View of the STS 51-L Memorial service on JSC's main mall",
+"about": "51L-S-127 (31 Jan. 1986) --- A wide angle lens was used to capture only a portion of the crowd gathered for memorial services for the seven members of the STS-51L Challenger crew at the Johnson Space Center. President Ronald Reagan speaks at the lectern at far"
+},
+"S86-26436": {
+"url": "https://images-assets.nasa.gov/image/S86-26436/S86-26436~large.jpg",
+"credit": "NASA photo, February 3, 1986",
+"title": "Flags at half-staff in memorial of STS 51-L crewmembers",
+"about": "S86-26436 (31 Jan. 1986) --- The United States flag, in front of the Johnson Space Center\u2019s (JSC) project management building, flies at half-mast in memory of the seven space shuttle Challenger crew members who lost their lives on Jan. 28, 1986. Earlier today,"
+},
+"S85-25624": {
+"url": "https://images-assets.nasa.gov/image/S85-25624/S85-25624~large.jpg",
+"credit": "NASA photo, January 17, 1985",
+"title": "Official portrait Gregory Jarvis STS 51-L payload specialist",
+"about": "S85-25624 (1985) --- Astronaut Gregory B. Jarvis, payload specialist. Photo credit: NASA (NOTE: Since this portrait was taken, Jarvis died in the STS-51L space shuttle Challenger explosion, on Jan. 28, 1986.)"
+},
+"S85-26106": {
+"url": "https://images-assets.nasa.gov/image/S85-26106/S85-26106~large.jpg",
+"credit": "NASA photo, January 25, 1985",
+"title": "Astronaut Gregory Jarvis during KC-135 zero gravity training",
+"about": "S85-26106 (25 Jan. 1985) --- Astronaut Gregory Jarvis gets a familiarization session in weightlessness aboard a KC-135 \"zero gravity\" aircraft. Jarvis was originally assigned as payload specialist to STS-51D but was reassigned to STS-51L. Photo credit: NASA"
+},
+"S85-28161": {
+"url": "https://images-assets.nasa.gov/image/S85-28161/S85-28161~large.jpg",
+"credit": "NASA photo, March 1, 1985",
+"title": "PAYLOAD SPECIALISTS (PS)'s - JARVIS/BUTTERWORTH - SHUTTLE MOCKUP AND INTEGRATION LABORATORY - JSC",
+"about": "S85-28161 (1 March 1985) --- Astronauts Gregory Jarvis, left, and L. William Butterworth take a breather from training activities in Johnson Space Center\u2019s (JSC) shuttle mock-up and integration laboratory. Jarvis and Butterworth, both Hughes Co. payload specia"
+},
+"S85-46208": {
+"url": "https://images-assets.nasa.gov/image/S85-46208/S85-46208~large.jpg",
+"credit": "NASA photo, December 17, 1985",
+"title": "EDUCATION PROGRAMS  - JSC (\"TEACHER IN SPACE\") - JSC",
+"about": "S85-46208 (December 1985) --- L.?R., backup Payload Specialist Barbara R. Morgan, Teacher Payload Specialist Christa McAuliffe, Hughes Payload Specialist Gregory B. Jarvis and Mission Specialist Ronald E. McNair in shuttle mission simulator at the Johnson Spac"
+},
+"S86-30460": {
+"url": "https://images-assets.nasa.gov/image/S86-30460/S86-30460~large.jpg",
+"credit": "NASA photo, January 9, 1986",
+"title": "Crew pose for portrait while training at KSC",
+"about": "S86-30460 (9 Jan. 1986) --- NASA's STS-51L crew members pose for photographs during a break in countdown training at the White Room, Launch Complex 39, Pad B. Left to right are Teacher-in-Space payload specialist Sharon Christa McAuliffe; payload specialist Gr"
+},
+"S86-25186": {
+"url": "https://images-assets.nasa.gov/image/S86-25186/S86-25186~large.jpg",
+"credit": "NASA photo, January 8, 1986",
+"title": "STS 51-L crewmembers briefed during training session",
+"about": "S86-25186 (December 1985) --- Five members of the prime crew for NASA?s STS-51L mission and a backup crew member are briefed during a training session in the Johnson Space Center?s (JSC) Shuttle Mock-up and Integration Laboratory. From left to right are astron"
+},
+"51l-s-029": {
+"url": "https://images-assets.nasa.gov/image/51l-s-029/51l-s-029~large.jpg",
+"credit": "NASA photo, January 28, 1986",
+"title": "Crewmembers of the STS 51-L mission at pre-launch breakfast",
+"about": "51L-S-029 (28 Jan. 1986) --- Crew members of the STS-51L mission are seated for breakfast launch morning in the Operations and Checkout Building prior to liftoff of the space shuttle Challenger scheduled for 9:38 a.m. The launch was scheduled for Jan. 27, 1986"
+},
+"2014-1270": {
+"url": "https://images-assets.nasa.gov/image/2014-1270/2014-1270~large.jpg",
+"credit": "NASA photo, January 28, 2014",
+"title": "KSC-2014-1270",
+"about": "CAPE CANAVERAL, Fla. \u2013 Flowers are placed at the Astronauts Memorial Foundation's Space Mirror Memorial at NASA's Kennedy Space Center Visitor Complex on the 28th anniversary of the space shuttle Challenger accident. The day of the accident in 1986 dawned bitt"
+},
+"2014-1271": {
+"url": "https://images-assets.nasa.gov/image/2014-1271/2014-1271~large.jpg",
+"credit": "NASA photo, January 28, 2014",
+"title": "KSC-2014-1271",
+"about": "CAPE CANAVERAL, Fla. \u2013 Flowers are placed at the Astronauts Memorial Foundation's Space Mirror Memorial at NASA's Kennedy Space Center Visitor Complex on the 28th anniversary of the space shuttle Challenger accident. The day of the accident in 1986 dawned bitt"
+},
+"S85-46260": {
+"url": "https://images-assets.nasa.gov/image/S85-46260/S85-46260~large.jpg",
+"credit": "NASA photo, December 18, 1985",
+"title": "STS-51L CREW INSIGNIA",
+"about": "S85-46260 (20 Dec. 1985) --- Members of the STS-51L crew designed this patch which will represent their participation on NASA's late January 1986 mission aboard the space shuttle Challenger, depicted launching from Florida and soaring into space to carry out a"
+},
+"2014-1273": {
+"url": "https://images-assets.nasa.gov/image/2014-1273/2014-1273~large.jpg",
+"credit": "NASA photo, January 28, 2014",
+"title": "KSC-2014-1273",
+"about": "CAPE CANAVERAL, Fla. \u2013 The emblem on the jacket of a guest at NASA's Kennedy Space Center Visitor Complex commemorates NASA's 'fallen heroes' whose names are etched on the Astronauts Memorial Foundation's Space Mirror Memorial, following a ceremony on the 28th"
+},
+"2014-1272": {
+"url": "https://images-assets.nasa.gov/image/2014-1272/2014-1272~large.jpg",
+"credit": "NASA photo, January 28, 2014",
+"title": "KSC-2014-1272",
+"about": "CAPE CANAVERAL, Fla. \u2013 Media representatives, NASA Kennedy Space Center employees and guests of the Kennedy Space Center Visitor Complex participate in a ceremony at the Astronauts Memorial Foundation's Space Mirror Memorial at the visitor complex on the 28th "
+},
+"41d-13-025": {
+"url": "https://images-assets.nasa.gov/image/41d-13-025/41d-13-025~large.jpg",
+"credit": "NASA photo, September 8, 1984",
+"title": "View of Mission Specialist Judith Resnik on the middeck",
+"about": "41D-13-025 (30 Aug 1984) --- Astronaut Judith A. Resnik, one of three mission specialists, positions herself on the floor of the Space Shuttle Discovery's mid-deck to note some items on a clipboard pad. Nearby, Charles D. Walker, payload specialist (partially "
+},
+"41d-012-020": {
+"url": "https://images-assets.nasa.gov/image/41d-012-020/41d-012-020~large.jpg",
+"credit": "NASA photo, September 8, 1984",
+"title": "Mission specialist Judith Resnik at interdeck access hatch",
+"about": "41D-12-020 (6 Sept 1984) --- Astronaut Judith A. Resnik, mission specialist, anchors herself on the flight deck (out of frame) to take a peek at mid-deck activity aboard the Earth-orbiting Space Shuttle Discovery. Among the many stationary and portable cameras"
+},
+"S85-40171": {
+"url": "https://images-assets.nasa.gov/image/S85-40171/S85-40171~large.jpg",
+"credit": "NASA photo, September 12, 1985",
+"title": "CREW TRAINING - STS-33/51-L",
+"about": "S85-40171 (5 Sept. 1985) --- Astronaut Judith A. Resnik, in her office, at the Johnson Space Center (JSC). Resnik is taking a break from training for her upcoming space mission. EDITOR\u2019S NOTE: The STS-51L crew members lost their lives in the space shuttle Chal"
+},
+"S83-35263": {
+"url": "https://images-assets.nasa.gov/image/S83-35263/S83-35263~large.jpg",
+"credit": "NASA photo, July 1, 1983",
+"title": "STS 41-D mission crew training in Shuttle Mission simulator",
+"about": "View of STS 41-D mission crew training in Shuttle Mission simulator. From left to right are Henry Hartsfield, Jr., commander; mission specialists Judith Resnik, Richard Mullane, and Steven Hawley; and Michael Coats, pilot. They appear to be standing in the mid"
+},
+"41d-09-0028": {
+"url": "https://images-assets.nasa.gov/image/41d-09-0028/41d-09-0028~large.jpg",
+"credit": "NASA photo, March 7, 2001",
+"title": "STS-41D crew activities",
+"about": "41D-09-028 (30 Aug-5 Sept 1984) --- Astronaut Judith A. Resnik, mission specialist, rests in a Shuttle zip-up bag in the mid-deck of the Earth-orbiting Space Shuttle Discovery. A package of rehydratable food is fastened to a nearby stowage locker door."
+},
+"S85-46207": {
+"url": "https://images-assets.nasa.gov/image/S85-46207/S85-46207~large.jpg",
+"credit": "NASA photo, December 17, 1985",
+"title": "EDUCATION PROGRAMS  -JSC (\"TEACHER IN SPACE\") - JSC",
+"about": "S85-46207 (December 1985) --- Shuttle Mission Simulator (SMS) scene of astronauts Michael J. Smith, Ellison S. Onizuka, Judith A. Resnik, and Francis R. (Dick) Scobee in their launch and entry positions on the flight deck. The photo was taken by Bill Bowers. P"
+},
+"S83-35272": {
+"url": "https://images-assets.nasa.gov/image/S83-35272/S83-35272~large.jpg",
+"credit": "NASA photo, July 1, 1983",
+"title": "STS 41-D mission crew training in Shuttle Mission simulator",
+"about": "View of STS 41-D mission crew training in Shuttle Mission simulator. From left to right are Henry Hartsfield, Jr., commander; mission specialists Judith Resnik, Richard Mullane, and Steven Hawley; and Michael Coats, pilot. They appear to be standing in the mid"
+},
+"KSC-84PC-0560": {
+"url": "https://images-assets.nasa.gov/image/KSC-84PC-0560/KSC-84PC-0560~large.jpg",
+"credit": "NASA photo, February 23, 1984",
+"title": "KSC-84PC-0560",
+"about": "CAPE CANAVERAL, Fla. -- Members of the STS-41D flight crew are, from left to right, Michael L. Coats, Charles D. Walker, Steven A. Hawley, Judith A. Resnik, Richard M. Mullane, and Henry Hartsfield. Photo credit: NASA"
+},
+"s84-33898": {
+"url": "https://images-assets.nasa.gov/image/s84-33898/s84-33898~large.jpg",
+"credit": "NASA photo, May 14, 1984",
+"title": "Astronaut Judith Resnik participates in WETF training",
+"about": "S84-33898 (21 May 1984) --- Astronaut Jon A. McBride, 41-G pilot, assists his crewmate, Astronaut Kathryn D. Sullivan with the glove portion of her extravehicular mobility unit (EMU) prior to Dr. Sullivan's underwater session in the Johnson Space Center's weig"
+},
+"NHQ201902070005": {
+"url": "https://images-assets.nasa.gov/image/NHQ201902070005/NHQ201902070005~large.jpg",
+"credit": "NASA photo, February 7, 2019",
+"title": "Day of Remembrance",
+"about": "Vice President Mike Pence visits the Space Shuttle Challenger Memorial with June Scobee-Rodgers, widow of Challenger Commander Dick Scobee, right, NASA Administrator Jim Bridenstine, left, and Chuck Resnik, brother of Challenger Mission Specialist Judith Resni"
+},
+"NhQ201902070003": {
+"url": "https://images-assets.nasa.gov/image/NhQ201902070003/NhQ201902070003~large.jpg",
+"credit": "NASA photo, February 7, 2019",
+"title": "Day of Remembrance",
+"about": "June Scobee-Rodgers, widow of Challenger Commander Dick Scobee, right, speaks with NASA Administrator Jim Bridenstine, left, Chuck Resnik, brother of Challenger Mission Specialist Judith Resnik, second left, and Vice President Mike Pence at the Space Shuttle C"
+},
+"NHQ201902070028": {
+"url": "https://images-assets.nasa.gov/image/NHQ201902070028/NHQ201902070028~large.jpg",
+"credit": "NASA photo, February 7, 2019",
+"title": "Day of Remembrance",
+"about": "From left to right, Chuck Resnik, brother of Challenger Mission Specialist Judith Resnik; June Scobee-Rodgers, widow of Challenger Commander Dick Scobee; Kristy Carroll, friend of Space Shuttle Columbia pilot William McCool, daughter Vivian Carroll; Vice Presi"
+},
+"41d-3194": {
+"url": "https://images-assets.nasa.gov/image/41d-3194/41d-3194~large.jpg",
+"credit": "NASA photo, August 30, 1984",
+"title": "41-D crew leaves operations and checkout building at KSC",
+"about": "41D-3194 (30 Aug 1984)--- The six members of the 41-D Discovery crew leave the operations and checkout building at Kennedy Space to marke their way to Launch Pad 39A and a date with space. Leading the group is Henry W. hartsfield Jr., commander. Michael L. Coa"
+},
+"S86-25964": {
+"url": "https://images-assets.nasa.gov/image/S86-25964/S86-25964~large.jpg",
+"credit": "NASA photo, January 24, 1986",
+"title": "Portrait - Astronaut Onizuka, Ellison S.",
+"about": "S86-25964 (31 Jan. 1978) --- Astronaut Ellison S. Onizuka. Photo credit: NASA (NOTE: Astronaut Onizuka lost his life in the Jan. 28, 1986, STS-51L space shuttle Challenger accident, along with six other crew members.)"
+},
+"51c-06-025": {
+"url": "https://images-assets.nasa.gov/image/51c-06-025/51c-06-025~large.jpg",
+"credit": "NASA photo, January 25, 1985",
+"title": "Mission Specialist Ellison Onizuka seated at commander's station",
+"about": "51C-06-025 (24-27 Jan 1985) --- Astronaut Ellison S. Onizuka, mission specialist, studies flight checklist on middeck of Space Shuttle Discovery."
+},
+"S86-26435": {
+"url": "https://images-assets.nasa.gov/image/S86-26435/S86-26435~large.jpg",
+"credit": "NASA photo, February 3, 1986",
+"title": "Family and friend at the Memorial service at JSC for Crew of STS 51-L",
+"about": "Family and friends of the STS 51-L crew prepare to be seated at the Memorial service at JSC. In the center of the view appears to be the family of Astronaut Ellison Onizuka."
+},
+"51c-08-017": {
+"url": "https://images-assets.nasa.gov/image/51c-08-017/51c-08-017~large.jpg",
+"credit": "NASA photo, January 25, 1985",
+"title": "Astronauts Onizuka and Shriver pose in middeck",
+"about": "51C-08-017 (24-27 Jan 1985) --- Astronaut Ellison S. Onizuka, mission specialist, (left) turns 180 degrees near airlock hatch, while Loren J. Shriver, pilot, records verbal mission - pertinent notes. For orientation hold the picture with lockers on right."
+},
+"s85-26185": {
+"url": "https://images-assets.nasa.gov/image/s85-26185/s85-26185~large.jpg",
+"credit": "NASA photo, January 28, 1985",
+"title": "Launch - STS-51C",
+"about": "S85-26185 (24 Jan 1985) --- The Space Shuttle Discovery was photographed following engine ignition with a 35mm camera on the nearby service structure, as the vehicle headed for its third mission in Earth orbit. The five member STS-51C crew aboard consisted of "
+},
+"S85-26933": {
+"url": "https://images-assets.nasa.gov/image/S85-26933/S85-26933~large.jpg",
+"credit": "NASA photo, February 25, 1985",
+"title": "T-38- AIRCRAFT (NASA 909)",
+"about": "S85-26933 (27 Jan 1985) --- An unusual almost-straight-on view of the Space Shuttle Discovery as its main landing gear touches down on the Shuttle landing facility runway at the Kennedy Space Center (KSC). Aboard the spacecraft for the STS-51C mission were ast"
+},
+"WFF-2021-054-005": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-054-005/WFF-2021-054-005~large.jpg",
+"credit": "NASA photo, August 7, 2021",
+"title": "WFF-2021-054-005",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft is seen at sunrise on the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Aug. 7, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted cargo resupply mission w"
+},
+"WFF-2021-054-002": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-054-002/WFF-2021-054-002~large.jpg",
+"credit": "NASA photo, August 7, 2021",
+"title": "WFF-2021-054-002",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft is seen at sunrise on the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Aug. 7, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted cargo resupply mission w"
+},
+"WFF-2021-054-003": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-054-003/WFF-2021-054-003~large.jpg",
+"credit": "NASA photo, August 7, 2021",
+"title": "WFF-2021-054-003",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft is seen at sunrise on the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Aug. 7, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted cargo resupply mission w"
+},
+"WFF-2021-053-011": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-053-011/WFF-2021-053-011~large.jpg",
+"credit": "NASA photo, August 6, 2021",
+"title": "WFF-2021-053-011",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft arrives at the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Friday, Aug. 6,, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted cargo resupply mission wit"
+},
+"WFF-2021-054-004": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-054-004/WFF-2021-054-004~large.jpg",
+"credit": "NASA photo, August 7, 2021",
+"title": "WFF-2021-054-004",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft is seen at sunrise on the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Aug. 7, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted cargo resupply mission w"
+},
+"WFF-2021-050-018": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-050-018/WFF-2021-050-018~large.jpg",
+"credit": "NASA photo, August 6, 2021",
+"title": "WFF-2021-050-018",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft is raised into a vertical position on the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Friday, Aug. 6, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted "
+},
+"WFF-2021-053-012": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-053-012/WFF-2021-053-012~large.jpg",
+"credit": "NASA photo, August 6, 2021",
+"title": "WFF-2021-053-012",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft arrives at the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Friday, Aug. 6,, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted cargo resupply mission wit"
+},
+"S84-39408": {
+"url": "https://images-assets.nasa.gov/image/S84-39408/S84-39408~large.jpg",
+"credit": "NASA photo, August 6, 1984",
+"title": "Portrait - Scobee, Francis R. (Dick)",
+"about": "S84-39408 (6 Aug. 1984) --- Astronaut Francis R. Scobee, commander. Photo credit: NASA (NOTE: Astronaut Scobee died in the STS-51L space shuttle Challenger accident Jan. 28, 1986.)"
+},
+"s78-35293": {
+"url": "https://images-assets.nasa.gov/image/s78-35293/s78-35293~large.jpg",
+"credit": "NASA photo, September 20, 1978",
+"title": "PORTRAIT - ASTRONAUT-CANDIDATE (ASCAN) SCOBEE, FRANCIS R.",
+"about": "S78-35293 (31 Jan 1978) --- Astronaut Francis R. Scobee."
+},
+"S79-32297": {
+"url": "https://images-assets.nasa.gov/image/S79-32297/S79-32297~large.jpg",
+"credit": "NASA photo, May 18, 1979",
+"title": "ASTRONAUT CANDIDATE (ASCAN) SCOBEE, FRANCIS R. - T-38 TRAINER - ELLINGTON AFB (EAFB), TX",
+"about": "ASCAN Francis R. Scobee and T-38 Trainer on Ellington runway prior to leaving on training flight. EAFB, HOUSTON, TX"
+},
+"41c-3002": {
+"url": "https://images-assets.nasa.gov/image/41c-3002/41c-3002~large.jpg",
+"credit": "NASA photo, April 3, 1984",
+"title": "Astronaut Francis R. (Dick) Scobee boards T-38 for trip to KSC",
+"about": "41C-3002 (3 April 1984) --- Astronaut Francis R. (Dick) Scobee, 41-C pilot, is only minutes away from leaving Ellington Air Base in a T-38. Scobee and four other 41-C crewmembers, along with Astronaut John W. Young, are headed for Florida, site of a launch in "
+},
+"41c-07-250": {
+"url": "https://images-assets.nasa.gov/image/41c-07-250/41c-07-250~large.jpg",
+"credit": "NASA photo, April 8, 1984",
+"title": "Candid views of STS-41C crew preparing food on middeck ",
+"about": "Candid views of the STS-41C crew preparing and eating food on the middeck include : Mission pilot Francis R. (Dick) Scobee goes bobbing for a morsel of food from his position on the middeck near the galley. "
+},
+"KSC-20240125-PH-KLS01_0084": {
+"url": "https://images-assets.nasa.gov/image/KSC-20240125-PH-KLS01_0084/KSC-20240125-PH-KLS01_0084~large.jpg",
+"credit": "NASA photo, January 25, 2024",
+"title": "A Day of Remembrance 2024",
+"about": "Kathie Scobee Fulgham, Astronauts Memorial Foundation chair and daughter of Challenger astronaut Francis \u201cDick\u201d Scobee, delivers remarks honoring fallen astronauts who lost their lives while furthering the cause of exploration and discovery during NASA\u2019s annua"
+},
+"KSC-20220127-PH-KLS01_0096": {
+"url": "https://images-assets.nasa.gov/image/KSC-20220127-PH-KLS01_0096/KSC-20220127-PH-KLS01_0096~large.jpg",
+"credit": "NASA photo, January 27, 2022",
+"title": "2022 Day of Remembrance Ceremony",
+"about": "NASA\u2019s Kennedy Space Center in Florida paid tribute to the crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other astronauts who lost their lives while furthering the cause of exploration and discovery, during the agency's Day of Rememb"
+},
+"KSC-20240125-PH-KLS01_0107": {
+"url": "https://images-assets.nasa.gov/image/KSC-20240125-PH-KLS01_0107/KSC-20240125-PH-KLS01_0107~large.jpg",
+"credit": "NASA photo, January 25, 2024",
+"title": "A Day of Remembrance 2024",
+"about": "Burt Summerfield, associate director, management, at NASA\u2019s Kennedy Space Center in Florida, and Kathie Scobee Fugham, chairman of the Astronauts Memorial Foundation and daughter of Commander Francis \u201cDick\u201d Scobee, honor astronauts and astronaut candidates who"
+},
+"KSC-20220127-PH-KLS01_0067": {
+"url": "https://images-assets.nasa.gov/image/KSC-20220127-PH-KLS01_0067/KSC-20220127-PH-KLS01_0067~large.jpg",
+"credit": "NASA photo, January 27, 2022",
+"title": "2022 Day of Remembrance Ceremony",
+"about": "NASA\u2019s Kennedy Space Center in Florida paid tribute to the crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other astronauts who lost their lives while furthering the cause of exploration and discovery, during the agency's Day of Rememb"
+},
+"iss071e419164": {
+"url": "https://images-assets.nasa.gov/image/iss071e419164/iss071e419164~large.jpg",
+"credit": "NASA photo, August 6, 2024",
+"title": "NASA astronauts enter the Cygnus space freighter",
+"about": "iss071e462164 (Aug. 6, 2024) --- NASA astronauts (from left) Jeanette Epps and Matthew Dominick, both Expedition 71 Flight Engineers, are pictured wearing personal protective equipment (PPE) shortly after entering the Northrop Grumman Cygnus space freighter. I"
+},
+"S85-39943": {
+"url": "https://images-assets.nasa.gov/image/S85-39943/S85-39943~large.jpg",
+"credit": "NASA photo, September 10, 1985",
+"title": "Christa McAuliffe meets other STS 51-L crewmembers",
+"about": "S85-39943 (9 Sept. 1985) --- Sharon Christa McAuliffe, STS-51L citizen observer/payload specialist representing the Teacher in Space Program, meets the other STS-51L crew members. The crew members pictured are (l.-r.) astronauts Michael J. Smith, pilot; Ronald"
+},
+"S86-25199": {
+"url": "https://images-assets.nasa.gov/image/S86-25199/S86-25199~large.jpg",
+"credit": "NASA photo, January 8, 1986",
+"title": "STS 51-L crewmembers at Ellington AFB for training flight in T-38",
+"about": "S86-25199 (September 1985) --- Three members of the STS-51L prime crew and a backup crew member walk away from the flight line at nearby Ellington Field following flights in the T-38 jet trainers seen in the background. Sharon Christa McAuliffe (center right),"
+},
+"s26-s-026": {
+"url": "https://images-assets.nasa.gov/image/s26-s-026/s26-s-026~large.jpg",
+"credit": "NASA photo, September 29, 1988",
+"title": "STS-26 Discovery, OV-103, distant air-to-air launch views",
+"about": "S26-S-026 (29 Sept. 1988) --- The STS-26 launch was captured on film from the NASA Shuttle Training Aircraft, piloted by astronaut Daniel C. Brandenstein, chief of JSC's Astronaut Office. Discovery?s mission was the first flight to be flown after the Challenge"
+},
+"S88-42098": {
+"url": "https://images-assets.nasa.gov/image/S88-42098/S88-42098~large.jpg",
+"credit": "NASA photo, July 4, 1988",
+"title": "STS-26 Discovery, Orbiter Vehicle (OV) 103, roll out to KSC LC pad 39B",
+"about": "STS-26 Discovery, Orbiter Vehicle (OV) 103, rolls out to Kennedy Space Center (KSC) launch complex (LC) pad 39B on top of the crawler transporter. OV-103 nears LC pad 39B after a six-hour journey from the vehicle assembly building (VAB). When locked onto the n"
+},
+"8895910": {
+"url": "https://images-assets.nasa.gov/image/8895910/8895910~large.jpg",
+"credit": "NASA photo, September 29, 1988",
+"title": "Space Shuttle Projects",
+"about": "On September 29, 1988, after a 32-month hiatus in the Space Shuttle program that followed the Challenger accident, orbiter Discovery roared upward on the strength of its Marshall-managed solid rocket boosters, external tank, and Space Shuttle main engines."
+},
+"s26-s-030": {
+"url": "https://images-assets.nasa.gov/image/s26-s-030/s26-s-030~large.jpg",
+"credit": "NASA photo, September 29, 1988",
+"title": "STS-26 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC pad 39B",
+"about": "STS-26 Discovery, Orbiter Vehicle (OV) 103, lifts off from mobile launcher platform at Kennedy Space Center (KSC) Launch Complex (LC) pad 39B. Riding atop the orange external tank (ET), OV-103 heads for Earth orbit as the exhaust plumes from the two solid rock"
+},
+"EC88-0197-1": {
+"url": "https://images-assets.nasa.gov/image/EC88-0197-1/EC88-0197-1~large.jpg",
+"credit": "NASA photo, September 29, 1988",
+"title": "Liftoff of STS-26",
+"about": "The Space Shuttle Discovery takes off from Launch Pad 39B at the Kennedy Space Center, Florida, to being Mission STS-26 on 29 September 1988,11:37:00 a.m. EDT. The 26th shuttle mission lasted four days, one hour, zero minutes, and 11 seconds. Discovery landed "
+},
+"05pd1675": {
+"url": "https://images-assets.nasa.gov/image/05pd1675/05pd1675~large.jpg",
+"credit": "NASA photo, July 24, 2005",
+"title": "KSC-05pd-1675",
+"about": "KENNEDY SPACE CENTER, FLA. - At the STS-114 Launch Readiness Press Conference at NASA Kennedy Space Center, NASA Administrator Mike Griffin was pleased to confirm the July 26 launch of Space Shuttle Discovery on the Return to Flight mission STS-114 scheduled f"
+},
+"STS114-S-028": {
+"url": "https://images-assets.nasa.gov/image/STS114-S-028/STS114-S-028~large.jpg",
+"credit": "NASA photo, July 26, 2005",
+"title": "STS-114 launch at KSC",
+"about": "STS114-S-028 (26 July 2005) --- Space Shuttle Discovery and its seven-member crew launched at 10:39 a.m. (EDT) on July 26, 2005 to begin the two-day journey to the international space station on the historic STS-114 Return to Flight mission."
+},
+"STS114-S-024": {
+"url": "https://images-assets.nasa.gov/image/STS114-S-024/STS114-S-024~large.jpg",
+"credit": "NASA photo, July 26, 2005",
+"title": "STS-114 launch at KSC",
+"about": "STS114-S-024 (26 July 2005) --- Space Shuttle Discovery and its seven-member crew launched at 10:39 a.m. (EDT) on July 26, 2005 to begin the two-day journey to the international space station on the historic STS-114 Return to Flight mission."
+},
+"KSC-05pd2381": {
+"url": "https://images-assets.nasa.gov/image/KSC-05pd2381/KSC-05pd2381~large.jpg",
+"credit": "NASA photo, November 1, 2005",
+"title": "KSC-05pd2381",
+"about": "KENNEDY SPACE CENTER, FLA. - Center Director Jim Kennedy (far left) and STS-114 Mission Commander Eileen Collins (center) present a photo of the launch of Discovery to Dr. Thomas Howard, chief medical officer of the V.A. Outpatient Clinic in Viera, Fla. The pr"
+},
+"s26-s-050": {
+"url": "https://images-assets.nasa.gov/image/s26-s-050/s26-s-050~large.jpg",
+"credit": "NASA photo, September 29, 1988",
+"title": "STS-26 Discovery, Orbiter Vehicle (OV) 103, lifts off from KSC LC pad 39B",
+"about": "STS-26 Discovery, Orbiter Vehicle (OV) 103, rises into a cloudy sky and heads for Earth orbit atop the external tank (ET) as exhaust plumes billow from the two solid rocket boosters (SRBs) during liftoff from Kennedy Space Center (KSC) Launch Complex (LC) pad "
+},
+"ksc-88pc-1176": {
+"url": "https://images-assets.nasa.gov/image/ksc-88pc-1176/ksc-88pc-1176~large.jpg",
+"credit": "NASA photo, September 29, 1988",
+"title": "ksc-88pc-1176",
+"about": "NASA employees, their family and friends gather on the NASA causeway over the Banana River, south of Kennedy Space Center, the morning of the launch of STS-26 and the Space Shuttle Discovery. An estimated 1 million people were expected to view the 11:37 a.m. l"
+},
+"KSC-2010-4453B": {
+"url": "https://images-assets.nasa.gov/image/KSC-2010-4453B/KSC-2010-4453B~large.jpg",
+"credit": "NASA photo, July 29, 2010",
+"title": "KSC-2010-4453B",
+"about": "CAPE CANAVERAL, Fla. -- This is a printable version of space shuttle Discovery's orbiter tribute, or OV-103, which hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Discovery\u2019s accomplishments include the first fema"
+},
+"KSC-2010-4453": {
+"url": "https://images-assets.nasa.gov/image/KSC-2010-4453/KSC-2010-4453~large.jpg",
+"credit": "NASA photo, July 29, 2010",
+"title": "KSC-2010-4453",
+"about": "CAPE CANAVERAL, Fla. -- This orbiter tribute of space shuttle Discovery, or OV-103, hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Discovery\u2019s accomplishments include the first female shuttle pilot, Eileen Collin"
+},
+"KSC-2010-4453A": {
+"url": "https://images-assets.nasa.gov/image/KSC-2010-4453A/KSC-2010-4453A~large.jpg",
+"credit": "NASA photo, July 29, 2010",
+"title": "KSC-2010-4453A",
+"about": "CAPE CANAVERAL, Fla. -- This is a version of space shuttle Discovery's orbiter tribute, or OV-103, which hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Discovery\u2019s accomplishments include the first female shuttle"
+},
+"8552138": {
+"url": "https://images-assets.nasa.gov/image/8552138/8552138~large.jpg",
+"credit": "NASA photo, January 8, 1985",
+"title": "Space Shuttle Projects",
+"about": "The crew assigned to the STS-51C mission included (kneeling in front left to right) Loren J. Schriver, pilot; and Thomas K. Mattingly, II, commander. Standing, left to right, are Gary E. Payton, payload specialist; and mission specialists James F. Buchli, and "
+},
+"KSC-2010-4451A": {
+"url": "https://images-assets.nasa.gov/image/KSC-2010-4451A/KSC-2010-4451A~large.jpg",
+"credit": "NASA photo, July 29, 2010",
+"title": "KSC-2010-4451A",
+"about": "CAPE CANAVERAL, Fla. -- This is a version of space shuttle Challenger's orbiter tribute, or OV-099, which hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Challenger's accomplishments include the first night launch"
+},
+"KSC-2010-4451": {
+"url": "https://images-assets.nasa.gov/image/KSC-2010-4451/KSC-2010-4451~large.jpg",
+"credit": "NASA photo, July 29, 2010",
+"title": "KSC-2010-4451",
+"about": "CAPE CANAVERAL, Fla. -- This orbiter tribute of space shuttle Challenger, or OV-099, hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Challenger's accomplishments include the first night launch and first African-Am"
+},
+"KSC-2010-4451B": {
+"url": "https://images-assets.nasa.gov/image/KSC-2010-4451B/KSC-2010-4451B~large.jpg",
+"credit": "NASA photo, July 29, 2010",
+"title": "KSC-2010-4451B",
+"about": "CAPE CANAVERAL, Fla. -- This is a printable version of space shuttle Challenger's orbiter tribute, or OV-099, which hangs in Firing Room 4 of the Launch Control Center at NASA's Kennedy Space Center in Florida. Challenger's accomplishments include the first ni"
+},
+"S82-41355": {
+"url": "https://images-assets.nasa.gov/image/S82-41355/S82-41355~large.jpg",
+"credit": "NASA photo, December 15, 1982",
+"title": "CREW TRAINING (EGRESS) - STS-6 - JSC",
+"about": "S82-41355 (December 1982) --- The four crew members for NASA?s STS-6 mission go through a training exercise in the full-scale engineering mock-up in the shuttle mock-up and integration laboratory at the Johnson Space Center (JSC). Their seating configuration r"
+},
+"8440925": {
+"url": "https://images-assets.nasa.gov/image/8440925/8440925~large.jpg",
+"credit": "NASA photo, February 1, 1984",
+"title": "Space Shuttle Projects",
+"about": "The crew assigned to the STS-41CB (STS-13) mission included (left to right) Robert L. Crippen, commander; Terry J. Hart, mission specialist; James D. Van-Hoften, mission specialist; George D. Nelson, mission specialist; and Francis R. (Dick) Scobee, pilot. Lau"
+},
+"WFF-2021-050-010": {
+"url": "https://images-assets.nasa.gov/image/WFF-2021-050-010/WFF-2021-050-010~large.jpg",
+"credit": "NASA photo, August 6, 2021",
+"title": "WFF-2021-050-010",
+"about": "A Northrop Grumman Antares rocket carrying a Cygnus resupply spacecraft is raised into a vertical position on the Mid-Atlantic Regional Spaceport\u2019s Pad-0A, Friday, Aug. 6, 2021, at NASA's Wallops Flight Facility in Virginia. Northrop Grumman\u2019s 16th contracted "
+},
+"8334113": {
+"url": "https://images-assets.nasa.gov/image/8334113/8334113~orig.jpg",
+"credit": "NASA photo, April 1, 1983",
+"title": "Around Marshall",
+"about": "In February 1980, a satellite called Solar Maximum Mission Spacecraft, or Solar Max, was launched into Earth's orbit. Its primary objective was to provide a detailed study of solar flares, active regions on the Sun's surface, sunspots, and other solar activiti"
+},
+"8334118": {
+"url": "https://images-assets.nasa.gov/image/8334118/8334118~orig.jpg",
+"credit": "NASA photo, April 1, 1983",
+"title": "Around Marshall",
+"about": "In February 1980, a satellite called Solar Maximum Mission Spacecraft, or Solar Max, was launched into Earth's orbit. Its primary objective was to provide a detailed study of solar flares, active regions on the Sun's surface, sunspots, and other solar activiti"
+},
+"8331470": {
+"url": "https://images-assets.nasa.gov/image/8331470/8331470~orig.jpg",
+"credit": "NASA photo, January 7, 1983",
+"title": "Around Marshall",
+"about": "In February 1980, a satellite called Solar Maximum Mission Spacecraft, or Solar Max, was launched into Earth's orbit. Its primary objective was to provide a detailed study of solar flares,active regions on the Sun's surface, sunspots, and other solar activitie"
+},
+"8331481": {
+"url": "https://images-assets.nasa.gov/image/8331481/8331481~orig.jpg",
+"credit": "NASA photo, January 7, 1983",
+"title": "Around Marshall",
+"about": "In February 1980, a satellite called Solar Maximum Mission Spacecraft, or Solar Max, was launched into Earth's orbit. Its primary objective was to provide a detailed study of solar flares, active regions on the Sun's surface, sunspots, and other solar activiti"
+},
+"8331480": {
+"url": "https://images-assets.nasa.gov/image/8331480/8331480~orig.jpg",
+"credit": "NASA photo, January 7, 1983",
+"title": "Around Marshall",
+"about": "In February 1980, a satellite called Solar Maximum Mission Spacecraft, or Solar Max, was launched into Earth's orbit. Its primary objective was to provide a detailed study of solar flares, active regions on the Sun's surface, sunspots, and other solar activiti"
+},
+"KSC-07pd1044": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd1044/KSC-07pd1044~large.jpg",
+"credit": "NASA photo, May 2, 2007",
+"title": "KSC-07pd1044",
+"about": "KENNEDY SPACE CENTER, FLA. -- A train carrying space shuttle reusable solid rocket motor segments from the ATK Launch Systems manufacturing site in Brigham City,Utah, to NASA\u2019s Kennedy Space Center in Florida was derailed May 2. At the site of the train mishap"
+},
+"KSC-07pd3457": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd3457/KSC-07pd3457~large.jpg",
+"credit": "NASA photo, November 27, 2007",
+"title": "KSC-07pd3457",
+"about": "KENNEDY SPACE CENTER, FLA. -- Workers oversee the placement of a solid rocket booster segment onto a railroad car at the railroad yard at NASA's Kennedy Space Center. The spent segment is part of the booster used to launch space shuttle Discovery in October. T"
+},
+"KSC-07pd3464": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd3464/KSC-07pd3464~large.jpg",
+"credit": "NASA photo, November 27, 2007",
+"title": "KSC-07pd3464",
+"about": "KENNEDY SPACE CENTER, FLA. -- Workers at the railroad yard at NASA's Kennedy Space Center stand ready to secure the transportation cover over the solid rocket booster segment that is being transported to Utah. The spent segments are part of the booster used to"
+},
+"KSC-20260408-PH-FMX01_0001": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0001/KSC-20260408-PH-FMX01_0001~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0031": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0031/KSC-20260408-PH-FMX01_0031~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0003": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0003/KSC-20260408-PH-FMX01_0003~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0026": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0026/KSC-20260408-PH-FMX01_0026~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0014": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0014/KSC-20260408-PH-FMX01_0014~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0018": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0018/KSC-20260408-PH-FMX01_0018~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0035": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0035/KSC-20260408-PH-FMX01_0035~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"KSC-20260408-PH-FMX01_0004": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260408-PH-FMX01_0004/KSC-20260408-PH-FMX01_0004~large.jpg",
+"credit": "NASA photo, April 8, 2026",
+"title": "Artemis III SRB Arrival",
+"about": "The solid rocket booster aft skirt segments for NASA\u2019s Artemis III SLS (Space Launch System) rocket arrive at a rail yard near the agency\u2019s Kennedy Space Center in Florida on Wednesday, April 8, 2026. Comprising the bottom of the rocket\u2019s twin, five-segment so"
+},
+"2010-3643": {
+"url": "https://images-assets.nasa.gov/image/2010-3643/2010-3643~large.jpg",
+"credit": "NASA photo, May 28, 2010",
+"title": "KSC-2010-3643",
+"about": "CAPE CANAVERAL, Fla. - The NASA Railroad train transports the last space shuttle solid rocket booster segments over the Indian River on the 13-mile trip from the Jay Jay Rail Yard in Titusville, Fla., to NASA's Kennedy Space Center. Six cars transported the se"
+},
+"2010-3642": {
+"url": "https://images-assets.nasa.gov/image/2010-3642/2010-3642~large.jpg",
+"credit": "NASA photo, May 28, 2010",
+"title": "KSC-2010-3642",
+"about": "CAPE CANAVERAL, Fla. - The NASA Railroad train transports the last space shuttle solid rocket booster segments over the Indian River on the 13-mile trip from the Jay Jay Rail Yard in Titusville, Fla., to NASA's Kennedy Space Center. Six cars transported the se"
+},
+"2010-3641": {
+"url": "https://images-assets.nasa.gov/image/2010-3641/2010-3641~large.jpg",
+"credit": "NASA photo, May 28, 2010",
+"title": "KSC-2010-3641",
+"about": "CAPE CANAVERAL, Fla. - At the Jay Jay Rail Yard in Titusville, Fla., the NASA Railroad train is ready to carry the last space shuttle solid rocket booster segments into NASA's Kennedy Space Center. The white railings on the orange spacer cars ensure clearance "
+},
+"KSC-00pp0813": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0813/KSC-00pp0813~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC-00pp0813",
+"about": "In the Vehicle Assembly Building, workers check the lower segment of a solid rocket booster (SRB) to be mated to the one above. The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC00pp0812": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0812/KSC00pp0812~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC00pp0812",
+"about": "In the Vehicle Assembly Building, workers check two segments of a solid rocket booster (SRB) to be mated. The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC-00pp0812": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0812/KSC-00pp0812~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC-00pp0812",
+"about": "In the Vehicle Assembly Building, workers check two segments of a solid rocket booster (SRB) to be mated. The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC00pp0811": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0811/KSC00pp0811~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC00pp0811",
+"about": "In the Vehicle Assembly Building, workers prepare to mate two segments of a solid rocket booster (SRB). The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC00pp0818": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0818/KSC00pp0818~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC00pp0818",
+"about": "In the Vehicle Assembly Building, workers check the rings on the segments of a solid rocket booster (SRB) after mating them. The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC-00pp0818": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0818/KSC-00pp0818~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC-00pp0818",
+"about": "In the Vehicle Assembly Building, workers check the rings on the segments of a solid rocket booster (SRB) after mating them. The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC00pp0813": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0813/KSC00pp0813~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC00pp0813",
+"about": "In the Vehicle Assembly Building, workers check the lower segment of a solid rocket booster (SRB) to be mated to the one above. The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC00pp0817": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0817/KSC00pp0817~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC00pp0817",
+"about": "In the Vehicle Assembly Building, workers check the rings on the segments of a solid rocket booster (SRB) before mating them.; The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC-00pp0811": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0811/KSC-00pp0811~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC-00pp0811",
+"about": "In the Vehicle Assembly Building, workers prepare to mate two segments of a solid rocket booster (SRB). The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC-00pp0817": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0817/KSC-00pp0817~orig.jpg",
+"credit": "NASA photo, June 27, 2000",
+"title": "KSC-00pp0817",
+"about": "In the Vehicle Assembly Building, workers check the rings on the segments of a solid rocket booster (SRB) before mating them.; The SRB is part of the stack for the STS-92 mission, scheduled for launch Oct. 5 from Launch Pad 39A"
+},
+"KSC-06pd0256": {
+"url": "https://images-assets.nasa.gov/image/KSC-06pd0256/KSC-06pd0256~large.jpg",
+"credit": "NASA photo, February 9, 2006",
+"title": "KSC-06pd0256",
+"about": "KENNEDY SPACE CENTER, FLA. - Inside the Vehicle Assembly Building at NASA's Kennedy Space Center, a solid rocket booster segment (upper left) is mated with the lower segment. The booster is part of the shuttle stack for Discovery and mission STS-121. Launch of"
+},
+"2010-3768": {
+"url": "https://images-assets.nasa.gov/image/2010-3768/2010-3768~large.jpg",
+"credit": "NASA photo, June 8, 2010",
+"title": "KSC-2010-3768",
+"about": "CAPE CANAVERAL, Fla. -- In the Rotation, Processing and Surge Facility, or RSPF, at NASA's Kennedy Space Center in Florida, a worker performs the propellant grain inspection of the final solid rocket booster segments, which is a required safety analysis. The b"
+},
+"2010-3771": {
+"url": "https://images-assets.nasa.gov/image/2010-3771/2010-3771~large.jpg",
+"credit": "NASA photo, June 8, 2010",
+"title": "KSC-2010-3771",
+"about": "CAPE CANAVERAL, Fla. -- In the Rotation, Processing and Surge Facility, or RSPF, at NASA's Kennedy Space Center in Florida, workers perform the propellant grain inspection of the final solid rocket booster segments, which is a required safety analysis. The boo"
+},
+"2010-3766": {
+"url": "https://images-assets.nasa.gov/image/2010-3766/2010-3766~large.jpg",
+"credit": "NASA photo, June 8, 2010",
+"title": "KSC-2010-3766",
+"about": "CAPE CANAVERAL, Fla. -- In the Rotation, Processing and Surge Facility, or RSPF, at NASA's Kennedy Space Center in Florida, workers prepare for the propellant grain inspection of the final solid rocket booster segments, which is a required safety analysis. The"
+},
+"KSC-04pd0074": {
+"url": "https://images-assets.nasa.gov/image/KSC-04pd0074/KSC-04pd0074~large.jpg",
+"credit": "NASA photo, January 28, 2004",
+"title": "KENNEDY SPACE CENTER, FLA. -  The new Florida license plate honoring the fallen astronauts of Challenger and C",
+"about": "KENNEDY SPACE CENTER, FLA. - The new Florida license plate honoring the fallen astronauts of Challenger and Columbia is unveiled at the KSC Visitor Complex, in front of the Space Memorial Mirror. Participants in the dedication included (from left) Susan Berry,"
+},
+"KSC-2011-1210": {
+"url": "https://images-assets.nasa.gov/image/KSC-2011-1210/KSC-2011-1210~large.jpg",
+"credit": "NASA photo, January 27, 2011",
+"title": "KSC-2011-1210",
+"about": "CAPE CANAVERAL, Fla. -- A flag flies at half-staff near the Space Mirror Memorial at the Kennedy Space Center Visitor Complex in Florida during a Day of Remembrance wreath laying ceremony to honor members of the NASA family who lost their lives while furtherin"
+},
+"KSC-2009-1427": {
+"url": "https://images-assets.nasa.gov/image/KSC-2009-1427/KSC-2009-1427~large.jpg",
+"credit": "NASA photo, January 29, 2009",
+"title": "KSC-2009-1427",
+"about": "CAPE CANAVERAL, Fla. \u2013 Near the Space Mirror Memorial at NASA's Kennedy Space Center Visitor Complex, a large plaque commemorates the crews of Apollo 1 and space shuttles Challenger and Columbia who lost their lives while furthering the cause of exploration an"
+},
+"KSC-20260122-PH-KLS02_0133": {
+"url": "https://images-assets.nasa.gov/image/KSC-20260122-PH-KLS02_0133/KSC-20260122-PH-KLS02_0133~large.jpg",
+"credit": "NASA photo, January 22, 2026",
+"title": "Day of Remembrance",
+"about": "NASA\u2019s Day of Remembrance is marked by a memorial wreath placed before the Space Mirror Memorial at the Kennedy Space Center Visitor Complex on Thursday, Jan. 22, 2026. The mirror was dedicated in 1991 to honor all astronauts who lost their lives on missions o"
+},
+"KSC-06pd0190": {
+"url": "https://images-assets.nasa.gov/image/KSC-06pd0190/KSC-06pd0190~large.jpg",
+"credit": "NASA photo, January 28, 2006",
+"title": "KSC-06pd0190",
+"about": "KENNEDY SPACE CENTER, FLA. \u2014 During the Challenger memorial ceremony held Jan. 28 in front of the Space Memorial Mirror at NASA Kennedy Space Center\u2019s Visitor Complex, Center Director Jim Kennedy talks to visitors. Others participating in the ceremony are Dr. "
+},
+"KSC-20210128-PH-KLS01_0055": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0055/KSC-20210128-PH-KLS01_0055~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"KSC-20230126-PH-KLS01_0228": {
+"url": "https://images-assets.nasa.gov/image/KSC-20230126-PH-KLS01_0228/KSC-20230126-PH-KLS01_0228~large.jpg",
+"credit": "NASA photo, January 26, 2023",
+"title": "Day of Remembrance 2023",
+"about": "Kennedy Space Center workers and guests placed flowers at the Space Mirror Memorial at the Kennedy Space Center Visitor Complex in Florida during the Day of Remembrance on Jan. 26, 2023. The event honored the crews of Apollo 1 and space shuttles Challenger and"
+},
+"KSC-20210128-PH-KLS01_0237": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0237/KSC-20210128-PH-KLS01_0237~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"KSC-20210128-PH-KLS01_0186": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0186/KSC-20210128-PH-KLS01_0186~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"KSC-20210128-PH-KLS01_0178": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0178/KSC-20210128-PH-KLS01_0178~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"KSC-20210128-PH-KLS01_0044": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0044/KSC-20210128-PH-KLS01_0044~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"KSC-20230126-PH-KLS01_0147": {
+"url": "https://images-assets.nasa.gov/image/KSC-20230126-PH-KLS01_0147/KSC-20230126-PH-KLS01_0147~large.jpg",
+"credit": "NASA photo, January 26, 2023",
+"title": "Day of Remembrance 2023",
+"about": "Kennedy Space Center workers and guests place flowers at the Space Mirror Memorial at the Kennedy Space Center Visitor Complex in Florida during the Day of Remembrance on Jan. 26, 2023. The event honored the crews of Apollo 1 and space shuttles Challenger and "
+},
+"KSC-20210128-PH-KLS01_0198": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0198/KSC-20210128-PH-KLS01_0198~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"KSC-20210128-PH-KLS01_0195": {
+"url": "https://images-assets.nasa.gov/image/KSC-20210128-PH-KLS01_0195/KSC-20210128-PH-KLS01_0195~large.jpg",
+"credit": "NASA photo, January 28, 2021",
+"title": "A Day of Remembrance 2021",
+"about": "The crews of Apollo 1 and space shuttles Challenger and Columbia, as well as other fallen astronauts who lost their lives in the name of space exploration and discovery, are honored by NASA Kennedy Space Center employees and guests with a ceremony at the Kenne"
+},
+"iss050e033912": {
+"url": "https://images-assets.nasa.gov/image/iss050e033912/iss050e033912~large.jpg",
+"credit": "NASA photo, January 21, 2017",
+"title": "iss050e033912",
+"about": "iss050e033912 (01/21/2017) --- A soccer ball originally packed onto space shuttle Challenger in 1986 is now orbiting the Earth on board the International Space Station, 31 years later. The soccer ball was signed and presented to NASA astronaut Ellison Onizuka "
+},
+"s118e07308": {
+"url": "https://images-assets.nasa.gov/image/s118e07308/s118e07308~large.jpg",
+"credit": "NASA photo, August 15, 2007",
+"title": "View of Morgan in the MDDK during STS-118/Expedition 15 Joint Operations",
+"about": "S118-E-07308 (15 Aug. 2007) --- Astronaut Barbara R. Morgan, STS-118 mission specialist, looks over procedures checklists on the middeck of Space Shuttle Endeavour while docked with the International Space Station."
+},
+"s118e09271": {
+"url": "https://images-assets.nasa.gov/image/s118e09271/s118e09271~large.jpg",
+"credit": "NASA photo, August 18, 2007",
+"title": "View of MS Morgan in the MDDK during STS-118",
+"about": "S118-E-09271 (18 Aug. 2007) --- Astronaut Barbara R. Morgan, STS-118 mission specialist, pauses for a photo while holding a still camera on the middeck of Space Shuttle Endeavour."
+},
+"s118e05506": {
+"url": "https://images-assets.nasa.gov/image/s118e05506/s118e05506~large.jpg",
+"credit": "NASA photo, July 14, 2007",
+"title": "View of Morgan working in the MDDK during STS-118",
+"about": "S118-E-05506 (9 Aug. 2007) --- Astronaut Barbara R. Morgan, STS-118 mission specialist, smiles for the camera while working on the middeck of Space Shuttle Endeavour during flight day two activities."
+},
+"s118e10126": {
+"url": "https://images-assets.nasa.gov/image/s118e10126/s118e10126~large.jpg",
+"credit": "NASA photo, August 20, 2007",
+"title": "View of STS-118 MS Morgan posing with Basil Seeds in the MDDK of the Shuttle Endeavour",
+"about": "S118-E-10126 (20 Aug. 2007) --- Astronaut Barbara R. Morgan, STS-118 mission specialist, smiles for a photo as she floats on the middeck of the Space Shuttle Endeavour."
+},
+"iss015e22166": {
+"url": "https://images-assets.nasa.gov/image/iss015e22166/iss015e22166~large.jpg",
+"credit": "NASA photo, August 12, 2007",
+"title": "Morgan in the aft FD on Space Shuttle Endeavor during Joint Operations",
+"about": "ISS015-E-22166 (12 Aug. 2007) --- Astronaut Barbara R. Morgan, STS-118 mission specialist, smiles for a photo near the aft flight deck of Space Shuttle Endeavour while docked with the International Space Station."
+},
+"iss015e22186": {
+"url": "https://images-assets.nasa.gov/image/iss015e22186/iss015e22186~large.jpg",
+"credit": "NASA photo, August 12, 2007",
+"title": "Morgan works controls in the aft FD during Joint Operations",
+"about": "ISS015-E-22186 (12 Aug. 2007) --- Astronaut Barbara R. Morgan, STS-118 mission specialist, uses a computer on the aft flight deck of Space Shuttle Endeavour while docked with the International Space Station."
+},
+"jsc2007e03712": {
+"url": "https://images-assets.nasa.gov/image/jsc2007e03712/jsc2007e03712~large.jpg",
+"credit": "NASA photo, January 19, 2007",
+"title": "Meet an Astronaut Day at Space Center Houston with STS-118 astronauts",
+"about": "JSC2007-E-03712 (19 Jan. 2007) --- Educator astronaut Barbara R. Morgan speaks with students during Space Center Houston's \"Meet an Astronaut Day\" on Jan. 19. Morgan has been named as a crew member for the STS-118 mission, scheduled to launch in the summer of "
+},
+"jsc2007e03715": {
+"url": "https://images-assets.nasa.gov/image/jsc2007e03715/jsc2007e03715~large.jpg",
+"credit": "NASA photo, January 19, 2007",
+"title": "Meet an Astronaut Day at Space Center Houston with STS-118 astronauts",
+"about": "JSC2007-E-03715 (19 Jan. 2007) --- Barbara R. Morgan, educator astronaut, is pictured with a number of students during a demonstration at Space Center Houston. Morgan has been named as a crew member for the STS-118 mission, scheduled to launch in the summer of"
+},
+"jsc2007e03703": {
+"url": "https://images-assets.nasa.gov/image/jsc2007e03703/jsc2007e03703~large.jpg",
+"credit": "NASA photo, January 19, 2007",
+"title": "Meet an Astronaut Day at Space Center Houston with STS-118 astronauts",
+"about": "JSC2007-E-03703 (19 Jan. 2007) --- Barbara R. Morgan, educator astronaut, is pictured during a demonstration at Space Center Houston. Morgan has been named as a crew member for the STS-118 mission, scheduled to launch in the summer of 2007."
+},
+"KSC-03pd1198": {
+"url": "https://images-assets.nasa.gov/image/KSC-03pd1198/KSC-03pd1198~large.jpg",
+"credit": "NASA photo, April 22, 2003",
+"title": "KSC-03pd1198",
+"about": "KENNEDY SPACE CENTER, FLA. - In the Space Station Processing Facility, the STS-118 crew take part in training on equipment for their mission. Mission Specialist Barbara Morgan (above) looks at equipment. Below are STS-119 Mission Specialist Carlos Noriega (lef"
+},
+"KSC-07pd2002": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd2002/KSC-07pd2002~large.jpg",
+"credit": "NASA photo, July 19, 2007",
+"title": "KSC-07pd2002",
+"about": "KENNEDY SPACE CENTER, Fla. -- After practicing emergency egress from Launch Pad 39A, STS-118 Mission Specialists Barbara R. Morgan and Dave Williams relax their launch and entry suits. Morgan joined NASA's Teacher in Space program in 1985 and was selected as a"
+},
+"KSC-07pd2003": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd2003/KSC-07pd2003~large.jpg",
+"credit": "NASA photo, July 19, 2007",
+"title": "KSC-07pd2003",
+"about": "KENNEDY SPACE CENTER, Fla. -- After practicing emergency egress from Launch Pad 39A, STS-118 Mission Specialist Barbara R. Morgan and Commander Scott Kelly relax for a moment. Morgan, who is making her first space flight, joined NASA's Teacher in Space program"
+},
+"KSC-07pd1967": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd1967/KSC-07pd1967~large.jpg",
+"credit": "NASA photo, July 19, 2007",
+"title": "KSC-07pd1967",
+"about": "KENNEDY SPACE CENTER, Fla. -- STS-118 Mission Specialist Barbara R. Morgan finishes suitup for the simulated launch countdown that concludes the terminal countdown demonstration test, or TCDT. Morgan joined NASA's Teacher in Space program in 1985 and was selec"
+},
+"s118e09187": {
+"url": "https://images-assets.nasa.gov/image/s118e09187/s118e09187~large.jpg",
+"credit": "NASA photo, August 18, 2007",
+"title": "View of Crewmembers in the SM during STS-118/Expedition 15 Farewell Ceremony",
+"about": "S118-E-09187 (18 Aug. 2007) --- The STS-118 and Expedition 15 crews gather for a farewell ceremony in the Zvezda Service Module of the International Space Station. Pictured are astronauts Barbara R. Morgan (foreground), Tracy Caldwell (left) and Rick Mastracch"
+},
+"201305200005HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200005HQ/201305200005HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "NASA Administrator Charles Bolden announces during a National Tribute to Sally Ride that NASA is recognizing Ride, first American woman in space, by renaming a camera aboard the International Space Station the Sally Ride EarthKAM and that President Obama will "
+},
+"201305200006HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200006HQ/201305200006HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "NASA Administrator Charles Bolden announces during a National Tribute to Sally Ride that NASA is recognizing Ride, first American woman in space, by renaming a camera aboard the International Space Station the Sally Ride EarthKAM and that President Obama will "
+},
+"201305200012HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200012HQ/201305200012HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "Co-Founder of Sally Ride Science Karen Flammer talks about educational outreach programs for NASA, ISS EarthKAM, and Grail MoonKAM during the National Tribute to Sally Ride at the John F. Kennedy Center for the Performing Arts, Monday, May 20, 2013 in Washingt"
+},
+"201305200010HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200010HQ/201305200010HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "U.S. Senator Barbara Mikulski, D-Md., shares how astronaut Sally Ride changed STEM education and policy during the National Tribute to Sally Ride at the John F. Kennedy Center for the Performing Arts, Monday, May 20, 2013 in Washington. Photo Credit: (NASA/Bil"
+},
+"201305200011HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200011HQ/201305200011HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "U.S. Senator Barbara Mikulski, D-Md., shares how astronaut Sally Ride changed STEM education and policy during the National Tribute to Sally Ride at the John F. Kennedy Center for the Performing Arts, Monday, May 20, 2013 in Washington. Photo Credit: (NASA/Bil"
+},
+"201305200004HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200004HQ/201305200004HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "Sen. Barbara Mikulski, D-Md., left, talks with Tam O'Shaughnessy, Sally Ride's life partner and chair, board of directors of Sally Ride Science, prior to the National Tribute to Sally Ride at the John F. Kennedy Center for the Performing Arts, Monday, May 20, "
+},
+"201305170011HQ": {
+"url": "https://images-assets.nasa.gov/image/201305170011HQ/201305170011HQ~large.jpg",
+"credit": "NASA photo, May 17, 2013",
+"title": "Sally Ride Women in Science Panel",
+"about": "Sally Ride's life partner, Tam O'Shaughnessy, Chair of the Board of Sally Ride Science, talks during a program titled \"Sally Ride: How Her Historic Space Mission Opened Doors for Women in Science\" held on Friday, May 17, 2013 at the National Air and Space Muse"
+},
+"201305200015HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200015HQ/201305200015HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "Craig Barrett, retired CEO and Chairman of Intel, speaks of Sally Ride's impact on support for STEM education in corporate America as Alice Zhao, Harvard University student looks on during the National Tribute to Sally Ride at the John F. Kennedy Center for th"
+},
+"201305200009HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200009HQ/201305200009HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "NASA's Associate Administrator for Education and former astronaut Leland Melvin and former astronaut and space shuttle commander Pam Melroy, speak about Sally Ride's impact on the astronaut corps, the space program and beyond during a National Tribute to Sally"
+},
+"201305200013HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200013HQ/201305200013HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "Damian Kulash of OK Go performs \"All Is Not Lost\" during the National Tribute to Sally Ride at the John F. Kennedy Center for the Performing Arts, Monday, May 20, 2013 in Washington. Photo Credit: (NASA/Bill Ingalls)"
+},
+"201305200007HQ": {
+"url": "https://images-assets.nasa.gov/image/201305200007HQ/201305200007HQ~large.jpg",
+"credit": "NASA photo, May 20, 2013",
+"title": "Sally Ride Tribute",
+"about": "Miles O'Brien of PBS serves as master of ceremonies during a National Tribute to Sally Ride at the John F. Kennedy Center for the Performing Arts, Monday, May 20, 2013 in Washington. Photo Credit: (NASA/Bill Ingalls)"
+},
+"KSC-20230615-PH-JBS01-0075": {
+"url": "https://images-assets.nasa.gov/image/KSC-20230615-PH-JBS01-0075/KSC-20230615-PH-JBS01-0075~large.jpg",
+"credit": "NASA photo, June 15, 2015",
+"title": "Sally Ride Panel Discussion",
+"about": "Bear Ride, the sister of pioneering astronaut Sally Ride, speaks during \u201cThe Legacy of Sally Ride: The First American Woman in Space\u201d event at Kennedy Space Center in Florida on June 15, 2023. Forty years ago, Ride made her trailblazing flight into space. A he"
+},
+"KSC-20230615-PH-JBS01-0042": {
+"url": "https://images-assets.nasa.gov/image/KSC-20230615-PH-JBS01-0042/KSC-20230615-PH-JBS01-0042~large.jpg",
+"credit": "NASA photo, June 15, 2015",
+"title": "Sally Ride Panel Discussion",
+"about": "NASA Chief Historian Brian Odom moderates \u201cThe Legacy of Sally Ride: The First American Woman in Space\u201d event at Kennedy Space Center in Florida on June 15, 2023. Forty years ago, Ride made her trailblazing flight into space. A hero to millions, Ride was a ste"
+},
+"KSC-20230615-PH-JBS01-0102": {
+"url": "https://images-assets.nasa.gov/image/KSC-20230615-PH-JBS01-0102/KSC-20230615-PH-JBS01-0102~large.jpg",
+"credit": "NASA photo, June 15, 2015",
+"title": "Sally Ride Panel Discussion",
+"about": "Tam O\u2019Shaughnessy, center (on the monitor), speaks during \u201cThe Legacy of Sally Ride: The First American Woman in Space\u201d event at Kennedy Space Center in Florida on June 15, 2023. O\u2019Shaughnessy was Ride\u2019s lifetime partner for 27 years, until the pioneering astr"
+},
+"KSC-2013-3546": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3546/KSC-2013-3546~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3546",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled aircraft flies during a competition with a unique set of sensors and software to conduct a mock search-and-rescue operation. The aircraft was assembled by a team of engineers from NASA's Marshall Space Flight Center. "
+},
+"6973609": {
+"url": "https://images-assets.nasa.gov/image/6973609/6973609~large.jpg",
+"credit": "NASA photo, March 1, 1969",
+"title": "Saturn Apollo Program",
+"about": "This in an aerial view (looking north) of a Lunar Roving Vehicle (LRV), often referrd to as \u201cMoonbuggy\u201d, simulator area built at the Marshall Space Flight Center (MSFC) where tesing was performed. The LRV was developed under the direction of MSFC to provide as"
+},
+"6973607": {
+"url": "https://images-assets.nasa.gov/image/6973607/6973607~large.jpg",
+"credit": "NASA photo, March 1, 1969",
+"title": "Saturn Apollo Program",
+"about": "This in an aerial view (looking west) of a Lunar Roving Vehicle (LRV), often referred to as \u201cMoonbuggy\u201d, simulator area built at the Marshall Space Flight Center (MSFC) where tesing was performed. The LRV was developed under the direction of MSFC to provide as"
+},
+"KSC-2013-3547": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3547/KSC-2013-3547~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3547",
+"about": "CAPE CANAVERAL, Fla. \u2013 An engineer from NASA's Marshall Space Flight Center watches the landing of remote-controlled aircraft. The aircraft is equipped with a unique set of sensors and software and was assembled by a team of engineers for a competition at the "
+},
+"KSC-2013-3545": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3545/KSC-2013-3545~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3545",
+"about": "CAPE CANAVERAL, Fla. \u2013 An engineer from NASA's Marshall Space Flight Center prep a remote-controlled aircraft for take-off. The aircraft is equipped with a unique set of sensors and software and was assembled by a team of engineers for a competition at the age"
+},
+"KSC-2013-3544": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3544/KSC-2013-3544~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3544",
+"about": "CAPE CANAVERAL, Fla. \u2013 Engineers from NASA's Marshall Space Flight Center prep a remote-controlled aircraft for take-off. The aircraft is equipped with a unique set of sensors and software and was assembled by a team of engineers for a competition at the agenc"
+},
+"KSC-2013-3533": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3533/KSC-2013-3533~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3533",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled helicopter with a unique set of sensors and software assembled by a team of engineers from NASA's Johnson Space Center prepares to fly in a competition at the agency's Kennedy Space Center. Teams from Johnson, Kennedy"
+},
+"KSC-2013-3542": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3542/KSC-2013-3542~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3542",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled aircraft flies during a competition with a unique set of sensors and software to conduct a mock search-and-rescue operation. The aircraft was assembled by a team of engineers from NASA's Kennedy Space Center. Teams fr"
+},
+"KSC-2013-3541": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3541/KSC-2013-3541~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3541",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled aircraft flies during a competition with a unique set of sensors and software to conduct a mock search-and-rescue operation. The aircraft was assembled by a team of engineers from NASA's Kennedy Space Center. Teams fr"
+},
+"KSC-2013-3537": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3537/KSC-2013-3537~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3537",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled helicopter with a unique set of sensors and software assembled by a team of engineers from NASA's Johnson Space Center flies in a competition at the agency's Kennedy Space Center. Teams from Johnson, Kennedy and Marsh"
+},
+"KSC-2013-3535": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3535/KSC-2013-3535~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3535",
+"about": "CAPE CANAVERAL, Fla. \u2013 Engineers from NASA's Johnson Space Center fly a remote-controlled helicopter equipped with a unique set of sensors and software during a competition at the agency's Kennedy Space Center. Teams from Johnson, Kennedy and Marshall Space Fl"
+},
+"KSC-2013-3540": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3540/KSC-2013-3540~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3540",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled aircraft takes off during a competition with a unique set of sensors and software to conduct a mock search-and-rescue operation. The aircraft was assembled by a team of engineers from NASA's Kennedy Space Center. Team"
+},
+"KSC-2013-3536": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3536/KSC-2013-3536~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3536",
+"about": "CAPE CANAVERAL, Fla. \u2013 A remote-controlled helicopter with a unique set of sensors and software assembled by a team of engineers from NASA's Johnson Space Center flies in a competition at the agency's Kennedy Space Center. Teams from Johnson, Kennedy and Marsh"
+},
+"KSC-2013-3534": {
+"url": "https://images-assets.nasa.gov/image/KSC-2013-3534/KSC-2013-3534~large.jpg",
+"credit": "NASA photo, September 11, 2013",
+"title": "KSC-2013-3534",
+"about": "CAPE CANAVERAL, Fla. \u2013 Engineers fine-tune a remote-controlled helicopter before it takes off. The helicopter is equipped with a unique set of sensors and software and was assembled by a team of engineers from NASA's Johnson Space Center for a competition at t"
+},
+"8903737": {
+"url": "https://images-assets.nasa.gov/image/8903737/8903737~large.jpg",
+"credit": "NASA photo, January 20, 1989",
+"title": "Space Shuttle Projects",
+"about": "This photograph shows a static firing test of the Solid Rocket Qualification Motor-8 (QM-8) at the Morton Thiokol Test Site in Wasatch, Utah. The twin solid rocket boosters provide the majority of thrust for the first two minutes of flight, about 5.8 million p"
+},
+"7997301": {
+"url": "https://images-assets.nasa.gov/image/7997301/7997301~large.jpg",
+"credit": "NASA photo, July 13, 1979",
+"title": "Space Shuttle Projects",
+"about": "This is a photograph of the solid rocket booster's (SRB's) Qualification Motor-1 (QM-1) being prepared for a static firing in a test stand at the Morton Thiokol Test Site in Wasatch, Utah, showing the aft end of the booster. The twin boosters provide the major"
+},
+"Christa-McAuliffe_B-Roll-Resource-Reel_mp4": {
+"look": "https://archive.org/download/Christa-McAuliffe_B-Roll-Resource-Reel.mp4/Christa-McAuliffe_B-Roll-Resource-Reel.ia.mp4",
+"url": "https://archive.org/download/Christa-McAuliffe_B-Roll-Resource-Reel.mp4/Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"of": "['jsc-pao-video-collection', 'nasa']",
+"credit": "NASA film, 2018",
+"title": "Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"page": "https://archive.org/details/Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"licence": "",
+"maker": "john.l.stoll@nasa.gov",
+"sec": 583
+},
+"51-L_challenger_investigation": {
+"look": "https://archive.org/download/51-L_challenger_investigation/51-L_challenger_investigation.mp4",
+"url": "https://archive.org/download/51-L_challenger_investigation/51-L_challenger_investigation.mp4",
+"of": "['avgeeks', 'ephemera', 'nasa', 'spaceshuttlegallery']",
+"credit": "NASA film",
+"title": "STS-51L: Challenger Investigation",
+"page": "https://archive.org/details/51-L_challenger_investigation",
+"licence": "",
+"maker": "NASA",
+"sec": 1745
+},
+"return_to_space": {
+"look": "https://archive.org/download/return_to_space/return_to_space.mp4",
+"url": "https://archive.org/download/return_to_space/return_to_space.mp4",
+"of": "['avgeeks', 'ephemera', 'nasa', 'spaceshuttlegallery']",
+"credit": "NASA film, 1988",
+"title": "Return To Space: STS-26",
+"page": "https://archive.org/details/return_to_space",
+"licence": "",
+"maker": "NASA",
+"sec": 869
+},
+"STS51-L_Memorial_Service": {
+"look": "https://archive.org/download/STS51-L_Memorial_Service/STS51-L_Memorial_Service_803129.mp4",
+"url": "https://archive.org/download/STS51-L_Memorial_Service/STS51-L_Memorial_Service_803129.mp4",
+"of": "['jsc-pao-video-collection', 'nasa']",
+"credit": "NASA film",
+"title": "STS51-L_Memorial_Service",
+"page": "https://archive.org/details/STS51-L_Memorial_Service",
+"licence": "",
+"maker": "",
+"sec": 4084
+},
+"25_years_of_progress_13_space_shuttle_matures": {
+"look": "https://archive.org/download/25_years_of_progress_13_space_shuttle_matures/25_years_of_progress_13_space_shuttle_matures.mp4",
+"url": "https://archive.org/download/25_years_of_progress_13_space_shuttle_matures/25_years_of_progress_13_space_shuttle_matures.mp4",
+"of": "['avgeeks', 'ephemera']",
+"credit": "NASA film, 1983",
+"title": "25 Years of Progress, Episode 13: Space Shuttle Matures",
+"page": "https://archive.org/details/25_years_of_progress_13_space_shuttle_matures",
+"licence": "",
+"maker": "NASA",
+"sec": 1706
+},
+"Challenger-Center-Videos_Christas-Lost-Lessons": {
+"look": "https://archive.org/download/Challenger-Center-Videos_Christas-Lost-Lessons/jsc2019m000134-Christas_Lost_Lessons_Newtons_Laws_MXF.mp4",
+"url": "https://archive.org/download/Challenger-Center-Videos_Christas-Lost-Lessons/jsc2019m000134-Christas_Lost_Lessons_Newtons_Laws_MP4.mp4",
+"of": "['jsc-pao-video-collection', 'nasa']",
+"credit": "NASA film, 2019",
+"title": "Challenger-Center-Videos_Christas-Lost-Lessons",
+"page": "https://archive.org/details/Challenger-Center-Videos_Christas-Lost-Lessons",
+"licence": "",
+"maker": "john.l.stoll@nasa.gov",
+"sec": 242
+}
+}

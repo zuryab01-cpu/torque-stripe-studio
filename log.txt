@@ -1,0 +1,33 @@
+film-id Christa-McAuliffe_B-Roll-Resource-Reel.mp4 1
+film-id 51-L_challenger_investigation 1
+film-id return_to_space 1
+film-id STS51-L_Memorial_Service 1
+film-id 25_years_of_progress_13_space_shuttle_matures 1
+film-id Challenger-Center-Videos_Christas-Lost-Lessons 1
+photo STS-51L crew training 14
+photo STS-51L launch Challenger January 28 1986 6
+photo Christa McAuliffe zero gravity training 3
+photo Christa McAuliffe Barbara Morgan 14
+photo Presidential Commission Challenger accident 6
+photo Challenger solid rocket booster recovery 1986 2
+photo STS-51L memorial service 2
+photo Gregory Jarvis payload specialist 14
+photo Judith Resnik 14
+photo Ronald McNair saxophone 0
+photo Ellison Onizuka 14
+photo Francis Scobee 14
+photo Michael J. Smith 51L pilot 8
+photo STS-26 Discovery launch 14
+photo STS-51C Discovery January 1985 1
+photo STS-6 Challenger first launch 14
+photo solid rocket booster segments train 14
+photo solid rocket booster segments mate Vehicle Assembly Building 14
+photo Space Mirror Memorial Challenger 14
+photo soccer ball Challenger space station 1
+photo Barbara Morgan STS-118 14
+photo Sally Ride 14
+photo Challenger first black smoke solid rocket booster 0
+photo Marshall Space Flight Center aerial 14
+photo Challenger rollout pad 39B 0
+photo solid rocket motor static test Utah 2
+205 photos 6 films
