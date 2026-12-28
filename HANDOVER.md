@@ -44,8 +44,8 @@ If you know good official films, write them into `find.txt` in the same folder: 
 
 The films use one voice, recorded in Voice Studio by hand. The studio never puts another voice in its place.
 
-1. The first run stops at the voice and lists the recordings it needs. Their texts come from `python -m studio.film script content/episodes/012-my-film`.
-2. Record each text and give the file the name from the list.
+1. The first run stops at the voice and lists the recordings it needs. Their texts are in the film's folder under `record`.
+2. Record each text exactly as it is and name the file like the text, without the number in front (`03-rocha-1a2b3c.txt` becomes `rocha-1a2b3c.mp3`).
 3. Open **Releases**, open the draft `012-my-film-voice` (make it if it is not there: a draft with exactly that tag), and drop the files in.
 4. Write `012-my-film film` into `ci/auto.txt` and save. The pictures are kept, so only the film is built.
 
