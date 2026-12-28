@@ -1,0 +1,346 @@
+{
+"bridge-layout": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/bridge-layout.jpg",
+"local": "content/episodes/006-elfaro/real/bridge-layout.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=24",
+"title": "Figure 4",
+"licence": "Printed in a US government report"
+},
+"old-bahama": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/old-bahama.jpg",
+"local": "content/episodes/006-elfaro/real/old-bahama.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=27",
+"title": "Figure 5",
+"licence": "Printed in a US government report"
+},
+"track-map": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/track-map.jpg",
+"local": "content/episodes/006-elfaro/real/track-map.jpg",
+"credit": "NTSB report, 2017. Base map: Google Earth",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=32",
+"title": "Figure 6",
+"licence": "Printed in a US government report"
+},
+"ship-drawing": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/ship-drawing.jpg",
+"local": "content/episodes/006-elfaro/real/ship-drawing.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=49",
+"title": "Figure 9",
+"licence": "Printed in a US government report"
+},
+"lube-drawing": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/lube-drawing.jpg",
+"local": "content/episodes/006-elfaro/real/lube-drawing.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=55",
+"title": "Figure 11",
+"licence": "Printed in a US government report"
+},
+"lube-tilt": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/lube-tilt.jpg",
+"local": "content/episodes/006-elfaro/real/lube-tilt.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=202",
+"title": "Figure 64",
+"licence": "Printed in a US government report"
+},
+"fire-pipe": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/fire-pipe.jpg",
+"local": "content/episodes/006-elfaro/real/fire-pipe.jpg",
+"credit": "From the NTSB report, sister ship El Yunque",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=62",
+"title": "Figure 14",
+"licence": "Printed in a US government report"
+},
+"list-sim": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/list-sim.jpg",
+"local": "content/episodes/006-elfaro/real/list-sim.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=176",
+"title": "Figure 61",
+"licence": "Printed in a US government report"
+},
+"suit": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/suit.jpg",
+"local": "content/episodes/006-elfaro/real/suit.jpg",
+"credit": "U.S. Coast Guard / NTSB photo, 2015",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=141",
+"title": "Figure 54",
+"licence": "Printed in a US government report"
+},
+"bvs-screen": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/bvs-screen.jpg",
+"local": "content/episodes/006-elfaro/real/bvs-screen.jpg",
+"credit": "Weather program BVS, from the NTSB report",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=116",
+"title": "Figure 40",
+"licence": "Printed in a US government report"
+},
+"bvs-compare": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/bvs-compare.jpg",
+"local": "content/episodes/006-elfaro/real/bvs-compare.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=119",
+"title": "Figure 42",
+"licence": "Printed in a US government report"
+},
+"joaquin-danger": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/joaquin-danger.jpg",
+"local": "content/episodes/006-elfaro/real/joaquin-danger.jpg",
+"credit": "NOAA National Hurricane Center, 2015",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=111",
+"title": "Figure 39",
+"licence": "Printed in a US government report"
+},
+"joaquin-track": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/joaquin-track.jpg",
+"local": "content/episodes/006-elfaro/real/joaquin-track.jpg",
+"credit": "NOAA National Hurricane Center, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=122",
+"title": "Figure 45",
+"licence": "Printed in a US government report"
+},
+"joaquin-forecasts": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/joaquin-forecasts.jpg",
+"local": "content/episodes/006-elfaro/real/joaquin-forecasts.jpg",
+"credit": "NOAA National Hurricane Center, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=123",
+"title": "Figure 46",
+"licence": "Printed in a US government report"
+},
+"joaquin-sat": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/joaquin-sat.jpg",
+"local": "content/episodes/006-elfaro/real/joaquin-sat.jpg",
+"credit": "DMSP satellite image, NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=121",
+"title": "Figure 44",
+"licence": "Printed in a US government report"
+},
+"opportunities": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/opportunities.jpg",
+"local": "content/episodes/006-elfaro/real/opportunities.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=220",
+"title": "Figure 66",
+"licence": "Printed in a US government report"
+},
+"search-lifeboat": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/search-lifeboat.jpg",
+"local": "content/episodes/006-elfaro/real/search-lifeboat.jpg",
+"credit": "U.S. Coast Guard / NTSB photo, 2015",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=140",
+"title": "Figure 53",
+"licence": "Printed in a US government report"
+},
+"lifeboat-wreck": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/lifeboat-wreck.jpg",
+"local": "content/episodes/006-elfaro/real/lifeboat-wreck.jpg",
+"credit": "NTSB photo, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=84",
+"title": "Figure 24",
+"licence": "Printed in a US government report"
+},
+"wreck-bridge": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/wreck-bridge.jpg",
+"local": "content/episodes/006-elfaro/real/wreck-bridge.jpg",
+"credit": "NTSB photo, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=85",
+"title": "Figure 27",
+"licence": "Printed in a US government report"
+},
+"wreck-mast": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/wreck-mast.jpg",
+"local": "content/episodes/006-elfaro/real/wreck-mast.jpg",
+"credit": "NTSB photo, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=86",
+"title": "Figure 29",
+"licence": "Printed in a US government report"
+},
+"wreck-hull2": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/wreck-hull2.jpg",
+"local": "content/episodes/006-elfaro/real/wreck-hull2.jpg",
+"credit": "NTSB photo, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=87",
+"title": "Figure 30",
+"licence": "Printed in a US government report"
+},
+"vdr-board": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/vdr-board.jpg",
+"local": "content/episodes/006-elfaro/real/vdr-board.jpg",
+"credit": "NTSB photo, 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=66",
+"title": "Figure 17",
+"licence": "Printed in a US government report"
+},
+"route-map": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/route-map.jpg",
+"local": "content/episodes/006-elfaro/real/route-map.jpg",
+"credit": "U.S. Coast Guard report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=96",
+"title": "Figure 38",
+"licence": "Printed in a US government report"
+},
+"crooked-chart": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/crooked-chart.jpg",
+"local": "content/episodes/006-elfaro/real/crooked-chart.jpg",
+"credit": "U.S. Coast Guard report, 2017. NOAA chart, Google Earth",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=24",
+"title": "Figure 8",
+"licence": "Printed in a US government report"
+},
+"ship-sea": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/ship-sea.jpg",
+"local": "content/episodes/006-elfaro/real/ship-sea.jpg",
+"credit": "Computer picture: U.S. Coast Guard, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=18",
+"title": "Figure 4",
+"licence": "Printed in a US government report"
+},
+"list-right": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/list-right.jpg",
+"local": "content/episodes/006-elfaro/real/list-right.jpg",
+"credit": "Computer picture: U.S. Coast Guard, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=27",
+"title": "Figure 9",
+"licence": "Printed in a US government report"
+},
+"list-left": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/list-left.jpg",
+"local": "content/episodes/006-elfaro/real/list-left.jpg",
+"credit": "Computer picture: U.S. Coast Guard, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=33",
+"title": "Figure 13",
+"licence": "Printed in a US government report"
+},
+"list-left20": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/list-left20.jpg",
+"local": "content/episodes/006-elfaro/real/list-left20.jpg",
+"credit": "Computer picture: U.S. Coast Guard, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=34",
+"title": "Figure 14",
+"licence": "Printed in a US government report"
+},
+"list-left35": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/list-left35.jpg",
+"local": "content/episodes/006-elfaro/real/list-left35.jpg",
+"credit": "Computer picture: U.S. Coast Guard, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=36",
+"title": "Figure 17",
+"licence": "Printed in a US government report"
+},
+"lifeboat-render": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/lifeboat-render.jpg",
+"local": "content/episodes/006-elfaro/real/lifeboat-render.jpg",
+"credit": "Computer picture: U.S. Coast Guard, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=35",
+"title": "Figure 16",
+"licence": "Printed in a US government report"
+},
+"lifeboat-davit": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/lifeboat-davit.jpg",
+"local": "content/episodes/006-elfaro/real/lifeboat-davit.jpg",
+"credit": "NTSB photo, sister ship El Yunque",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=148",
+"title": "Figure 47",
+"licence": "Printed in a US government report"
+},
+"hall-suits": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/hall-suits.jpg",
+"local": "content/episodes/006-elfaro/real/hall-suits.jpg",
+"credit": "U.S. Coast Guard photo, 2015",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=155",
+"title": "Figure 51",
+"licence": "Printed in a US government report"
+},
+"bvs-wind": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/bvs-wind.jpg",
+"local": "content/episodes/006-elfaro/real/bvs-wind.jpg",
+"credit": "Weather program BVS, from the U.S. Coast Guard report",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=110",
+"title": "Figure 42",
+"licence": "Printed in a US government report"
+},
+"bvs-first": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/bvs-first.jpg",
+"local": "content/episodes/006-elfaro/real/bvs-first.jpg",
+"credit": "Weather program BVS, from the U.S. Coast Guard report",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=110",
+"title": "Figure 43",
+"licence": "Printed in a US government report"
+},
+"bvs-same": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/bvs-same.jpg",
+"local": "content/episodes/006-elfaro/real/bvs-same.jpg",
+"credit": "Weather program BVS, from the U.S. Coast Guard report",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=111",
+"title": "Figure 44",
+"licence": "Printed in a US government report"
+},
+"satc-text": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/satc-text.jpg",
+"local": "content/episodes/006-elfaro/real/satc-text.jpg",
+"credit": "U.S. Coast Guard report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=157",
+"title": "Figure 52",
+"licence": "Printed in a US government report"
+},
+"nhc-cone": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/nhc-cone.jpg",
+"local": "content/episodes/006-elfaro/real/nhc-cone.jpg",
+"credit": "NOAA National Hurricane Center, 2015",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=19",
+"title": "Figure 5",
+"licence": "Printed in a US government report"
+},
+"joaquin-early": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/joaquin-early.jpg",
+"local": "content/episodes/006-elfaro/real/joaquin-early.jpg",
+"credit": "NOAA National Hurricane Center, 2015",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=103",
+"title": "Figure 39",
+"licence": "Printed in a US government report"
+},
+"search-map": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/search-map.jpg",
+"local": "content/episodes/006-elfaro/real/search-map.jpg",
+"credit": "U.S. Coast Guard report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/coast-guard-el-faro.PDF#page=177",
+"title": "Figure 69",
+"licence": "Printed in a US government report"
+},
+"scuttle-plan": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/scuttle-plan.jpg",
+"local": "content/episodes/006-elfaro/real/scuttle-plan.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=161",
+"title": "Figure 56",
+"licence": "Printed in a US government report"
+},
+"vdr-navy": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/vdr-navy.jpg",
+"local": "content/episodes/006-elfaro/real/vdr-navy.jpg",
+"credit": "U.S. Navy photo, August 2016",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=282",
+"title": "Figure C-2",
+"licence": "Printed in a US government report"
+},
+"ntsb-report": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/ntsb-report.jpg",
+"local": "content/episodes/006-elfaro/real/ntsb-report.jpg",
+"credit": "NTSB report, 2017",
+"page": "https://www.nhc.noaa.gov/pdf/ElFaro-NTSB-full.pdf#page=1",
+"title": "Figure cover",
+"licence": "Printed in a US government report"
+},
+"transcript-page": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/006-elfaro/real/transcript-page.jpg",
+"local": "content/episodes/006-elfaro/real/transcript-page.jpg",
+"credit": "NTSB, bridge transcript, 2016",
+"page": "https://maritimesafetyinnovationlab.org/wp-content/uploads/2016/12/ntsb-el-faro-vdr-transcript.pdf#page=311",
+"title": "page 311",
+"licence": "Printed in a US government report"
+}
+}
