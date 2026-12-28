@@ -26,9 +26,14 @@ def base():
     return u
 
 
+def secret():
+    """The key without the things that get pasted along with it: spaces, quotes, the word Bearer."""
+    q = "\"'` \n\t"; return re.sub(r"^(authorization:?\s*)?(bearer\s+)?", "", (os.getenv("VOICE_API_KEY") or "").strip(q), flags=re.I).strip(q)
+
+
 def call(method, path, **k):
     """One request to the voice site. The key goes only into the header, never into an address, and it never follows a redirect."""
-    key = os.environ["VOICE_API_KEY"].strip(); last = ""
+    key = secret(); last = ""
     for i in range(4):
         try: r = requests.request(method, base() + path, headers={A["header"]: A.get("prefix", "") + key, "Accept": "*/*"}, timeout=600, allow_redirects=False, **k)
         except requests.RequestException as e: last = type(e).__name__; time.sleep(10 * (i + 1)); continue
@@ -37,7 +42,7 @@ def call(method, path, **k):
     stop(f"the voice site did not answer ({last}). Nothing is lost: run it again later.")
 
 
-def plain(r): return re.sub(r"\s+", " ", r.text[:300]).replace(os.environ["VOICE_API_KEY"].strip(), "***")
+def plain(r): return re.sub(r"\s+", " ", r.text[:300]).replace(secret(), "***")
 
 
 def credits():
@@ -170,6 +175,8 @@ def pitch(y):
 
 def check():
     """The first test after a key was saved. It records nothing and costs nothing: it asks for a recording that does not exist."""
+    raw, k = os.getenv("VOICE_API_KEY") or "", secret(); ask = lambda h: requests.get(base() + "/status.php?task_id=1", headers=h, timeout=60); n, w = ask({}), ask({A["header"]: A.get("prefix", "") + "wrong"})
+    print(f"[voice] without a key the site says: {n.status_code} {plain(n)}; with a wrong key: {w.status_code} {plain(w)}"); print("[voice] the saved key:", "pasted with extra signs, which are left out," if raw != k else "clean,", "has a space or line break inside," if re.search(r"\s", k) else "one piece,", "looks like a web address" if "://" in k else "looks like a Google key" if k.startswith(("AIza", "AQ.")) else "looks like an ElevenLabs key" if k.startswith("sk_") else "looks like a key", "but is very short" if len(k) < 16 else "")
     r = call("GET", "/status.php?task_id=1"); answer(r); print(f"[voice] the key works (answer {r.status_code}: {plain(r)})"); print(f"[voice] credits left by our count: {credits():.0f}"); print("[voice] voice id:", "set" if (os.getenv("VOICE_ID") or A.get("voice_id")) else "NOT SET YET")
 
 
