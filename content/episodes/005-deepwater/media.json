@@ -106,5 +106,64 @@
 "transfer": {
 "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Oil_Platform_Crew_Transfer.jpg",
 "credit": "Crew transfer in the Gulf, 2024. Photo by GuavaTrain, CC0"
+},
+"American1956": {
+"url": "https://archive.org/download/American1956/American1956.mp4",
+"credit": "Archive film, 1956",
+"title": "American Engineer (Part I)",
+"page": "https://archive.org/details/American1956",
+"licence": "http://creativecommons.org/licenses/publicdomain/",
+"maker": "Handy (Jam) Organization"
+},
+"MorePowe1930": {
+"url": "https://archive.org/download/MorePowe1930/MorePowe1930.mp4",
+"credit": "Archive film",
+"title": "More Power to You",
+"page": "https://archive.org/details/MorePowe1930",
+"licence": "http://creativecommons.org/licenses/publicdomain/",
+"maker": "Handy (Jam) Organization"
+},
+"Assignme1956": {
+"url": "https://archive.org/download/Assignme1956/Assignme1956.mp4",
+"credit": "Archive film, 1956",
+"title": "Assignment: Venezuela",
+"page": "https://archive.org/details/Assignme1956",
+"licence": "http://creativecommons.org/licenses/publicdomain/",
+"maker": "Sound Masters, Inc."
+},
+"NASA_Aeronautics_Green_Clip26_HD": {
+"url": "https://archive.org/download/NASA_Aeronautics_Green_Clip26_HD/NASA_Aeronautics_Green_Clip26_HD.mp4",
+"credit": "NASA film, 2008",
+"title": "Offshore Oil Drilling",
+"page": "https://archive.org/details/NASA_Aeronautics_Green_Clip26_HD"
+},
+"WhiteWon1958": {
+"url": "https://archive.org/download/WhiteWon1958/WhiteWon1958.mp4",
+"credit": "Archive film, 1958",
+"title": "White Wonder",
+"page": "https://archive.org/details/WhiteWon1958",
+"licence": "http://creativecommons.org/licenses/publicdomain/",
+"maker": "Wilding Picture Productions"
+},
+"Destinat1956": {
+"url": "https://archive.org/download/Destinat1956/Destinat1956.mp4",
+"credit": "Archive film, 1956",
+"title": "Destination Earth",
+"page": "https://archive.org/details/Destinat1956",
+"licence": "http://creativecommons.org/licenses/publicdomain/",
+"maker": "Sutherland (John) Productions"
+},
+"Deepwater_Horizon_Blowout_Animation": {
+"url": "https://archive.org/download/Deepwater_Horizon_Blowout_Animation/FCVCOWejlag.mp4",
+"credit": "Archive film, 2014",
+"title": "Deepwater Horizon Blowout Animation",
+"page": "https://archive.org/details/Deepwater_Horizon_Blowout_Animation",
+"maker": "U.S. Chemical Safety Board"
+},
+"nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q": {
+"url": "https://archive.org/download/nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q/nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q.mp4",
+"credit": "NASA film, 2010",
+"title": "NASA Satellites Capture Growing Oil Spill",
+"page": "https://archive.org/details/nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q"
 }
 }

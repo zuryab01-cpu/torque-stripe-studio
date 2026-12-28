@@ -1,0 +1,1103 @@
+{
+"foley": {
+"ocean wind low": {
+"id": "mx2658",
+"title": "Wind blowing ambience",
+"url": "https://assets.mixkit.co/active_storage/sfx/2658/2658-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"fire furnace roar": {
+"id": "mx1333",
+"title": "Aggressive fire flame",
+"url": "https://assets.mixkit.co/active_storage/sfx/1333/1333-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"underwater rumble": {
+"id": "mx2409",
+"title": "Storm rumble starting",
+"url": "https://assets.mixkit.co/active_storage/sfx/2409/2409-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"clock ticking": {
+"id": "mx1072",
+"title": "Old clock pendulum ticking",
+"url": "https://assets.mixkit.co/active_storage/sfx/1072/1072-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"keyboard typing slow": {
+"id": "mx1386",
+"title": "Keyboard typing",
+"url": "https://assets.mixkit.co/active_storage/sfx/1386/1386-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"helicopter distant": {
+"id": "mx2696",
+"title": "Helicopter flying far away",
+"url": "https://assets.mixkit.co/active_storage/sfx/2696/2696-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"telephone ringing": {
+"id": "mx1357",
+"title": "Old telephone ring",
+"url": "https://assets.mixkit.co/active_storage/sfx/1357/1357-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"heavy rain metal": {
+"id": "mx1265",
+"title": "Heavy rain over metal roof",
+"url": "https://assets.mixkit.co/active_storage/sfx/1265/1265-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"telephone ringing close": {
+"id": "mx1357",
+"title": "Old telephone ring",
+"url": "https://assets.mixkit.co/active_storage/sfx/1357/1357-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"explosion distant deep": {
+"id": "mx1278",
+"title": "Distant thunder explosion",
+"url": "https://assets.mixkit.co/active_storage/sfx/1278/1278-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"telephone ringing far": {
+"id": "mx1357",
+"title": "Old telephone ring",
+"url": "https://assets.mixkit.co/active_storage/sfx/1357/1357-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+"distant explosion": {
+"id": "mx1278",
+"title": "Distant thunder explosion",
+"url": "https://assets.mixkit.co/active_storage/sfx/1278/1278-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+},
+"pool": {
+"p-hit": [
+{
+"id": "mx781",
+"title": "Cinematic impact waves",
+"url": "https://assets.mixkit.co/active_storage/sfx/781/781-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx679",
+"title": "Glitchy cinematic suspense hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/679/679-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx563",
+"title": "Drum deep impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/563/563-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2918",
+"title": "Epic movie trailer whoosh impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/2918/2918-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx546",
+"title": "Cinematic mystery trailer drum hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/546/546-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2908",
+"title": "Movie trailer epic impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/2908/2908-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2909",
+"title": "Cool impact movie trailer",
+"url": "https://assets.mixkit.co/active_storage/sfx/2909/2909-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-boom": [
+{
+"id": "mx781",
+"title": "Cinematic impact waves",
+"url": "https://assets.mixkit.co/active_storage/sfx/781/781-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx563",
+"title": "Drum deep impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/563/563-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx546",
+"title": "Cinematic mystery trailer drum hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/546/546-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx549",
+"title": "Deep cinematic subtle drum impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/549/549-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1286",
+"title": "Cinematic impact thunder",
+"url": "https://assets.mixkit.co/active_storage/sfx/1286/1286-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1280",
+"title": "Cinematic thunder hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/1280/1280-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1186",
+"title": "Sea mine deep explosion",
+"url": "https://assets.mixkit.co/active_storage/sfx/1186/1186-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-door slam": [
+{
+"id": "mx2186",
+"title": "Blast hit with echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/2186/2186-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2980",
+"title": "Factory metal hard hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/2980/2980-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx201",
+"title": "Prison metal door close",
+"url": "https://assets.mixkit.co/active_storage/sfx/201/201-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2928",
+"title": "Sewer lid closed with echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/2928/2928-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1687",
+"title": "Dramatic metal explosion impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/1687/1687-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1700",
+"title": "Gun explosion with long echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/1700/1700-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1698",
+"title": "Arcade game explosion echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/1698/1698-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-metal": [
+{
+"id": "mx2928",
+"title": "Sewer lid closed with echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/2928/2928-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx677",
+"title": "Cinematic glass hit suspense",
+"url": "https://assets.mixkit.co/active_storage/sfx/677/677-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx619",
+"title": "Cinematic church bell hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/619/619-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1306",
+"title": "Cinematic water metal hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/1306/1306-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2980",
+"title": "Factory metal hard hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/2980/2980-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx783",
+"title": "Submarine metal impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/783/783-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2186",
+"title": "Blast hit with echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/2186/2186-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-reverse": [
+{
+"id": "mx790",
+"title": "Cinematic trailer riser",
+"url": "https://assets.mixkit.co/active_storage/sfx/790/790-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1492",
+"title": "Cinematic whoosh fast transition",
+"url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx786",
+"title": "Cinematic suspense swell",
+"url": "https://assets.mixkit.co/active_storage/sfx/786/786-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx793",
+"title": "Cinematic ghostly trailer raiser",
+"url": "https://assets.mixkit.co/active_storage/sfx/793/793-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx670",
+"title": "Metallic sweep suspense",
+"url": "https://assets.mixkit.co/active_storage/sfx/670/670-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2623",
+"title": "Ghostly whoosh passing",
+"url": "https://assets.mixkit.co/active_storage/sfx/2623/2623-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1495",
+"title": "Horror swish",
+"url": "https://assets.mixkit.co/active_storage/sfx/1495/1495-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-riser": [
+{
+"id": "mx2719",
+"title": "Cinematic riser helicopter engine",
+"url": "https://assets.mixkit.co/active_storage/sfx/2719/2719-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx678",
+"title": "Trailer cinematic suspense swell",
+"url": "https://assets.mixkit.co/active_storage/sfx/678/678-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1144",
+"title": "Short space stutter intro riser",
+"url": "https://assets.mixkit.co/active_storage/sfx/1144/1144-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx793",
+"title": "Cinematic ghostly trailer raiser",
+"url": "https://assets.mixkit.co/active_storage/sfx/793/793-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx577",
+"title": "Tension and suspense drum roll",
+"url": "https://assets.mixkit.co/active_storage/sfx/577/577-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx784",
+"title": "Reverse cinematic impact trailer",
+"url": "https://assets.mixkit.co/active_storage/sfx/784/784-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx682",
+"title": "Cinematic deep drums suspense swell",
+"url": "https://assets.mixkit.co/active_storage/sfx/682/682-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-sub": [
+{
+"id": "mx2303",
+"title": "Futuristic bass hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/2303/2303-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2300",
+"title": "Knocking sub bass",
+"url": "https://assets.mixkit.co/active_storage/sfx/2300/2300-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2299",
+"title": "Short bass hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/2299/2299-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2295",
+"title": "Pulsating bass transition",
+"url": "https://assets.mixkit.co/active_storage/sfx/2295/2295-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx553",
+"title": "Blockbuster trailer bass drum",
+"url": "https://assets.mixkit.co/active_storage/sfx/553/553-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx559",
+"title": "Horror deep drum heartbeat",
+"url": "https://assets.mixkit.co/active_storage/sfx/559/559-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx498",
+"title": "Deep heartbeat impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/498/498-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-glitch": [
+{
+"id": "mx1457",
+"title": "Glitch static",
+"url": "https://assets.mixkit.co/active_storage/sfx/1457/1457-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2940",
+"title": "Electronic glitch sound",
+"url": "https://assets.mixkit.co/active_storage/sfx/2940/2940-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1035",
+"title": "Robotic glitch",
+"url": "https://assets.mixkit.co/active_storage/sfx/1035/1035-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2685",
+"title": "Tech weird glitch",
+"url": "https://assets.mixkit.co/active_storage/sfx/2685/2685-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2951",
+"title": "Digital glitch break",
+"url": "https://assets.mixkit.co/active_storage/sfx/2951/2951-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2686",
+"title": "Mechanical glitch",
+"url": "https://assets.mixkit.co/active_storage/sfx/2686/2686-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2597",
+"title": "Static electric glitch",
+"url": "https://assets.mixkit.co/active_storage/sfx/2597/2597-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-tv": [
+{
+"id": "mx1447",
+"title": "Long static noise",
+"url": "https://assets.mixkit.co/active_storage/sfx/1447/1447-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1446",
+"title": "Radio noise static and crackles",
+"url": "https://assets.mixkit.co/active_storage/sfx/1446/1446-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2559",
+"title": "Static radio noise sound",
+"url": "https://assets.mixkit.co/active_storage/sfx/2559/2559-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1448",
+"title": "Long static noise with crackles",
+"url": "https://assets.mixkit.co/active_storage/sfx/1448/1448-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1455",
+"title": "Static electric crackles",
+"url": "https://assets.mixkit.co/active_storage/sfx/1455/1455-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1041",
+"title": "Radio waves glitch white noise",
+"url": "https://assets.mixkit.co/active_storage/sfx/1041/1041-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-projector": [
+{
+"id": "mx1443",
+"title": "Antique movie projector hum",
+"url": "https://assets.mixkit.co/active_storage/sfx/1443/1443-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1444",
+"title": "Antique movie projector spinning",
+"url": "https://assets.mixkit.co/active_storage/sfx/1444/1444-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx3012",
+"title": "Explainer video foley projector  hybrid film antique fade pitch bend",
+"url": "https://assets.mixkit.co/active_storage/sfx/3012/3012-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1265",
+"title": "Heavy rain over metal roof",
+"url": "https://assets.mixkit.co/active_storage/sfx/1265/1265-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1441",
+"title": "Vintage film projector working",
+"url": "https://assets.mixkit.co/active_storage/sfx/1441/1441-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2721",
+"title": "Motorcycle engine working",
+"url": "https://assets.mixkit.co/active_storage/sfx/2721/2721-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1252",
+"title": "Intense rain in a calm night",
+"url": "https://assets.mixkit.co/active_storage/sfx/1252/1252-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-tape": [
+{
+"id": "mx2857",
+"title": "Gear fast lock tap",
+"url": "https://assets.mixkit.co/active_storage/sfx/2857/2857-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2544",
+"title": "Metal button radio ping",
+"url": "https://assets.mixkit.co/active_storage/sfx/2544/2544-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2557",
+"title": "Cassette player working",
+"url": "https://assets.mixkit.co/active_storage/sfx/2557/2557-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1119",
+"title": "Hard typewriter click",
+"url": "https://assets.mixkit.co/active_storage/sfx/1119/1119-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2856",
+"title": "Gear lock sound",
+"url": "https://assets.mixkit.co/active_storage/sfx/2856/2856-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2534",
+"title": "Keyboard  key presses",
+"url": "https://assets.mixkit.co/active_storage/sfx/2534/2534-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2364",
+"title": "Hard pop click",
+"url": "https://assets.mixkit.co/active_storage/sfx/2364/2364-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-camera": [
+{
+"id": "mx1433",
+"title": "Camera lens shutter",
+"url": "https://assets.mixkit.co/active_storage/sfx/1433/1433-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1432",
+"title": "Camera digital shutter",
+"url": "https://assets.mixkit.co/active_storage/sfx/1432/1432-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1431",
+"title": "Camera long shutter",
+"url": "https://assets.mixkit.co/active_storage/sfx/1431/1431-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1430",
+"title": "Camera shutter hard click",
+"url": "https://assets.mixkit.co/active_storage/sfx/1430/1430-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1434",
+"title": "Nikon camera shutter",
+"url": "https://assets.mixkit.co/active_storage/sfx/1434/1434-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1437",
+"title": "Camera lens autofocus",
+"url": "https://assets.mixkit.co/active_storage/sfx/1437/1437-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1439",
+"title": "Camera closing lens",
+"url": "https://assets.mixkit.co/active_storage/sfx/1439/1439-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-fire": [
+{
+"id": "mx1344",
+"title": "Catapult fire whoosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/1344/1344-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1332",
+"title": "Big fire spell burning",
+"url": "https://assets.mixkit.co/active_storage/sfx/1332/1332-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1346",
+"title": "Soft woosh fire",
+"url": "https://assets.mixkit.co/active_storage/sfx/1346/1346-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1328",
+"title": "Fire swoosh burning",
+"url": "https://assets.mixkit.co/active_storage/sfx/1328/1328-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1345",
+"title": "Short fire whoosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/1345/1345-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1340",
+"title": "Ghost fire swoosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/1340/1340-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1348",
+"title": "Fire woosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/1348/1348-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-film burn": [
+{
+"id": "mx1329",
+"title": "Campfire burning crackles",
+"url": "https://assets.mixkit.co/active_storage/sfx/1329/1329-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1330",
+"title": "Campfire crackles",
+"url": "https://assets.mixkit.co/active_storage/sfx/1330/1330-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1736",
+"title": "Campfire night wind",
+"url": "https://assets.mixkit.co/active_storage/sfx/1736/1736-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1455",
+"title": "Static electric crackles",
+"url": "https://assets.mixkit.co/active_storage/sfx/1455/1455-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1331",
+"title": "Big fire flame burning",
+"url": "https://assets.mixkit.co/active_storage/sfx/1331/1331-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1263",
+"title": "Rain on umbrella",
+"url": "https://assets.mixkit.co/active_storage/sfx/1263/1263-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1332",
+"title": "Big fire spell burning",
+"url": "https://assets.mixkit.co/active_storage/sfx/1332/1332-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-paper": [
+{
+"id": "mx1530",
+"title": "Paper slide",
+"url": "https://assets.mixkit.co/active_storage/sfx/1530/1530-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2383",
+"title": "Paper scroll in an office",
+"url": "https://assets.mixkit.co/active_storage/sfx/2383/2383-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2369",
+"title": "Writing scribble on paper",
+"url": "https://assets.mixkit.co/active_storage/sfx/2369/2369-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1100",
+"title": "Paper magazine paging",
+"url": "https://assets.mixkit.co/active_storage/sfx/1100/1100-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2379",
+"title": "Papers being moved or wrinkling",
+"url": "https://assets.mixkit.co/active_storage/sfx/2379/2379-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2389",
+"title": "Crumpled paper",
+"url": "https://assets.mixkit.co/active_storage/sfx/2389/2389-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1099",
+"title": "Browsing book by pages",
+"url": "https://assets.mixkit.co/active_storage/sfx/1099/1099-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-typewriter key": [
+{
+"id": "mx1372",
+"title": "Old typewriter typing",
+"url": "https://assets.mixkit.co/active_storage/sfx/1372/1372-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2534",
+"title": "Keyboard  key presses",
+"url": "https://assets.mixkit.co/active_storage/sfx/2534/2534-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1386",
+"title": "Keyboard typing",
+"url": "https://assets.mixkit.co/active_storage/sfx/1386/1386-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2538",
+"title": "Hard laptop keyboard typing",
+"url": "https://assets.mixkit.co/active_storage/sfx/2538/2538-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2537",
+"title": "Laptop keyboard typing sequence",
+"url": "https://assets.mixkit.co/active_storage/sfx/2537/2537-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2536",
+"title": "Writing on a laptop keyboard",
+"url": "https://assets.mixkit.co/active_storage/sfx/2536/2536-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2532",
+"title": "Slow typing on a keyboard",
+"url": "https://assets.mixkit.co/active_storage/sfx/2532/2532-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-whoosh": [
+{
+"id": "mx2623",
+"title": "Ghostly whoosh passing",
+"url": "https://assets.mixkit.co/active_storage/sfx/2623/2623-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1486",
+"title": "Cinematic tunnel reverb woosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/1486/1486-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1695",
+"title": "Whoosh transition explosion echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/1695/1695-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2345",
+"title": "Magic spell mystery whoosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/2345/2345-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx169",
+"title": "Futuristic sweep pass by",
+"url": "https://assets.mixkit.co/active_storage/sfx/169/169-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2918",
+"title": "Epic movie trailer whoosh impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/2918/2918-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1471",
+"title": "Cinematic wind swoosh",
+"url": "https://assets.mixkit.co/active_storage/sfx/1471/1471-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-horror": [
+{
+"id": "mx561",
+"title": "Cinematic horror trailer long sweep",
+"url": "https://assets.mixkit.co/active_storage/sfx/561/561-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx679",
+"title": "Glitchy cinematic suspense hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/679/679-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx677",
+"title": "Cinematic glass hit suspense",
+"url": "https://assets.mixkit.co/active_storage/sfx/677/677-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx557",
+"title": "Deep dark horror drum",
+"url": "https://assets.mixkit.co/active_storage/sfx/557/557-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx773",
+"title": "Horror impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/773/773-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2917",
+"title": "Suspence cinematic impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/2917/2917-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx784",
+"title": "Reverse cinematic impact trailer",
+"url": "https://assets.mixkit.co/active_storage/sfx/784/784-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-drum": [
+{
+"id": "mx563",
+"title": "Drum deep impact",
+"url": "https://assets.mixkit.co/active_storage/sfx/563/563-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx553",
+"title": "Blockbuster trailer bass drum",
+"url": "https://assets.mixkit.co/active_storage/sfx/553/553-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx551",
+"title": "Metallic cinematic drum trailer sound",
+"url": "https://assets.mixkit.co/active_storage/sfx/551/551-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx557",
+"title": "Deep dark horror drum",
+"url": "https://assets.mixkit.co/active_storage/sfx/557/557-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx546",
+"title": "Cinematic mystery trailer drum hit",
+"url": "https://assets.mixkit.co/active_storage/sfx/546/546-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx565",
+"title": "Hard horror hit drum",
+"url": "https://assets.mixkit.co/active_storage/sfx/565/565-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2186",
+"title": "Blast hit with echo",
+"url": "https://assets.mixkit.co/active_storage/sfx/2186/2186-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+],
+"p-thunder": [
+{
+"id": "mx3093",
+"title": "Nature ambience with lightning strike and thunder",
+"url": "https://assets.mixkit.co/active_storage/sfx/3093/3093-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1278",
+"title": "Distant thunder explosion",
+"url": "https://assets.mixkit.co/active_storage/sfx/1278/1278-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1301",
+"title": "Distant long thunder rumble",
+"url": "https://assets.mixkit.co/active_storage/sfx/1301/1301-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1299",
+"title": "Close explosion thunder",
+"url": "https://assets.mixkit.co/active_storage/sfx/1299/1299-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx2405",
+"title": "Thunder strike in storm",
+"url": "https://assets.mixkit.co/active_storage/sfx/2405/2405-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1297",
+"title": "Big thunder rumble",
+"url": "https://assets.mixkit.co/active_storage/sfx/1297/1297-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+},
+{
+"id": "mx1291",
+"title": "Big thunder with rain",
+"url": "https://assets.mixkit.co/active_storage/sfx/1291/1291-preview.mp3",
+"maker": "Mixkit",
+"license": "Mixkit Sound Effects Free License"
+}
+]
+}
+}
