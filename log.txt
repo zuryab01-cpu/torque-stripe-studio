@@ -1,0 +1,77 @@
+setup: ready
+[voice] a test with the free voice
+setup: ready
+[voice] take 1: open to open, 94 words, hook
+[0;93m2026-12-28 13:57:05.851883637 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[voice] downloading kokoro-v1.0.onnx
+[voice] downloading voices-v1.0.bin
+[voice] take 2: rocha to crew, 139 words, curious
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-7f3aba5c302e8d2690ef
+voice: ready
+[plan] take1-13415eb.wav: 32s, 94 words, aligned True
+[plan] take2-9e48fcb.wav: 47s, 140 words, aligned True
+[real] downloading[real] downloading 0301002 STS-107_crew_in_orbit
+
+[real] downloading S05-05-169_-_STS-005_-_PLB_with_ASE_sunshield_left_wing_tip_
+[real] downloading s114e6376
+[real] downloading s114e6387
+[real] downloading KSC-2009-3830
+[real] downloading KSC-03pd3211
+[real] downloading STS107-S-011
+[real] downloading 0300309
+[real] downloading sts096-354-030
+[real] downloading KSC-02pd1127
+[real] downloading KSC-02pd1055
+[film] 25 sources ready
+[photo] downloading the depth model
+[0;93m2026-12-28 13:58:02.975949829 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-28 13:58:03.066144588 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part000 done
+[look] part001 done
+[look] part003 done
+[0;93m2026-12-28 13:58:50.263289991 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part002 done
+[look] part004 done
+[look] part005 done
+[0;93m2026-12-28 13:59:20.257107683 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part007 done
+[look] part006 done
+[look] part011 done
+[look] part008 done
+[look] part009 done
+[look] part010 done
+picture done
+[sound] {'lufs': -14.0, 'peak': -2.1, 'voice_over_music_db': np.float64(13.2), 'sounds': 30, 'different': 30, 'most_used': [('keyboard-typing-quick-long', 1), ('foley-card-slide', 1), ('digital-static', 1)], 'per_minute': 18.5}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-auto/thumbnail-1.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-auto/thumbnail-2.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-auto/thumbnail-3.jpg')]
+description: 524 characters 
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+# They Begged NASA for One Photo
+
+**TEST with the free voice. Not for publishing.**
+1:37 long, 32 pictures: 17 real, 13 stock or old film. 30 sounds.
+
+## Look at these spots
+
+1. **0:07** (`open.1.4`): No picture fitted "finger over keyboard enter key close up", so the one before it stays on screen.
+2. **0:22** (`open.2.4`): The image shows a standard shuttle view against Earth, but the narration claims there is a visible hole in the wing.
+3. **0:22** (`open.2.3`): No picture fitted "STS-107 crew laughing in space", so the one before it stays on screen.
+4. **0:41** (`rocha.1.1`): A stock actor is used to portray Rodney Rocha instead of showing the real person.
+5. **0:43** (`rocha.1.2`): There was no photo proven to be Rodney Rocha. A neutral picture is there instead.
+6. **1:01** (`rocha.2.4`): Salt is being poured out of a soda can, which does not represent aluminum.
+7. **1:22** (`crew.1.2`): The spoken words mention introducing three of them, but the picture shows the entire crew of seven.
+8. **1:25** (`crew.2.1`): Is this really Rick Husband? The caption says: Rick Husband at his station on the forward flight deck
+9. **1:26** (`crew.2.2`): Is this really Kalpana Chawla? The caption says: KSC-02pd1127
+10. **1:28** (`crew.2.3`): Is this really Laurel Clark? The caption says: KSC-02pd1055
+
+## To change a picture
+
+Write a line in `content/episodes/000-auto/swap.txt` and save it. GitHub builds the film again.
+
+- `open.2.1: 3` takes picture 3 from the choice sheets
+- `open.2.1: old wooden door` searches for something else
+
+The choice sheets are on the branch `report-000-auto-choice`. The spots above are in spots.jpg.
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-6794c36666b3b3eac3cd
+film: ready
