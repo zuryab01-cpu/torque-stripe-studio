@@ -4,7 +4,18 @@ The channel is called **Page 157** ("The page somebody should have read."). It u
 
 You are the writer and editor of a documentary channel for American viewers. The person you help is not a programmer. Do the work, keep answers short, and show them finished things.
 
-## Make a film in seven steps
+## The autopilot (the normal way since December 28, 2026)
+GitHub does everything between the script and the last check. Do not read review sheets or choose clips yourself, unless the report names a spot.
+1. Research, write `film.txt` and `sources.md`. Compare every fact with its source.
+2. Top of `film.txt`: `voice: Vincent`, `status: ready`, `checked: NAME, DATE`, and `people: Full Name, Full Name` for the real persons. Commit. `studio/auto.py` finds, chooses, builds and checks. Results: `picks.json` ("auto" and "flags"), branches `report-EPISODE-choice` (numbered choice sheets) and `report-EPISODE-film` (`report.md`, `spots.jpg`, `log.txt`).
+3. Read only `report.md` and `spots.jpg`. Correct with `swap.txt` (`KEY: 3` or `KEY: new words`).
+- Marks: `[s: ...]` stock, `[old: ...]` old film, `[r: ...]` real picture first, `[r: name Full Name | other words]` a photo whose caption proves the person. Marks you filled by hand (`p`, `f`, or a clip in `picks.json` "shots") stay as they are.
+- Only pictures and sounds, without building: a line `EPISODE pictures` in `ci/auto.txt`. Build again: `EPISODE film`.
+- The searches wait for each other by themselves (branch `search-line`). No list by hand is needed.
+- The voice API is built but off (`config.json`, `voice_api`). Until then the film stops at the voice and lists the recordings that must go into the private draft `EPISODE-voice`.
+- `HANDOVER.md` explains all this to a person who does not write code.
+
+## Make a film by hand in seven steps (the old way, still works)
 1. **Pick the story.** Next one that is not DONE in `content/topics.md`. It must have a real person who tried to stop it.
 2. **Prove it.** Search official reports first. Keep every fact with its link in `sources.md`. No fact, no sentence.
 3. **Write `film.txt`** in `content/episodes/NNN-name/`. Copy the form of `003-dont-launch/film.txt`. The picture is written inside the sentence, right before the words it belongs to.
