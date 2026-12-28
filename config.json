@@ -3,6 +3,7 @@
   "line": "The page somebody should have read.",
   "voice": { "engine": "gemini", "name": "Riko", "backup": "Charon", "model": "gemini-3.8-flash-tts", "takes": 8, "blend": { "am_fenrir": 0.7, "am_onyx": 0.3 }, "speed": 0.97 },
   "voice_api": {
+    "on": false,
     "url": "https://aitoolsflow.com/api/v1", "header": "Authorization", "prefix": "Bearer ", "callback_url": "https://github.com/zuryab01-cpu/torque-stripe-studio",
     "provider": "Provider 1", "voice_name": "Vincent - Cinematic Documentary", "voice_id": "", "model": "eleven_v3",
     "settings": { "eleven_v3": { "stability": 0.5 }, "eleven_v3_alpha": { "stability": 0.5 } },

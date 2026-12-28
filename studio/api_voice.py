@@ -109,6 +109,7 @@ def record(ep_dir, again=()):
     from . import voice as V; ep = Path(ep_dir); D = ep / "voice"; D.mkdir(exist_ok=True); lf = D / "spent.json"; B = json.loads(lf.read_text()) if lf.exists() else {"spent": 0, "parts": {}}; P, T, meta = V.parts(ep); limit = int(meta.get("credits") or A["limit"]); rate = A["credits_per_letter"]
     (ep / "voice.json").write_text("[\n " + ",\n ".join(json.dumps(q) for q in P) + "\n]\n"); miss = [q["file"] for q in P if not (D / q["file"]).exists() or q["file"] in again]
     if not miss: print("[voice] every part is recorded already, nothing to pay"); return []
+    if not A.get("on"): stop(f"{len(miss)} of {len(P)} recordings are not in the private draft {ep.name}-voice yet: {', '.join(miss)}. Record them in Voice Studio, put them there under these names, and start the film again (ci/auto.txt: \"{ep.name} film\"). No other voice is ever used in their place.")
     need = sum(len(T[f]) for f in miss) * rate; print(f"[voice] {len(miss)} of {len(P)} parts to record, about {need:.0f} credits. This film has used {B['spent']:.0f} of its limit of {limit}.", flush=True)
     if B["spent"] + need > limit: stop(f"this film would use about {B['spent'] + need:.0f} credits, more than its limit of {limit}. Write a line such as \"credits: 80000\" at the top of film.txt to allow more.")
     base(); vid = voice(); left = credits(); print(f"[voice] credits left by our count: {left:.0f}", flush=True)
