@@ -99,7 +99,10 @@ BAD = ["a cartoon or 3d animation", "a vertical phone video", "a smiling person 
 def footage(S, keep=5, part=(0, 1), Q=None):
     """For each stock mark: the best clips, scored on what is really in the picture."""
     from . import story; Q = Q if Q is not None else [s for s in story.shots(S) if s["k"] in ("s", "old")][part[0]::part[1]]; bad = etext(BAD); out = {}
-    def find(s): L = {}; [L.setdefault(c["id"], c) for n, q in enumerate(s["a"]) for f in ((pixabay, pexels) if os.getenv("KEYED") else (pixabay, pexels, lambda z: mixkit(z, n == 0))) for c in f(q)]; return list(L.values())  # KEYED: only the fast sites with a key
+    def find(s):  # KEYED: only the fast sites with a key. KEYED=few: the slow site is asked too when they found little
+        L = {}; [L.setdefault(c["id"], c) for n, q in enumerate(s["a"]) for f in ((pixabay, pexels) if os.getenv("KEYED") else (pixabay, pexels, lambda z: mixkit(z, n == 0))) for c in f(q)]
+        if os.getenv("KEYED") == "few" and len(L) < 12: [L.setdefault(c["id"], c) for n, q in enumerate(s["a"][:2]) for c in mixkit(q, n == 0)]
+        return list(L.values())
     for s in Q:
         L = find(s)
         if not L: out[s["key"]] = []; continue

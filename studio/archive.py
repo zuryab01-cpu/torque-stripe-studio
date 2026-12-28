@@ -69,15 +69,17 @@ def still(r, file):
 
 
 def hunt(Q, minutes=40):
-    """Looks through the old films for every phrase of Q: {key: [moments]}"""
-    end = time.time() + 60 * minutes; L = search(); print(len(L), "films", flush=True); F = {}; ids = list(L)
+    """Looks through the old films for every phrase of Q: {key: [moments]}. What was seen once is remembered (KEEP), so the next film finds it at once."""
+    from .config import CACHE; end = time.time() + 60 * minutes; K = CACHE / "oldfilms"; K.mkdir(exist_ok=True); F = {}; L = search(5); print(len(L), "films", flush=True); name = lambda i: K / (re.sub(r"[^A-Za-z0-9_.-]", "_", i) + ".npz")
+    for f in K.glob("*.npz"): z = np.load(f, allow_pickle=False); F[str(z["id"])] = dict(E=z["E"].astype(np.float32), cuts=[tuple(c) for c in z["cuts"].tolist()], bw=bool(z["bw"]), title=str(z["title"]), url=str(z["url"]))
+    print(len(F), "films remembered", flush=True); ids = [i for i in L if i not in F]
     with ThreadPoolExecutor(3) as ex:
         for i, g in zip(ids, ex.map(lambda i: fetch(i) if time.time() < end else None, ids)):
             if g is None: continue
-            z = look(g[0])
-            if z: F[i] = dict(E=z[0], cuts=z[1], bw=z[2], title=L[i], url=g[1], file=g[0]); print("film", len(F), i[:40], L[i][:50], len(z[0]), "s", len(z[1]), "shots", "bw" if z[2] else "colour", flush=True)
+            z = look(g[0]); g[0].unlink(missing_ok=True)
+            if z: F[i] = dict(E=z[0], cuts=z[1], bw=z[2], title=L[i], url=g[1]); np.savez_compressed(name(i), id=i, E=z[0].astype(np.float16), cuts=np.array(z[1]).reshape(-1, 2), bw=z[2], title=L[i], url=g[1]); print("film", len(F), i[:40], L[i][:50], len(z[0]), "s", len(z[1]), "shots", "bw" if z[2] else "colour", flush=True)
     R = moments(F, Q)
-    with ThreadPoolExecutor(4) as ex: list(ex.map(lambda r: still(r, F[r["id"][3:]]["file"]), [r for v in R.values() for r in v]))
+    with ThreadPoolExecutor(6) as ex: list(ex.map(lambda r: still(r, r["url"]), [r for v in R.values() for r in v]))
     return R
 
 

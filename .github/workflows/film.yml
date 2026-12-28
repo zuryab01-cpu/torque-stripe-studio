@@ -47,6 +47,9 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - if: matrix.what == 'old'
+        uses: actions/cache@v4
+        with: { path: .cache/oldfilms, key: "oldfilms-${{ github.run_id }}", restore-keys: "oldfilms-" }
       - run: bash ci/auto-find.sh ${{ matrix.what }}
       - uses: actions/upload-artifact@v4
         with: { name: "found-${{ inputs.episode }}-${{ matrix.what }}", path: found, retention-days: 1 }

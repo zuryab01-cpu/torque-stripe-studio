@@ -325,7 +325,8 @@ def choose(ep, F, O):
         sheets[q["key"]] = L
     H = rd(ep / "sounds.json") or {"foley": {}, "pool": {}}; d = next(iter(F.glob("**/sounds.json")), None); N = rd(d) if d else {}; cl = lambda z: {k: z[k] for k in ("id", "title", "url", "maker", "license")}; quiet = []
     for k, L in N.get("foley", {}).items():
-        if L and L[0]["score"] >= .3: H["foley"][k] = cl(L[0])
+        ask = set(re.findall(r"[a-z]{3,}", k.lower())); own = lambda z: len(ask & set(re.findall(r"[a-z]{3,}", z["title"].lower()))) > 0; loud = lambda z: bool(re.search(r"explo|gun|scream|blast|spell|laser|game", z["title"].lower()) and not re.search(r"explo|gun|scream|blast", k.lower())); L = sorted(L, key=lambda z: -(z["score"] + .1 * own(z) - .25 * loud(z)))
+        if L and L[0]["score"] >= (.3 if own(L[0]) else .45) and not loud(L[0]): H["foley"][k] = cl(L[0])
         else: quiet.append(k)
     for k, L in N.get("pool", {}).items(): H["pool"][k] = [cl(z) for z in L if z["score"] >= .2][:7] or [cl(z) for z in L[:2]]
     flags += [dict(key="sound", say="", why="No free sound was close enough to: " + ", ".join(quiet) + ". These moments have no effect of their own.", how=1)] if quiet else []
