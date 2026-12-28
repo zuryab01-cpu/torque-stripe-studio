@@ -1,0 +1,18 @@
+[ WARN:0@0.505] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+second look 6 / 65
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 12 / 65
+second look 18 / 65
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 24 / 65
+second look 30 / 65
+second look 36 / 65
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 42 / 65
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 48 / 65
+second look 54 / 65
+second look 60 / 65
+second look 65 / 65
+CHOSEN: {'stock': 60, 'left out': 5} | second look on 65 of 65
+saved
