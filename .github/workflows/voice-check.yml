@@ -1,5 +1,6 @@
 name: Voice check
-# Does the voice key work, how many credits are left, is Vincent there. It records nothing.
+# ci/voice-check.txt says "check": does the key work, how many credits are left (free).
+# It says "try eleven_v3 0.5" and a short text under it: records that text and measures it.
 on:
   push: { branches: [main], paths: ["ci/voice-check.txt"] }
   workflow_dispatch:
@@ -15,5 +16,7 @@ jobs:
         run: |
           mkdir -p out && pip install -q requests
           [ -n "$VOICE_API_KEY" ] && echo "VOICE_API_KEY: saved" | tee out/log.txt || echo "VOICE_API_KEY: missing" | tee out/log.txt
-          python -u -m studio.api_voice check 2>&1 | tee -a out/log.txt | tee -a "$GITHUB_STEP_SUMMARY" || true
+          if grep -q '^try' ci/voice-check.txt; then sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q numpy faster-whisper; python -u -m studio.api_voice try ci/voice-check.txt 2>&1 | tee -a out/log.txt
+          else python -u -m studio.api_voice check 2>&1 | tee -a out/log.txt; fi
+          cat out/log.txt >> "$GITHUB_STEP_SUMMARY"
       - run: bash ci/report.sh voice-check
