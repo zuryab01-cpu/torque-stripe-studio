@@ -1,0 +1,82 @@
+[
+ {
+  "file": "open-32938c.mp3",
+  "scenes": [
+   "open",
+   "boss",
+   "town",
+   "rowes",
+   "tower"
+  ]
+ },
+ {
+  "file": "stack-e97c6b.mp3",
+  "scenes": [
+   "stack",
+   "bank",
+   "cuts",
+   "study",
+   "pipe"
+  ]
+ },
+ {
+  "file": "ray-f066a9.mp3",
+  "scenes": [
+   "ray",
+   "london",
+   "funeral",
+   "slides",
+   "survey",
+   "numbers"
+  ]
+ },
+ {
+  "file": "budget-3e1c4f.mp3",
+  "scenes": [
+   "budget",
+   "flaw",
+   "trailers",
+   "broken",
+   "page"
+  ]
+ },
+ {
+  "file": "night-0f9230.mp3",
+  "scenes": [
+   "night",
+   "morning",
+   "across",
+   "fill"
+  ]
+ },
+ {
+  "file": "gauge-3f1306.mp3",
+  "scenes": [
+   "gauge",
+   "hour",
+   "minutes",
+   "blast",
+   "rescue",
+   "highway"
+  ]
+ },
+ {
+  "file": "names-e1a01e.mp3",
+  "scenes": [
+   "names",
+   "blame",
+   "oath",
+   "refuse"
+  ]
+ },
+ {
+  "file": "report-cb8552.mp3",
+  "scenes": [
+   "report",
+   "paid",
+   "changed",
+   "ground",
+   "last"
+  ]
+ }
+]
