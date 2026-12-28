@@ -2,7 +2,7 @@
 title: Setup check
 == open | feel hook | music composed dread
 [t: January 28, 1986 / Utah][s: snowy road car][x: clock ticking]It's a cold January morning in Utah. [p: S85-41239 | in | .5 .3][k: She is a teacher.]In Florida, a teacher is getting ready to fly. [~.6]
-== title | dur 5 | text Setup check | sub Torque Stripe studio
+== title | dur 5 | text Setup check | sub Page 157 studio
 == body | feel tense | music investigation
 [map: Florida | Kennedy Space Center]This is where she will launch. [p: 51L-10147 | right | .62 .67 | 1.5]And this is the ice they find. [d: The decision to launch the Challenger was flawed. || Presidential Commission, June 6, 1986 || was flawed.]The decision to launch the Challenger was flawed.
 == end | dur 5 | next Your first film

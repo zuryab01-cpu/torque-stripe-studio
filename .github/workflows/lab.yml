@@ -37,4 +37,5 @@ jobs:
       - name: Report
         if: always()
         run: |
-          cd out && date > done.txt && git init -q -b r && git config user.name studio && git config user.email studio@users.noreply.github.com && git add -A && git commit -qm "$JOB ${{ github.run_id }}" && git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" "r:report-${JOB// /-}"
+          R="report-${EPISODE//\//-}-${JOB// /-}"  # each episode has its own branches, so two films never write over each other
+          cd out && date > done.txt && git init -q -b r && git config user.name studio && git config user.email studio@users.noreply.github.com && git add -A && git commit -qm "$EPISODE $JOB ${{ github.run_id }}" && git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" "r:$R"

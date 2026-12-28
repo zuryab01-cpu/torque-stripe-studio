@@ -1,5 +1,6 @@
 """Makes the film from film.txt + the recorded voice + the chosen footage (picks.json).
 python -m studio.film all content/episodes/003-dont-launch         everything, start to finish
+script                                                              only for "voice: Vincent": the text to record by hand
 voice | plan | picture | sound | join                              one step only"""
 import json, os, sys, re, subprocess
 from concurrent.futures import ThreadPoolExecutor
@@ -129,6 +130,7 @@ def join(picture, work, out):
 
 if __name__ == "__main__":
     cmd, ep = sys.argv[1], Path(sys.argv[2]); work = ROOT / "work" / ep.name; work.mkdir(parents=True, exist_ok=True); from . import look; T = work / "plan.json"
+    if cmd == "script": from . import voice; voice.script(ep, work / "record"); sys.exit()
     if cmd == "voice" or (cmd == "all" and (not (ep / "voice" / "takes.json").exists() or any(not (ep / "voice" / q["file"]).exists() for q in json.loads((ep / "voice" / "takes.json").read_text())))): from . import voice; voice.takes(ep)
     if cmd == "voice": sys.exit()
     if cmd in ("plan", "all"): P = timeline(ep, work, json.loads((ep / "picks.json").read_text())); T.write_text(json.dumps(P)); (ep / "cut.txt").write_text(cutlist(P))

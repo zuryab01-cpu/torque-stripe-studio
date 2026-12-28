@@ -2,6 +2,7 @@
 
 engine "gemini": an acted voice with real emotion, free with the same Gemini key (10 requests a day; a film needs 5 to 8). Each part of the film gets its own direction.
 engine "kokoro": calm narrator voice, no key, no limits.
+"voice: Vincent" at the top of film.txt: the film is recorded by hand in Voice Studio. Then no other voice is ever used; the build stops and says what is missing.
 Your own recordings always win: one file per line in <episode>/voice/<scene>_<n>.wav (001-based).
 Every line gets word times, so pictures and sounds can land on an exact word."""
 import json, os, re, subprocess, time, urllib.request
@@ -147,9 +148,57 @@ def split(x, sr, texts):
     cuts.append(len(x) / sr); return [(x[int(a * sr):int(b * sr)], round(nx - b1, 2) if nx else 0) for a, b, (_, b1), nx in zip(cuts, cuts[1:], B, [q[0] for q in B[1:]] + [None])]
 
 
+def _names(meta): SAY.update(tuple(z.strip() for z in q.split("=", 1)) for q in meta.get("say", "").split(",") if "=" in q)
+
+
+def part_text(scenes):
+    """What the narrator reads for these scenes: names written as they sound, and the feeling in square brackets right where it changes."""
+    out = []
+    for s in scenes:
+        for l in s["lines"]:
+            w = l["text"].split()
+            for m in sorted((m for m in l["marks"] if m["k"] == "e"), key=lambda m: -m["at"]): w.insert(m["at"], f"[{m['a'][0]}]")
+            if l["text"]: out.append(spoken(" ".join(w)))
+    return "\n\n".join(out)
+
+
+def parts(ep_dir, most=2600):
+    """voice.json beside film.txt says which scenes each hand recording holds. A part is right only while its text is the same: the name carries a fingerprint of the text."""
+    import hashlib; D = Path(ep_dir); meta, S = story_read(D); by = {s["id"]: s for s in S}; f = D / "voice.json"; old = json.loads(f.read_text()) if f.exists() else []
+    name = lambda ids: f"{ids[0]}-{hashlib.md5(part_text([by[i] for i in ids]).encode()).hexdigest()[:6]}.mp3"; ids = [s["id"] for s in S if any(l["text"] for l in s["lines"])]; at = {i: n for n, i in enumerate(ids)}
+    keep = [q for q in old if all(i in at for i in q["scenes"]) and [at[i] for i in q["scenes"]] == list(range(at[q["scenes"][0]], at[q["scenes"][0]] + len(q["scenes"]))) and q["file"] == name(q["scenes"])]
+    done = {i for q in keep for i in q["scenes"]}; G = []; last = None
+    for i in ids:
+        if i in done: last = None; continue
+        if last and len(part_text([by[z] for z in G[-1] + [i]])) <= most: G[-1].append(i)
+        else: G.append([i])
+        last = i
+    out = sorted(keep + [dict(file=name(g), scenes=g) for g in G], key=lambda q: at[q["scenes"][0]]); return out, {q["file"]: part_text([by[i] for i in q["scenes"]]) for q in out}, meta
+
+
+def story_read(D):
+    from . import story; meta, S = story.read(Path(D) / "film.txt"); _names(meta); return meta, S
+
+
+def script(ep_dir, out):
+    """python -m studio.film script EPISODE: writes voice.json and one text file for each part, ready to paste into Voice Studio."""
+    P, T, _ = parts(ep_dir); (Path(ep_dir) / "voice.json").write_text("[\n " + ",\n ".join(json.dumps(q) for q in P) + "\n]\n"); out = Path(out); out.mkdir(parents=True, exist_ok=True); [q.unlink() for q in out.glob("*.txt")]
+    for n, q in enumerate(P): (out / f"{n + 1:02}-{q['file'][:-4]}.txt").write_text(T[q["file"]]); print(f"[script] {n + 1}: {q['file']}, {len(T[q['file']])} letters: {' '.join(q['scenes'])}")
+    print(f"[script] {len(P)} parts, {sum(map(len, T.values()))} letters, about {sum(map(len, T.values())) * 1.21:.0f} credits")
+
+
+def by_hand(ep_dir):
+    """A film with "voice: Vincent": every part must be there, and made from today's text. Never falls back to another voice."""
+    D = Path(ep_dir); P, T, meta = parts(D); f = D / "voice.json"; listed = json.loads(f.read_text()) if f.exists() else []; miss = [q["file"] for q in P if q not in listed or not (D / "voice" / q["file"]).exists()]
+    if miss: raise SystemExit(f"[voice] {meta['voice']} has not recorded yet, or the text changed: " + ", ".join(miss) + ". Run: python -m studio.film script " + str(ep_dir))
+    (D / "voice" / "takes.json").write_text(json.dumps(P)); print(f"[voice] {len(P)} parts by {meta['voice']}, all there")
+
+
 def takes(ep_dir):
     """Records film.txt with the free Gemini voice: one take for each stretch of the same feeling. Finished takes are kept, so it can go on tomorrow if the daily limit is reached."""
-    from . import story; D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); meta, S = story.read(Path(ep_dir) / "film.txt"); SAY.update(tuple(z.strip() for z in q.split("=", 1)) for q in meta.get("say", "").split(",") if "=" in q); S = [s for s in S if any(l["text"] for l in s["lines"])]; G = []
+    D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); meta, S = story_read(ep_dir)
+    if meta.get("voice"): return by_hand(ep_dir)
+    S = [s for s in S if any(l["text"] for l in s["lines"])]; G = []
     for s in S: G[-1].append(s) if G and G[-1][-1].get("feel") == s.get("feel") else G.append([s])
     W = lambda g: sum(len(l["text"].split()) for s in g for l in s["lines"])
     most = max(7, sum(map(W, G)) // 650 + 1)  # about four minutes each, so the voice stays steady

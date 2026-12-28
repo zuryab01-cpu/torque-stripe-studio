@@ -1,7 +1,7 @@
 """Reads film.txt: spoken words with the picture, text and sound written right where they happen. Returns scenes, each with its words and its marks in order.
 
 A mark belongs to the word that follows it. A shot stays on screen until the next shot mark. Alternatives are separated with |, and the finder
-tries all of them. Lines that start with == open a new scene and hold its feeling (how the narrator says it) and its music."""
+tries all of them. [e: awe] is only for the narrator: how the next words feel. Lines that start with == open a new scene and hold its feeling (how the narrator says it) and its music."""
 import re
 from pathlib import Path
 MARK = re.compile(r"\[(~[\d.]+|black|[a-z]+:[^\]]*)\]")

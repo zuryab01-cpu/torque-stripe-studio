@@ -49,6 +49,7 @@ def build(ep_dir, work):
             onset = lambda: T + (g[pos][1] - cutat(pos)[0] - .07 if n and pos < n else 0)
             for m in l["marks"]:
                 mc += 1
+                if m["k"] == "e": continue  # for the narrator, not for the screen
                 speak(cum[min(m["at"], len(raw))]); k = m["k"]
                 if k == "pause": T += m["sec"] if P and P[-1]["k"] == "black" and abs(P[-1]["start"] - onset()) < .1 else max(0, m["sec"] - (cutat(pos)[1] if n and 0 < pos < n else .2)); continue
                 e, o = entry(m, k, s["id"]); e.update(start=round(onset(), 3), m=mc)
