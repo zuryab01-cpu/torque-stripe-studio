@@ -1,3 +1,2 @@
 # One line for each film: FOLDER film, or FOLDER pictures. Saving this file starts the lines in it.
-000-compare pictures
-005-deepwater pictures
+005-deepwater film

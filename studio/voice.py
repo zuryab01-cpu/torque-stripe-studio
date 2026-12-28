@@ -82,6 +82,15 @@ def guess(w):
     return " ".join(o)
 
 
+def number(w):
+    """How a number in digits is read aloud, as words: 2010 is twenty ten, 1986 is nineteen eighty six, 126 is one hundred twenty six."""
+    A = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(); T = "zero ten twenty thirty forty fifty sixty seventy eighty ninety".split(); n = int(w)
+    if n < 20: return [A[n]]
+    if n < 100: return [T[n // 10]] + ([A[n % 10]] if n % 10 else [])
+    if 1100 <= n < 2100 and not 2000 <= n < 2010: return number(str(n // 100)) + (["hundred"] if n % 100 == 0 else (["oh"] if n % 100 < 10 else []) + number(str(n % 100)))
+    k, u = next(((q, z) for q, z in ((10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand"), (100, "hundred")) if n >= q)); return number(str(n // k)) + [u] + (number(str(n % k)) if n % k else [])
+
+
 def align(x, text):
     """[(word, start, end)] using PocketSphinx forced alignment; falls back to word length if it cannot align."""
     global _dec
@@ -93,7 +102,8 @@ def align(x, text):
         for w, ph in LEXICON.items():
             if not d.lookup_word(w): d.add_word(w, ph, True)
         for w in words:
-            if not d.lookup_word(w) and guess(w): d.add_word(w, guess(w), True)
+            ph = " ".join(d.lookup_word(z) or "" for z in number(w)).strip() if w.isdigit() else guess(w)
+            if not d.lookup_word(w) and ph: d.add_word(w, ph, True)
         if all(d.lookup_word(w) for w in words):
             pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "s16le", "-"], input=x.tobytes(), capture_output=True).stdout
             d.set_align_text(" ".join(words)); d.start_utt(); d.process_raw(pcm, full_utt=True); d.end_utt()

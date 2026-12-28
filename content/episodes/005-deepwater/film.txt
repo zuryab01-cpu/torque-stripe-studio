@@ -2,6 +2,9 @@
 title: He Was Sure Something Was Wrong. Then His Shift Ended.
 topic: Deepwater Horizon, April 20, 2010
 voice: Vincent
+status: ready
+checked: Claude, December 28, 2026, every line against sources.md
+people: Wyman Wheeler, Randy Ezell, Jason Anderson, Don Vidrine, Dewey Revette, Steve Curtis, Caleb Holloway, Adam Weise, Dale Burkeen, Wyatt Kemp, Courtney Kemp, Shelley Anderson, Gordon Jones, Donald Clark, Karl Kleppinger, Blair Manuel, Shane Roshto
 say: Ezell = Eezell, Vidrine = Veedrin, Revette = Revett, Roshto = Roshtoe, Weise = Wise, Kuchta = Kookta, Burkeen = Burkeen, Kleppinger = Kleppinjer, Macondo = Mahkondo
 
 == open | feel hook | music composed dread
