@@ -1,0 +1,9 @@
+[ WARN:0@0.207] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+second look 6 / 25
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 12 / 25
+second look 18 / 25
+second look 24 / 25
+second look 25 / 25
+CHOSEN: {'stock': 11, 'left out': 2, 'real photo': 12} | second look on 25 of 25
+saved
