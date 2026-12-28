@@ -102,6 +102,19 @@ def commons(q, media="bitmap", n=8):
     return out
 
 
+def fewer(q):
+    """The search words, then fewer of them: the archives find nothing when one word of many is missing."""
+    w = [z for z in re.findall(r"[A-Za-z0-9.'-]+", q) if z.lower() not in ("a", "an", "the", "of", "in", "on", "at", "and", "with", "from", "by", "for", "to", "close", "up", "real", "photo", "film", "picture")]; return list(dict.fromkeys(z for z in (" ".join(w), " ".join(w[:4]), " ".join(w[:3]), " ".join(w[:2])) if z.count(" ") or z == " ".join(w)))
+
+
+def enough(f, q, n, least=4):
+    out = {}
+    for z in fewer(q):
+        for m in f(z): out.setdefault(m["key"], m)
+        if len(out) >= least: break
+    return list(out.values())[:n + 4]
+
+
 def nasa_photos(q, n=8):
     """NASA photos with their captions. The big picture is looked up later, only for the ones that are used."""
     from . import nasa; out = []
@@ -127,14 +140,15 @@ def real(ep, meta, Q, minutes=60):
     for q in Q:
         if q["k"] == "r":
             for z in ([q["name"]] if q["name"] else []) + q["a"][:2]: ask.setdefault(z, 8)
+    space = bool(re.search(r"nasa|space|shuttle|apollo|orbit|astronaut|satellite", (meta.get("topic", "") + " " + meta.get("title", "")).lower()))  # NASA knows nothing about other stories, except from above
     for n, (q, k) in enumerate(ask.items()):
-        L = nasa_photos(q, k) + commons(q, n=k); [P.setdefault(m["key"], m) for m in L]
+        L = (enough(lambda z: nasa_photos(z, k), q, k) if space else []) + enough(lambda z: commons(z, n=k), q, k); [P.setdefault(m["key"], m) for m in L]
         if n % 10 == 0: print("photos", n, "/", len(ask), q[:50], len(P), flush=True)
     films = [ln.partition(":")[::2] for ln in F if ln.startswith("film")]; films += [("film", z) for z in dict.fromkeys([meta.get("topic", "").split(",")[0]] + [q["a"][0] for q in Q if q["k"] == "r" and not q["name"]][:25]) if z]
     ln_named = lambda q, F: any(q == z.partition(":")[2].strip() for z in F); named = set()
     for k, q in films:
         if time.time() > end - 60 * minutes * .55 or len(V) >= 60: print("enough films"); break
-        q = q.strip(); L = [z for z in [nasa.item(q)] if z] if k == "film-id" else nasa.films(q, 3) + (commons(q, "video", 4) if ":" not in q else [])
+        q = q.strip(); L = [z for z in [nasa.item(q)] if z] if k == "film-id" else nasa.films(q, 3) if ":" in q else enough(lambda z: nasa.films(z, 3), q, 6, 2) + enough(lambda z: commons(z, "video", 4), q, 6, 2)
         for m in L:
             if k in ("film-id", "film") and ln_named(q, F): named.add(m["key"])
             if m["key"] not in V and (re.search(r"public.?domain", str(m.get("licence", "")), re.I) and k == "film-id" or re.search(GOV, " ".join(str(m.get(z, "")) for z in ("maker", "of", "credit", "page", "licence")), re.I)): V[m["key"]] = m
