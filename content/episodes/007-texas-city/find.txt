@@ -1,0 +1,8 @@
+# Real pictures for the Texas City film. Run ["real"] (line 2: 007-texas-city) when it is this film's turn in the search line.
+# Films by the U.S. Chemical Safety Board, a federal agency (public domain):
+film-id: gov.csb.2005.explosion
+film-id: 2008-06-02-csb-safety-video-anatomy-of-a-disaster
+film-id: 2007-03-05-csb-safety-video-explosion-at-bp-refinery
+# Old film for the town and the plant (public domain, Prelinger):
+film: "Texas City" 1947
+film: refinery AND collection:prelinger
