@@ -1,4 +1,5 @@
 # The voice of a film on the autopilot. "voice: Vincent" is recorded through the API (only the parts that are missing), and every part is compared with the script.
+if grep -qx "$EPISODE" ci/hold.txt 2>/dev/null; then echo "STOPPED: $EPISODE is on hold (ci/hold.txt). Its pictures and sounds are chosen and kept. Take it off that list and start it again when the owner says so."; exit 1; fi
 . ci/setup.sh
 E=content/episodes/$EPISODE; V=$E/voice; mkdir -p "$V"
 gh release download "$EPISODE-voice" -D "$V" --clobber 2>/dev/null || true

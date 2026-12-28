@@ -72,6 +72,7 @@ Open **Actions** and the red run. The reason stands in plain words on its page. 
 
 - *no line "status: ready"* or *Nobody has signed the facts*: see "Make a film", steps 2 and 3.
 - *recordings are not in the private draft yet*: see "The voice".
+- *is on hold*: the film stands in `ci/hold.txt`. Take its line out and start it again.
 - *the search line was busy*: another film was searching for five hours. Press **Re-run jobs**.
 
 Two or three long films a day fit into the free limits. Only one film searches at a time. The others wait by themselves.
