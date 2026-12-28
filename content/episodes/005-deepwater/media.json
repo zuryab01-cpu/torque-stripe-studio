@@ -1,0 +1,110 @@
+{
+"fire1": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Deepwater_Horizon_fire_2010-04-21.jpg",
+"credit": "U.S. Coast Guard photo, April 21, 2010"
+},
+"fire2": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Deepwater_Horizon_offshore_drilling_unit_on_fire.jpg",
+"credit": "U.S. Coast Guard photo, April 21, 2010"
+},
+"fire3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg",
+"credit": "U.S. Coast Guard photo, April 2010"
+},
+"debris1": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Spilled_oil_from_Deepwater_Horizon_2010-04-22_1.jpg",
+"credit": "U.S. Coast Guard photo, April 22, 2010"
+},
+"debris2": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Spilled_oil_from_Deepwater_Horizon_2010-04-22_2.jpg",
+"credit": "U.S. Coast Guard photo, April 22, 2010"
+},
+"sat1": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Oil_Leak_from_Damaged_Well_in_Gulf_of_Mexico_April_25th_View_%284557390211%29.jpg",
+"credit": "NASA satellite image, April 25, 2010"
+},
+"sat2": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Oil_Slick_in_the_Gulf_of_Mexico_May_24th_View_%284638932803%29.jpg",
+"credit": "NASA satellite image, May 24, 2010"
+},
+"sat3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Oil_Leak_from_Damaged_Well_in_Gulf_of_Mexico.jpg",
+"credit": "NASA satellite image, April 2010"
+},
+"burn1": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Defense.gov_photo_essay_100506-N-6070S-230.jpg",
+"credit": "U.S. Navy photo by Justin Stumberg, May 6, 2010"
+},
+"burn2": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Defense.gov_photo_essay_100506-N-6070S-451.jpg",
+"credit": "U.S. Navy photo by Justin Stumberg, May 6, 2010"
+},
+"boats": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Defense.gov_News_Photo_100507-N-7589W-182_-_Shrimp_boats_Gulf_Rambler_left_and_Mark_and_Jace_pull_a_hydro_oil_boom_during_a_controlled_fire_in_the_Gulf_of_Mexico_on_May_7_2010._The_U.S.jpg",
+"credit": "U.S. Navy photo by Jeffery Tilghman Williams, May 7, 2010"
+},
+"chamber": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chamber_placement.jpg",
+"credit": "U.S. Coast Guard photo by Patrick Kelley, May 6, 2010"
+},
+"tophat": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Top-hat-horizon.jpg",
+"credit": "U.S. Coast Guard photo by Patrick Kelley, May 11, 2010"
+},
+"flare": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Flickr_-_DVIDSHUB_-_Deepwater_Horizon_Flaring_Operation_%281%29.jpg",
+"credit": "U.S. Coast Guard photo, May 16, 2010"
+},
+"pelican": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Oiled_pelican_on_Queen_Bess_Island_%285015327076%29.jpg",
+"credit": "U.S. Fish and Wildlife Service photo by Tom MacKenzie, 2010"
+},
+"egret": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Oiled_Redish_Egret_Louisiana_May_2010.jpg",
+"credit": "U.S. Coast Guard photo by Patrick Kelley, May 20, 2010"
+},
+"gannet": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gannet_receiving_a_bath_at_Theodore_Rehab_Center_%284731381288%29.jpg",
+"credit": "U.S. Fish and Wildlife Service photo, June 17, 2010"
+},
+"beach": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/68/HSE_workers_clean_up_Port_Fourchon_beach_2010-05-23.JPG",
+"credit": "U.S. Coast Guard photo by Patrick Kelley, May 23, 2010"
+},
+"relief": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Deepwater_Horizon_oil_spill_-_static_kill.jpg",
+"credit": "U.S. Coast Guard photo by Sara Francis, July 31, 2010"
+},
+"port": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/1/15/OSV_Avery_Island_at_C-Port_2.jpg",
+"credit": "Port Fourchon, Louisiana, 2024. Photo by GuavaTrain, CC0"
+},
+"silence": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Eleven_Minutes_of_Silence.jpg",
+"credit": "New Orleans, June 5, 2010. Photo by Bart Everson, CC BY 2.0"
+},
+"medevac": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/US_Coast_Guard_HH-60_medevac_Deepwater_Horizon_rig.jpg",
+"credit": "U.S. Coast Guard photo by Tom Atkeson, April 21, 2010"
+},
+"q4000": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Q4000-Discoverer-Enterprise.jpg",
+"credit": "U.S. Coast Guard photo by Patrick Kelley, May 26, 2010"
+},
+"driller3": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Development-driller-3.jpg",
+"credit": "U.S. Coast Guard photo by Patrick Kelley, May 18, 2010"
+},
+"oiljar": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Gulf_Oil_%286962088889%29.jpg",
+"credit": "National Institute of Standards and Technology photo, 2012"
+},
+"supply": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/01/OSV_Axis.jpg",
+"credit": "Supply ship in the Gulf, 2024. Photo by GuavaTrain, CC0"
+},
+"transfer": {
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Oil_Platform_Crew_Transfer.jpg",
+"credit": "Crew transfer in the Gulf, 2024. Photo by GuavaTrain, CC0"
+}
+}

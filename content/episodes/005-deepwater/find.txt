@@ -1,0 +1,22 @@
+# Real pictures for the Deepwater Horizon film. The 27 photos in media.json are free to use and already have their key; 22 of them are placed in film.txt.
+# To watch and place by second when the film is built (all free to use):
+film-id: Deepwater_Horizon_Blowout_Animation
+film-id: DeepwaterHorizonFire
+film-id: nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw
+film-id: nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q
+film-id: org.c-span.293924-1
+photo: Deepwater Horizon oil spill
+photo: Gulf of Mexico oil slick May 2010
+photo: Gulf of Mexico night lights from space
+photo: Louisiana coast from space
+film: oil well drilling
+film: offshore drilling
+# Coast Guard film, public domain, on dvidshub.net (page, what it is):
+#   https://www.dvidshub.net/video/315070  search for survivors at the burning rig
+#   https://www.dvidshub.net/video/315071  a survivor is lifted from the supply ship by helicopter
+#   https://www.dvidshub.net/video/315073  the rig on fire
+#   https://www.dvidshub.net/video/315074  the rig on fire
+#   https://www.dvidshub.net/video/85187   the spill site
+#   https://www.dvidshub.net/video/84936   controlled burn
+# Photos: https://www.dvidshub.net/image/272214 (seven photos of the fire), https://commons.wikimedia.org/wiki/Category:Deepwater_Horizon_oil_spill
+# Never use: archive.org item "deepwater-horizon" (the 2016 movie), Frontline, ABC, CBS or other TV film, BP's own underwater film.
