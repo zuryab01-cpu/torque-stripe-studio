@@ -70,7 +70,7 @@ RULE = Federal rules for offshore wells, 30 CFR 250.721 (g). https://www.law.cor
 
 ## report, fair, trial, after
 - Buckled pipe, punctured, two miswirings, two dead batteries: CSB14.
-- 67, 30 and 3 percent, gross negligence, willful misconduct: COURT 544, 611 to 613. Guilty pleas: COURT 259 to 261.
+- 67, 30 and 3 percent, gross negligence, willful misconduct: COURT 544, 612, and the section from 478 on. Guilty pleas: COURT 259 to 261.
 - BP's report leaves out the call, "This statement is patently false", BP's answer: COURT 278 to 279.
 - Right to stop the work, the crew should have noticed: COURT 254, 321. A BP man thought the first test went fine: NYT.
 - Charges dropped, Keith Jones: AP4. Not guilty in under two hours: ABA. Scapegoats, no prison, Vidrine under oath, his death at 69: AP3.
