@@ -326,7 +326,7 @@ def choose(ep, F, O):
         num = q["swap"].isdigit(); L = [dict(c, file="", w=c.get("w", "stock")) for c in before.get(q["key"], [])] if num else L; fits, sure, sees = say.get(q["key"], (None, 0, "")); need = q["sec"] + .6
         if num: order = [int(q["swap"]) - 1] if 0 < int(q["swap"]) <= len(L) else []
         elif fits is None: order = [i for i, c in enumerate(L) if c["score"] - (.3 if q["name"] and shows(q["name"], c.get("title", "") + " " + c.get("about", "")) else 0) > (.245 if c["w"] != "real" else .23)]
-        else: order = [f - 1 for f in fits]
+        else: order = sorted((f - 1 for f in fits), key=lambda i: q["k"] == "r" and L[i]["w"] != "real")  # a real picture that fits always comes before a stock clip
         got = []; unfit = 0
         if not num: twin = lambda c: next((z["_t"] for z in shown if c["w"] == "real" and near2(same(c), z["_s"])), tag(c))
         for i in order:
