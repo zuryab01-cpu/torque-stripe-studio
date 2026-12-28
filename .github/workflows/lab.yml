@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths: ["ci/go.txt"]
-permissions: { contents: write }
+permissions: { contents: write, actions: read }
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -32,6 +32,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Wait for the search line
+        if: startsWith(matrix.job, 'shots') || startsWith(matrix.job, 'old') || startsWith(matrix.job, 'sounds') || startsWith(matrix.job, 'real')
+        run: bash ci/lock.sh take
       - name: Work
         run: mkdir -p out && set -- $JOB && timeout 20400 bash "ci/$1.sh" $2 $3 > out/log.txt 2>&1
       - name: Report

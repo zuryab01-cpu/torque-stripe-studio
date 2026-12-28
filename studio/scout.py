@@ -14,11 +14,11 @@ _t, _page = {}, {}
 
 def get(u, **k):
     """One polite request. Free sites set a speed limit: stay well under it and wait as long as they ask. Never spread one search over many machines."""
-    h = u.split("/")[2]; gap = {"mixkit.co": 4, "api.openverse.org": 3.5, "pixabay.com": .7}.get(h, 0)
+    h = u.split("/")[2]; gap = {"mixkit.co": 4, "api.openverse.org": 3.5, "pixabay.com": .7, "commons.wikimedia.org": .6, "upload.wikimedia.org": .25, "images-api.nasa.gov": .15}.get(h, 0)
     for i in range(3):
         if gap: w = _t.get(h, 0) + gap - time.time(); _t[h] = max(time.time(), _t.get(h, 0) + gap); time.sleep(max(0, w))
         try:
-            r = requests.get(u, headers={**UA, "Referer": f"https://{h}/"}, timeout=25, **k)
+            r = requests.get(u, headers={"User-Agent": "documentary-studio/1.0 (film research; python-requests)"} if "wikimedia" in h else {**UA, "Referer": f"https://{h}/"}, timeout=25, **k)
             if r.status_code in (429, 503): print("wait", r.status_code, h, flush=True); time.sleep(min(300, int(r.headers.get("retry-after") or 0) if (r.headers.get("retry-after") or "").isdigit() else 60) + 5); continue
             return r
         except requests.RequestException: time.sleep(2 * (i + 1))
@@ -96,9 +96,9 @@ def frames(c, k=6):
 BAD = ["a cartoon or 3d animation", "a vertical phone video", "a smiling person in a bright commercial", "green screen", "text and graphics on screen"]
 
 
-def footage(S, keep=5, part=(0, 1)):
+def footage(S, keep=5, part=(0, 1), Q=None):
     """For each stock mark: the best clips, scored on what is really in the picture."""
-    from . import story; Q = [s for s in story.shots(S) if s["k"] in ("s", "old")][part[0]::part[1]]; bad = etext(BAD); out = {}
+    from . import story; Q = Q if Q is not None else [s for s in story.shots(S) if s["k"] in ("s", "old")][part[0]::part[1]]; bad = etext(BAD); out = {}
     def find(s): L = {}; [L.setdefault(c["id"], c) for n, q in enumerate(s["a"]) for f in ((pixabay, pexels) if os.getenv("KEYED") else (pixabay, pexels, lambda z: mixkit(z, n == 0))) for c in f(q)]; return list(L.values())  # KEYED: only the fast sites with a key
     for s in Q:
         L = find(s)
@@ -108,7 +108,7 @@ def footage(S, keep=5, part=(0, 1)):
         R = []
         for c, f in zip(L, F):
             if f is None: continue
-            e = eimg(f[0]); sc = np.maximum(e @ q0, .97 * (e @ q.T).max(1)); pen = np.clip((e @ bad.T).max(1) - sc + .02, 0, 1); lum = f[0].mean((1, 2, 3)) / 255; v = sc - .5 * pen - .03 * np.clip(lum - .55, 0, 1); k = int(v.argmax()); R.append({**c, "score": round(float(v[k]), 4), "t": round((k + .5) * f[1] / len(f[0]), 2), "dur": round(f[1], 1), "_im": f[0][k]})
+            e = eimg(f[0]); sc = np.maximum(e @ q0, .97 * (e @ q.T).max(1)); pen = np.clip((e @ bad.T).max(1) - sc + .02, 0, 1); lum = f[0].mean((1, 2, 3)) / 255; v = sc - .5 * pen - .03 * np.clip(lum - .55, 0, 1); k = int(v.argmax()); R.append({**c, "score": round(float(v[k]), 4), "t": round((k + .5) * f[1] / len(f[0]), 2), "dur": round(f[1], 1), "lum": round(float(lum[k]), 3), "_im": f[0][k]})
         R.sort(key=lambda r: -r["score"]); ok = []
         for r in R:
             if r["id"].startswith("mk:"):

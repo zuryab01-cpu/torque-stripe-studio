@@ -1,0 +1,98 @@
+name: One film
+on:
+  workflow_call:
+    inputs:
+      episode: { type: string, required: true }
+      what: { type: string, default: film }
+permissions: { contents: write, actions: read }
+concurrency: { group: "film-${{ inputs.episode }}", cancel-in-progress: false }
+env:
+  EPISODE: ${{ inputs.episode }}
+  GH_TOKEN: ${{ github.token }}
+defaults: { run: { shell: "bash -eo pipefail {0}" } }
+jobs:
+  turn:
+    name: Check the script, wait for a free search line
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs: { search: "${{ steps.n.outputs.search }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Is the script finished and checked
+        if: inputs.what == 'film'
+        run: mkdir -p out && python3 -m studio.auto gate "content/episodes/$EPISODE" 2>&1 | tee out/log.txt | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Say what is missing
+        if: failure()
+        run: bash ci/report.sh "$EPISODE-stopped"
+      - id: n
+        run: |
+          N=$(python3 -c "from studio import auto; import json, pathlib; e='content/episodes/$EPISODE'; m,S,A,Q=auto.wants(e); f=pathlib.Path(e,'sounds.json'); H=json.loads(f.read_text()) if f.exists() else {}; X={k['a'][0] for s in S for l in s['lines'] for k in l['marks'] if k['k']=='x'}-set(H.get('foley',{})); print(len(Q)+len(X)+(not H))")
+          echo "$N pictures and sounds to find"; echo "search=$([ "$N" -gt 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+      - name: Wait for the search line
+        if: steps.n.outputs.search == 'yes'
+        run: bash ci/lock.sh take
+  find:
+    name: Search
+    needs: turn
+    if: needs.turn.outputs.search == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: { fail-fast: false, matrix: { what: [real, old, stock, sounds] } }
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash ci/auto-find.sh ${{ matrix.what }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "found-${{ inputs.episode }}-${{ matrix.what }}", path: found, retention-days: 1 }
+  choose:
+    name: Choose
+    needs: [turn, find]
+    if: always() && needs.turn.result == 'success' && needs.turn.outputs.search == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - run: echo "the searches are done"
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Free the search line
+        if: always()
+        run: bash ci/lock.sh free
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "found-${{ inputs.episode }}-*", path: found }
+      - run: mkdir -p out && bash ci/auto-choose.sh 2>&1 | tee out/log.txt
+      - if: always()
+        run: bash ci/report.sh "$EPISODE-choice"
+  build:
+    name: Voice, film, last check, private draft
+    needs: [turn, choose]
+    if: always() && inputs.what == 'film' && needs.turn.result == 'success' && (needs.choose.result == 'success' || needs.choose.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Voice
+        env:
+          VOICE_API_KEY: ${{ secrets.VOICE_API_KEY }}
+          VOICE_API_URL: ${{ vars.VOICE_API_URL }}
+          VOICE_ID: ${{ vars.VOICE_ID }}
+        run: mkdir -p out && bash ci/auto-voice.sh 2>&1 | tee out/log.txt
+      - name: Film
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", AUTO: "1" }
+        run: bash ci/make.sh 2>&1 | tee -a out/log.txt
+      - name: Report
+        if: always()
+        run: |
+          [ -f out/report.md ] && cat out/report.md >> "$GITHUB_STEP_SUMMARY" || { echo "## The film was not finished"; grep -h "STOPPED\|Error\|SystemExit" out/log.txt | tail -5; } >> "$GITHUB_STEP_SUMMARY"
+          bash ci/report.sh "$EPISODE-film"

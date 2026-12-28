@@ -1,0 +1,48 @@
+name: Autopilot
+# A finished film.txt (with "status: ready" at the top) starts everything by itself. So does a changed swap.txt.
+# By hand: Actions > Autopilot > Run workflow. Or write "EPISODE film" or "EPISODE pictures" into ci/auto.txt.
+on:
+  push:
+    branches: [main]
+    paths: ["content/episodes/**/film.txt", "content/episodes/**/swap.txt", "ci/auto.txt"]
+  workflow_dispatch:
+    inputs:
+      episode: { description: "Folder name of the film, for example 005-deepwater", required: true }
+      what: { description: "film = everything, pictures = only choose the pictures and sounds", type: choice, options: [film, pictures], default: film }
+permissions: { contents: write, actions: read }
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    outputs: { films: "${{ steps.f.outputs.films }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - id: f
+        env: { EP: "${{ inputs.episode }}", WHAT: "${{ inputs.what }}", BEFORE: "${{ github.event.before }}" }
+        run: |
+          python3 - <<'P'
+          import json, os, re, subprocess
+          from pathlib import Path
+          L = {}
+          ok = lambda e: re.fullmatch(r"[A-Za-z0-9_-]+", e) and Path(f"content/episodes/{e}/film.txt").exists()
+          if os.environ["EP"]: L[os.environ["EP"].strip()] = os.environ["WHAT"] or "film"
+          else:
+              C = subprocess.run(["git", "diff", "--name-only", os.environ["BEFORE"], "HEAD"], capture_output=True, text=True).stdout.split()
+              for f in C:
+                  m = re.fullmatch(r"content/episodes/([^/]+)/(film|swap)\.txt", f)
+                  if m and ok(m[1]) and re.search(r"(?mi)^status: *ready", Path(f"content/episodes/{m[1]}/film.txt").read_text()): L[m[1]] = "film"
+              if "ci/auto.txt" in C:
+                  for q in Path("ci/auto.txt").read_text().splitlines():
+                      w = q.split()
+                      if len(w) == 2 and w[1] in ("film", "pictures") and not q.startswith("#"): L[w[0]] = w[1]
+          L = [dict(ep=e, what=w) for e, w in L.items() if ok(e)]
+          print("films to start:", L or "none (no changed film.txt says status: ready)")
+          open(os.environ["GITHUB_OUTPUT"], "a").write("films=" + json.dumps(L) + "\n")
+          P
+  film:
+    needs: start
+    if: needs.start.outputs.films != '[]'
+    strategy: { fail-fast: false, matrix: { film: "${{ fromJSON(needs.start.outputs.films) }}" } }
+    uses: ./.github/workflows/film.yml
+    with: { episode: "${{ matrix.film.ep }}", what: "${{ matrix.film.what }}" }
+    secrets: inherit

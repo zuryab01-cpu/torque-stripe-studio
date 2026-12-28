@@ -197,7 +197,9 @@ def by_hand(ep_dir):
 def takes(ep_dir):
     """Records film.txt with the free Gemini voice: one take for each stretch of the same feeling. Finished takes are kept, so it can go on tomorrow if the daily limit is reached."""
     D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); meta, S = story_read(ep_dir)
-    if meta.get("voice"): return by_hand(ep_dir)
+    free = meta.get("voice", "").lower() == "free"  # "voice: free" is only for tests: the calm backup voice
+    if meta.get("voice") and not free: return by_hand(ep_dir)
+    if free: os.environ.pop("GEMINI_API_KEY", None)
     S = [s for s in S if any(l["text"] for l in s["lines"])]; G = []
     for s in S: G[-1].append(s) if G and G[-1][-1].get("feel") == s.get("feel") else G.append([s])
     W = lambda g: sum(len(l["text"].split()) for s in g for l in s["lines"])

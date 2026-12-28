@@ -1,0 +1,25 @@
+# A short test of the autopilot: the opening of the Columbia film, with words instead of chosen pictures.
+title: They Begged NASA for One Photo
+topic: Space Shuttle Columbia STS-107, NASA, January 2003
+people: Rodney Rocha, Rick Husband, Kalpana Chawla, Laurel Clark
+status: ready
+checked: Columbia thread, December 26, 2026
+voice: free
+say: Rocha = Roacha, Chawla = Chahvla
+thumb: One photo. / They said no
+
+== open | feel hook | music composed dread
+[s: man typing on computer keyboard at night office | hands typing on keyboard dark][t: January 22, 2003 / Houston, Texas][x: keyboard typing fast]It's a Wednesday, in Houston. [s: man working at computer in dark office | man looking at computer screen at night]A NASA engineer is sitting at his computer, and he has just written an email. [s: man reading computer screen close up face glow | tired man looking at screen]It says that his own agency is making the wrong choice. [s: finger over keyboard enter key close up | finger pressing key on keyboard]Now his finger is over the send key. [~.5]
+[r: STS-107 Earth seen from orbit, sunrise | view of Earth from space shuttle]And high above his head, right now, [r: STS-107 crew in orbit together | astronauts floating in spacehab]seven people are flying around the Earth. Once every ninety minutes. [r: STS-107 crew laughing in space | astronauts floating smiling]They're floating. They're laughing. [r: space shuttle Columbia wing in orbit | shuttle payload bay and wing in space]And there is a hole in the left wing of their ship. [~.6]
+[s: telephone on office desk close up | office phone ringing]NASA has already been asked for that photo. [k: Three times.]Three times. [~.5][s: man hesitating in front of computer | man thinking at desk with computer]So he looks at his email. [~.5][s: hand moving away from keyboard | hand on computer mouse close up]And he doesn't press send. [~1.0]
+== title | dur 6 | text One photo | sub A test of the autopilot
+
+== rocha | feel curious | music mystery
+[t: Rodney Rocha / engineer, Johnson Space Center][s: engineer walking in office corridor | man walking in long hallway]His name is Rodney Rocha. [r: name Rodney Rocha | space shuttle heat shield tiles]And he had one of those jobs you never think about. [r: space shuttle thermal protection tiles close up | shuttle heat shield tile]He was the chief engineer for the ship's heat shield. The armor. [~.3]
+[r: space shuttle landing | shuttle returning to Earth landing runway]Because going up is only half of it. Somebody has to bring you home. [s: blacksmith red hot metal glowing | glowing hot metal steel][x: fire furnace roar]The air in front of the wings gets as hot as three thousand degrees. [s: molten metal pouring foundry | melting metal]That's hot enough to melt steel. [s: aluminum soda can crushed in hand | soda can close up][x: aluminum can crush]Under its skin, the shuttle is made of aluminum. Like a soda can. [~.4]
+[r: technicians install tiles on shuttle belly | workers under space shuttle orbiter tiles]So they covered it in armor. Black tiles on the belly. Tens of thousands of them. [r: shuttle wing leading edge panel reinforced carbon | wing leading edge panels orbiter]And along the front edge of each wing, where the fire hits first, twenty-two curved gray panels. [~.6]
+
+== crew | feel curious | music wonder
+[r: STS-107 launch Columbia January 16 2003 | space shuttle launch]On January sixteenth, seven people trusted that armor with their lives. [r: STS-107 crew portrait | seven astronauts orange suits]Let me introduce three of them. [~.3]
+[r: name Rick Husband | astronaut portrait][t: Rick Husband / commander]Rick Husband, the commander. [r: name Kalpana Chawla | astronaut portrait][t: Kalpana Chawla / flight engineer]Kalpana Chawla, the flight engineer. [r: name Laurel Clark | astronaut portrait][t: Laurel Clark / mission specialist]And Laurel Clark, a doctor. [~.8]
+== end | dur 5 | next Page 157

@@ -6,7 +6,7 @@ V=content/episodes/$EPISODE/voice; mkdir -p "$V"
 if [ ! -f "$V/takes.json" ]; then
   gh release download "$EPISODE-voice" -D "$V" --clobber 2>/dev/null
   python -u -m studio.film voice "content/episodes/$EPISODE"; OK=$?
-  if [ -z "$NORELEASE" ] && ! grep -q '^voice:' "content/episodes/$EPISODE/film.txt"; then  # a film recorded by hand has its files in that draft already
+  if [ -z "$NORELEASE" ] && { ! grep -q '^voice:' "content/episodes/$EPISODE/film.txt" || grep -qi '^voice: *free' "content/episodes/$EPISODE/film.txt"; }; then  # a film recorded by hand has its files in that draft already
   gh release view "$EPISODE-voice" >/dev/null 2>&1 || gh release create "$EPISODE-voice" --draft --title "$EPISODE voice" --notes "Recorded takes. Listen, and replace any of them with a better recording under the same name."
   ls "$V"/*.wav >/dev/null 2>&1 && gh release upload "$EPISODE-voice" "$V"/*.wav "$V/takes.json" --clobber
   fi

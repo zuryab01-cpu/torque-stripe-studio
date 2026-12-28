@@ -2,6 +2,11 @@
   "channel": "Page 157",
   "line": "The page somebody should have read.",
   "voice": { "engine": "gemini", "name": "Riko", "backup": "Charon", "model": "gemini-3.8-flash-tts", "takes": 8, "blend": { "am_fenrir": 0.7, "am_onyx": 0.3 }, "speed": 0.97 },
+  "voice_api": {
+    "url": "", "header": "xi-api-key", "prefix": "", "voice_name": "Vincent - Cinematic Documentary", "voice_id": "", "model": "eleven_v3",
+    "paths": { "speak": "/v1/text-to-speech/{voice}?output_format=mp3_44100_128", "voices": "/v1/voices", "credits": "/v1/user/subscription" },
+    "settings": { "stability": 0.5, "similarity_boost": 0.75 }, "context": false, "limit": 60000, "credits_per_letter": 1.21
+  },
   "video": { "fps": 30, "crf": 20 },
   "loudness": -14,
   "minutes": 15,

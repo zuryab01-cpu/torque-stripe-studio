@@ -62,14 +62,25 @@ def moments(F, Q, keep=4):
     return out
 
 
-if __name__ == "__main__":
-    ep, O = Path(sys.argv[1]), Path(sys.argv[2]); O.mkdir(exist_ok=True); end = time.time() + 60 * float(sys.argv[3] if len(sys.argv) > 3 else 40); m, S = story.read(ep / "film.txt"); Q = [s for s in story.shots(S) if s["k"] in ("s", "old")]; L = search(); print(len(L), "films", flush=True); F = {}; ids = list(L)
+def still(r, file):
+    """The picture of one moment, small."""
+    x = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(r["t"] + min(1.5, r["len"] / 2)), "-i", str(file), "-frames:v", "1", "-vf", "scale=320:180:force_original_aspect_ratio=increase,crop=320:180", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    r["_im"] = np.frombuffer(x[:172800], np.uint8).reshape(180, 320, 3) if len(x) >= 172800 else np.zeros((180, 320, 3), np.uint8); r["lum"] = round(float(r["_im"].mean()) / 255, 3)
+
+
+def hunt(Q, minutes=40):
+    """Looks through the old films for every phrase of Q: {key: [moments]}"""
+    end = time.time() + 60 * minutes; L = search(); print(len(L), "films", flush=True); F = {}; ids = list(L)
     with ThreadPoolExecutor(3) as ex:
         for i, g in zip(ids, ex.map(lambda i: fetch(i) if time.time() < end else None, ids)):
             if g is None: continue
             z = look(g[0])
             if z: F[i] = dict(E=z[0], cuts=z[1], bw=z[2], title=L[i], url=g[1], file=g[0]); print("film", len(F), i[:40], L[i][:50], len(z[0]), "s", len(z[1]), "shots", "bw" if z[2] else "colour", flush=True)
     R = moments(F, Q)
-    def still(r): x = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(r["t"] + min(1.5, r["len"] / 2)), "-i", str(F[r["id"][3:]]["file"]), "-frames:v", "1", "-vf", "scale=320:180:force_original_aspect_ratio=increase,crop=320:180", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout; r["_im"] = np.frombuffer(x[:172800], np.uint8).reshape(180, 320, 3) if len(x) >= 172800 else np.zeros((180, 320, 3), np.uint8)
-    with ThreadPoolExecutor(4) as ex: list(ex.map(still, [r for v in R.values() for r in v]))
+    with ThreadPoolExecutor(4) as ex: list(ex.map(lambda r: still(r, F[r["id"][3:]]["file"]), [r for v in R.values() for r in v]))
+    return R
+
+
+if __name__ == "__main__":
+    ep, O = Path(sys.argv[1]), Path(sys.argv[2]); O.mkdir(exist_ok=True); m, S = story.read(ep / "film.txt"); Q = [s for s in story.shots(S) if s["k"] in ("s", "old")]; R = hunt(Q, float(sys.argv[3] if len(sys.argv) > 3 else 40))
     scout.sheet(Q, R, O / "old", per=22, cols=2, n=4); (O / "old.txt").write_text(json.dumps({k: [{a: b for a, b in r.items() if a != "_im"} for r in v] for k, v in R.items()}))
