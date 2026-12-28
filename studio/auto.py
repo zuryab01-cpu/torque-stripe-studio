@@ -21,8 +21,13 @@ def people(meta, S):
         for l in s["lines"]:
             for m in l["marks"]:
                 if m.get("name"): N.add(m["name"])
-                if m["k"] == "t" and "/" in m["a"][0]: n = m["a"][0].split("/")[0].strip(); N |= {n} if re.fullmatch(r"[A-Z][\w'.-]+( [A-Z][\w'.-]*){1,3}", n) and not re.match(r"(January|February|March|April|May|June|July|August|September|October|November|December|Space|Kennedy|Johnson|Gulf|Port|New|North|South|Deepwater)\b", n) else set()
-    return sorted(N)
+                if m["k"] == "t" and "/" in m["a"][0]: n = m["a"][0].split("/")[0].strip(); N |= {n} if re.fullmatch(r"[A-Z][\w'.-]+( [A-Z][\w'.-]*){1,3}", n) and not re.match(r"(January|February|March|April|May|June|July|August|September|October|November|December|Space|Kennedy|Johnson|Gulf|Port|New|North|South|Deepwater|Cape|Camp|Fort|Mission|Control|Building|Launch)\b", n) else set()
+    for s in S:
+        for l in s["lines"]: N |= {" ".join(z) for z in re.findall(r"\b([A-Z][a-z]+)(?: [A-Z]\.)? ([A-Z][a-z]{2,}[a-zA-Z]*)\b", l["text"]) if z[0] in FIRST}
+    N = {re.sub(r"^(General|Captain|Colonel|Major|Admiral|Doctor|Dr\.?|Senator|Judge|Mr\.?|Mrs\.?|Congressman|President) ", "", n) for n in N}; return sorted(n for n in N if " " in n)
+
+
+FIRST = set("James John Robert Michael William David Richard Joseph Thomas Charles Christopher Daniel Matthew Anthony Mark Donald Don Steven Steve Paul Andrew Joshua Kenneth Ken Kevin Brian George Edward Ed Ronald Ron Timothy Tim Jason Jeffrey Jeff Ryan Jacob Gary Nicholas Eric Jonathan Stephen Larry Justin Scott Brandon Benjamin Ben Samuel Sam Gregory Greg Frank Alexander Raymond Ray Patrick Pat Jack Dennis Jerry Tyler Aaron Jose Adam Nathan Henry Douglas Doug Zachary Peter Kyle Walter Harold Carl Arthur Roger Keith Jeremy Terry Lawrence Sean Christian Albert Joe Ethan Austin Jesse Willie Billy Bryan Bruce Jordan Ralph Roy Randy Eugene Wayne Louis Russell Bobby Philip Phil Johnny Bob Bill Jim Tom Mike Dan Dave Rick Fred Chuck Gus Tony Al Alan Allan Allen Glenn Howard Stanley Leonard Ernest Earl Curtis Norman Martin Marvin Vincent Clarence Wyman Dewey Karl Chad Caleb Doug Shane Adam Blair Mary Patricia Jennifer Linda Elizabeth Barbara Susan Jessica Sarah Karen Lisa Nancy Betty Sandra Margaret Ashley Kimberly Emily Donna Michelle Carol Amanda Melissa Deborah Stephanie Dorothy Rebecca Sharon Laura Cynthia Kathleen Kate Amy Angela Shirley Anna Brenda Pamela Pam Emma Nicole Helen Samantha Katherine Christine Debra Rachel Carolyn Janet Catherine Maria Heather Diane Ruth Julie Joan Joyce Judith Judy Virginia Eva Danielle Roxanne Martha Marilyn Betty Laurie Frances Alice Jean Ann Anne Rosa Rodney Kalpana Laurel Ilan Natalie Keisha Tammy".split())
 
 
 def wants(ep):
@@ -126,11 +131,14 @@ def real(ep, meta, Q, minutes=60):
         L = nasa_photos(q, k) + commons(q, n=k); [P.setdefault(m["key"], m) for m in L]
         if n % 10 == 0: print("photos", n, "/", len(ask), q[:50], len(P), flush=True)
     films = [ln.partition(":")[::2] for ln in F if ln.startswith("film")]; films += [("film", z) for z in dict.fromkeys([meta.get("topic", "").split(",")[0]] + [q["a"][0] for q in Q if q["k"] == "r" and not q["name"]][:25]) if z]
+    ln_named = lambda q, F: any(q == z.partition(":")[2].strip() for z in F); named = set()
     for k, q in films:
         if time.time() > end - 60 * minutes * .55 or len(V) >= 60: print("enough films"); break
         q = q.strip(); L = [z for z in [nasa.item(q)] if z] if k == "film-id" else nasa.films(q, 3) + (commons(q, "video", 4) if ":" not in q else [])
         for m in L:
-            if m["key"] not in V and (k == "film-id" or re.search(GOV, " ".join(str(m.get(z, "")) for z in ("maker", "of", "credit", "page", "licence")), re.I)): V[m["key"]] = m
+            if k in ("film-id", "film") and ln_named(q, F): named.add(m["key"])
+            if m["key"] not in V and (re.search(r"public.?domain", str(m.get("licence", "")), re.I) and k == "film-id" or re.search(GOV, " ".join(str(m.get(z, "")) for z in ("maker", "of", "credit", "page", "licence")), re.I)): V[m["key"]] = m
+        if k == "film-id" and L and L[0]["key"] not in V: print("left out, not clearly public domain:", q, L[0].get("maker"), L[0].get("licence"))
         print(k, q[:60], len(V), flush=True)
     for ln in F:  # an official file by its own address:  film-url: https://... | U.S. Chemical Safety Board, 2007 | what it shows
         k, _, q = ln.partition(":")
@@ -167,7 +175,9 @@ def real(ep, meta, Q, minutes=60):
             except Exception as e: print("cannot look", m["key"], str(e)[:80]); continue
             if z: G[m["key"]] = dict(E=z[0], cuts=z[1], bw=z[2], title=m["title"], url=m["url"], file=p); print("film", len(G), m["key"][:40], len(z[0]), "s", flush=True)
     if G:
-        for k, L in archive.moments(G, [q for q in Q if q["k"] == "r" and not q.get("only")], keep=5).items():
+        both = {**archive.moments(G, [q for q in Q if q["k"] == "r" and not q.get("only")], keep=5)}; mine = {k: v for k, v in G.items() if k in named}
+        if mine: both.update(archive.moments(mine, [q for q in Q if q["k"] != "r"], keep=2))
+        for k, L in both.items():
             for c in L: m = V[c["id"][3:]]; archive.still(c, G[m["key"]]["file"]); R[k].append({**c, "id": "fm:" + m["key"], **{z: m.get(z, "") for z in ("key", "credit", "title", "about", "page", "licence", "maker")}, "hit": round(len(W(m["title"] + " " + m.get("about", "")) & W(" ".join(q for w in Q if w["key"] == k for q in w["a"]))) / 4, 2)})
     return R
 
@@ -287,7 +297,7 @@ def choose(ep, F, O):
         for c in L:
             if tag(c) in one: continue
             one.add(tag(c)); top.append(c)
-        w = [c for c in top if c["w"] == "real"][:4 if q["k"] == "r" else 1]; rest = [c for c in top if c not in w]; k = 6 - min(len(w), 6); st = [c for c in rest if c["w"] == "stock"][:max(2, k - 2)]; od = [c for c in rest if c["w"] == "old"][:k - len(st)]; L = (w + st + od)[:6] if q["k"] != "old" else (w + od + st)[:6]; L.sort(key=lambda c: -c["rank"]); todo.append((q, L))
+        w = [c for c in top if c["w"] == "real"][:4 if q["k"] == "r" else 2]; rest = [c for c in top if c not in w]; k = 6 - min(len(w), 6); st = [c for c in rest if c["w"] == "stock"][:max(2, k - 2)]; od = [c for c in rest if c["w"] == "old"][:k - len(st)]; L = (w + st + od)[:6] if q["k"] != "old" else (w + od + st)[:6]; L.sort(key=lambda c: -c["rank"]); todo.append((q, L))
     say = judge(meta.get("topic") or meta.get("title", ""), [z for z in todo if z[1] and not z[0]["swap"].isdigit()], O); sheets = {}; gone = 0; done = 0
     def flag(q, why, how=2): flags.append(dict(key=q["key"], say=q["say"][:90], why=why, how=how))
     for q, L in todo:

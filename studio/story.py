@@ -1,7 +1,7 @@
 """Reads film.txt: spoken words with the picture, text and sound written right where they happen. Returns scenes, each with its words and its marks in order.
 
 A mark belongs to the word that follows it. A shot stays on screen until the next shot mark. Alternatives are separated with |, and the finder
-tries all of them. [r: words | words] asks for a REAL picture (a free official photo or film) and falls back to stock.
+tries all of them. [r: words | words] (or [real: words]) asks for a REAL picture (a free official photo or film) and falls back to stock.
 [r: name Rick Husband | astronaut helmet] asks for a photo whose own caption names that person; the other words are used when there is none. [e: awe] is only for the narrator: how the next words feel. Lines that start with == open a new scene and hold its feeling (how the narrator says it) and its music."""
 import hashlib, json, re
 from pathlib import Path
@@ -45,7 +45,7 @@ def read(path, raw=False):
             for m in MARK.finditer(ln):
                 text += ln[pos:m.start()]; pos = m.end(); n = len(text.split()); q = m.group(1)
                 if q[0] == "~": M.append({"k": "pause", "at": n, "sec": float(q[1:])}); continue
-                k, _, v = q.partition(":"); a = [z.strip() for z in v.split("||" if k == "d" else "|")]; m2 = {"k": k, "at": n, "a": a}; M.append(m2)
+                k, _, v = q.partition(":"); k = "r" if k == "real" else k; a = [z.strip() for z in v.split("||" if k == "d" else "|")]; m2 = {"k": k, "at": n, "a": a}; M.append(m2)
                 if k in AUTO and any(z.startswith("name ") for z in a): m2["name"] = next(z[5:].strip() for z in a if z.startswith("name ")); m2["a"] = [z for z in a if not z.startswith("name ")]
                 if text and not text.endswith(" "): text += " "
             text += ln[pos:]; s["lines"].append({"text": re.sub(r"\s+", " ", text).strip(), "marks": M})
