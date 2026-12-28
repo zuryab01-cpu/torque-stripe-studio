@@ -8395,6 +8395,12 @@
 "say": "",
 "why": "No free sound was close enough to: gas hiss loud. These moments have no effect of their own.",
 "how": 1
+},
+{
+"key": "sound",
+"say": "",
+"why": "No free sound was close enough to: gas hiss loud. These moments have no effect of their own.",
+"how": 1
 }
 ]
 }
