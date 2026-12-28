@@ -1,0 +1,71 @@
+[
+{
+"bg": {
+"p": "0301002",
+"fx": 0.5,
+"fy": 0.4,
+"z": 1.0
+},
+"words": [
+{
+"t": "One photo.",
+"x": 36,
+"y": 300,
+"sz": 130
+},
+{
+"t": "They said no",
+"x": 36,
+"y": 450,
+"sz": 130,
+"box": "red"
+}
+]
+},
+{
+"bg": {
+"p": "STS-107_crew_in_orbit",
+"fx": 0.5,
+"fy": 0.4,
+"z": 1.0
+},
+"words": [
+{
+"t": "One photo.",
+"x": 36,
+"y": 300,
+"sz": 130
+},
+{
+"t": "They said no",
+"x": 36,
+"y": 450,
+"sz": 130,
+"box": "red"
+}
+]
+},
+{
+"bg": {
+"p": "S05-05-169_-_STS-005_-_PLB_with_ASE_sunshield_left_wing_tip_",
+"fx": 0.5,
+"fy": 0.4,
+"z": 1.0
+},
+"words": [
+{
+"t": "One photo.",
+"x": 36,
+"y": 300,
+"sz": 130
+},
+{
+"t": "They said no",
+"x": 36,
+"y": 450,
+"sz": 130,
+"box": "red"
+}
+]
+}
+]
