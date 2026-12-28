@@ -29,7 +29,7 @@ say: Rocha = Roacha, Chawla = Chahvla, Ilan = Eelahn, Petr = Peter, Ginz = Gheen
 
 == ship | feel curious | music wonder2
 [p: KSC-03pd0073 | in | .5 .6][e: awe]And then, there's the ship. [~.3][p: 80pc0743 | in | .55 .5][t: Space Shuttle Columbia / first flight, 1981]Because she has a story, too. [p: ARC-1980-AC80-0107-8 | in | .5 .4]Columbia was the first one. The first space shuttle that ever flew in space. [p: EC81-15177 | in | .4 .7]Two men climbed in, and nobody had ever flown anything like her. [p: s81-31913 | arc | .5 .5]And she took them up, and she brought them home. [~.4]
-[s: calendar years passing pages | old calendar pages turning fast]That was almost twenty-two years ago. [p: 02pd0264 | right | .5 .5]Now she's the oldest of them all. And the heaviest. [p: s118e09469 | in | .5 .7]The others can fly to the space station, and dock there. [~.3][s: closed metal door dark | locked steel door close up]Columbia can't. She was never given a door that fits. [~.4][k: Remember that door.]Remember that door. It's going to matter. [~.5]
+[p: S81-30420 | in | .5 .4]That was almost twenty-two years ago. [p: 02pd0264 | right | .5 .5]Now she's the oldest of them all. And the heaviest. [p: s118e09469 | in | .5 .7]The others can fly to the space station, and dock there. [~.3][s: closed metal door dark | locked steel door close up]Columbia can't. She was never given a door that fits. [~.4][k: Remember that door.]Remember that door. It's going to matter. [~.5]
 [p: KSC-02pd0266 | up | .5 .4]So she gets the quiet flights. The science. [p: KSC-99pp0954 | up | .5 .6]Twenty-seven times, she has gone up. [~.3][p: sts109-s-013 | out | .5 .5]And twenty-seven times, she has come home. [~1.0]
 
 == launch | feel tense | music pressure
@@ -187,7 +187,7 @@ say: Rocha = Roacha, Chawla = Chahvla, Ilan = Eelahn, Petr = Peter, Ginz = Gheen
 [s: desert at dawn from above | desert mountains dark dawn aerial][t: Nevada. Utah. Arizona. New Mexico.]Nevada. [~.2]Utah. [~.2]Arizona. [~.2]New Mexico. [~.3][s: meteor falling night sky | shooting star dark sky]She crosses a whole state in about a minute. [e: fear]And behind her, little pieces keep falling. [~1.0]
 
 == crossing | feel dread | music none
-[map: Texas | Dallas][t: 8:58 AM]She crosses into Texas. [~.4][s: car tire close up | airplane tire close up]Then the tires go. The pressure in the left tires just disappears. [~.5][p: jsc2006e39854 | up | .6 .6]Houston calls them. [~.3]Columbia, Houston. [p: jsc2001e12118 | in | .5 .5]We see your tire pressure messages, and we did not copy your last call. [~.8]
+[map: Texas | Dallas][t: 8:58 AM]She crosses into Texas. [~.4][p: 05pd0192 | in | .5 .15]Then the tires go. The pressure in the left tires just disappears. [~.5][p: jsc2006e39854 | up | .6 .6]Houston calls them. [~.3]Columbia, Houston. [p: jsc2001e12118 | in | .5 .5]We see your tire pressure messages, and we did not copy your last call. [~.8]
 [f: husband@100 | .4]And Rick answers. [~.5][k: "Roger..."]Roger. [~.4][black][~2.6]
 [t: 8:59:32 AM][s: static noise television screen | tv static dark][x: radio static]And then there's only static. [~1.4]
 [f: burn126@10 | .5]Columbia, Houston. Comm check. [~1.6][p: S107E05014 | in | .5 .4]Columbia, Houston. Comm check. [~1.8]
@@ -243,7 +243,7 @@ say: Rocha = Roacha, Chawla = Chahvla, Ilan = Eelahn, Petr = Peter, Ginz = Gheen
 
 == nothing | feel tense | music perspectives
 [p: s118e09467 | in | .5 .7]You might be asking: why didn't they just go to the space station, and wait there? [~.3][s: closed door handle dark | heavy door closing dark]Because of that door. Columbia had no way to dock. [~.5]
-[p: 05pd1681 | up | .5 .4]And sending Atlantis wasn't free. She would fly with the same kind of tank. The same foam. [s: four chairs empty room | empty chairs in a row]They would have had to risk four more people, to save seven. [~.5]
+[p: 05pd1681 | up | .5 .4]And sending Atlantis wasn't free. She would fly with the same kind of tank. The same foam. [p: jsc2011e059446 | left | .6 .6]They would have had to risk four more people, to save seven. [~.5]
 [s: blue sky clouds time lapse | clear morning sky sunrise clouds]But the weather? They checked. In those five days, she could have launched. [p: KSC-07pd2341 | in | .5 .7]And who would go? In that month, there were seven commanders ready. Seven pilots. Nine astronauts trained to walk in space. [~.6]
 [s: empty office corridor morning light | sunlight in empty hallway]Do you remember that sentence? There is nothing we can do. [~.6][p: 20060428_briefing_3500 | in | .4 .5]After the accident, Wayne Hale stood in front of the new team, and he told them: [e: determination]We are never, ever going to say that there is nothing we can do. [~1.2]
 

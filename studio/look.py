@@ -234,7 +234,7 @@ class Text:
             elif re.match(r"^\d", tx): s.mode = "number"; words, L = [tx], [""]
             else: s.mode = "say"; words, L = tx.split(), [""]
             for q in words: L[-1:] = [(L[-1] + " " + q).strip()] if len(L[-1]) + len(q) < 24 else [L[-1], q]
-            f = font("PlayfairDisplay-Italic", 116, 500) if s.mode == "quote" else font("Jost", 250, 200) if s.mode == "number" else font("Jost", 136 if big else 112, 500); s.L = [(q, f, (246, 240, 228) if s.mode != "number" else (255, 214, 150), 0 if s.mode == "quote" else 2 if s.mode == "say" else -4) for q in L]; s.sp = sprite(s.L, 90); s.n = sum(len(q) for q in L)
+            f = font("PlayfairDisplay-Italic", 116, 500) if s.mode == "quote" else font("Jost", min(250, int(250 * 1480 / max(1, font("Jost", 250, 200).getlength(tx)))), 200) if s.mode == "number" else font("Jost", 136 if big else 112, 500); s.L = [(q, f, (246, 240, 228) if s.mode != "number" else (255, 214, 150), 0 if s.mode == "quote" else 2 if s.mode == "say" else -4) for q in L]; s.sp = sprite(s.L, 90); s.n = sum(len(q) for q in L)
     def draw(s, o, t, on_black):
         q = t - s.t0; out = min(1, max(0, (s.t1 - t) / .28)); c, m, X = s.sp; h, w = c.shape[:2]
         if s.k == "t":

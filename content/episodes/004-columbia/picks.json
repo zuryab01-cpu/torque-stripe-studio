@@ -2756,21 +2756,6 @@
 "ok": true
 }
 ],
-"ship.2.1": [
-{
-"id": "pb:9085",
-"title": "calendar, planner, appointment, reminder, date, hand, writing, handwriting, pen, marker, schedule, notebook, page, paper, spiral-bound, organization, planning, close-up, stationery, Save the date",
-"page": "https://pixabay.com/videos/id-9085/",
-"small": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_large.mp4",
-"maker": "padrinan on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3526,
-"t": 1.25,
-"dur": 15.0,
-"ok": true
-}
-],
 "ship.2.4": [
 {
 "id": "pb:99847",
@@ -3118,16 +3103,16 @@
 ],
 "lastday.3.1": [
 {
-"id": "pb:3132",
-"title": "work, meeting, startup, notebook, laptops, teamwork, office, corporate, communication, people, computer, internet, professional, group, coworking, network, brainstorming, conference, discussion, table",
-"page": "https://pixabay.com/videos/id-3132/",
-"small": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/05/12/3132-166335897_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
+"id": "pb:268230",
+"title": "business, presentation, chart, data, analytics, meeting, colleague, professional, office, strategy, planning, discussion, pointing, tablet, suit, teamwork, leadership, report, graph, decision-making, collaboration, businessman, businesswoman",
+"page": "https://pixabay.com/videos/id-268230/",
+"small": "https://cdn.pixabay.com/video/2025/03/28/268230_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/03/28/268230_medium.mp4",
+"maker": "isuruzampa on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2972,
-"t": 19.33,
-"dur": 33.1,
+"score": 0.3114,
+"t": 3.02,
+"dur": 12.1,
 "ok": true
 }
 ],
