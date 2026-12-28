@@ -1,0 +1,538 @@
+setup: ready
+[voice] 9 parts by Vincent, all there
+[hear] open-a6be40.mp3: 277s, 792 words, 171 a minute, every word found: True, longest pauses: [(0.7, 'understand / now', 199), (0.7, 'ending / now', 44), (0.7, "apart / they've", 97), (0.6, "number / they're", 10)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Wyman Wheeler",
+      "how_it_sounds": "WY-man WEE-ler"
+    },
+    {
+      "name": "Randy Ezell",
+      "how_it_sounds": "RAN-dee ih-ZELL"
+    },
+    {
+      "name": "Jason Anderson",
+      "how_it_sounds": "JAY-sn AN-der-sn"
+    },
+    {
+      "name": "Steve Curtis",
+      "how_it_sounds": "STEEV KER-tis"
+    },
+    {
+      "name": "Macondo",
+      "how_it_sounds": "muh-KON-doh"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration was delivered with a smooth, professional cadence and a tone that effectively balanced suspense with journalistic gravity.",
+  "usable": true
+}
+[hear] clock-2447c7.mp3: 278s, 783 words, 169 a minute, every word found: True, longest pauses: [(0.9, 'it / but', 205), (0.8, 'nothing / a', 190), (0.8, 'there / afterwards', 261), (0.7, 'time / one', 64)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "BP",
+      "how_it_sounds": "B P"
+    },
+    {
+      "name": "Deepwater Horizon",
+      "how_it_sounds": "Deepwater Horizon"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration is well-paced, engaging, and maintains a consistent tone throughout.",
+  "usable": true
+}
+[hear] watch-ad9c40.mp3: 223s, 608 words, 163 a minute, every word found: True, longest pauses: [(0.8, 'call / would', 211), (0.7, 'two / the', 117), (0.7, 'safety / around', 47), (0.7, 'door / and', 20)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:08",
+      "script": "twenty-eight.",
+      "heard": "28."
+    },
+    {
+      "time": "00:51",
+      "script": "twenty-seven.",
+      "heard": "27."
+    },
+    {
+      "time": "01:06",
+      "script": "Five o'clock.",
+      "heard": "5 o'clock."
+    },
+    {
+      "time": "01:49",
+      "script": "two hundred and sixty-six.",
+      "heard": "266."
+    },
+    {
+      "time": "01:54",
+      "script": "twelve hundred and sixty-two.",
+      "heard": "1262."
+    },
+    {
+      "time": "02:11",
+      "script": "twenty-nine",
+      "heard": "29"
+    },
+    {
+      "time": "02:40",
+      "script": "773.",
+      "heard": "773"
+    },
+    {
+      "time": "03:01",
+      "script": "twenty",
+      "heard": "20"
+    },
+    {
+      "time": "03:10",
+      "script": "seven.",
+      "heard": "7."
+    }
+  ],
+  "names": [
+    {
+      "name": "Caleb Holloway",
+      "how_it_sounds": "Caleb Holloway"
+    },
+    {
+      "name": "Hollywood",
+      "how_it_sounds": "Hollywood"
+    },
+    {
+      "name": "BP",
+      "how_it_sounds": "BP"
+    },
+    {
+      "name": "Wyatt Kemp",
+      "how_it_sounds": "Wyatt Kemp"
+    },
+    {
+      "name": "Dewey Revette",
+      "how_it_sounds": "Dewey Revette"
+    },
+    {
+      "name": "Randy Ezell",
+      "how_it_sounds": "Randy Ezell"
+    },
+    {
+      "name": "Wyman Wheeler",
+      "how_it_sounds": "Wyman Wheeler"
+    },
+    {
+      "name": "Jason Anderson",
+      "how_it_sounds": "Jason Anderson"
+    },
+    {
+      "name": "Ezell",
+      "how_it_sounds": "Ezell"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the harrowing story with a calm, deliberate tone that expertly builds tension.",
+  "usable": true
+}
+[hear] bladder-35f3e4.mp3: 277s, 784 words, 170 a minute, every word found: True, longest pauses: [(1.6, 'stays / and', 11), (0.8, 'exists / in', 40), (0.8, "us / bp's", 77), (0.6, 'good / and', 266)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Jason Anderson",
+      "how_it_sounds": "jason anderson"
+    },
+    {
+      "name": "Don Vidrine",
+      "how_it_sounds": "don vidrine"
+    },
+    {
+      "name": "Vidrine",
+      "how_it_sounds": "vidrine"
+    }
+  ],
+  "glitches": [],
+  "acting": "The delivery is steady and engaging, keeping a serious, narrative tone throughout.",
+  "usable": true
+}
+[hear] call-546428.mp3: 275s, 789 words, 172 a minute, every word found: True, longest pauses: [(0.9, 'jason / how', 163), (0.8, 'them / a', 253), (0.8, 'fish / up', 218), (0.8, "watch / i'll", 144)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:08",
+      "script": "On the other end",
+      "heard": "On the other end,"
+    },
+    {
+      "time": "00:21",
+      "script": "he says.",
+      "heard": "he says,"
+    },
+    {
+      "time": "00:32",
+      "script": "This is it.",
+      "heard": "This is it."
+    },
+    {
+      "time": "01:05",
+      "script": "they hang up.",
+      "heard": "they hang up."
+    },
+    {
+      "time": "01:23",
+      "script": "the judge wrote.",
+      "heard": "the judge wrote."
+    },
+    {
+      "time": "01:42",
+      "script": "and it still went up.",
+      "heard": "and it still went up."
+    },
+    {
+      "time": "01:54",
+      "script": "They were cleaning tanks.",
+      "heard": "They were cleaning tanks."
+    },
+    {
+      "time": "02:02",
+      "script": "had never seen it so busy.",
+      "heard": "had never seen it so busy."
+    },
+    {
+      "time": "02:29",
+      "script": "is done with his meeting.",
+      "heard": "is done with his meeting."
+    },
+    {
+      "time": "02:46",
+      "script": "It went good,",
+      "heard": "It went good,"
+    },
+    {
+      "time": "02:51",
+      "script": "and we had no flow.",
+      "heard": "and we had no flow."
+    },
+    {
+      "time": "02:57",
+      "script": "Okay,",
+      "heard": "Okay,"
+    },
+    {
+      "time": "03:19",
+      "script": "it grows.",
+      "heard": "it grows."
+    },
+    {
+      "time": "03:22",
+      "script": "And the bigger it gets,",
+      "heard": "And the bigger it gets,"
+    },
+    {
+      "time": "03:41",
+      "script": "It's a kind of video game,",
+      "heard": "It's a kind of video game,"
+    },
+    {
+      "time": "03:59",
+      "script": "A man who walks past hears them.",
+      "heard": "A man who walks past hears them."
+    },
+    {
+      "time": "04:31",
+      "script": "What's that?",
+      "heard": "What's that?"
+    }
+  ],
+  "names": [
+    {
+      "name": "Don Vidrine",
+      "how_it_sounds": "don vih-dreen"
+    },
+    {
+      "name": "Adam Weise",
+      "how_it_sounds": "adam wyse"
+    },
+    {
+      "name": "Caleb Holloway",
+      "how_it_sounds": "kay-lub holl-o-way"
+    },
+    {
+      "name": "Randy Ezell",
+      "how_it_sounds": "randy ee-zel"
+    },
+    {
+      "name": "Jason",
+      "how_it_sounds": "jay-son"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration is delivered with a gripping, cinematic intensity that builds suspense effectively.",
+  "usable": true
+}
+[hear] curtis-d0de14.mp3: 277s, 779 words, 169 a minute, every word found: True, longest pauses: [(0.6, "gone / there's", 246), (0.6, "calm / he's", 104), (0.6, "crown / that's", 13), (0.6, 'stretcher / so', 189)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:00",
+        "script": "Randy Ezell's phone rings.",
+        "heard": "Randy Ezels phone rings."
+      },
+      {
+        "time": "00:22",
+        "script": "Randy",
+        "heard": "Randy"
+      },
+      {
+        "time": "00:23",
+        "script": "we need your help.",
+        "heard": "we need your help."
+      },
+      {
+        "time": "00:29",
+        "script": "His boots are across the hall.",
+        "heard": "His boots are across the hall."
+      },
+      {
+        "time": "01:15",
+        "script": "that it was so false alarms wouldn't wake people up at three in the morning.",
+        "heard": "that it was so false alarms wouldn't wake people up at three in the morning."
+      },
+      {
+        "time": "01:56",
+        "script": "or you're going to lay here and die.",
+        "heard": "or you're going to lay here and die."
+      },
+      {
+        "time": "02:31",
+        "script": "It's Wyman Wheeler.",
+        "heard": "It's Wyman Wheeler."
+      },
+      {
+        "time": "03:29",
+        "script": "I told him I wasn't going to leave him, he said. And I didn't.",
+        "heard": "I told him I wasn't going to leave him, he said. And I didn't."
+      }
+    ],
+    "names": [
+      {
+        "name": "Randy Ezell",
+        "how_it_sounds": "Randy Ezel"
+      },
+      {
+        "name": "Steve Curtis",
+        "how_it_sounds": "Steve Curtis"
+      },
+      {
+        "name": "Jason Anderson",
+        "how_it_sounds": "Jason Anderson"
+      },
+      {
+        "name": "Dewey Revette",
+        "how_it_sounds": "Dewey Revette"
+      },
+      {
+        "name": "Caleb Holloway",
+        "how_it_sounds": "Caleb Holloway"
+      },
+      {
+        "name": "Dale Burkeen",
+        "how_it_sounds": "Dale Burkeen"
+      },
+      {
+        "name": "Wyman Wheeler",
+        "how_it_sounds": "Wyman Wheeler"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers a compelling and emotionally resonant performance that effectively captures the tension and gravity of the story.",
+    "usable": true
+  }
+]
+[hear] madeit-1c678f.mp3: 245s, 655 words, 160 a minute, every word found: True, longest pauses: [(0.8, 'old / and', 209), (0.8, 'it / our', 69), (0.7, 'name / shane', 174), (0.7, 'a / little', 87)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "03:29",
+      "script": "Ten weeks later, a young woman sits down in front of a microphone in Washington. Her name is Shelley Anderson. She's Jason's wife. They have a girl who's five, and a boy who's seventeen months old.",
+      "heard": "Heist and white, and she tells them about the last few times that he was out there. He sounded far away, on the phone. She'd ask him: what's wrong? And he always said the same thing. I can't talk about it now. The walls are too thin. I'll talk to you when I get home."
+    }
+  ],
+  "names": [
+    {
+      "name": "Caleb Holloway",
+      "how_it_sounds": "Caleb Holloway"
+    },
+    {
+      "name": "Wyman Wheeler",
+      "how_it_sounds": "Wyman Wheeler"
+    },
+    {
+      "name": "Hollywood",
+      "how_it_sounds": "Hollywood"
+    },
+    {
+      "name": "Randy Ezell",
+      "how_it_sounds": "Randy Ezell"
+    },
+    {
+      "name": "Deepwater Horizon",
+      "how_it_sounds": "Deepwater Horizon"
+    },
+    {
+      "name": "Courtney Kemp",
+      "how_it_sounds": "Courtney Kemp"
+    },
+    {
+      "name": "Wyatt",
+      "how_it_sounds": "Wyatt"
+    },
+    {
+      "name": "Jason Anderson",
+      "how_it_sounds": "Jason Anderson"
+    },
+    {
+      "name": "Dale Burkeen",
+      "how_it_sounds": "Dale Burkeen"
+    },
+    {
+      "name": "Donald Clark",
+      "how_it_sounds": "Donald Clark"
+    },
+    {
+      "name": "Steve Curtis",
+      "how_it_sounds": "Steve Curtis"
+    },
+    {
+      "name": "Gordon Jones",
+      "how_it_sounds": "Gordon Jones"
+    },
+    {
+      "name": "Wyatt Kemp",
+      "how_it_sounds": "Wyatt Kemp"
+    },
+    {
+      "name": "Karl Kleppinger",
+      "how_it_sounds": "Karl Kleppinger"
+    },
+    {
+      "name": "Desert Storm",
+      "how_it_sounds": "Desert Storm"
+    },
+    {
+      "name": "Blair Manuel",
+      "how_it_sounds": "Blair Manuel"
+    },
+    {
+      "name": "Dewey Revette",
+      "how_it_sounds": "Dewey Revette"
+    },
+    {
+      "name": "Shane Roshto",
+      "how_it_sounds": "Shane Roshto"
+    },
+    {
+      "name": "Adam Weise",
+      "how_it_sounds": "Adam Weise"
+    },
+    {
+      "name": "Shelley Anderson",
+      "how_it_sounds": "Shelley Anderson"
+    }
+  ],
+  "glitches": [
+    {
+      "time": "03:29",
+      "what": "a different voice"
+    }
+  ],
+  "acting": "The narrator delivers a deeply emotional and compelling performance, effectively capturing the gravity and sorrow of the disaster.",
+  "usable": true
+}
+[hear] oil-b33e98.mp3: 269s, 757 words, 169 a minute, every word found: True, longest pauses: [(0.8, 'had / but', 262), (0.8, 'go / and', 187), (0.7, 'scapegoats / for', 229), (0.7, 'report / they', 133)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "01:21",
+      "script": "dead",
+      "heard": "dead"
+    },
+    {
+      "time": "01:21",
+      "script": "batteries",
+      "heard": "batteries"
+    },
+    {
+      "time": "02:08",
+      "script": "notes",
+      "heard": "notes"
+    },
+    {
+      "time": "02:30",
+      "script": "villain",
+      "heard": "villain"
+    },
+    {
+      "time": "03:10",
+      "script": "presentation",
+      "heard": "presentation"
+    }
+  ],
+  "names": [
+    {
+      "name": "Gordon Jones",
+      "how_it_sounds": "gord-uhn jonz"
+    },
+    {
+      "name": "BP",
+      "how_it_sounds": "bee-pee"
+    },
+    {
+      "name": "Jason Anderson",
+      "how_it_sounds": "jey-suhn an-der-suhn"
+    },
+    {
+      "name": "Don Vidrine",
+      "how_it_sounds": "don vi-drin"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration is delivered with a calm, steady, and solemn tone that fits the serious nature of the story.",
+  "usable": true
+}
+[hear] after-80cc77.mp3: 96s, 254 words, 158 a minute, every word found: False, longest pauses: [(-0.0, 'your / help', 56), (-0.0, 'you / know', 47), (-0.0, 'would / have', 45), (-0.0, 'who / dialed', 50)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:54",
+      "script": "dialed.",
+      "heard": "diald."
+    }
+  ],
+  "names": [
+    {
+      "name": "Randy Ezell",
+      "how_it_sounds": "Randy Ezell"
+    },
+    {
+      "name": "Jason",
+      "how_it_sounds": "Jason"
+    },
+    {
+      "name": "Steve",
+      "how_it_sounds": "Steve"
+    },
+    {
+      "name": "Wyman Wheeler",
+      "how_it_sounds": "Wyman Wheeler"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the harrowing story with a somber, steady gravity that grippingly conveys the tragic weight of the events.",
+  "usable": true
+}
