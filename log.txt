@@ -1,0 +1,1190 @@
+setup: ready
+[voice] 10 parts by Vincent, all there
+[hear] open-199ac8.mp3: 58s, 158 words, 162 a minute, every word found: True, longest pauses: [(0.9, 'key / and', 23), (0.8, 'serious / now', 20), (0.4, 'laughing / and', 34), (0.4, 'wing / one', 49)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-flash-lite-latest {"missing_or_changed_words": [], "names": [{"name": "NASA", "how_it_sounds": "nas-uh"}], "glitches": [], "acting": "The narrator's delivery captures the suspense and gravity of the scene effectively.", "usable": true}
+[hear] rocha-fd6c07.mp3: 240s, 647 words, 162 a minute, every word found: True, longest pauses: [(0.8, 'space / and', 158), (0.7, 'commander / as', 79), (0.6, 'pea / on', 69), (0.6, 'light / as', 53)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "Rodney Rocha"
+    },
+    {
+      "name": "Rick Husband",
+      "how_it_sounds": "Rick Husband"
+    },
+    {
+      "name": "Willie McCool",
+      "how_it_sounds": "Willie McCool"
+    },
+    {
+      "name": "Michael Anderson",
+      "how_it_sounds": "Michael Anderson"
+    },
+    {
+      "name": "Kalpana Chawla",
+      "how_it_sounds": "Kalpana Chawla"
+    },
+    {
+      "name": "David Brown",
+      "how_it_sounds": "David Brown"
+    },
+    {
+      "name": "Laurel Clark",
+      "how_it_sounds": "Laurel Clark"
+    },
+    {
+      "name": "Ilan Ramon",
+      "how_it_sounds": "Ilan Ramon"
+    },
+    {
+      "name": "Petr Ginz",
+      "how_it_sounds": "Petr Ginz"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "Columbia"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the tragic historical account with a deeply engaging, somber, and respectful tone that captures the gravity of the story.",
+  "usable": true
+}
+[hear] nextday-0e8823.mp3: 256s, 695 words, 163 a minute, every word found: True, longest pauses: [(0.8, 'tile / luck', 206), (0.8, 'foot / as', 225), (0.6, 'risk / they', 245), (0.5, 'time / now', 62)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:03:05",
+        "script": "They ask the crew to look.",
+        "heard": "They asked the crew to look."
+      },
+      {
+        "time": "00:03:11",
+        "script": "And the commander looked, and he said the ship looked like it had been blasted by a shotgun.",
+        "heard": "And the commander looked, and he said the ship looked like it had been blasted by a shotgun."
+      }
+    ],
+    "names": [
+      {
+        "name": "Wayne Hale",
+        "how_it_sounds": "Wayne Hale"
+      },
+      {
+        "name": "Columbia",
+        "how_it_sounds": "Columbia"
+      },
+      {
+        "name": "Atlantis",
+        "how_it_sounds": "Atlantis"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers the story with a serious and engaging tone, effectively conveying the gravity of the events.",
+    "usable": true
+  }
+]
+[hear] clock-023b91.mp3: 212s, 590 words, 167 a minute, every word found: True, longest pauses: [(0.6, 'before / so', 91), (0.5, 'is / so', 203), (0.5, 'people / they', 23), (0.5, 'foam / even', 207)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "02:31",
+      "script": "Can we petition, beg, for help from outside?",
+      "heard": "Can we petition, beg for help from outside?"
+    }
+  ],
+  "names": [
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "Rodney Ro-ha-cha"
+    },
+    {
+      "name": "Atlantis",
+      "how_it_sounds": "At-lan-tis"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the story with a compelling, serious tone that effectively conveys the gravity of the situation.",
+  "usable": true
+}
+[hear] ninety-d80816.mp3: 250s, 686 words, 165 a minute, every word found: True, longest pauses: [(0.6, 'falling / and', 92), (0.6, 'required / but', 48), (0.6, 'this / is', 41), (0.5, 'it / and', 234)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "01:14",
+      "script": "We are not requesting any outside imaging help.",
+      "heard": "We are not requesting any outside imaging help."
+    },
+    {
+      "time": "02:16",
+      "script": "This is the wrong answer.",
+      "heard": "This is the wrong answer."
+    },
+    {
+      "time": "02:30",
+      "script": "He said,",
+      "heard": "He said,"
+    }
+  ],
+  "names": [
+    {
+      "name": "Wayne Hale",
+      "how_it_sounds": "Wayne Hale"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "Columbia"
+    },
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "Rodney Rocha"
+    },
+    {
+      "name": "Ilan",
+      "how_it_sounds": "Ilan"
+    },
+    {
+      "name": "Laurel",
+      "how_it_sounds": "Laurel"
+    },
+    {
+      "name": "Kalpana",
+      "how_it_sounds": "Kalpana"
+    },
+    {
+      "name": "David",
+      "how_it_sounds": "David"
+    }
+  ],
+  "glitches": [
+    {
+      "time": "01:13",
+      "what": "a different voice"
+    },
+    {
+      "time": "02:16",
+      "what": "a different voice"
+    },
+    {
+      "time": "02:30",
+      "what": "a different voice"
+    }
+  ],
+  "acting": "The narrator delivers a dramatic, engaging performance that effectively captures the tension and emotion of the script.",
+  "usable": true
+}
+[hear] worth-20ce58.mp3: 241s, 705 words, 176 a minute, every word found: True, longest pauses: [(0.7, 'it / later', 131), (0.7, 'mentioned / i', 81), (0.7, 'have / look', 89), (0.6, 'word / it', 98)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:00",
+        "script": "On Thursday night, Houston finally tells the crew.",
+        "heard": "On Thursday night, Houston finally tells the crew."
+      },
+      {
+        "time": "00:03",
+        "script": "Not because they were worried.",
+        "heard": "Not because they were worried."
+      },
+      {
+        "time": "00:05",
+        "script": "Because a reporter might ask about it in an interview.",
+        "heard": "Because a reporter might ask about it in an interview."
+      },
+      {
+        "time": "00:08",
+        "script": "It's an email to Rick and Willie.",
+        "heard": "It's an email to Rick and Willie."
+      },
+      {
+        "time": "00:10",
+        "script": "You guys are doing a fantastic job, it says.",
+        "heard": "You guys are doing a fantastic job, it says."
+      },
+      {
+        "time": "00:13",
+        "script": "There's just one thing we want you to know about.",
+        "heard": "There's just one thing we want you to know about."
+      },
+      {
+        "time": "00:15",
+        "script": "It is not even worth mentioning.",
+        "heard": "It is not even worth mentioning."
+      },
+      {
+        "time": "00:18",
+        "script": "Some debris came off, and it hit the left wing.",
+        "heard": "Some debris came off, and it hit the left wing."
+      },
+      {
+        "time": "00:21",
+        "script": "But we've seen this before.",
+        "heard": "But we've seen this before."
+      },
+      {
+        "time": "00:23",
+        "script": "And there is absolutely no concern for entry.",
+        "heard": "And there is absolutely no concern for entry."
+      },
+      {
+        "time": "00:26",
+        "script": "They sent the video, too.",
+        "heard": "They sent the video, too."
+      },
+      {
+        "time": "00:28",
+        "script": "And Rick passed it on to the rest of the crew.",
+        "heard": "And Rick passed it on to the rest of the crew."
+      },
+      {
+        "time": "00:30",
+        "script": "So the seven of them had it.",
+        "heard": "So the seven of them had it."
+      },
+      {
+        "time": "00:32",
+        "script": "The foam. The wing. The white cloud.",
+        "heard": "The foam. The wing. The white cloud."
+      },
+      {
+        "time": "00:34",
+        "script": "But the email didn't say that some engineers were begging for a picture.",
+        "heard": "But the email didn't say that some engineers were begging for a picture."
+      },
+      {
+        "time": "00:39",
+        "script": "Friday morning.",
+        "heard": "Friday morning."
+      },
+      {
+        "time": "00:40",
+        "script": "The engineers present what they have.",
+        "heard": "The engineers present what they have."
+      },
+      {
+        "time": "00:42",
+        "script": "And so many people come, that there are no chairs left.",
+        "heard": "And so many people come, that there are no chairs left."
+      },
+      {
+        "time": "00:46",
+        "script": "They're standing along the hallway.",
+        "heard": "They're standing along the hallway."
+      },
+      {
+        "time": "00:48",
+        "script": "That tells you something, doesn't it?",
+        "heard": "That tells you something, doesn't it?"
+      },
+      {
+        "time": "00:50",
+        "script": "They show their numbers.",
+        "heard": "They show their numbers."
+      },
+      {
+        "time": "00:51",
+        "script": "They say how uncertain it all is.",
+        "heard": "They say how uncertain it all is."
+      },
+      {
+        "time": "00:54",
+        "script": "And at the end, they say what the numbers say.",
+        "heard": "And at the end, they say what the numbers say."
+      },
+      {
+        "time": "00:56",
+        "script": "No burn-through. No danger to the flight.",
+        "heard": "No burn-through. No danger to the flight."
+      },
+      {
+        "time": "01:00",
+        "script": "One hour later, the managers meet.",
+        "heard": "One hour later, the managers meet."
+      },
+      {
+        "time": "01:02",
+        "script": "And one man tells them about all of it.",
+        "heard": "And one man tells them about all of it."
+      },
+      {
+        "time": "01:05",
+        "script": "In a few sentences.",
+        "heard": "In a few sentences."
+      },
+      {
+        "time": "01:06",
+        "script": "The manager in charge sums it up.",
+        "heard": "The manager in charge sums it up."
+      },
+      {
+        "time": "01:09",
+        "script": "No burn-through means no catastrophic damage.",
+        "heard": "No burn-through means no catastrophic damage."
+      },
+      {
+        "time": "01:12",
+        "script": "No issue for this mission.",
+        "heard": "No issue for this mission."
+      },
+      {
+        "time": "01:14",
+        "script": "Nothing we're going to do differently.",
+        "heard": "Nothing we're going to do differently."
+      },
+      {
+        "time": "01:16",
+        "script": "And in the official notes of that meeting?",
+        "heard": "And in the official notes of that meeting?"
+      },
+      {
+        "time": "01:19",
+        "script": "The foam is not even mentioned.",
+        "heard": "The foam is not even mentioned."
+      },
+      {
+        "time": "01:21",
+        "script": "I want to show you one page from that Friday morning.",
+        "heard": "I want to show you one page from that Friday morning."
+      },
+      {
+        "time": "01:24",
+        "script": "Just one.",
+        "heard": "Just one."
+      },
+      {
+        "time": "01:25",
+        "script": "Because you have seen pages like this.",
+        "heard": "Because you have seen pages like this."
+      },
+      {
+        "time": "01:27",
+        "script": "We all have.",
+        "heard": "We all have."
+      },
+      {
+        "time": "01:29",
+        "script": "Look at it the way a busy manager would look at it.",
+        "heard": "Look at it the way a busy manager would look at it."
+      },
+      {
+        "time": "01:31",
+        "script": "What does the headline say?",
+        "heard": "What does the headline say?"
+      },
+      {
+        "time": "01:33",
+        "script": "It says the tests indicate conservatism.",
+        "heard": "It says the tests indicate conservatism."
+      },
+      {
+        "time": "01:36",
+        "script": "That's a good word.",
+        "heard": "That's a good word."
+      },
+      {
+        "time": "01:38",
+        "script": "It means careful.",
+        "heard": "It means careful."
+      },
+      {
+        "time": "01:40",
+        "script": "You see that, and you breathe out.",
+        "heard": "You see that, and you breathe out."
+      },
+      {
+        "time": "01:42",
+        "script": "Then the letters get smaller.",
+        "heard": "Then the letters get smaller."
+      },
+      {
+        "time": "01:44",
+        "script": "And smaller again.",
+        "heard": "And smaller again."
+      },
+      {
+        "time": "01:46",
+        "script": "And all the way at the bottom, in the last line, there it is.",
+        "heard": "And all the way at the bottom, in the last line, there it is."
+      },
+      {
+        "time": "01:49",
+        "script": "The piece of foam in their test was three cubic inches.",
+        "heard": "The piece of foam in their test was three cubic inches."
+      },
+      {
+        "time": "01:53",
+        "script": "The piece that hit Columbia was one thousand, nine hundred and twenty.",
+        "heard": "The piece that hit Columbia was one thousand, nine hundred and twenty."
+      },
+      {
+        "time": "01:57",
+        "script": "So what does that page really say?",
+        "heard": "So what does that page really say?"
+      },
+      {
+        "time": "02:00",
+        "script": "It says: we have never tested anything like this.",
+        "heard": "It says: we have never tested anything like this."
+      },
+      {
+        "time": "02:04",
+        "script": "And it was all there.",
+        "heard": "And it was all there."
+      },
+      {
+        "time": "02:05",
+        "script": "It was true.",
+        "heard": "It was true."
+      },
+      {
+        "time": "02:07",
+        "script": "Somebody typed it.",
+        "heard": "Somebody typed it."
+      },
+      {
+        "time": "02:08",
+        "script": "And you could look straight at it, and not see it.",
+        "heard": "And you could look straight at it, and not see it."
+      },
+      {
+        "time": "02:12",
+        "script": "Later, a professor from Yale took that page apart, word by word.",
+        "heard": "Later, a professor from Yale took that page apart, word by word."
+      },
+      {
+        "time": "02:17",
+        "script": "The word significant is on it five times.",
+        "heard": "The word significant is on it five times."
+      },
+      {
+        "time": "02:20",
+        "script": "And he said it could mean anything.",
+        "heard": "And he said it could mean anything."
+      },
+      {
+        "time": "02:22",
+        "script": "From a number that nobody needs to care about, to so much damage that everyone dies.",
+        "heard": "From a number that nobody needs to care about, to so much damage that everyone dies."
+      },
+      {
+        "time": "02:28",
+        "script": "And the investigators wrote that they could understand how a manager might read this page, and never notice that it was about life and death.",
+        "heard": "And the investigators wrote that they could understand how a manager might read this page, and never notice that it was about life and death."
+      },
+      {
+        "time": "02:36",
+        "script": "Now I have to be fair, because this part matters.",
+        "heard": "Now I have to be fair, because this part matters."
+      },
+      {
+        "time": "02:40",
+        "script": "That weekend, Rodney called the Boeing engineers one more time.",
+        "heard": "That weekend, Rodney called the Boeing engineers one more time."
+      },
+      {
+        "time": "02:44",
+        "script": "They were sure of their work.",
+        "heard": "They were sure of their work."
+      },
+      {
+        "time": "02:46",
+        "script": "And he accepted it.",
+        "heard": "And he accepted it."
+      },
+      {
+        "time": "02:47",
+        "script": "He wrote to his managers himself: There is no safety of flight issue.",
+        "heard": "He wrote to his managers himself: There is no safety of flight issue."
+      },
+      {
+        "time": "02:52",
+        "script": "He still wanted the picture.",
+        "heard": "He still wanted the picture."
+      },
+      {
+        "time": "02:53",
+        "script": "Most of them did.",
+        "heard": "Most of them did."
+      },
+      {
+        "time": "02:55",
+        "script": "But he had no proof.",
+        "heard": "But he had no proof."
+      },
+      {
+        "time": "02:56",
+        "script": "And without proof, he let it go.",
+        "heard": "And without proof, he let it go."
+      },
+      {
+        "time": "02:58",
+        "script": "He was never the hero from a movie.",
+        "heard": "He was never the hero from a movie."
+      },
+      {
+        "time": "03:01",
+        "script": "He was one of us.",
+        "heard": "He was one of us."
+      },
+      {
+        "time": "03:03",
+        "script": "There's one more conversation I have to tell you about.",
+        "heard": "There's one more conversation I have to tell you about."
+      },
+      {
+        "time": "03:06",
+        "script": "You remember Wayne Hale.",
+        "heard": "You remember Wayne Hale."
+      },
+      {
+        "time": "03:08",
+        "script": "The man who picked up the phone.",
+        "heard": "The man who picked up the phone."
+      },
+      {
+        "time": "03:10",
+        "script": "After one of those meetings, he's talking with one of the top men in Houston.",
+        "heard": "After one of those meetings, he's talking with one of the top men in Houston."
+      },
+      {
+        "time": "03:14",
+        "script": "And that man says to him: You know, there is nothing we can do about damage to the heat shield.",
+        "heard": "And that man says to him: You know, there is nothing we can do about damage to the heat shield."
+      },
+      {
+        "time": "03:20",
+        "script": "If it has been damaged, it's probably better not to know.",
+        "heard": "If it has been damaged, it's probably better not to know."
+      },
+      {
+        "time": "03:24",
+        "script": "I think the crew would rather not know.",
+        "heard": "I think the crew would rather not know."
+      },
+      {
+        "time": "03:26",
+        "script": "And then he asks: Don't you think it would be better for them to have a happy, successful flight, and die unexpectedly during entry... than to stay on orbit, knowing that there was nothing to be done, until the air ran out?",
+        "heard": "And then he asks: Don't you think it would be better for them to have a happy, successful flight, and die unexpectedly during entry... than to stay on orbit, knowing that there was nothing to be done, until the air ran out?"
+      },
+      {
+        "time": "03:40",
+        "script": "He was not a bad man.",
+        "heard": "He was not a bad man."
+      },
+      {
+        "time": "03:42",
+        "script": "The managers believed that the ship was fine.",
+        "heard": "The managers believed that the ship was fine."
+      },
+      {
+        "time": "03:44",
+        "script": "He was talking about the worst case.",
+        "heard": "He was talking about the worst case."
+      },
+      {
+        "time": "03:46",
+        "script": "And Hale says it was hard to disagree with him.",
+        "heard": "And Hale says it was hard to disagree with him."
+      },
+      {
+        "time": "03:49",
+        "script": "A lot of people felt that way.",
+        "heard": "A lot of people felt that way."
+      },
+      {
+        "time": "03:51",
+        "script": "Even astronauts.",
+        "heard": "Even astronauts."
+      },
+      {
+        "time": "03:53",
+        "script": "But listen to that sentence again.",
+        "heard": "But listen to that sentence again."
+      },
+      {
+        "time": "03:55",
+        "script": "There is nothing we can do.",
+        "heard": "There is nothing we can do."
+      },
+      {
+        "time": "03:57",
+        "script": "Was that true?",
+        "heard": "Was that true?"
+      },
+      {
+        "time": "03:58",
+        "script": "Nobody had really tried to find out.",
+        "heard": "Nobody had really tried to find out."
+      }
+    ],
+    "names": [
+      {
+        "name": "Houston",
+        "how_it_sounds": "Hyoos-tun"
+      },
+      {
+        "name": "Rick",
+        "how_it_sounds": "Rik"
+      },
+      {
+        "name": "Willie",
+        "how_it_sounds": "Wil-ee"
+      },
+      {
+        "name": "Columbia",
+        "how_it_sounds": "Ko-lum-bee-uh"
+      },
+      {
+        "name": "Yale",
+        "how_it_sounds": "Yail"
+      },
+      {
+        "name": "Rodney",
+        "how_it_sounds": "Rod-nee"
+      },
+      {
+        "name": "Boeing",
+        "how_it_sounds": "Bo-ing"
+      },
+      {
+        "name": "Wayne Hale",
+        "how_it_sounds": "Wayn Hayl"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers a compelling and emotionally resonant performance that effectively captures the gravity and tragedy of the Columbia disaster.",
+    "usable": true
+  }
+]
+[hear] fingers-d7162f.mp3: 276s, 726 words, 158 a minute, every word found: True, longest pauses: [(0.9, 'days / no', 80), (0.7, 'taken / and', 83), (0.7, "blessed / it's", 174), (0.6, 'it / when', 138)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite The read operation timed out
+[hear] gemini-flash-lite-latest {
+  "missing_or_changed_words": [
+    {
+      "time": "03:00",
+      "script": "kids are running around, under the bleachers.",
+      "heard": "kids are running around, under the bleachers,"
+    }
+  ],
+  "names": [
+    {
+      "name": "Challenger",
+      "how_it_sounds": "chal-in-jer"
+    },
+    {
+      "name": "Apollo One",
+      "how_it_sounds": "uh-pahl-oh wuhn"
+    },
+    {
+      "name": "Laurel Clark",
+      "how_it_sounds": "lor-uhl klahrk"
+    },
+    {
+      "name": "Wind Point",
+      "how_it_sounds": "wind poynt"
+    },
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "rahd-nee roh-chuh"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "kuh-luhm-bee-uh"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the tragic and suspenseful story with a solemn and engaging tone, effectively capturing the emotional weight of the events.",
+  "usable": true
+}
+[hear] common-68d8ab.mp3: 289s, 734 words, 153 a minute, every word found: True, longest pauses: [(0.8, 'director / lock', 62), (0.7, 'people / two', 135), (0.7, 'check / then', 53), (0.7, 'mission / and', 178)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:39",
+      "script": "we see your tire pressure messages",
+      "heard": "we see your tire pressure messages, and we did not copy your last call."
+    }
+  ],
+  "names": [
+    {
+      "name": "Rick Husband",
+      "how_it_sounds": "Rick Husband"
+    },
+    {
+      "name": "Willie McCool",
+      "how_it_sounds": "Willie McCool"
+    },
+    {
+      "name": "Michael Anderson",
+      "how_it_sounds": "Michael Anderson"
+    },
+    {
+      "name": "Kalpana Chawla",
+      "how_it_sounds": "Kalpana Chawla"
+    },
+    {
+      "name": "David Brown",
+      "how_it_sounds": "David Brown"
+    },
+    {
+      "name": "Laurel Clark",
+      "how_it_sounds": "Laurel Clark"
+    },
+    {
+      "name": "Ilan Ramon",
+      "how_it_sounds": "Ilan Ramon"
+    },
+    {
+      "name": "Rodney Rocha",
+      "how_it_sounds": "Rodney Rocha"
+    },
+    {
+      "name": "Buzz Mier",
+      "how_it_sounds": "Buzz Mier"
+    },
+    {
+      "name": "Charles Krenek",
+      "how_it_sounds": "Charles Krenek"
+    },
+    {
+      "name": "Hemphill",
+      "how_it_sounds": "Hemphill"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration is delivered with a captivating and somber tone, perfectly matching the gravity of the story.",
+  "usable": true
+}
+[hear] doubt-7e2cfa.mp3: 265s, 722 words, 164 a minute, every word found: True, longest pauses: [(1.0, 'week / it', 150), (1.0, 'panel / three', 52), (0.9, 'morning / then', 39), (0.9, 'answered / these', 215)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:07",
+      "script": "said so",
+      "heard": "said"
+    },
+    {
+      "time": "00:30",
+      "script": "panel eight",
+      "heard": "panel 8"
+    },
+    {
+      "time": "01:21",
+      "script": "You could",
+      "heard": "You could"
+    },
+    {
+      "time": "02:00",
+      "script": "had worked",
+      "heard": "had worked"
+    },
+    {
+      "time": "03:19",
+      "script": "We are",
+      "heard": "We are"
+    }
+  ],
+  "names": [
+    {
+      "name": "Scott Hubbard",
+      "how_it_sounds": "Scott Hubbard"
+    },
+    {
+      "name": "Atlantis",
+      "how_it_sounds": "Atlantis"
+    },
+    {
+      "name": "Wayne Hale",
+      "how_it_sounds": "Wayne Hale"
+    },
+    {
+      "name": "Linda Ham",
+      "how_it_sounds": "Linda Ham"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "Columbia"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the dramatic script with a steady, empathetic pacing that suits the tragic subject matter well.",
+  "usable": true
+}
+[hear] culture-e8b8b6.mp3: 133s, 363 words, 163 a minute, every word found: True, longest pauses: [(0.9, 'asking / or', 31), (0.8, 'listening / another', 33), (0.7, 'it / he', 128), (0.6, 'said / stop', 54)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:16",
+      "script": "Prove to me that it's safe",
+      "heard": "Prove to me that it's safe"
+    },
+    {
+      "time": "00:17",
+      "script": "and slowly over the years",
+      "heard": "and slowly over the years"
+    },
+    {
+      "time": "00:21",
+      "script": "prove to me that it's not.",
+      "heard": "prove to me that it's not."
+    },
+    {
+      "time": "00:23",
+      "script": "And when managers said, we never heard",
+      "heard": "And when managers said, we never heard"
+    },
+    {
+      "time": "00:26",
+      "script": "the engineers were worried,",
+      "heard": "the engineers were worried,"
+    },
+    {
+      "time": "00:27",
+      "script": "the report answered them in one line.",
+      "heard": "the report answered them in one line."
+    },
+    {
+      "time": "00:29",
+      "script": "That was partly because they weren't asking.",
+      "heard": "That was partly because they weren't asking."
+    },
+    {
+      "time": "00:32",
+      "script": "Or listening.",
+      "heard": "Or listening."
+    },
+    {
+      "time": "00:33",
+      "script": "Another commission had written",
+      "heard": "Another commission had written"
+    },
+    {
+      "time": "00:35",
+      "script": "almost the same thing,",
+      "heard": "almost the same thing,"
+    },
+    {
+      "time": "00:36",
+      "script": "after Challenger.",
+      "heard": "after Challenger."
+    },
+    {
+      "time": "00:37",
+      "script": "Seventeen years.",
+      "heard": "Seventeen years."
+    },
+    {
+      "time": "00:39",
+      "script": "And they were back in the same room.",
+      "heard": "And they were back in the same room."
+    },
+    {
+      "time": "00:41",
+      "script": "It took two and a half years",
+      "heard": "It took two and a half years"
+    },
+    {
+      "time": "00:43",
+      "script": "before a shuttle flew again.",
+      "heard": "before a shuttle flew again."
+    },
+    {
+      "time": "00:45",
+      "script": "And on that flight,",
+      "heard": "And on that flight,"
+    },
+    {
+      "time": "00:46",
+      "script": "a big piece of foam came off.",
+      "heard": "a big piece of foam came off."
+    },
+    {
+      "time": "00:48",
+      "script": "Again.",
+      "heard": "Again."
+    },
+    {
+      "time": "00:49",
+      "script": "It missed.",
+      "heard": "It missed."
+    },
+    {
+      "time": "00:50",
+      "script": "But this time,",
+      "heard": "But this time,"
+    },
+    {
+      "time": "00:51",
+      "script": "they saw it right away,",
+      "heard": "they saw it right away,"
+    },
+    {
+      "time": "00:52",
+      "script": "and they said:",
+      "heard": "and they said:"
+    },
+    {
+      "time": "00:54",
+      "script": "Stop.",
+      "heard": "Stop."
+    },
+    {
+      "time": "00:55",
+      "script": "Nobody flies until this is fixed.",
+      "heard": "Nobody flies until this is fixed."
+    },
+    {
+      "time": "00:57",
+      "script": "And from then on,",
+      "heard": "And from then on,"
+    },
+    {
+      "time": "00:59",
+      "script": "they looked.",
+      "heard": "they looked."
+    },
+    {
+      "time": "01:00",
+      "script": "On every flight,",
+      "heard": "On every flight,"
+    },
+    {
+      "time": "01:01",
+      "script": "there was a camera on a long arm,",
+      "heard": "there was a camera on a long arm,"
+    },
+    {
+      "time": "01:03",
+      "script": "that checked the wings,",
+      "heard": "that checked the wings,"
+    },
+    {
+      "time": "01:04",
+      "script": "piece by piece.",
+      "heard": "piece by piece."
+    },
+    {
+      "time": "01:06",
+      "script": "Almost always,",
+      "heard": "Almost always,"
+    },
+    {
+      "time": "01:07",
+      "script": "there was another ship standing by,",
+      "heard": "there was another ship standing by,"
+    },
+    {
+      "time": "01:09",
+      "script": "ready to come and get them.",
+      "heard": "ready to come and get them."
+    },
+    {
+      "time": "01:11",
+      "script": "And if an engineer had a bad feeling,",
+      "heard": "And if an engineer had a bad feeling,"
+    },
+    {
+      "time": "01:13",
+      "script": "he could just say it.",
+      "heard": "he could just say it."
+    },
+    {
+      "time": "01:15",
+      "script": "After that one,",
+      "heard": "After that one,"
+    },
+    {
+      "time": "01:16",
+      "script": "they flew twenty-one more times.",
+      "heard": "they flew twenty-one more times."
+    },
+    {
+      "time": "01:18",
+      "script": "And every single one of those crews came home.",
+      "heard": "And every single one of those crews came home."
+    },
+    {
+      "time": "01:22",
+      "script": "And Rodney?",
+      "heard": "And Rodney?"
+    },
+    {
+      "time": "01:23",
+      "script": "He stayed at NASA.",
+      "heard": "He stayed at NASA."
+    },
+    {
+      "time": "01:24",
+      "script": "And he told his story,",
+      "heard": "And he told his story,"
+    },
+    {
+      "time": "01:26",
+      "script": "again and again,",
+      "heard": "again and again,"
+    },
+    {
+      "time": "01:28",
+      "script": "to young engineers.",
+      "heard": "to young engineers."
+    },
+    {
+      "time": "01:29",
+      "script": "You, he told them.",
+      "heard": "You, he told them."
+    },
+    {
+      "time": "01:31",
+      "script": "You alone may make a huge difference,",
+      "heard": "You alone may make a huge difference,"
+    },
+    {
+      "time": "01:35",
+      "script": "just by standing up.",
+      "heard": "just by standing up."
+    },
+    {
+      "time": "01:36",
+      "script": "But when he talks about what he regrets,",
+      "heard": "But when he talks about what he regrets,"
+    },
+    {
+      "time": "01:39",
+      "script": "he talks about a door.",
+      "heard": "he talks about a door."
+    },
+    {
+      "time": "01:40",
+      "script": "One of my regrets,",
+      "heard": "One of my regrets,"
+    },
+    {
+      "time": "01:42",
+      "script": "he said,",
+      "heard": "he said,"
+    },
+    {
+      "time": "01:43",
+      "script": "is",
+      "heard": "is"
+    },
+    {
+      "time": "01:44",
+      "script": "that I didn't break the door down.",
+      "heard": "that I didn't break the door down."
+    },
+    {
+      "time": "01:46",
+      "script": "Go to the very top.",
+      "heard": "Go to the very top."
+    },
+    {
+      "time": "01:48",
+      "script": "Demand it.",
+      "heard": "Demand it."
+    },
+    {
+      "time": "01:49",
+      "script": "Would that have worked?",
+      "heard": "Would that have worked?"
+    },
+    {
+      "time": "01:50",
+      "script": "I guess I'll never know.",
+      "heard": "I guess I'll never know."
+    },
+    {
+      "time": "01:52",
+      "script": "What is left of Columbia",
+      "heard": "What is left of Columbia"
+    },
+    {
+      "time": "01:53",
+      "script": "is in a quiet room,",
+      "heard": "is in a quiet room,"
+    },
+    {
+      "time": "01:55",
+      "script": "at the Kennedy Space Center.",
+      "heard": "at the Kennedy Space Center."
+    },
+    {
+      "time": "01:57",
+      "script": "Engineers still go there,",
+      "heard": "Engineers still go there,"
+    },
+    {
+      "time": "01:59",
+      "script": "to look at her.",
+      "heard": "to look at her."
+    },
+    {
+      "time": "02:00",
+      "script": "And that email he never sent?",
+      "heard": "And that email he never sent?"
+    },
+    {
+      "time": "02:02",
+      "script": "It's on page one hundred and fifty-seven",
+      "heard": "It's on page one hundred and fifty-seven"
+    },
+    {
+      "time": "02:04",
+      "script": "of the report.",
+      "heard": "of the report."
+    },
+    {
+      "time": "02:05",
+      "script": "Now the whole world can read it.",
+      "heard": "Now the whole world can read it."
+    },
+    {
+      "time": "02:08",
+      "script": "He only wanted somebody to look.",
+      "heard": "He only wanted somebody to look."
+    },
+    {
+      "time": "02:10",
+      "script": "If it's not safe...",
+      "heard": "If it's not safe..."
+    },
+    {
+      "time": "02:12",
+      "script": "say so.",
+      "heard": "say so."
+    }
+  ],
+  "names": [
+    {
+      "name": "Challenger",
+      "how_it_sounds": "CHAL-len-jer"
+    },
+    {
+      "name": "Rodney",
+      "how_it_sounds": "ROD-nee"
+    },
+    {
+      "name": "NASA",
+      "how_it_sounds": "NA-suh"
+    },
+    {
+      "name": "Columbia",
+      "how_it_sounds": "ko-LUM-bee-uh"
+    },
+    {
+      "name": "Kennedy Space Center",
+      "how_it_sounds": "KEN-uh-dee SPACE SEN-ter"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers an emotional, measured, and engaging performance that effectively captures the weight and gravity of the story.",
+  "usable": true
+}
