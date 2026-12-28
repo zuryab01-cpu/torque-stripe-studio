@@ -1,0 +1,4 @@
+VOICE_API_KEY: saved
+[voice] without a key the site says: 401 {"success":false,"message":"Missing API Key. Pass it via 'Authorization: Bearer YOUR_KEY' header or 'api_key' body parameter."}; with a wrong key: 401 {"success":false,"message":"Invalid API Key."}
+[voice] the saved key: clean, one piece, looks like a key 
+[voice] STOPPED: the voice site does not accept the key: {"success":false,"message":"Invalid API Key."}. Check the secret VOICE_API_KEY.
