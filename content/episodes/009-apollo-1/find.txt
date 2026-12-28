@@ -1,0 +1,37 @@
+# Real pictures for the Apollo 1 film. Add lines when the script needs more, then run ["real"].
+photo: Apollo 204 crew
+photo: Apollo 1 prime crew Grissom White Chaffee
+photo: Apollo 1 crew prayer model
+photo: AS-204 altitude chamber
+photo: spacecraft 012 command module
+photo: Apollo 204 fire command module interior
+photo: Launch Complex 34
+photo: Joseph Shea
+photo: Samuel Phillips Apollo
+photo: James Webb administrator
+photo: George Low
+photo: Gene Kranz 1965
+photo: Frank Borman
+photo: Michael Collins
+photo: Liberty Bell 7
+photo: Gemini 4 White spacewalk
+photo: Gemini Titan launch
+photo: Mercury capsule interior
+photo: Apollo command module hatch
+photo: Apollo 7 crew
+photo: Apollo 7 launch
+photo: Apollo 7 command module interior
+photo: Beta cloth Apollo
+photo: Apollo 11 Aldrin ladder
+photo: Apollo 1 patch
+photo: Apollo 1 tribute 2017
+photo: Sheryl Chaffee
+photo: Kennedy Rice University 1962
+film-id: JSC-1592A_Apollo_1_FACTS.wmv
+film-id: JSC-1592B_Apollo_1_FACTS.wmv
+film-id: Jsc-498FlightOfApollo7.wmv
+film-id: Jsc-500Apollo8-goForTli.wmv
+film-id: SaturnLaunchComplex341962
+film-id: 306-623
+film-id: nasa_tv-New_Apollo_1_Tribute_Opened_at_Kennedy_Space_Center_Visitor_Complex
+film-id: nasa_tv-Day_of_Remembrance_--_Apollo_1
