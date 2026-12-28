@@ -260,9 +260,9 @@ def steady(c, need):
         if r is None or not r.ok: return False
         p.write_bytes(r.content)
     g = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", "fps=5,scale=48:27,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout, np.uint8); g = g[:len(g) // 1296 * 1296].reshape(-1, 1296).astype(int)
-    if len(g) < 8: return False
+    if len(g) < 7: return False
     cut = [0.0] + [(k + 1) / 5 for k in np.where(np.abs(np.diff(g, axis=0)).mean(1) > 24)[0]] + [len(g) / 5]; a, b = next(((a, b) for a, b in zip(cut, cut[1:]) if a <= c["t"] < b), (0, len(g) / 5)); lead = min(1.2, need * .3)
-    if b - a < min(need + .3, 2.2) or g[int(a * 5):int(b * 5) + 1].mean() / 255 < .075: return False
+    if b - a < min(need * .55 + .3, 2.2) or g[int(a * 5):int(b * 5) + 1].mean() / 255 < .075: return False
     c["t"] = round(min(max(c["t"], a + lead + .1), max(a + lead + .1, b - need + lead - .1)), 2); return True
 
 
@@ -280,7 +280,15 @@ def choose(ep, F, O):
         k = q["key"]; c = P["auto"].get(k); g = [c["tag"]] if c and c.get("tag") else [f"ph:{q['a'][0]}"] if q["k"] == "p" and q["a"] else [f"fm:{q['a'][0].split('@')[0]}@{int(float(q['a'][0].split('@')[1]) // 4)}"] if q["k"] == "f" else [tag(z) for z in P["shots"].get(k, [])[:1]]
         if k not in {z["key"] for z in Q}:
             for t in g: used[t] = used.get(t, 0) + 1; last[t] = i
-    todo = []; seen = {}
+    todo = []; seen = {}; look = {}
+    def same(c):
+        """A tiny picture of the picture: the same photo often comes from two archives under two names."""
+        if c["file"] not in look:
+            try:
+                from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+            except Exception: look[c["file"]] = ""
+        return look[c["file"]]
+    near2 = lambda a, b: bool(a and b) and sum(x != y for x, y in zip(a, b)) <= 7
     def fc(c):
         if c["file"] not in seen: seen[c["file"]] = faces(c["file"]) if Path(c["file"]).exists() else []
         return seen[c["file"]]
@@ -295,25 +303,26 @@ def choose(ep, F, O):
             c["rank"] = c["score"] + (.05 if c["w"] == "real" and q["k"] == "r" else 0) + (.02 if c["w"] == "real" and q["k"] != "r" else 0) - (.02 if c["w"] == "old" and q["k"] == "s" else 0) + (.03 if c["w"] == "old" and q["k"] == "old" else 0) - (.04 if len([n for n in people(meta, S) if shows(n, cap)]) > 2 and q["name"] else 0); L.append(c)
         L.sort(key=lambda c: -c["rank"]); top, one = [], set()
         for c in L:
-            if tag(c) in one: continue
+            if tag(c) in one or (c["w"] == "real" and any(near2(same(c), same(z)) for z in top if z["w"] == "real")): continue
             one.add(tag(c)); top.append(c)
         w = [c for c in top if c["w"] == "real"][:4 if q["k"] == "r" else 2]; rest = [c for c in top if c not in w]; k = 6 - min(len(w), 6); st = [c for c in rest if c["w"] == "stock"][:max(2, k - 2)]; od = [c for c in rest if c["w"] == "old"][:k - len(st)]; L = (w + st + od)[:6] if q["k"] != "old" else (w + od + st)[:6]; L.sort(key=lambda c: -c["rank"]); todo.append((q, L))
-    say = judge(meta.get("topic") or meta.get("title", ""), [z for z in todo if z[1] and not z[0]["swap"].isdigit()], O); sheets = {}; gone = 0; done = 0
+    say = judge(meta.get("topic") or meta.get("title", ""), [z for z in todo if z[1] and not z[0]["swap"].isdigit()], O); sheets = {}; gone = 0; done = 0; shown = []
     def flag(q, why, how=2): flags.append(dict(key=q["key"], say=q["say"][:90], why=why, how=how))
     for q, L in todo:
         num = q["swap"].isdigit(); L = [dict(c, file="", w=c.get("w", "stock")) for c in before.get(q["key"], [])] if num else L; fits, sure, sees = say.get(q["key"], (None, 0, "")); need = q["sec"] + .6
         if num: order = [int(q["swap"]) - 1] if 0 < int(q["swap"]) <= len(L) else []
         elif fits is None: order = [i for i, c in enumerate(L) if c["score"] - (.3 if q["name"] and shows(q["name"], c.get("title", "") + " " + c.get("about", "")) else 0) > (.245 if c["w"] != "real" else .23)]
         else: order = [f - 1 for f in fits]
-        got = []
+        got = []; unfit = 0
+        if not num: twin = lambda c: next((z["_t"] for z in shown if c["w"] == "real" and near2(same(c), z["_s"])), tag(c))
         for i in order:
-            c = L[i]; t = tag(c)
+            c = L[i]; t = tag(c) if num else twin(c); c["_tag"] = t
             if not num and (used.get(t, 0) >= 2 or q["n"] - last.get(t, -999) < 25): continue
-            if c["id"][:2] != "ph" and not steady(c, need) and not num: continue
+            if c["id"][:2] != "ph" and not steady(c, need) and not num: unfit += 1; continue
             if c["id"].startswith("ph:") and not c["url"]:
                 c["url"] = nasa.asset(c["nasa"], ("~large.jpg", "~orig.jpg", "~medium.jpg")) or ""
                 if not c["url"]: continue
-            got.append(c)
+            got.append(c); shown.append(dict(_t=t, _s=same(c) if c["w"] == "real" and c["file"] else ""))
             if len(got) >= (2 if q["sec"] > 4.2 and c["w"] != "real" else 1): break
         first = q["key"] == ALL[0]["key"]
         if not got and (first or gone >= 2):  # the film may not start in the dark, and one picture may not stay for ever
@@ -321,16 +330,16 @@ def choose(ep, F, O):
                 if c.get("face") and (q["names"] or q["near"]) or used.get(tag(c), 0) >= 2 or (c["id"].startswith("ph:") and not c["url"]) or (c["id"][:2] != "ph" and not steady(c, need)): continue
                 got = [c]; flag(q, f"No picture really showed \"{q['a'][0]}\". The nearest one was used.", 3); break
         if not got:
-            P["auto"][q["key"]] = dict(h=q["h"], k="gone", a=[]); gone += 1; flag(q, f"No picture fitted \"{q['name'] or q['a'][0]}\", so the one before it stays on screen." + (" Nobody's caption proved the person." if q["name"] else ""), 2 if gone < 3 else 3); sheets[q["key"]] = L; continue
+            P["auto"][q["key"]] = dict(h=q["h"], k="gone", a=[]); gone += 1; flag(q, (f"The clips for \"{q['a'][0]}\" were too short or too dark" if unfit else f"No picture fitted \"{q['name'] or q['a'][0]}\"") + ", so the one before it stays on screen." + (" Nobody's caption proved the person." if q["name"] else ""), 2 if gone < 3 else 3); sheets[q["key"]] = L; continue
         gone = 0; c = got[0]; done += 1; face = fc(c) if c["file"] else []; big = max(face, key=lambda z: z[2], default=None)
-        for z in got: used[tag(z)] = used.get(tag(z), 0) + 1; last[tag(z)] = q["n"]
+        for z in got: t = z.get("_tag") or tag(z); used[t] = used.get(t, 0) + 1; last[t] = q["n"]
         if c["id"].startswith("ph:"):
             M.setdefault(c["key"], {k: c[k] for k in ("url", "credit", "title", "page", "licence", "maker") if c.get(k)}); mv = ("in", "left", "arc", "right", "up", "in", "right", "arc")[done % 8]; P["auto"][q["key"]] = dict(h=q["h"], k="p", a=[c["key"], "in" if big else mv, f"{big[0]:.2f} {max(.2, min(.7, .25 + .34 * big[1])):.2f}" if big else ".5 .45"], tag=tag(c))
         elif c["id"].startswith("fm:"): M.setdefault(c["key"], {k: c[k] for k in ("url", "credit", "title", "page", "licence", "maker") if c.get(k)}); P["auto"][q["key"]] = dict(h=q["h"], k="f", a=[f"{c['key']}@{c['t'] + .2:g}", ".5"], tag=tag(c))
         else: P["auto"][q["key"]] = dict(h=q["h"], k="old" if q["k"] == "old" else "s", a=q["a"], tag=tag(c)); P["shots"][q["key"]] = [{**{k: z[k] for k in ("id", "title", "page", "small", "url", "maker", "license", "score", "t") if k in z}, "dur": z.get("dur") or z.get("len"), "ok": True} for z in got]
         if not num and fits is not None and sure < 5: flag(q, f"Not sure that this picture fits \"{q['a'][0]}\" (it shows: {sees}).")
         if not num and fits is None: flag(q, "Chosen without the second look.", 1)
-        if q["name"] and c["w"] == "real" and big: flag(q, f"Is this really {q['name']}? The caption says: {c['title'][:80]}", 1)
+        if q["name"] and c["w"] == "real" and big and len([z for z in face if z[2] > .12]) > 1: flag(q, f"Is {q['name']} easy to recognise here? There are several people in the picture. Its caption: {(c.get('about') or c['title'])[:140]}", 1)
         if q["name"] and not shows(q["name"], c.get("title", "") + " " + c.get("about", "")): flag(q, f"There was no photo proven to be {q['name']}. A neutral picture is there instead.", 2)
         sheets[q["key"]] = L
     H = rd(ep / "sounds.json") or {"foley": {}, "pool": {}}; d = next(iter(F.glob("**/sounds.json")), None); N = rd(d) if d else {}; cl = lambda z: {k: z[k] for k in ("id", "title", "url", "maker", "license")}; quiet = []
@@ -340,7 +349,7 @@ def choose(ep, F, O):
         else: quiet.append(k)
     for k, L in N.get("pool", {}).items(): H["pool"][k] = [cl(z) for z in L if z["score"] >= .2][:7] or [cl(z) for z in L[:2]]
     flags += [dict(key="sound", say="", why="No free sound was close enough to: " + ", ".join(quiet) + ". These moments have no effect of their own.", how=1)] if quiet else []
-    P["flags"] = flags; dump = lambda f, o: f.write_text(json.dumps(o, indent=0, ensure_ascii=False) + "\n"); dump(ep / "picks.json", P); dump(ep / "media.json", M); dump(ep / "sounds.json", H); keep = rd(F / "before.json"); keep.update({k: [{a: b for a, b in c.items() if a not in ("file", "about", "im", "rank", "face")} for c in L] for k, L in sheets.items() if L}); (O / "choices.json").write_text(json.dumps(keep)); extras(ep, meta, S, M, P)
+    P["flags"] = flags; dump = lambda f, o: f.write_text(json.dumps(o, indent=0, ensure_ascii=False) + "\n"); dump(ep / "picks.json", P); dump(ep / "media.json", M); dump(ep / "sounds.json", H); keep = rd(F / "before.json"); keep.update({k: [{a: b for a, b in c.items() if a not in ("file", "about", "im", "rank", "face", "_tag")} for c in L] for k, L in sheets.items() if L}); (O / "choices.json").write_text(json.dumps(keep)); extras(ep, meta, S, M, P)
     k = [P["auto"][q["key"]]["k"] for q in Q]; from collections import Counter; print("CHOSEN:", dict(Counter({"p": "real photo", "f": "real film", "s": "stock", "old": "old film", "gone": "left out"}[z] for z in k)), "| second look on", len(say), "of", len(todo))
 
 
@@ -359,7 +368,7 @@ def extras(ep, meta, S, M, P):
 
 # ---------- the last look
 CHECK = """These are pictures from a finished documentary about: {topic}. Under each picture stands its name, its second in the film and the words spoken over it.
-Name ONLY pictures a strict viewer would complain about: the picture shows something clearly different from the words; it is almost black; it is broken or empty; a foreign logo or watermark is visible; or a stock actor looks as if he were the real person who is named. A plain, neutral picture that fits the mood is fine. Black pictures with one short sentence of text on them are wanted.
+Name ONLY pictures a strict viewer would complain about: the picture shows something clearly different from the words; it is almost black; it is broken or empty; a foreign logo or watermark is visible; or a stock actor looks as if he were the real person who is named. Do not complain about small things: a group photo, a person seen from behind or without a visible face, a detail that is told but cannot be seen, or a plain, neutral picture that fits the mood are all fine. Black pictures with one short sentence of text on them are wanted.
 Answer in JSON: {{"wrong": [{{"key": "name of the picture", "why": "one short sentence", "how": 1 to 3 (3 is worst)}}]}}. Use an empty list when all are fine."""
 
 
@@ -384,7 +393,7 @@ def check(ep, O):
             for w in (A.get("wrong", []) if isinstance(A, dict) else []):
                 if isinstance(w, dict) and w.get("key") in by: flags.append(dict(key=w["key"], why=str(w.get("why", ""))[:160], how=min(3, max(1, int(w.get("how", 2) or 2)))))
             time.sleep(4)
-    old = [dict(f) for f in K.get("flags", []) if f["how"] >= 2 or f["key"] == "sound" or "Is this really" in f["why"]]; vf = ep / "voice" / "check.json"; V = json.loads(vf.read_text()) if vf.exists() else {}; tk = json.loads((ep / "voice" / "takes.json").read_text()); at = {s["id"]: s["start"] for s in P["scenes"]}; voice = []
+    old = [dict(f) for f in K.get("flags", []) if f["how"] >= 2 or f["key"] == "sound" or "easy to recognise" in f["why"]]; vf = ep / "voice" / "check.json"; V = json.loads(vf.read_text()) if vf.exists() else {}; tk = json.loads((ep / "voice" / "takes.json").read_text()); at = {s["id"]: s["start"] for s in P["scenes"]}; voice = []
     for t in tk:
         v = V.get(t["file"], {})
         if v and not v["ok"]: voice.append(f"**Voice, from {mm(at[t['scenes'][0]])}:** " + "; ".join((v["jumps"] + v["where"])[:3] or [f"{100 * v['wrong']:.0f}% of the words were not understood"]))
