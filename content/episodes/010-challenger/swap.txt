@@ -1,0 +1,178 @@
+open.4.1: 2
+open.4.3: 1
+mcdonald.5.6: 8
+mcdonald.6.2: 2
+mcdonald.7.5: 1
+mcdonald.8.2: 3
+history.1.1: 2
+history.1.2: 8
+history.2.1: 7
+history.2.2: 2
+history.7.2: 5
+history.7.6: 8
+cold.2.3: 8
+cold.4.1: 1
+cold.5.1: 8
+cold.5.3: 1
+warnings.5.2: 7
+warnings.5.3: 1
+christa.3.1: 1
+crew.2.2: 5
+crew.3.2: 1
+schedule.1.1: 2
+schedule.1.3: 1
+schedule.2.2: 1
+schedule.3.2: 1
+phone.1.2: 8
+phone.4.1: 6
+phone.4.2: 5
+phone.5.2: 4
+call.1.1: 1
+call.2.3: 8
+call.5.4: 1
+call.7.1: 5
+april.2.3: frustrated man papers desk
+april.4.1: 7
+april.5.2: 2
+hats.4.1: 3
+hats.4.2: 1
+hats.4.4: 3
+hats.7.1: 5
+signature.3.1: 1
+signature.4.2: 2
+signature.6.1: serious man face lamp light dark
+signature.8.1: 5
+signature.8.2: 2
+night.1.2: 6
+night.4.2: 6
+morning.4.3: 7
+morning.5.1: 7
+drive.1.1: 1
+drive.1.2: 2
+drive.2.2: 7
+drive.3.1: 1
+drive.3.3: row of empty chairs dark
+watching.3.2: 5
+watching.3.4: 4
+watching.4.3: 6
+liftoff.3.2: 1
+liftoff.4.1: 1
+smoke.3.2: 8
+smoke.4.1: 3
+silence.3.1: 7
+silence.3.2: 7
+silence.4.1: camera on tripod press outdoor
+silence.5.1: 2
+hearing.4.2: 8
+hearing.6.1: 1
+hearing.9.1: 1
+icewater.6.3: 1
+icewater.7.1: 1
+flawed.2.1: 8
+flawed.4.2: 4
+flawed.5.1: 2
+flawed.7.2: 7
+price.6.4: 4
+managers.3.2: 7
+bob.5.2: 7
+winner.6.2: 7
+last.1.1: 7
+last.4.1: 1
+last.7.3: 7
+last.8.2: 8
+history.6.2: glowing ember burning edge black
+history.6.1: flashlight in dark
+schedule.3.4: empty battery charging
+schedule.4.3: looking up at sky clouds passing
+call.3.1: old photographs on table
+cold.3.1: grease on metal machine
+cold.3.2: dirty hands mechanic oil
+april.5.1: old telephone close up
+hats.5.1: worried man thinking hands on face
+hats.5.4: hat hanging on wall
+search.5.1: air tank valve
+hearing.5.4: angry eyes close up man
+icewater.2.1: metal clamp vise
+price.4.2: graffiti spray paint wall
+bob.3.3: eyeglasses on table
+bob.5.1: pile of old letters envelopes
+winner.4.1: old rotary phone sunlight
+last.7.2: hand holding old photograph
+open.3.1: man in suit arms crossed
+open.4.2: family walking together silhouette
+mcdonald.4.3: roaring flames dark background
+mcdonald.7.2: 2
+history.3.3: 5
+history.4.3: 3
+history.6.4: 2
+history.7.3: suburban house night windows light
+cold.1.2: frost on grass morning
+cold.2.4: calculator and paper numbers
+cold.5.2: thermometer outdoor winter
+christa.1.1: snow covered street small town
+cold.6.4: 5
+cold.6.5: 4
+warnings.3.4: 3
+warnings.4.1: 6
+warnings.4.4: man sitting alone dark room
+christa.2.3: 1
+crew.2.3: 2
+crew.6.4: 5
+crew.6.5: boy holding book library
+crew.6.7: little boy sitting alone waiting
+crew.7.1: 2
+crew.7.2: 4
+schedule.3.3: electric drill drilling metal
+phone.2.1: 2
+phone.2.2: 1
+phone.2.3: space shuttle on launch pad
+phone.2.4: man talking on old telephone
+phone.3.1: 3
+phone.3.2: 1
+call.1.5: conference phone speaker on table
+call.2.1: man gesturing with hands while talking meeting
+call.3.2: 3
+call.4.3: 6
+april.1.2: 2
+april.2.2: 6
+april.3.1: man in suit speaking interview
+april.3.2: hands turning paper documents
+hats.1.1: empty meeting room table chairs
+hats.2.3: businessman bored looking away
+hats.3.1: 5
+hats.3.2: black soot charcoal hand
+hats.5.3: hard hat construction helmet
+hats.7.3: 1
+signature.4.3: stop hand gesture man refusing
+drive.2.1: 4
+drive.3.2: 5
+liftoff.4.2: 3
+silence.4.2: 4
+names.1.1: white house washington
+names.4.2: 5
+names.4.3: 6
+search.1.3: scuba diver underwater dark
+search.2.2: 4
+hearing.2.1: press conference microphones
+hearing.6.2: man standing silhouette window
+hearing.8.1: businessman walking corridor from behind
+icewater.3.1: ice cubes water glass close up
+flawed.2.2: serious man in suit dark
+price.1.2: man carrying box leaving office
+price.4.1: 1
+price.5.1: 1
+price.5.2: 2
+price.5.3: 1
+price.6.1: 6
+price.6.2: 3
+discovery.3.3: space shuttle launch
+managers.1.2: 5
+managers.1.3: 1
+managers.2.1: old man looking out window
+bob.1.1: 1
+bob.3.1: old man alone dark room
+bob.3.4: old man praying hands
+winner.3.1: opening envelope letter
+winner.3.3: 2
+last.5.1: old typewritten document paper
+signature.6.2: 4
