@@ -26,34 +26,6 @@
 "ok": true
 }
 ],
-"open.2.2": [
-{
-"id": "pb:10853",
-"title": "numbers, counter, digits, count, scoreboard, indicator, countdown, board, display, mechanical, panel, digital, info, flip, animation, sequence, transition, reflection, blue, light",
-"page": "https://pixabay.com/videos/id-10853/",
-"small": "https://cdn.pixabay.com/video/2017/07/23/10853-226632937_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/07/23/10853-226632937_medium.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3184,
-"t": 3.1,
-"dur": 12.4,
-"ok": true
-},
-{
-"id": "pb:118838",
-"title": "HUD, interface, technology, digital, data, control-panel, dashboard, radar, gauge, telemetry, tracking, scanning, futuristic, science-fiction, animation, red, number, monitor, signal, abstract, graphic, circle",
-"page": "https://pixabay.com/videos/id-118838/",
-"small": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_large.mp4",
-"maker": "olenchic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3283,
-"t": 7.52,
-"dur": 30.1,
-"ok": true
-}
-],
 "open.4.1": [
 {
 "id": "mk:600",
@@ -109,33 +81,6 @@
 "score": 0.3394,
 "t": 4.75,
 "dur": 10.4,
-"ok": true
-}
-],
-"open.7.1": [
-{
-"id": "pb:52428",
-"title": "ocean, night, star, starry-sky, wave, sea, horizon, reflection, starlight, twilight, purple, dark-blue, calm, serene, seascape, water, loop, animation, cosmic, background",
-"page": "https://pixabay.com/videos/id-52428/",
-"small": "https://cdn.pixabay.com/video/2020/10/15/52428-468806565_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/10/15/52428-468806565_large.mp4",
-"maker": "ChristianBodhi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3673,
-"t": 34.5,
-"dur": 46.0,
-"ok": true
-},
-{
-"id": "fm:American1956",
-"title": "American Engineer (Part I)",
-"page": "https://archive.org/details/American1956",
-"url": "https://archive.org/download/American1956/American1956.mp4",
-"maker": "Handy (Jam) Organization",
-"license": "Public domain",
-"score": 0.3016,
-"t": 547.5,
-"dur": 10.45,
 "ok": true
 }
 ],
@@ -967,21 +912,6 @@
 "ok": true
 }
 ],
-"test.8.4": [
-{
-"id": "pb:7243",
-"title": "analog timer, gauge, dial, clock, countdown, pointer, mechanism, instrument, wiring, circuit, red light, indicator, rotation, close-up, vintage, industrial, time, number, twenty-four, suspense, electronic device, moving pointer",
-"page": "https://pixabay.com/videos/id-7243/",
-"small": "https://cdn.pixabay.com/video/2017/01/12/7243-199191000_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/01/12/7243-199191000_large.mp4",
-"maker": "2427999 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2618,
-"t": 31.9,
-"dur": 54.7,
-"ok": true
-}
-],
 "wheeler.5.1": [
 {
 "id": "pb:139031",
@@ -1012,36 +942,6 @@
 "ok": true
 }
 ],
-"bladder.1.2": [
-{
-"id": "pb:118838",
-"title": "HUD, interface, technology, digital, data, control-panel, dashboard, radar, gauge, telemetry, tracking, scanning, futuristic, science-fiction, animation, red, number, monitor, signal, abstract, graphic, circle",
-"page": "https://pixabay.com/videos/id-118838/",
-"small": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_large.mp4",
-"maker": "olenchic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3402,
-"t": 7.52,
-"dur": 30.1,
-"ok": true
-}
-],
-"bladder.1.3": [
-{
-"id": "pb:10853",
-"title": "numbers, counter, digits, count, scoreboard, indicator, countdown, board, display, mechanical, panel, digital, info, flip, animation, sequence, transition, reflection, blue, light",
-"page": "https://pixabay.com/videos/id-10853/",
-"small": "https://cdn.pixabay.com/video/2017/07/23/10853-226632937_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/07/23/10853-226632937_medium.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3398,
-"t": 3.1,
-"dur": 12.4,
-"ok": true
-}
-],
 "bladder.4.2": [
 {
 "id": "pb:1196",
@@ -1054,21 +954,6 @@
 "score": 0.3265,
 "t": 3.1,
 "dur": 7.4,
-"ok": true
-}
-],
-"bladder.6.1": [
-{
-"id": "pb:131988",
-"title": "key, disappearance, small-object, metal, table, wooden-table, desk, chair, room, indoor, still-life, static-shot, mystery, magic-trick, close-up, furniture, pink-wall, shallow-depth-of-field, minimalism, empty-table",
-"page": "https://pixabay.com/videos/id-131988/",
-"small": "https://cdn.pixabay.com/video/2022/09/20/131988-751915297_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/09/20/131988-751915297_large.mp4",
-"maker": "Dx21 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.312,
-"t": 5.65,
-"dur": 8.0,
 "ok": true
 }
 ],
@@ -1097,51 +982,6 @@
 "score": 0.3306,
 "t": 5.98,
 "dur": 12.0,
-"ok": true
-}
-],
-"pipes.5.1": [
-{
-"id": "pb:54897",
-"title": "speedometer, tachometer, dashboard, car, vehicle, gauge, instrument-panel, needle, fuel-gauge, ammeter, speed, rpm, mph, engine, driving, automotive, analog, animation, abstract, orange, retro, measurement, motion, close-up, fuel, amps",
-"page": "https://pixabay.com/videos/id-54897/",
-"small": "https://cdn.pixabay.com/video/2020/11/07/54897-483011821_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/11/07/54897-483011821_large.mp4",
-"maker": "tommyvideo on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2768,
-"t": 3.32,
-"dur": 8.0,
-"ok": true
-}
-],
-"pipes.6.1": [
-{
-"id": "pb:55760",
-"title": "clock, time, timepiece, minutes, watch, movement, antique, deadline, countdown, vintage, alarm, mechanical, ticking, pendulum, hour, second, metal, retro, dial",
-"page": "https://pixabay.com/videos/id-55760/",
-"small": "https://cdn.pixabay.com/video/2020/11/07/55760-503981016_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/11/07/55760-503981016_large.mp4",
-"maker": "tommyvideo on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3173,
-"t": 4.15,
-"dur": 10.0,
-"ok": true
-}
-],
-"pipes.7.1": [
-{
-"id": "pb:143163",
-"title": "tea, black tea, tea glass, glass, kettle, pouring, hot drink, beverage, hot water, tea making, kitchen, countertop, close-up, liquid, brown, transparent, traditional, tulip glass, refreshment, drink preparation",
-"page": "https://pixabay.com/videos/id-143163/",
-"small": "https://cdn.pixabay.com/video/2022/12/16/143163-781991202_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/12/16/143163-781991202_large.mp4",
-"maker": "muhammedguv on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3661,
-"t": 2.78,
-"dur": 11.1,
 "ok": true
 }
 ],
@@ -1375,21 +1215,6 @@
 "ok": true
 }
 ],
-"call.6.1": [
-{
-"id": "pb:88697",
-"title": "stock, market, finance, graph, green, analysis, trading, economy, growth, business, investment, chart, arrow, data, trend, increase, success, financial, stocks, monitor",
-"page": "https://pixabay.com/videos/id-88697/",
-"small": "https://cdn.pixabay.com/video/2021/09/15/88697-606080045_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2021/09/15/88697-606080045_medium.mp4",
-"maker": "Gam-Ol on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2893,
-"t": 8.76,
-"dur": 20.1,
-"ok": true
-}
-],
 "thirtysix.1.1": [
 {
 "id": "pb:113733",
@@ -1447,21 +1272,6 @@
 "score": 0.2358,
 "t": 2.9,
 "dur": 7.0,
-"ok": true
-}
-],
-"ninetwenty.5.2": [
-{
-"id": "mk:5223",
-"title": "hands of a bride with the ring and her bouquet 5223",
-"page": "https://mixkit.co/free-stock-video/hands-of-a-bride-with-the-ring-and-her-bouquet-5223/",
-"small": "https://assets.mixkit.co/videos/5223/5223-360.mp4",
-"url": "https://assets.mixkit.co/videos/5223/5223-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3359,
-"t": 7.7,
-"dur": 10.3,
 "ok": true
 }
 ],
@@ -1523,36 +1333,6 @@
 "ok": true
 }
 ],
-"ninetwenty.6.4": [
-{
-"id": "pb:105468",
-"title": "fountain, water, beautiful wallpaper, water jet, splash, droplet, flow, stream, spray, ripple, liquid, water feature, park, outdoor, close-up, movement, sunlight, bokeh, tranquil, nature, background, fountain jet",
-"page": "https://pixabay.com/videos/id-105468/",
-"small": "https://cdn.pixabay.com/video/2022/01/23/105468-670062598_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/01/23/105468-670062598_large.mp4",
-"maker": "ChristianBodhi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3556,
-"t": 9.54,
-"dur": 22.9,
-"ok": true
-}
-],
-"bridge.1.1": [
-{
-"id": "mk:4124",
-"title": "many stars in the night sky 4124",
-"page": "https://mixkit.co/free-stock-video/many-stars-in-the-night-sky-4124/",
-"small": "https://assets.mixkit.co/videos/4124/4124-360.mp4",
-"url": "https://assets.mixkit.co/videos/4124/4124-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3152,
-"t": 1.3,
-"dur": 13.7,
-"ok": true
-}
-],
 "bridge.3.2": [
 {
 "id": "pb:37255",
@@ -1580,21 +1360,6 @@
 "score": 0.3518,
 "t": 8.42,
 "dur": 20.2,
-"ok": true
-}
-],
-"bridge.5.2": [
-{
-"id": "pb:164101",
-"title": "end-screen, outro, video-template, placeholder, rectangle, circle, button, subscribe, social-media, internet, digital, grunge, dark, texture, stone, concrete, ember, flame, fire, overlay, call-to-action, channel, content-creator",
-"page": "https://pixabay.com/videos/id-164101/",
-"small": "https://cdn.pixabay.com/video/2023/05/22/164101-829185215_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/05/22/164101-829185215_large.mp4",
-"maker": "Samuel_Moraes on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3053,
-"t": 1.33,
-"dur": 6.9,
 "ok": true
 }
 ],
@@ -1748,21 +1513,6 @@
 "ok": true
 }
 ],
-"madeit.4.2": [
-{
-"id": "mk:4808",
-"title": "silhouette of a man texting during the sunset 4808",
-"page": "https://mixkit.co/free-stock-video/silhouette-of-a-man-texting-during-the-sunset-4808/",
-"small": "https://assets.mixkit.co/videos/4808/4808-360.mp4",
-"url": "https://assets.mixkit.co/videos/4808/4808-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2519,
-"t": 1.61,
-"dur": 19.3,
-"ok": true
-}
-],
 "madeit.4.3": [
 {
 "id": "pb:382737",
@@ -1775,36 +1525,6 @@
 "score": 0.3485,
 "t": 1.3,
 "dur": 15.0,
-"ok": true
-}
-],
-"madeit.6.1": [
-{
-"id": "pb:22183",
-"title": "waves, water, sea, ocean, landscape, nature, sunset, coast, peaceful, calm, scenic, horizon, seascape, tranquil, dusk, evening, twilight, shore, relaxation, serenity",
-"page": "https://pixabay.com/videos/id-22183/",
-"small": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2019/03/21/22183-712840599_large.mp4",
-"maker": "Artvan93 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3506,
-"t": 24.07,
-"dur": 31.4,
-"ok": true
-}
-],
-"shore.1.5": [
-{
-"id": "pb:180043",
-"title": "beer, draft beer, pouring, beer tap, beverage, plastic cup, disposable cup, foam, carbonation, liquid, hand, serving, outdoor, festival, event, close-up, golden, refreshment, drink, summer",
-"page": "https://pixabay.com/videos/id-180043/",
-"small": "https://cdn.pixabay.com/video/2023/09/11/180043-863401680_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/09/11/180043-863401680_large.mp4",
-"maker": "choxyltd on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2957,
-"t": 12.82,
-"dur": 15.9,
 "ok": true
 }
 ],
@@ -2103,21 +1823,6 @@
 "ok": true
 }
 ],
-"fair.7.2": [
-{
-"id": "pb:552",
-"title": "hands, support, marriage, love, romance, together, romantic, touch, fingers, husband, wife, man, woman, couple, gentle, holding-hands, rings, intimacy, commitment, affection",
-"page": "https://pixabay.com/videos/id-552/",
-"small": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3176,
-"t": 1.3,
-"dur": 3.8,
-"ok": true
-}
-],
 "trial.4.1": [
 {
 "id": "pb:27465",
@@ -2290,21 +1995,6 @@
 "ok": true
 }
 ],
-"last.2.2": [
-{
-"id": "pb:29552",
-"title": "television, broadcast, static, screen, home, entertainment, media, technology, electronic, retro, digital, design, equipment, monitor, device, communication, news, visual, distorted, dark",
-"page": "https://pixabay.com/videos/id-29552/",
-"small": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2019/11/27/29552-376565643_medium.mp4",
-"maker": "Engin_Akyurt on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3069,
-"t": 1.53,
-"dur": 18.3,
-"ok": true
-}
-],
 "last.2.3": [
 {
 "id": "pb:26537",
@@ -2335,21 +2025,6 @@
 "ok": true
 }
 ],
-"open.2.3": [
-{
-"id": "pb:9397",
-"title": "sewing machine, sewing, hand, needle, thread, fabric, stitch, seam, textile, tailoring, artisan, garment, craft, close-up, handiwork, presser-foot, stitching, sewing-needle, machine, motion, indoor",
-"page": "https://pixabay.com/videos/id-9397/",
-"small": "https://cdn.pixabay.com/video/2017/05/29/9397-219552666_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/05/29/9397-219552666_large.mp4",
-"maker": "chayka1270 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2796,
-"t": 1.92,
-"dur": 7.7,
-"ok": true
-}
-],
 "open.3.1": [
 {
 "id": "pb:43629",
@@ -2362,21 +2037,6 @@
 "score": 0.2825,
 "t": 8.36,
 "dur": 10.4,
-"ok": true
-}
-],
-"open.3.4": [
-{
-"id": "pb:118838",
-"title": "HUD, interface, technology, digital, data, control-panel, dashboard, radar, gauge, telemetry, tracking, scanning, futuristic, science-fiction, animation, red, number, monitor, signal, abstract, graphic, circle",
-"page": "https://pixabay.com/videos/id-118838/",
-"small": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_large.mp4",
-"maker": "olenchic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3441,
-"t": 7.52,
-"dur": 30.1,
 "ok": true
 }
 ],
@@ -2480,34 +2140,6 @@
 "score": 0.2942,
 "t": 5.48,
 "dur": 10.3,
-"ok": true
-}
-],
-"ezell.3.1": [
-{
-"id": "pb:120417",
-"title": "abandoned sanatorium, hospital, ruin, urbex, drone, aerial view, concrete building, graffiti, decay, long building, corridor, architecture, forest, overgrown, exploration, France, Aincourt, institutional building, exterior, drone flyover",
-"page": "https://pixabay.com/videos/id-120417/",
-"small": "https://cdn.pixabay.com/video/2022/06/15/120417-720892009_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/06/15/120417-720892009_medium.mp4",
-"maker": "Florian_Delee on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2784,
-"t": 1.3,
-"dur": 13.2,
-"ok": true
-},
-{
-"id": "pb:202332",
-"title": "abandoned building, architectural building, old, winter, snow, hospital, communism, albania",
-"page": "https://pixabay.com/videos/id-202332/",
-"small": "https://cdn.pixabay.com/video/2024/02/28/202332-917776851_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/02/28/202332-917776851_medium.mp4",
-"maker": "Albanian_Filmmaker on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2492,
-"t": 4.85,
-"dur": 10.0,
 "ok": true
 }
 ],
@@ -2700,51 +2332,6 @@
 "ok": true
 }
 ],
-"well.1.4": [
-{
-"id": "pb:4974",
-"title": "wood, drilling, drill bit, spade bit, measuring, ruler, pencil, marking, hole, woodworking, carpentry, carpenter, lumber, hand, workshop, construction, DIY, close-up, repair, try square, wooden board",
-"page": "https://pixabay.com/videos/id-4974/",
-"small": "https://cdn.pixabay.com/video/2016/09/06/4974-181688500_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/09/06/4974-181688500_large.mp4",
-"maker": "klimkin on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.276,
-"t": 6.54,
-"dur": 13.1,
-"ok": true
-}
-],
-"well.4.1": [
-{
-"id": "pb:136084",
-"title": "foam, bubble, liquid, pouring, stream, froth, macro, close-up, texture, surface, agitation, mixing, beige, brown, wet, fluid, bubbling, abstract, motion, effervescence",
-"page": "https://pixabay.com/videos/id-136084/",
-"small": "https://cdn.pixabay.com/video/2022/10/22/136084-764371390_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/10/22/136084-764371390_medium.mp4",
-"maker": "19168820 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2784,
-"t": 4.07,
-"dur": 11.3,
-"ok": true
-}
-],
-"well.4.4": [
-{
-"id": "pb:43629",
-"title": "valve, pipeline, handwheel, pipe, oil, gas, industry, industrial-plant, energy, steel, metal, engineering, machinery, infrastructure, flow-control, oil-refinery, outdoor, close-up, static-shot, gray, pump",
-"page": "https://pixabay.com/videos/id-43629/",
-"small": "https://cdn.pixabay.com/video/2020/07/02/43629-436237628_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/07/02/43629-436237628_large.mp4",
-"maker": "GreenCardShow on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2949,
-"t": 5.68,
-"dur": 10.4,
-"ok": true
-}
-],
 "well.5.1": [
 {
 "id": "pb:87211",
@@ -2901,21 +2488,6 @@
 "score": 0.3616,
 "t": 4.27,
 "dur": 14.3,
-"ok": true
-}
-],
-"cement.2.2": [
-{
-"id": "pb:123839",
-"title": "magnifying glass, model making, miniature model, handcraft, hobby, assembly, painting, adhesive, plastic, model part, detail, precision work, hand, hobbyist, workbench, clamp, helping hand, tool, paint bottle, close-up, hands-on modeling",
-"page": "https://pixabay.com/videos/id-123839/",
-"small": "https://cdn.pixabay.com/video/2022/07/11/123839-729019798_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/07/11/123839-729019798_medium.mp4",
-"maker": "Matias_Luge on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3024,
-"t": 12.77,
-"dur": 14.2,
 "ok": true
 }
 ],
@@ -3312,66 +2884,6 @@
 "ok": true
 }
 ],
-"test.2.4": [
-{
-"id": "pb:233306",
-"title": "VU meter, volume unit, audio level, sound level, analog, gauge, meter, needle, dial, measurement, audio signal, music, sound, decibel, moving needle, animation, green screen, chroma key, vintage, zero",
-"page": "https://pixabay.com/videos/id-233306/",
-"small": "https://cdn.pixabay.com/video/2024/09/25/233306_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/09/25/233306_medium.mp4",
-"maker": "JCI21 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2856,
-"t": 17.5,
-"dur": 30.0,
-"ok": true
-}
-],
-"test.2.5": [
-{
-"id": "pb:136967",
-"title": "clock, time, intro, hands, dial, quartz, movement, close-up, analog, numbers, golden, reflection, minute, hour, elegance, design, watch, vintage, mechanical, luxury",
-"page": "https://pixabay.com/videos/id-136967/",
-"small": "https://cdn.pixabay.com/video/2022/10/29/136967-765457958_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/10/29/136967-765457958_large.mp4",
-"maker": "olenchic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2825,
-"t": 7.5,
-"dur": 30.0,
-"ok": true
-}
-],
-"test.4.1": [
-{
-"id": "pb:17013",
-"title": "rain, water, wet, drops, drip, raindrop, droplets, puddle, reflections, storm, splash, nature, liquid, surface, texture, outdoors, weather, serene, calm, tranquil",
-"page": "https://pixabay.com/videos/id-17013/",
-"small": "https://cdn.pixabay.com/video/2018/07/02/17013-278400948_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2018/07/02/17013-278400948_large.mp4",
-"maker": "jeanvdmeulen on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3104,
-"t": 34.14,
-"dur": 37.2,
-"ok": true
-}
-],
-"test.4.2": [
-{
-"id": "pb:4006",
-"title": "sea, wave, golden, sand, sunrise, ocean, water, surf, beach, nature, summer, tropical, splash, ocean-wave, clean, clear, spray, shore, motion, reflection",
-"page": "https://pixabay.com/videos/id-4006/",
-"small": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/07/26/4006-176282263_large.mp4",
-"maker": "outlinez on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3264,
-"t": 16.7,
-"dur": 40.1,
-"ok": true
-}
-],
 "test.5.1": [
 {
 "id": "pb:112514",
@@ -3384,66 +2896,6 @@
 "score": 0.302,
 "t": 5.94,
 "dur": 12.5,
-"ok": true
-}
-],
-"test.5.2": [
-{
-"id": "pb:380561",
-"title": "VU, meter, analog, vintage, retro, audio, gauge, needle, display, equipment, old-fashioned, audio-level, panel, measurement, program-left, dial, sound, classic, radio, system",
-"page": "https://pixabay.com/videos/id-380561/",
-"small": "https://cdn.pixabay.com/video/2026/10/03/380561_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/10/03/380561_large.mp4",
-"maker": "u_0uzfwvuep4 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2584,
-"t": 13.15,
-"dur": 15.8,
-"ok": true
-}
-],
-"test.6.1": [
-{
-"id": "pb:3616",
-"title": "public transport, subway, train, metro, holding, hands, grip, people, commuters, transportation, underground, commute, passengers, rail, journey, transit, travel, crowded, urban",
-"page": "https://pixabay.com/videos/id-3616/",
-"small": "https://cdn.pixabay.com/video/2016/06/27/3616-172490378_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/27/3616-172490378_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3189,
-"t": 2.7,
-"dur": 10.8,
-"ok": true
-}
-],
-"test.6.2": [
-{
-"id": "pb:6387",
-"title": "people, commerce, shopping, busy, mall, walking, large, crowd, bustling, modern, indoors, lifestyle, movement, public, social, urban, business, daytime, activity, individuals",
-"page": "https://pixabay.com/videos/id-6387/",
-"small": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3096,
-"t": 5.68,
-"dur": 13.6,
-"ok": true
-}
-],
-"test.6.6": [
-{
-"id": "pb:180777",
-"title": "game controller, video game, gaming, gamer, joystick, button, hand, thumb, console, gameplay, home, couch, leisure, entertainment, close-up, black, wireless, technology, sitting, relaxation",
-"page": "https://pixabay.com/videos/id-180777/",
-"small": "https://cdn.pixabay.com/video/2023/09/15/180777-865216726_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/09/15/180777-865216726_medium.mp4",
-"maker": "Darioguzben on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3469,
-"t": 13.62,
-"dur": 16.7,
 "ok": true
 }
 ],
@@ -3502,21 +2954,6 @@
 "score": 0.2957,
 "t": 3.4,
 "dur": 13.6,
-"ok": true
-}
-],
-"test.8.3": [
-{
-"id": "pb:42014",
-"title": "radiator, thermostat, thermostatic valve, heating, temperature, adjustment, hand, turning, heat, energy saving, home, indoor, plumbing, temperature control, dial, white, close-up, cold, warmth, heater",
-"page": "https://pixabay.com/videos/id-42014/",
-"small": "https://cdn.pixabay.com/video/2020/06/14/42014-431407094_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/06/14/42014-431407094_large.mp4",
-"maker": "USA-Reiseblogger on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.28,
-"t": 3.75,
-"dur": 9.0,
 "ok": true
 }
 ],
@@ -3683,21 +3120,6 @@
 "ok": true
 }
 ],
-"bladder.5.1": [
-{
-"id": "pb:98523",
-"title": "wheelchair, empty chair, darkness, shadow, spotlight, horror, eerie, abandoned, interior, room, wooden floor, night, suspense, fear, silhouette, cinematic, loneliness, old-fashioned, mystery, light beam",
-"page": "https://pixabay.com/videos/id-98523/",
-"small": "https://cdn.pixabay.com/video/2021/11/20/98523-649310789_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2021/11/20/98523-649310789_large.mp4",
-"maker": "SoyKhaler on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.321,
-"t": 1.3,
-"dur": 5.0,
-"ok": true
-}
-],
 "bladder.5.3": [
 {
 "id": "pb:338238",
@@ -3770,21 +3192,6 @@
 "score": 0.3192,
 "t": 2.75,
 "dur": 11.0,
-"ok": true
-}
-],
-"pipes.4.1": [
-{
-"id": "pb:253997",
-"title": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look, affection",
-"page": "https://pixabay.com/videos/id-253997/",
-"small": "https://cdn.pixabay.com/video/2025/01/22/253997_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/01/22/253997_medium.mp4",
-"maker": "iddea_photo on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2948,
-"t": 4.86,
-"dur": 8.3,
 "ok": true
 }
 ],
@@ -3992,21 +3399,6 @@
 "ok": true
 }
 ],
-"praise.2.2": [
-{
-"id": "pb:173059",
-"title": "crocodile, wildlife, reptile, river, riverbank, water, grass, mud, predator, prey, ambush, hunting, attack, feeding, swimming, submergence, ripple, nature, habitat, survival, shore",
-"page": "https://pixabay.com/videos/id-173059/",
-"small": "https://cdn.pixabay.com/video/2023/07/24/173059-848531896_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/07/24/173059-848531896_medium.mp4",
-"maker": "VarietycinemaProduction on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3332,
-"t": 3.28,
-"dur": 7.9,
-"ok": true
-}
-],
 "call.1.1": [
 {
 "id": "mk:39838",
@@ -4136,49 +3528,6 @@
 "ok": true
 }
 ],
-"thirtysix.2.1": [
-{
-"id": "pb:8675",
-"title": "DJ, console, music, nightclub, lights, control, equipment, buttons, technology, party, disc, sound, professional, entertainment, audio, performance, mixing, visuals, colorful, scene",
-"page": "https://pixabay.com/videos/id-8675/",
-"small": "https://cdn.pixabay.com/video/2017/04/13/8675-213185833_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/04/13/8675-213185833_large.mp4",
-"maker": "Alessandro89 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2892,
-"t": 1.88,
-"dur": 6.6,
-"ok": true
-},
-{
-"id": "pb:121121",
-"title": "audio mixer, mixing console, soundboard, audio fader, slider, control knob, illuminated button, control panel, recording studio, audio production, music production, sound mixing, audio recording, sound engineering, studio equipment, digital audio, LED light, close-up, dark background, colorful light",
-"page": "https://pixabay.com/videos/id-121121/",
-"small": "https://cdn.pixabay.com/video/2022/06/20/121121-724685826_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/06/20/121121-724685826_medium.mp4",
-"maker": "blackmarketmusic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2832,
-"t": 3.68,
-"dur": 8.5,
-"ok": true
-}
-],
-"thirtysix.2.2": [
-{
-"id": "pb:39",
-"title": "drill press, drill bit, metal, drilling, metal plate, hole, metalworking, machining, machine tool, workshop, industrial, manufacturing, fabrication, workpiece, clamp, precision, close-up, rotation, steel, tool",
-"page": "https://pixabay.com/videos/id-39/",
-"small": "https://cdn.pixabay.com/video/2015/08/08/39-135715422_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/08/39-135715422_large.mp4",
-"maker": "DistillVideos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2825,
-"t": 5.02,
-"dur": 8.0,
-"ok": true
-}
-],
 "thirtysix.2.3": [
 {
 "id": "pb:2154",
@@ -4206,51 +3555,6 @@
 "score": 0.3104,
 "t": 2.28,
 "dur": 6.9,
-"ok": true
-}
-],
-"thirtysix.4.1": [
-{
-"id": "pb:126946",
-"title": "upward-graph, data, increase, growth, finance, economics, business, investment, chart, trend, analysis, statistics, success, progress, profit, arrow, visualization, market, performance, rise",
-"page": "https://pixabay.com/videos/id-126946/",
-"small": "https://cdn.pixabay.com/video/2022/08/06/126946-737187512_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/08/06/126946-737187512_large.mp4",
-"maker": "terski on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2959,
-"t": 1.3,
-"dur": 6.0,
-"ok": true
-}
-],
-"thirtysix.4.2": [
-{
-"id": "pb:54897",
-"title": "speedometer, tachometer, dashboard, car, vehicle, gauge, instrument-panel, needle, fuel-gauge, ammeter, speed, rpm, mph, engine, driving, automotive, analog, animation, abstract, orange, retro, measurement, motion, close-up, fuel, amps",
-"page": "https://pixabay.com/videos/id-54897/",
-"small": "https://cdn.pixabay.com/video/2020/11/07/54897-483011821_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/11/07/54897-483011821_large.mp4",
-"maker": "tommyvideo on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2997,
-"t": 3.32,
-"dur": 8.0,
-"ok": true
-}
-],
-"thirtysix.5.1": [
-{
-"id": "pb:215188",
-"title": "computer, monitor, man, working, office, glasses, reading, book, desk, concentration, thinking, technology, professional, research, study, typing, document, programming, workplace, home office, male person, book reading, eyeglass frame",
-"page": "https://pixabay.com/videos/id-215188/",
-"small": "https://cdn.pixabay.com/video/2024/06/03/215188_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/06/03/215188_medium.mp4",
-"maker": "conte_public on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2737,
-"t": 4.39,
-"dur": 52.7,
 "ok": true
 }
 ],
@@ -4296,21 +3600,6 @@
 "score": 0.2558,
 "t": 3.43,
 "dur": 13.7,
-"ok": true
-}
-],
-"ninetwenty.1.2": [
-{
-"id": "mk:51385",
-"title": "sleepy woman in her bed tossing and turning and yawning 51385",
-"page": "https://mixkit.co/free-stock-video/sleepy-woman-in-her-bed-tossing-and-turning-and-yawning-51385/",
-"small": "https://assets.mixkit.co/videos/51385/51385-360.mp4",
-"url": "https://assets.mixkit.co/videos/51385/51385-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2589,
-"t": 9.07,
-"dur": 21.8,
 "ok": true
 }
 ],
@@ -4385,21 +3674,6 @@
 "ok": true
 }
 ],
-"ninetwenty.5.1": [
-{
-"id": "mk:51404",
-"title": "a worried woman walking through her livingroom apartment at night 51404",
-"page": "https://mixkit.co/free-stock-video/a-worried-woman-walking-through-her-livingroom-apartment-at-night-51404/",
-"small": "https://assets.mixkit.co/videos/51404/51404-360.mp4",
-"url": "https://assets.mixkit.co/videos/51404/51404-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3498,
-"t": 10.54,
-"dur": 14.1,
-"ok": true
-}
-],
 "bridge.2.1": [
 {
 "id": "mk:4141",
@@ -4427,36 +3701,6 @@
 "score": 0.3427,
 "t": 3.4,
 "dur": 8.2,
-"ok": true
-}
-],
-"bridge.5.1": [
-{
-"id": "pb:48596",
-"title": "underwater, light, reflection, ocean, marine, blue, scuba, deep, aqua, calm, meditation, relaxation, peaceful, sunbeam, aquamarine, natural, serene, tranquility, diving, submerged",
-"page": "https://pixabay.com/videos/id-48596/",
-"small": "https://cdn.pixabay.com/video/2020/08/30/48596-454825141_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/08/30/48596-454825141_medium.mp4",
-"maker": "ChristianBodhi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2628,
-"t": 11.67,
-"dur": 20.0,
-"ok": true
-}
-],
-"bridge.6.1": [
-{
-"id": "pb:173059",
-"title": "crocodile, wildlife, reptile, river, riverbank, water, grass, mud, predator, prey, ambush, hunting, attack, feeding, swimming, submergence, ripple, nature, habitat, survival, shore",
-"page": "https://pixabay.com/videos/id-173059/",
-"small": "https://cdn.pixabay.com/video/2023/07/24/173059-848531896_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/07/24/173059-848531896_medium.mp4",
-"maker": "VarietycinemaProduction on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3576,
-"t": 3.28,
-"dur": 7.9,
 "ok": true
 }
 ],
@@ -4563,21 +3807,6 @@
 "ok": true
 }
 ],
-"curtis.5.3": [
-{
-"id": "pb:3593",
-"title": "escalator, airport, terminal, moving, transport, technology, modern, walkway, perspective, architecture, indoors, glass, light, motion, travel, pathway, conveyor, ceiling, corridor, design",
-"page": "https://pixabay.com/videos/id-3593/",
-"small": "https://cdn.pixabay.com/video/2016/06/27/3593-172488287_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/27/3593-172488287_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3173,
-"t": 5.01,
-"dur": 20.0,
-"ok": true
-}
-],
 "shut.2.3": [
 {
 "id": "pb:27465",
@@ -4635,21 +3864,6 @@
 "score": 0.3326,
 "t": 2.5,
 "dur": 6.0,
-"ok": true
-}
-],
-"shut.4.1": [
-{
-"id": "pb:285663",
-"title": "starry, night, sky, milky-way, clouds, log-cabin, forest, nature, astronomy, galaxy, stars, trees, wooden-house, night-sky, stargazing, dark, outdoor, cabin, celestial",
-"page": "https://pixabay.com/videos/id-285663/",
-"small": "https://cdn.pixabay.com/video/2025/06/13/285663_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/06/13/285663_medium.mp4",
-"maker": "Kanenori on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3014,
-"t": 11.28,
-"dur": 27.1,
 "ok": true
 }
 ],
@@ -4725,21 +3939,6 @@
 "score": 0.3342,
 "t": 23.11,
 "dur": 30.1,
-"ok": true
-}
-],
-"stay.3.1": [
-{
-"id": "pb:421",
-"title": "hands, wedding, bride, touching, wedding-ring, marriage, love, couple, romance, romantic, holding-hands, together, bound, promise, groom, husband, wife, loving, commitment, bond",
-"page": "https://pixabay.com/videos/id-421/",
-"small": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2923,
-"t": 1.3,
-"dur": 4.9,
 "ok": true
 }
 ],
@@ -4861,21 +4060,6 @@
 "ok": true
 }
 ],
-"boats.4.3": [
-{
-"id": "mk:3149",
-"title": "waves of water in motion 3149",
-"page": "https://mixkit.co/free-stock-video/waves-of-water-in-motion-3149/",
-"small": "https://assets.mixkit.co/videos/3149/3149-360.mp4",
-"url": "https://assets.mixkit.co/videos/3149/3149-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.28,
-"t": 3.24,
-"dur": 11.0,
-"ok": true
-}
-],
 "boats.5.1": [
 {
 "id": "pb:99385",
@@ -4918,21 +4102,6 @@
 "score": 0.3173,
 "t": 15.82,
 "dur": 18.8,
-"ok": true
-}
-],
-"boats.6.4": [
-{
-"id": "pb:42669",
-"title": "sailing ship, wooden ship, sailboat, sail, sea, star, night, overhead view, wake, light trail, blue, water, voyage, fantasy, surrealism, celestial, reflection, nautical, movement, night sky, starry water",
-"page": "https://pixabay.com/videos/id-42669/",
-"small": "https://cdn.pixabay.com/video/2020/06/20/42669-432087048_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/06/20/42669-432087048_large.mp4",
-"maker": "ChristianBodhi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3183,
-"t": 13.89,
-"dur": 33.3,
 "ok": true
 }
 ],
@@ -5282,34 +4451,6 @@
 "ok": true
 }
 ],
-"eleven.5.2": [
-{
-"id": "mk:1443",
-"title": "person takes a phone call at a construction site 1443",
-"page": "https://mixkit.co/free-stock-video/person-takes-a-phone-call-at-a-construction-site-1443/",
-"small": "https://assets.mixkit.co/videos/1443/1443-360.mp4",
-"url": "https://assets.mixkit.co/videos/1443/1443-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.303,
-"t": 1.3,
-"dur": 14.2,
-"ok": true
-},
-{
-"id": "mk:605",
-"title": "man in hard hat flying drone on side of the 605",
-"page": "https://mixkit.co/free-stock-video/man-in-hard-hat-flying-drone-on-side-of-the-605/",
-"small": "https://assets.mixkit.co/videos/605/605-360.mp4",
-"url": "https://assets.mixkit.co/videos/605/605-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2613,
-"t": 6.4,
-"dur": 25.6,
-"ok": true
-}
-],
 "eleven.6.1": [
 {
 "id": "pb:130229",
@@ -5322,49 +4463,6 @@
 "score": 0.2774,
 "t": 2.77,
 "dur": 33.2,
-"ok": true
-}
-],
-"walls.1.1": [
-{
-"id": "mk:40700",
-"title": "monumental facade of a capitol in texas 40700",
-"page": "https://mixkit.co/free-stock-video/monumental-facade-of-a-capitol-in-texas-40700/",
-"small": "https://assets.mixkit.co/videos/40700/40700-360.mp4",
-"url": "https://assets.mixkit.co/videos/40700/40700-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2742,
-"t": 5.5,
-"dur": 15.0,
-"ok": true
-},
-{
-"id": "mk:40677",
-"title": "government capitol surrounded by a large garden 40677",
-"page": "https://mixkit.co/free-stock-video/government-capitol-surrounded-by-a-large-garden-40677/",
-"small": "https://assets.mixkit.co/videos/40677/40677-360.mp4",
-"url": "https://assets.mixkit.co/videos/40677/40677-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.237,
-"t": 4.7,
-"dur": 14.2,
-"ok": true
-}
-],
-"walls.1.2": [
-{
-"id": "pb:421",
-"title": "hands, wedding, bride, touching, wedding-ring, marriage, love, couple, romance, romantic, holding-hands, together, bound, promise, groom, husband, wife, loving, commitment, bond",
-"page": "https://pixabay.com/videos/id-421/",
-"small": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2995,
-"t": 1.3,
-"dur": 4.9,
 "ok": true
 }
 ],
@@ -5424,34 +4522,6 @@
 "ok": true
 }
 ],
-"walls.3.1": [
-{
-"id": "mk:23830",
-"title": "mother putting his daughter to sleep 23830",
-"page": "https://mixkit.co/free-stock-video/mother-putting-his-daughter-to-sleep-23830/",
-"small": "https://assets.mixkit.co/videos/23830/23830-360.mp4",
-"url": "https://assets.mixkit.co/videos/23830/23830-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2832,
-"t": 24.38,
-"dur": 30.3,
-"ok": true
-},
-{
-"id": "mk:10389",
-"title": "mother reading a book to her little daughter before bed 10389",
-"page": "https://mixkit.co/free-stock-video/mother-reading-a-book-to-her-little-daughter-before-bed-10389/",
-"small": "https://assets.mixkit.co/videos/10389/10389-360.mp4",
-"url": "https://assets.mixkit.co/videos/10389/10389-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3192,
-"t": 4.61,
-"dur": 11.1,
-"ok": true
-}
-],
 "walls.3.2": [
 {
 "id": "pb:258536",
@@ -5477,79 +4547,6 @@
 "score": 0.3317,
 "t": 11.92,
 "dur": 20.4,
-"ok": true
-}
-],
-"oil.5.3": [
-{
-"id": "pb:6387",
-"title": "people, commerce, shopping, busy, mall, walking, large, crowd, bustling, modern, indoors, lifestyle, movement, public, social, urban, business, daytime, activity, individuals",
-"page": "https://pixabay.com/videos/id-6387/",
-"small": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3359,
-"t": 3.41,
-"dur": 13.6,
-"ok": true
-}
-],
-"report.2.1": [
-{
-"id": "pb:3522",
-"title": "welding, welder, arc-welding, steel, metal, steel-beam, construction, metalwork, spark, electrode, welding-shield, glove, clamp, workshop, worker, industrial, repair, joining, smoke, close-up",
-"page": "https://pixabay.com/videos/id-3522/",
-"small": "https://cdn.pixabay.com/video/2016/06/22/3522-171841303_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/22/3522-171841303_medium.mp4",
-"maker": "Luiz-Jorge-Artista on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3339,
-"t": 26.43,
-"dur": 35.2,
-"ok": true
-}
-],
-"report.2.2": [
-{
-"id": "pb:12543",
-"title": "spark, industry, worker, metal, steel, equipment, production, technology, factory, manufacture, welding, machine, iron, machinery, tool, engineering, bright, energy, grinder, safety",
-"page": "https://pixabay.com/videos/id-12543/",
-"small": "https://cdn.pixabay.com/video/2017/10/21/12543-239934681_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/10/21/12543-239934681_large.mp4",
-"maker": "wastedgeneration on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3286,
-"t": 6.6,
-"dur": 17.4,
-"ok": true
-}
-],
-"report.2.3": [
-{
-"id": "pb:4973",
-"title": "woodworking, carpenter, wood, wooden plank, jigsaw, power saw, cutting, sawing, pencil, marking, measuring, close-up, hand, workshop, sawdust, construction, renovation, DIY, ruler, craftsmanship",
-"page": "https://pixabay.com/videos/id-4973/",
-"small": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/09/06/4973-181688494_large.mp4",
-"maker": "klimkin on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2906,
-"t": 11.68,
-"dur": 17.2,
-"ok": true
-},
-{
-"id": "pb:115789",
-"title": "fabric, textile, camouflage, fabric-cutting, cutting-machine, vertical-knife, tailor, garment, garment-industry, textile-industry, workshop, worker, hand, precision, worktable, blade, cutting, manufacturing, camouflage-clothing, fabric-cutter, craftsmanship",
-"page": "https://pixabay.com/videos/id-115789/",
-"small": "https://cdn.pixabay.com/video/2022/05/02/115789-705553535_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/05/02/115789-705553535_large.mp4",
-"maker": "AlexKopeykin on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3328,
-"t": 5.28,
-"dur": 10.0,
 "ok": true
 }
 ],
@@ -5685,21 +4682,6 @@
 "score": 0.3528,
 "t": 5.98,
 "dur": 14.3,
-"ok": true
-}
-],
-"trial.1.1": [
-{
-"id": "pb:272519",
-"title": "building, architecture, glass, skyscraper, office, reflection, business, city, urban, window, sky, downtown, blue, mirror, exterior, tower, structure, corporate, facade, construction",
-"page": "https://pixabay.com/videos/id-272519/",
-"small": "https://cdn.pixabay.com/video/2025/04/17/272519_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/04/17/272519_medium.mp4",
-"maker": "TungArt7 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2292,
-"t": 4.37,
-"dur": 13.0,
 "ok": true
 }
 ],
@@ -5924,21 +4906,6 @@
 "ok": true
 }
 ],
-"last.1.2": [
-{
-"id": "mk:43853",
-"title": "look of a sad woman 43853",
-"page": "https://mixkit.co/free-stock-video/look-of-a-sad-woman-43853/",
-"small": "https://assets.mixkit.co/videos/43853/43853-360.mp4",
-"url": "https://assets.mixkit.co/videos/43853/43853-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3126,
-"t": 6.1,
-"dur": 14.6,
-"ok": true
-}
-],
 "last.2.1": [
 {
 "id": "pb:7243",
@@ -5968,6 +4935,666 @@
 "dur": 30.1,
 "ok": true
 }
+],
+"open.3.3": [
+{
+"id": "pb:43629",
+"title": "valve, pipeline, handwheel, pipe, oil, gas, industry, industrial-plant, energy, steel, metal, engineering, machinery, infrastructure, flow-control, oil-refinery, outdoor, close-up, static-shot, gray, pump",
+"page": "https://pixabay.com/videos/id-43629/",
+"small": "https://cdn.pixabay.com/video/2020/07/02/43629-436237628_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/07/02/43629-436237628_large.mp4",
+"maker": "GreenCardShow on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2833,
+"t": 6.09,
+"dur": 10.4,
+"ok": true
+}
+],
+"rig.3.3": [
+{
+"id": "pb:30704",
+"title": "laundry, washing machine, front-loading washer, wash cycle, clothing, fabric, water, foam, spinning, rotation, cleaning, household appliance, domestic chore, laundry drum, glass door, green, white, close-up, washing, suds",
+"page": "https://pixabay.com/videos/id-30704/",
+"small": "https://cdn.pixabay.com/video/2019/12/30/30704-383980332_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/12/30/30704-383980332_large.mp4",
+"maker": "iha31 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.319,
+"t": 1.56,
+"dur": 6.2,
+"ok": true
+}
+],
+"rig.5.2": [
+{
+"id": "mk:1235",
+"title": "urban man puts on a glasses at a dark room 1235",
+"page": "https://mixkit.co/free-stock-video/urban-man-puts-on-a-glasses-at-a-dark-room-1235/",
+"small": "https://assets.mixkit.co/videos/1235/1235-360.mp4",
+"url": "https://assets.mixkit.co/videos/1235/1235-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3062,
+"t": 11.36,
+"dur": 15.1,
+"ok": true
+}
+],
+"well.2.2": [
+{
+"id": "mk:5097",
+"title": "soda coming out of a bottle seen from the inside 5097",
+"page": "https://mixkit.co/free-stock-video/soda-coming-out-of-a-bottle-seen-from-the-inside-5097/",
+"small": "https://assets.mixkit.co/videos/5097/5097-360.mp4",
+"url": "https://assets.mixkit.co/videos/5097/5097-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3213,
+"t": 13.08,
+"dur": 17.4,
+"ok": true
+}
+],
+"well.3.2": [
+{
+"id": "mk:5093",
+"title": "opening a bottle of cola 5093",
+"page": "https://mixkit.co/free-stock-video/opening-a-bottle-of-cola-5093/",
+"small": "https://assets.mixkit.co/videos/5093/5093-360.mp4",
+"url": "https://assets.mixkit.co/videos/5093/5093-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.324,
+"t": 2.5,
+"dur": 10.0,
+"ok": true
+}
+],
+"clock.5.1": [
+{
+"id": "pb:84005",
+"title": "book, read, novel, literature, learning, pages, knowledge, information, culture, stories, history, reading, vintage, hand, close-up, touching, paper, turning, focus",
+"page": "https://pixabay.com/videos/id-84005/",
+"small": "https://cdn.pixabay.com/video/2021/08/05/84005-584870917_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/08/05/84005-584870917_large.mp4",
+"maker": "Oliver_GR on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3062,
+"t": 7.51,
+"dur": 18.0,
+"ok": true
+}
+],
+"cement.2.5": [
+{
+"id": "pb:8686",
+"title": "cardboard box, carton, packaging, taping machine, box sealer, roller conveyor, conveyor, automation, factory, manufacturing, production line, industrial, machinery, parcel, shipping, logistics, warehouse, brown, motion, packaging line",
+"page": "https://pixabay.com/videos/id-8686/",
+"small": "https://cdn.pixabay.com/video/2017/04/13/8686-213189350_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/04/13/8686-213189350_large.mp4",
+"maker": "matlevesque on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2588,
+"t": 3.4,
+"dur": 8.1,
+"ok": true
+}
+],
+"cement.3.2": [
+{
+"id": "mk:39841",
+"title": "young man working in an office overtime 39841",
+"page": "https://mixkit.co/free-stock-video/young-man-working-in-an-office-overtime-39841/",
+"small": "https://assets.mixkit.co/videos/39841/39841-360.mp4",
+"url": "https://assets.mixkit.co/videos/39841/39841-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3073,
+"t": 4.29,
+"dur": 10.3,
+"ok": true
+}
+],
+"northsea.5.1": [
+{
+"id": "pb:138504",
+"title": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+"page": "https://pixabay.com/videos/id-138504/",
+"small": "https://cdn.pixabay.com/video/2022/11/10/138504-769969201_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/11/10/138504-769969201_large.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2468,
+"t": 29.8,
+"dur": 32.5,
+"ok": true
+}
+],
+"northsea.6.2": [
+{
+"id": "pb:39",
+"title": "drill press, drill bit, metal, drilling, metal plate, hole, metalworking, machining, machine tool, workshop, industrial, manufacturing, fabrication, workpiece, clamp, precision, close-up, rotation, steel, tool",
+"page": "https://pixabay.com/videos/id-39/",
+"small": "https://cdn.pixabay.com/video/2015/08/08/39-135715422_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/08/39-135715422_large.mp4",
+"maker": "DistillVideos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2745,
+"t": 4.68,
+"dur": 8.0,
+"ok": true
+}
+],
+"watch.4.2": [
+{
+"id": "mk:26700",
+"title": "helicopter of salvation searching the sea 26700",
+"page": "https://mixkit.co/free-stock-video/helicopter-of-salvation-searching-the-sea-26700/",
+"small": "https://assets.mixkit.co/videos/26700/26700-360.mp4",
+"url": "https://assets.mixkit.co/videos/26700/26700-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.2864,
+"t": 7.6,
+"dur": 18.2,
+"ok": true
+}
+],
+"test.2.2": [
+{
+"id": "pb:8812",
+"title": "bike, bicycle, girl, children, female, cycle, outdoor, park, activity, sport, ride, cycling, bicyclist, lifestyle, kid, outside, city, people, fun, playing, play, happy",
+"page": "https://pixabay.com/videos/id-8812/",
+"small": "https://cdn.pixabay.com/video/2017/04/22/8812-215588783_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/04/22/8812-215588783_large.mp4",
+"maker": "Sephelonor on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2699,
+"t": 3.43,
+"dur": 13.7,
+"ok": true
+}
+],
+"test.6.5": [
+{
+"id": "pb:12543",
+"title": "spark, industry, worker, metal, steel, equipment, production, technology, factory, manufacture, welding, machine, iron, machinery, tool, engineering, bright, energy, grinder, safety",
+"page": "https://pixabay.com/videos/id-12543/",
+"small": "https://cdn.pixabay.com/video/2017/10/21/12543-239934681_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/10/21/12543-239934681_large.mp4",
+"maker": "wastedgeneration on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2406,
+"t": 1.45,
+"dur": 17.4,
+"ok": true
+}
+],
+"wheeler.2.3": [
+{
+"id": "pb:254",
+"title": "stairs, steps, feet, walking, people, legs, up, down, concrete, floor, walk, entry, busy, city",
+"page": "https://pixabay.com/videos/id-254/",
+"small": "https://cdn.pixabay.com/video/2015/08/10/254-135872979_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/10/254-135872979_large.mp4",
+"maker": "Life-Of-Vids on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3627,
+"t": 3.78,
+"dur": 45.4,
+"ok": true
+}
+],
+"bladder.4.1": [
+{
+"id": "pb:254922",
+"title": "gavel, judge, courtroom, law, justice, legal, court, authority, decision, verdict, hearing, trial, judiciary, bench, mallet, wood, table, close-up, warm-light, polished-wood, governance",
+"page": "https://pixabay.com/videos/id-254922/",
+"small": "https://cdn.pixabay.com/video/2025/01/27/254922_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/01/27/254922_large.mp4",
+"maker": "Mohamed_hassan on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2872,
+"t": 2.56,
+"dur": 10.2,
+"ok": true
+}
+],
+"bladder.5.4": [
+{
+"id": "pb:1191",
+"title": "conference room, boardroom, interior, business, table, chair, projector, projection screen, bottle, water, cup, presentation, meeting, seminar, training, empty, modern, dark, lighting, ceiling light, workplace",
+"page": "https://pixabay.com/videos/id-1191/",
+"small": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
+"maker": "Vimeo-Free-Videos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2901,
+"t": 12.94,
+"dur": 17.3,
+"ok": true
+}
+],
+"pipes.3.4": [
+{
+"id": "pb:1383",
+"title": "airport, silhouette, passengers, plane, gate, waiting, sitting, glass, reflection, walking, people, journey, trip, vacation, departure, terminal, waiting area, travel, window, interior",
+"page": "https://pixabay.com/videos/id-1383/",
+"small": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_large.mp4",
+"maker": "Activedia on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3311,
+"t": 1.87,
+"dur": 7.5,
+"ok": true
+}
+],
+"pipes.7.3": [
+{
+"id": "pb:73552",
+"title": "sludge, pollution, water, trash, liquid, contaminated, garbage, toxic, sewage, dirty, environment, poison, ecology, danger, outdoors, habitat, filth, industrial, waste, degradation",
+"page": "https://pixabay.com/videos/id-73552/",
+"small": "https://cdn.pixabay.com/video/2021/05/08/73552-548608769_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/05/08/73552-548608769_large.mp4",
+"maker": "Nick_the_Photographer on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2806,
+"t": 17.55,
+"dur": 30.1,
+"ok": true
+}
+],
+"pipes.7.4": [
+{
+"id": "pb:85343",
+"title": "man, worker, painter, paint-bucket, bucket, corridor, hallway, walking, interior, wall, mural, cartoon, illustration, renovation, maintenance, building, perspective, ceiling-light, empty-corridor, decorative-wall",
+"page": "https://pixabay.com/videos/id-85343/",
+"small": "https://cdn.pixabay.com/video/2021/08/16/85343-590746457_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/08/16/85343-590746457_large.mp4",
+"maker": "AlexKopeykin on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2594,
+"t": 10.66,
+"dur": 18.3,
+"ok": true
+}
+],
+"why.3.1": [
+{
+"id": "pb:7269",
+"title": "office, secretary, business, work, woman, businesswoman, professional, worker, desk, corporate, workplace, computer, female, manager, employee, technology, modern, busy, success, assistant",
+"page": "https://pixabay.com/videos/id-7269/",
+"small": "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_large.mp4",
+"maker": "Coverr-Free-Footage on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2771,
+"t": 3.93,
+"dur": 15.7,
+"ok": true
+}
+],
+"why.5.4": [
+{
+"id": "pb:133698",
+"title": "driver, car, driving, steering wheel, hand, dashboard, speedometer, road, vehicle, navigation, GPS, windshield, instrument panel, commute, motion, interior, close-up, safety, traffic, city road, passenger car",
+"page": "https://pixabay.com/videos/id-133698/",
+"small": "https://cdn.pixabay.com/video/2022/10/05/133698-757782420_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/10/05/133698-757782420_medium.mp4",
+"maker": "blackmarketmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2893,
+"t": 12.77,
+"dur": 13.9,
+"ok": true
+}
+],
+"praise.1.3": [
+{
+"id": "pb:46284",
+"title": "handshake, business, cooperation, agreement, partnership, deal, communication, collaboration, teamwork, meeting, formal, professional, success, negotiation, trust, contract, consent, connection, alliance, confidence",
+"page": "https://pixabay.com/videos/id-46284/",
+"small": "https://cdn.pixabay.com/video/2020/08/03/46284-446732347_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/08/03/46284-446732347_large.mp4",
+"maker": "huchideng0769 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3098,
+"t": 0.61,
+"dur": 7.3,
+"ok": true
+}
+],
+"praise.2.3": [
+{
+"id": "pb:254450",
+"title": "water, bubbles, underwater, currents, effervescence, rapids, natural, aquatic, freshwater, fluid, blue, motion, submersion, texture, clear, transparent, flow, movement, nature, rushing",
+"page": "https://pixabay.com/videos/id-254450/",
+"small": "https://cdn.pixabay.com/video/2025/01/24/254450_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/01/24/254450_large.mp4",
+"maker": "adege on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3269,
+"t": 29.28,
+"dur": 39.0,
+"ok": true
+}
+],
+"bridge.3.1": [
+{
+"id": "pb:359250",
+"title": "harbor, navigator, night, bridge, maritime, port, radar, ship, captain, watch, docking, navigation, industrial, sea, vessel, pilot, control, technology, waterfront, ocean",
+"page": "https://pixabay.com/videos/id-359250/",
+"small": "https://cdn.pixabay.com/video/2026/06/18/359250_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/06/18/359250_medium.mp4",
+"maker": "doktorkleinmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3197,
+"t": 27.54,
+"dur": 30.0,
+"ok": true
+}
+],
+"bridge.4.3": [
+{
+"id": "pb:71122",
+"title": "waves, ocean, water, nature, sea, tide, horizon, storm, dark, 4k, background, texture, wallpaper, loop, ambient, live wallpaper, serene, earth day, calm, vast",
+"page": "https://pixabay.com/videos/id-71122/",
+"small": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_medium.mp4",
+"maker": "RostislavUzunov on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2288,
+"t": 1.56,
+"dur": 18.8,
+"ok": true
+}
+],
+"bridge.6.4": [
+{
+"id": "pb:191159",
+"title": "seagull, bird, snow, snowfall, feathers, perching, winter, wildlife, nature, cold, grey, rustic, sea, water, blurry, background, peaceful, daytime, outdoors, calm",
+"page": "https://pixabay.com/videos/id-191159/",
+"small": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/11/28/191159-889246512_medium.mp4",
+"maker": "NickyPe on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2661,
+"t": 10.11,
+"dur": 11.0,
+"ok": true
+}
+],
+"shut.3.3": [
+{
+"id": "pb:102",
+"title": "light bulb, pendant light, glass shade, light fixture, electric light, glowing, warm light, filament, illumination, transparent, spherical, hanging, close-up, interior, reflection, electricity, lamp, decorative lighting, ceiling light, glass globe, light source",
+"page": "https://pixabay.com/videos/id-102/",
+"small": "https://cdn.pixabay.com/video/2015/08/08/102-135735539_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/08/102-135735539_large.mp4",
+"maker": "Coverr-Free-Footage on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3842,
+"t": 14.73,
+"dur": 19.6,
+"ok": true
+}
+],
+"shut.5.1": [
+{
+"id": "pb:258061",
+"title": "spark, light, particle, light-streak, glow, flash, darkness, black-background, abstract, animation, firework, explosion, light-burst, burst, light-trail, flicker, night, minimalism, motion, special-effect",
+"page": "https://pixabay.com/videos/id-258061/",
+"small": "https://cdn.pixabay.com/video/2025/02/13/258061_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/02/13/258061_medium.mp4",
+"maker": "OWNFILTERS on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3128,
+"t": 6.82,
+"dur": 9.1,
+"ok": true
+}
+],
+"dark.2.3": [
+{
+"id": "pb:73847",
+"title": "sand, hand, beach, desert, sea, grainy, texture, close-up, nature, relaxation, calm, soft, movement, flowing, sunlight, outdoors, minimal, natural, tranquil, gesture",
+"page": "https://pixabay.com/videos/id-73847/",
+"small": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4",
+"maker": "JustYøu on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3459,
+"t": 6.04,
+"dur": 14.5,
+"ok": true
+}
+],
+"dark.3.1": [
+{
+"id": "pb:306",
+"title": "smoke, steam, dust, fire, orange, blowing, wind, explosion, heat, dark, black, fog, cloud, hazard, atmospheric, dramatic, dense, thick, swirling, smoky",
+"page": "https://pixabay.com/videos/id-306/",
+"small": "https://cdn.pixabay.com/video/2015/08/11/306-135919105_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/11/306-135919105_large.mp4",
+"maker": "Vimeo-Free-Videos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.273,
+"t": 23.47,
+"dur": 25.6,
+"ok": true
+}
+],
+"dark.3.3": [
+{
+"id": "pb:2344",
+"title": "smoke, steam, vapor, gaseous, mist, fog, cloud, atmosphere, haze, smog, pollution, air, temperature, white, grey, hot, evaporation, chemical, dark, shadow",
+"page": "https://pixabay.com/videos/id-2344/",
+"small": "https://cdn.pixabay.com/video/2016/02/29/2344-157269946_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2016/02/29/2344-157269946_large.mp4",
+"maker": "Life-Of-Vids on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3551,
+"t": 2.38,
+"dur": 28.6,
+"ok": true
+}
+],
+"stay.5.1": [
+{
+"id": "pb:20837",
+"title": "hallway, dark, corridor, dim, mystery, scary, path, hall, old, walls, building, decay, broken, lights, flickering, abandoned, eerie, shadowy, gloomy, claustrophobic",
+"page": "https://pixabay.com/videos/id-20837/",
+"small": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_large.mp4",
+"maker": "harambewashere2016 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3098,
+"t": 4.04,
+"dur": 6.9,
+"ok": true
+}
+],
+"stay.5.2": [
+{
+"id": "pb:200716",
+"title": "fire, flame, ember, spark, burning, blaze, smoke, glow, heat, orange, red, abstract, background, firelight, combustion, flicker, flying spark, particle, dramatic, dark, beautiful wallpaper, smoke cloud",
+"page": "https://pixabay.com/videos/id-200716/",
+"small": "https://cdn.pixabay.com/video/2024/02/15/200716-913538378_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/02/15/200716-913538378_large.mp4",
+"maker": "olenchic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2739,
+"t": 12.52,
+"dur": 30.1,
+"ok": true
+}
+],
+"stay.6.1": [
+{
+"id": "pb:306",
+"title": "smoke, steam, dust, fire, orange, blowing, wind, explosion, heat, dark, black, fog, cloud, hazard, atmospheric, dramatic, dense, thick, swirling, smoky",
+"page": "https://pixabay.com/videos/id-306/",
+"small": "https://cdn.pixabay.com/video/2015/08/11/306-135919105_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/11/306-135919105_large.mp4",
+"maker": "Vimeo-Free-Videos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3334,
+"t": 23.47,
+"dur": 25.6,
+"ok": true
+}
+],
+"madeit.1.1": [
+{
+"id": "pb:42669",
+"title": "sailing ship, wooden ship, sailboat, sail, sea, star, night, overhead view, wake, light trail, blue, water, voyage, fantasy, surrealism, celestial, reflection, nautical, movement, night sky, starry water",
+"page": "https://pixabay.com/videos/id-42669/",
+"small": "https://cdn.pixabay.com/video/2020/06/20/42669-432087048_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/06/20/42669-432087048_large.mp4",
+"maker": "ChristianBodhi on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2945,
+"t": 30.56,
+"dur": 33.3,
+"ok": true
+}
+],
+"shore.1.4": [
+{
+"id": "pb:87592",
+"title": "work, office, people, writing, office-work, pencil, computer, laptop, table, collaboration, meeting, paper, business-attire, teamwork, technology, hands, workspace, note-taking, communication, productivity",
+"page": "https://pixabay.com/videos/id-87592/",
+"small": "https://cdn.pixabay.com/video/2021/09/05/87592-602317646_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/09/05/87592-602317646_medium.mp4",
+"maker": "oybekostanov on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2584,
+"t": 12.32,
+"dur": 21.1,
+"ok": true
+}
+],
+"eleven.2.2": [
+{
+"id": "pb:273394",
+"title": "fireplace, home, cabin, house, nature, architecture, firewood, cozy, relaxing, read, porch, peaceful, spring, loop, lively, ai generated",
+"page": "https://pixabay.com/videos/id-273394/",
+"small": "https://cdn.pixabay.com/video/2025/04/21/273394_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/04/21/273394_medium.mp4",
+"maker": "DanielKapelrud on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.273,
+"t": 22.52,
+"dur": 30.0,
+"ok": true
+}
+],
+"eleven.4.1": [
+{
+"id": "pb:75055",
+"title": "children, walk, woods, forest, nature",
+"page": "https://pixabay.com/videos/id-75055/",
+"small": "https://cdn.pixabay.com/video/2021/05/24/75055-554550742_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/05/24/75055-554550742_medium.mp4",
+"maker": "BAEHYOYEOL on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.1888,
+"t": 3.44,
+"dur": 41.3,
+"ok": true
+}
+],
+"report.4.1": [
+{
+"id": "pb:198888",
+"title": "business, real estate, home purchase, agreement, contract, handshake, keys, transaction, legal, document, office, lawyer, selling, negotiation, deal, desk, gavel, signing, business attire, meeting",
+"page": "https://pixabay.com/videos/id-198888/",
+"small": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_medium.mp4",
+"maker": "Roque_dg on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2511,
+"t": 0.84,
+"dur": 10.1,
+"ok": true
+}
+],
+"report.7.1": [
+{
+"id": "pb:1191",
+"title": "conference room, boardroom, interior, business, table, chair, projector, projection screen, bottle, water, cup, presentation, meeting, seminar, training, empty, modern, dark, lighting, ceiling light, workplace",
+"page": "https://pixabay.com/videos/id-1191/",
+"small": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
+"maker": "Vimeo-Free-Videos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3048,
+"t": 4.31,
+"dur": 17.3,
+"ok": true
+}
+],
+"fair.3.3": [
+{
+"id": "pb:113115",
+"title": "science fiction, spaceship, control room, spaceship bridge, galaxy, starfield, cosmos, space travel, panoramic screen, control console, control panel, futuristic, interior, empty room, technology, navigation, astronomy, deep space, blue lighting, symmetry, cinematic",
+"page": "https://pixabay.com/videos/id-113115/",
+"small": "https://cdn.pixabay.com/video/2022/04/06/113115-697208041_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/04/06/113115-697208041_large.mp4",
+"maker": "jodywhiteley on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2643,
+"t": 6.26,
+"dur": 25.0,
+"ok": true
+}
+],
+"fair.6.2": [
+{
+"id": "pb:244839",
+"title": "water, wave, ripple, water-surface, dark-water, blue, navy-blue, reflection, motion, nature, texture, abstract, close-up, current, choppy-water, fluid, aquatic, outdoor, moody, water-motion, dark-tone",
+"page": "https://pixabay.com/videos/id-244839/",
+"small": "https://cdn.pixabay.com/video/2024/12/04/244839_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/12/04/244839_large.mp4",
+"maker": "NickyPe on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2623,
+"t": 34.91,
+"dur": 46.5,
+"ok": true
+}
+],
+"brothers.2.2": [
+{
+"id": "pb:33517",
+"title": "recording, studio, audio, equipment, sound, mixing, microphone, technology, workspace, control, screen, monitor, console, music, professional, podcast, interface, sound-engineer, buttons, dark",
+"page": "https://pixabay.com/videos/id-33517/",
+"small": "https://cdn.pixabay.com/video/2020/03/11/33517-397143847_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/03/11/33517-397143847_large.mp4",
+"maker": "ilbellodelweb on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2972,
+"t": 7.57,
+"dur": 13.0,
+"ok": true
+}
+],
+"brothers.3.2": [
+{
+"id": "pb:200941",
+"title": "flashlight, person, hood, search, exploration, darkness, night, beam, light, handheld, illumination, silhouette, suspense, mystery, blue, low-light, jacket, face, movement, adventure",
+"page": "https://pixabay.com/videos/id-200941/",
+"small": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_medium.mp4",
+"maker": "conte_public on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3265,
+"t": 2.39,
+"dur": 28.7,
+"ok": true
+}
 ]
 },
 "auto": {
@@ -5979,15 +5606,6 @@
 "offshore oil platform evening"
 ],
 "tag": "pb:343874"
-},
-"open.2.2": {
-"h": "aaa152b0",
-"k": "s",
-"a": [
-"number display digital screen dark",
-"digital meter red numbers"
-],
-"tag": "pb:10853"
 },
 "open.4.1": {
 "h": "db17fb25",
@@ -6007,15 +5625,6 @@
 ],
 "tag": "pb:7548"
 },
-"open.6.2": {
-"h": "3f023fee",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@64.55",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@16"
-},
 "open.6.3": {
 "h": "41e8fa29",
 "k": "s",
@@ -6024,15 +5633,6 @@
 "metal door closing slowly"
 ],
 "tag": "pb:11285"
-},
-"open.7.1": {
-"h": "4a67da35",
-"k": "s",
-"a": [
-"calm sea at night dark",
-"dark ocean water night"
-],
-"tag": "pb:52428"
 },
 "ezell.3.2": {
 "h": "fa563da7",
@@ -6114,15 +5714,6 @@
 "turkey bird close up"
 ],
 "tag": "pb:31330"
-},
-"rig.5.1": {
-"h": "ae535c3e",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@64.55",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@16"
 },
 "well.1.1": {
 "h": "c98f965c",
@@ -6214,15 +5805,6 @@
 ],
 "tag": "mk:241"
 },
-"clock.4.1": {
-"h": "f8166839",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@29.35",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@7"
-},
 "clock.4.2": {
 "h": "868d6b49",
 "k": "s",
@@ -6313,33 +5895,6 @@
 ],
 "tag": "pb:130780"
 },
-"helicopter.2.2": {
-"h": "f7928e91",
-"k": "f",
-"a": [
-"Deepwater_Horizon_Blowout_Animation@208.7",
-".5"
-],
-"tag": "fm:Deepwater_Horizon_Blowout_Animation@52"
-},
-"helicopter.3.1": {
-"h": "3218b53c",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@137.7",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@34"
-},
-"helicopter.3.3": {
-"h": "c9f75edd",
-"k": "f",
-"a": [
-"nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q@37.7",
-".5"
-],
-"tag": "fm:nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q@9"
-},
 "helicopter.5.1": {
 "h": "0da57e6d",
 "k": "s",
@@ -6376,15 +5931,6 @@
 ],
 "tag": "pb:129724"
 },
-"northsea.2.6": {
-"h": "117387bc",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@77.95",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@19"
-},
 "northsea.3.3": {
 "h": "032c117d",
 "k": "s",
@@ -6411,15 +5957,6 @@
 "worker climbing industrial tower"
 ],
 "tag": "mk:687"
-},
-"watch.2.2": {
-"h": "26e40859",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@37.7",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@9"
 },
 "watch.2.3": {
 "h": "1138581f",
@@ -6511,24 +6048,6 @@
 ],
 "tag": "pb:135891"
 },
-"test.8.4": {
-"h": "24772251",
-"k": "s",
-"a": [
-"gauge needle climbing fast",
-"rising pressure gauge"
-],
-"tag": "pb:7243"
-},
-"wheeler.4.1": {
-"h": "86f5223c",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@37.7",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@9"
-},
 "wheeler.5.1": {
 "h": "8274c84d",
 "k": "s",
@@ -6547,24 +6066,6 @@
 ],
 "tag": "mk:2126"
 },
-"bladder.1.2": {
-"h": "2000e150",
-"k": "s",
-"a": [
-"gauge needle climbing",
-"red digital numbers rising"
-],
-"tag": "pb:118838"
-},
-"bladder.1.3": {
-"h": "1101c1b6",
-"k": "s",
-"a": [
-"numbers climbing screen",
-"digital counter increasing"
-],
-"tag": "pb:10853"
-},
 "bladder.4.2": {
 "h": "55e0b251",
 "k": "s",
@@ -6574,15 +6075,6 @@
 ],
 "tag": "pb:1196"
 },
-"bladder.6.1": {
-"h": "f8b14cda",
-"k": "s",
-"a": [
-"empty hard hat on table",
-"hard hat lonely dark"
-],
-"tag": "pb:131988"
-},
 "pipes.3.1": {
 "h": "cfe2bc54",
 "k": "s",
@@ -6591,33 +6083,6 @@
 "pipe opening close up"
 ],
 "tag": "pb:200439"
-},
-"pipes.5.1": {
-"h": "56a68961",
-"k": "s",
-"a": [
-"gauge needle still",
-"pressure gauge steady"
-],
-"tag": "pb:54897"
-},
-"pipes.6.1": {
-"h": "c0314f76",
-"k": "s",
-"a": [
-"two gauges side by side",
-"two dials industrial"
-],
-"tag": "pb:55760"
-},
-"pipes.7.1": {
-"h": "3f789fe8",
-"k": "s",
-"a": [
-"thick black tar pouring",
-"molasses dripping slow"
-],
-"tag": "pb:143163"
 },
 "why.1.1": {
 "h": "5f91025a",
@@ -6727,15 +6192,6 @@
 ],
 "tag": "pb:172195"
 },
-"call.6.1": {
-"h": "dd538467",
-"k": "s",
-"a": [
-"computer monitor graph lines",
-"data graph on screen night"
-],
-"tag": "pb:88697"
-},
 "thirtysix.1.1": {
 "h": "b6b4d915",
 "k": "s",
@@ -6772,15 +6228,6 @@
 ],
 "tag": "mk:4779"
 },
-"ninetwenty.5.2": {
-"h": "4e1df7ed",
-"k": "s",
-"a": [
-"wedding ring hand phone",
-"hand with ring holding phone"
-],
-"tag": "mk:5223"
-},
 "ninetwenty.5.3": {
 "h": "9fae7cd9",
 "k": "s",
@@ -6808,24 +6255,6 @@
 ],
 "tag": "pb:37712"
 },
-"ninetwenty.6.4": {
-"h": "7e09e63d",
-"k": "s",
-"a": [
-"water rushing upward fast",
-"jet of bubbles upward"
-],
-"tag": "pb:105468"
-},
-"bridge.1.1": {
-"h": "c01fae81",
-"k": "s",
-"a": [
-"stars night sky over sea",
-"starry sky ocean"
-],
-"tag": "mk:4124"
-},
 "bridge.3.2": {
 "h": "cb90bddc",
 "k": "s",
@@ -6844,24 +6273,6 @@
 ],
 "tag": "pb:109654"
 },
-"bridge.4.2": {
-"h": "f6a5e4d5",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@77.95",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@19"
-},
-"bridge.5.2": {
-"h": "26e5dcbe",
-"k": "s",
-"a": [
-"open pipe dark end",
-"looking through pipe"
-],
-"tag": "pb:164101"
-},
 "bridge.6.2": {
 "h": "9a3a5736",
 "k": "s",
@@ -6870,15 +6281,6 @@
 "water jet eruption"
 ],
 "tag": "pb:4434"
-},
-"bridge.7.2": {
-"h": "fa4ef540",
-"k": "f",
-"a": [
-"Deepwater_Horizon_Blowout_Animation@206.7",
-".5"
-],
-"tag": "fm:Deepwater_Horizon_Blowout_Animation@51"
 },
 "curtis.5.2": {
 "h": "31f407b8",
@@ -6961,15 +6363,6 @@
 ],
 "tag": "pb:75267"
 },
-"madeit.4.2": {
-"h": "af93f9d3",
-"k": "s",
-"a": [
-"ship deck men looking at distance",
-"silhouettes watching fire far away"
-],
-"tag": "mk:4808"
-},
 "madeit.4.3": {
 "h": "e8828df2",
 "k": "s",
@@ -6978,24 +6371,6 @@
 "helicopter spotlight sea"
 ],
 "tag": "pb:382737"
-},
-"madeit.6.1": {
-"h": "092f6347",
-"k": "s",
-"a": [
-"dawn over sea smoke",
-"morning light over ocean"
-],
-"tag": "pb:22183"
-},
-"shore.1.5": {
-"h": "747d8770",
-"k": "s",
-"a": [
-"small plastic cup hand",
-"plastic cup close up"
-],
-"tag": "pb:180043"
 },
 "eleven.1.1": {
 "h": "fa687c9c",
@@ -7059,15 +6434,6 @@
 "radio on kitchen table"
 ],
 "tag": "mk:44049"
-},
-"oil.1.3": {
-"h": "0f4a1344",
-"k": "f",
-"a": [
-"Deepwater_Horizon_Blowout_Animation@628.7",
-".5"
-],
-"tag": "fm:Deepwater_Horizon_Blowout_Animation@157"
 },
 "oil.5.1": {
 "h": "e9d57a25",
@@ -7168,24 +6534,6 @@
 ],
 "tag": "pb:84005"
 },
-"fair.7.2": {
-"h": "d7bcbb5e",
-"k": "s",
-"a": [
-"hands on rope",
-"hands holding rope loosening"
-],
-"tag": "pb:552"
-},
-"trial.2.2": {
-"h": "dfc9c439",
-"k": "f",
-"a": [
-"Deepwater_Horizon_Blowout_Animation@114.7",
-".5"
-],
-"tag": "fm:Deepwater_Horizon_Blowout_Animation@28"
-},
 "trial.4.1": {
 "h": "93830494",
 "k": "s",
@@ -7267,15 +6615,6 @@
 ],
 "tag": "pb:381584"
 },
-"last.2.2": {
-"h": "bde11b66",
-"k": "s",
-"a": [
-"monitor glowing dark room",
-"screen glow empty room"
-],
-"tag": "pb:29552"
-},
 "last.2.3": {
 "h": "f52520cc",
 "k": "s",
@@ -7294,25 +6633,6 @@
 ],
 "tag": "pb:300901"
 },
-"open.1.2": {
-"h": "0da209f8",
-"k": "gone",
-"a": []
-},
-"open.2.1": {
-"h": "a8dece81",
-"k": "gone",
-"a": []
-},
-"open.2.3": {
-"h": "7e168fa8",
-"k": "s",
-"a": [
-"pressure gauge needle rising",
-"gauge needle moving up"
-],
-"tag": "pb:9397"
-},
 "open.3.1": {
 "h": "c60bb380",
 "k": "s",
@@ -7322,24 +6642,14 @@
 ],
 "tag": "pb:43629"
 },
-"open.3.2": {
-"h": "977d5765",
-"k": "gone",
-"a": []
-},
 "open.3.3": {
 "h": "0550b1c2",
-"k": "gone",
-"a": []
-},
-"open.3.4": {
-"h": "29328201",
 "k": "s",
 "a": [
-"red digital numbers increasing",
-"digital counter rising dark"
+"hand opening valve pipe",
+"valve wheel close up hand"
 ],
-"tag": "pb:118838"
+"tag": "pb:43629"
 },
 "open.4.2": {
 "h": "f78e506d",
@@ -7378,16 +6688,6 @@
 ],
 "tag": "ph:Deepwater_Horizon_oil_spill_-_May_24_2010"
 },
-"ezell.1.2": {
-"h": "8e4469ef",
-"k": "gone",
-"a": []
-},
-"ezell.1.3": {
-"h": "ee07a557",
-"k": "gone",
-"a": []
-},
 "ezell.2.1": {
 "h": "843ea224",
 "k": "s",
@@ -7415,15 +6715,6 @@
 ],
 "tag": "pb:129249"
 },
-"ezell.3.1": {
-"h": "bd217a76",
-"k": "s",
-"a": [
-"small town texas hospital building",
-"hospital exterior old"
-],
-"tag": "pb:120417"
-},
 "ezell.4.1": {
 "h": "bad78104",
 "k": "s",
@@ -7441,11 +6732,6 @@
 "training class instructor workers"
 ],
 "tag": "pb:11969"
-},
-"rig.1.2": {
-"h": "0dfcc846",
-"k": "gone",
-"a": []
 },
 "rig.1.4": {
 "h": "55c5889d",
@@ -7476,13 +6762,12 @@
 },
 "rig.3.3": {
 "h": "35330ef4",
-"k": "gone",
-"a": []
-},
-"rig.3.4": {
-"h": "1892fe47",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"laundry folded clean towels",
+"housekeeping making bed"
+],
+"tag": "pb:30704"
 },
 "rig.3.5": {
 "h": "7dfbc60d",
@@ -7492,16 +6777,6 @@
 "wall calendar marking days"
 ],
 "tag": "pb:197976"
-},
-"rig.3.6": {
-"h": "c4a05728",
-"k": "gone",
-"a": []
-},
-"rig.4.1": {
-"h": "84499205",
-"k": "gone",
-"a": []
 },
 "rig.4.2": {
 "h": "62bebcd6",
@@ -7532,8 +6807,12 @@
 },
 "rig.5.2": {
 "h": "65c747d9",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"man thinking serious dark portrait",
+"worker eyes close up"
+],
+"tag": "mk:1235"
 },
 "well.1.3": {
 "h": "17c5cf97",
@@ -7544,62 +6823,23 @@
 ],
 "tag": "pb:917"
 },
-"well.1.4": {
-"h": "c1c409cd",
-"k": "s",
-"a": [
-"drill bit rotating rock",
-"drilling into ground close up"
-],
-"tag": "pb:4974"
-},
 "well.2.2": {
 "h": "7c7fe5a7",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"shaking soda bottle",
+"soda bottle bubbles pressure"
+],
+"tag": "mk:5097"
 },
 "well.3.2": {
 "h": "44b251f6",
-"k": "gone",
-"a": []
-},
-"well.4.1": {
-"h": "0f798527",
 "k": "s",
 "a": [
-"thick brown mud pouring",
-"mud flowing industrial"
+"hand holding bottle cap tight",
+"hand closing bottle cap"
 ],
-"tag": "pb:136084"
-},
-"well.4.2": {
-"h": "44392b23",
-"k": "gone",
-"a": []
-},
-"well.4.3": {
-"h": "ceac14ba",
-"k": "gone",
-"a": []
-},
-"well.4.4": {
-"h": "84e9b93f",
-"k": "s",
-"a": [
-"heavy steel machine underwater",
-"huge steel valve industrial"
-],
-"tag": "pb:43629"
-},
-"well.4.5": {
-"h": "471c1ca5",
-"k": "gone",
-"a": []
-},
-"well.4.6": {
-"h": "ac55a090",
-"k": "gone",
-"a": []
+"tag": "mk:5093"
 },
 "well.5.1": {
 "h": "2b644a78",
@@ -7655,11 +6895,6 @@
 ],
 "tag": "pb:1980"
 },
-"clock.4.3": {
-"h": "dc2a6966",
-"k": "gone",
-"a": []
-},
 "clock.4.4": {
 "h": "942b065a",
 "k": "s",
@@ -7671,13 +6906,12 @@
 },
 "clock.5.1": {
 "h": "2c16a032",
-"k": "gone",
-"a": []
-},
-"cement.1.2": {
-"h": "c4319bcb",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"commission report pages turning",
+"hands turning report pages"
+],
+"tag": "pb:84005"
 },
 "cement.1.3": {
 "h": "39f5f510",
@@ -7688,29 +6922,14 @@
 ],
 "tag": "pb:8253"
 },
-"cement.1.4": {
-"h": "72286d88",
-"k": "gone",
-"a": []
-},
-"cement.2.1": {
-"h": "ae8d6ef1",
-"k": "gone",
-"a": []
-},
-"cement.2.2": {
-"h": "bbb3d3f7",
-"k": "s",
-"a": [
-"six metal nuts on table",
-"hand counting small metal parts"
-],
-"tag": "pb:123839"
-},
 "cement.2.5": {
 "h": "d67cb1fa",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"unused parts in box",
+"box of metal parts closed"
+],
+"tag": "pb:8686"
 },
 "cement.3.1": {
 "h": "6265e9be",
@@ -7723,8 +6942,12 @@
 },
 "cement.3.2": {
 "h": "fb14692b",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"shrugging man office",
+"person shrugs shoulders"
+],
+"tag": "mk:39841"
 },
 "cement.4.2": {
 "h": "04f83c1f",
@@ -7753,11 +6976,6 @@
 ],
 "tag": "pb:342462"
 },
-"cement.5.4": {
-"h": "e3eb199e",
-"k": "gone",
-"a": []
-},
 "cement.5.5": {
 "h": "05ac9865",
 "k": "s",
@@ -7766,11 +6984,6 @@
 "lab results sheet paper"
 ],
 "tag": "pb:215751"
-},
-"helicopter.2.3": {
-"h": "43bf993f",
-"k": "gone",
-"a": []
 },
 "helicopter.3.2": {
 "h": "65260299",
@@ -7789,11 +7002,6 @@
 "helicopter disappearing horizon"
 ],
 "tag": "mk:44735"
-},
-"northsea.1.2": {
-"h": "5bf8b94f",
-"k": "gone",
-"a": []
 },
 "northsea.2.1": {
 "h": "8682ca21",
@@ -7851,8 +7059,12 @@
 },
 "northsea.5.1": {
 "h": "5e629180",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"empty mailbox",
+"mailbox letter slot"
+],
+"tag": "pb:138504"
 },
 "northsea.6.1": {
 "h": "0196f3b5",
@@ -7865,8 +7077,12 @@
 },
 "northsea.6.2": {
 "h": "94b77b3e",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"two different valves",
+"different tools on table"
+],
+"tag": "pb:39"
 },
 "northsea.6.3": {
 "h": "bd4e8af6",
@@ -7925,8 +7141,12 @@
 },
 "watch.4.2": {
 "h": "51d3cbe4",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"men stepping out of helicopter",
+"people leave helicopter"
+],
+"tag": "mk:26700"
 },
 "watch.5.2": {
 "h": "1b50874f",
@@ -7948,49 +7168,12 @@
 },
 "test.2.2": {
 "h": "bac0d28b",
-"k": "gone",
-"a": []
-},
-"test.2.3": {
-"h": "ad084e3e",
-"k": "gone",
-"a": []
-},
-"test.2.4": {
-"h": "15e5256b",
 "k": "s",
 "a": [
-"gauge at zero",
-"pressure gauge zero"
+"patch on rubber tire",
+"bicycle tire repair patch"
 ],
-"tag": "pb:233306"
-},
-"test.2.5": {
-"h": "79c01eb7",
-"k": "s",
-"a": [
-"gauge needle rising slow",
-"needle moving on dial"
-],
-"tag": "pb:136967"
-},
-"test.4.1": {
-"h": "babab32e",
-"k": "s",
-"a": [
-"thick black oil below ground dark",
-"dark liquid moving"
-],
-"tag": "pb:17013"
-},
-"test.4.2": {
-"h": "f851686e",
-"k": "s",
-"a": [
-"oil seeping through sand",
-"oil seep ground black"
-],
-"tag": "pb:4006"
+"tag": "pb:8812"
 },
 "test.5.1": {
 "h": "daf97c3a",
@@ -8001,61 +7184,14 @@
 ],
 "tag": "pb:112514"
 },
-"test.5.2": {
-"h": "b7e9f416",
-"k": "s",
-"a": [
-"digital pressure display",
-"gauge needle close up"
-],
-"tag": "pb:380561"
-},
-"test.5.3": {
-"h": "66acc858",
-"k": "gone",
-"a": []
-},
-"test.5.4": {
-"h": "82d33357",
-"k": "gone",
-"a": []
-},
-"test.6.1": {
-"h": "86a3dbde",
-"k": "s",
-"a": [
-"men gathering around monitor",
-"crowded control room workers"
-],
-"tag": "pb:3616"
-},
-"test.6.2": {
-"h": "57ebd440",
-"k": "s",
-"a": [
-"workers entering door shift",
-"men walking in line helmets"
-],
-"tag": "pb:6387"
-},
-"test.6.4": {
-"h": "da289aa6",
-"k": "gone",
-"a": []
-},
 "test.6.5": {
 "h": "b808ee6b",
-"k": "gone",
-"a": []
-},
-"test.6.6": {
-"h": "a1e4918c",
 "k": "s",
 "a": [
-"driller at controls",
-"operator hands on joystick"
+"older worker weathered face",
+"experienced worker portrait dark"
 ],
-"tag": "pb:180777"
+"tag": "pb:12543"
 },
 "test.7.1": {
 "h": "d2486be5",
@@ -8065,15 +7201,6 @@
 "worried engineers discussion"
 ],
 "tag": "mk:600"
-},
-"test.7.2": {
-"h": "84d060d2",
-"k": "f",
-"a": [
-"NASA_Aeronautics_Green_Clip26_HD@137.7",
-".5"
-],
-"tag": "fm:NASA_Aeronautics_Green_Clip26_HD@34"
 },
 "test.8.1": {
 "h": "0e8ffc12",
@@ -8093,15 +7220,6 @@
 ],
 "tag": "pb:4729"
 },
-"test.8.3": {
-"h": "46e5d6d0",
-"k": "s",
-"a": [
-"valve hand turn close",
-"bleeding pressure valve"
-],
-"tag": "pb:42014"
-},
 "wheeler.1.1": {
 "h": "5b24466e",
 "k": "s",
@@ -8110,16 +7228,6 @@
 "serious man in helmet dark"
 ],
 "tag": "pb:159674"
-},
-"wheeler.1.2": {
-"h": "19cc0f53",
-"k": "gone",
-"a": []
-},
-"wheeler.1.3": {
-"h": "f0ace9cf",
-"k": "gone",
-"a": []
 },
 "wheeler.2.1": {
 "h": "e26e9f30",
@@ -8130,15 +7238,14 @@
 ],
 "tag": "pb:7549"
 },
-"wheeler.2.2": {
-"h": "39098862",
-"k": "gone",
-"a": []
-},
 "wheeler.2.3": {
 "h": "09f09463",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"man walking down steel stairs",
+"worker leaving down metal stairs"
+],
+"tag": "pb:254"
 },
 "wheeler.3.1": {
 "h": "c1ebddac",
@@ -8148,11 +7255,6 @@
 "workers talking at sunset"
 ],
 "tag": "pb:1112"
-},
-"wheeler.3.2": {
-"h": "aaa90d38",
-"k": "gone",
-"a": []
 },
 "wheeler.4.2": {
 "h": "a2d27d87",
@@ -8180,11 +7282,6 @@
 "worker explaining gesture"
 ],
 "tag": "pb:122389"
-},
-"bladder.2.2": {
-"h": "03f99afc",
-"k": "gone",
-"a": []
 },
 "bladder.2.3": {
 "h": "43005d14",
@@ -8215,8 +7312,12 @@
 },
 "bladder.4.1": {
 "h": "9e311bad",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"courtroom witness stand",
+"courtroom empty witness chair"
+],
+"tag": "pb:254922"
 },
 "bladder.4.3": {
 "h": "d96f4421",
@@ -8226,20 +7327,6 @@
 "computer screen text dark"
 ],
 "tag": "pb:129371"
-},
-"bladder.5.1": {
-"h": "c8588d5f",
-"k": "s",
-"a": [
-"two empty chairs in dark room",
-"empty chair spotlight"
-],
-"tag": "pb:98523"
-},
-"bladder.5.2": {
-"h": "d0cafba9",
-"k": "gone",
-"a": []
 },
 "bladder.5.3": {
 "h": "29105b19",
@@ -8252,13 +7339,12 @@
 },
 "bladder.5.4": {
 "h": "9dc294f9",
-"k": "gone",
-"a": []
-},
-"pipes.1.1": {
-"h": "bb56ad86",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"judge silhouette bench",
+"empty judge chair"
+],
+"tag": "pb:1191"
 },
 "pipes.1.2": {
 "h": "58e444b9",
@@ -8268,16 +7354,6 @@
 "hand pointing monitor"
 ],
 "tag": "pb:214736"
-},
-"pipes.2.1": {
-"h": "6995e46b",
-"k": "gone",
-"a": []
-},
-"pipes.2.2": {
-"h": "be3dcc7c",
-"k": "gone",
-"a": []
 },
 "pipes.2.3": {
 "h": "6e9179c7",
@@ -8308,27 +7384,12 @@
 },
 "pipes.3.4": {
 "h": "38d2f972",
-"k": "gone",
-"a": []
-},
-"pipes.3.5": {
-"h": "87871876",
-"k": "gone",
-"a": []
-},
-"pipes.4.1": {
-"h": "ddbd864f",
 "k": "s",
 "a": [
-"relieved man exhale",
-"workers relaxed smiling"
+"men waiting staring",
+"workers watching silently"
 ],
-"tag": "pb:253997"
-},
-"pipes.6.2": {
-"h": "96666d37",
-"k": "gone",
-"a": []
+"tag": "pb:1383"
 },
 "pipes.7.2": {
 "h": "dd3ddb18",
@@ -8341,13 +7402,21 @@
 },
 "pipes.7.3": {
 "h": "e8027fb6",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"industrial barrels waste",
+"chemical barrels storage"
+],
+"tag": "pb:73552"
 },
 "pipes.7.4": {
 "h": "cd12670f",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"ear against door listening",
+"man listening at wall"
+],
+"tag": "pb:85343"
 },
 "why.2.2": {
 "h": "756667c6",
@@ -8369,8 +7438,12 @@
 },
 "why.3.1": {
 "h": "bc3c7703",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"new employee looking around",
+"man alone in unfamiliar workplace"
+],
+"tag": "pb:7269"
 },
 "why.3.2": {
 "h": "e936824a",
@@ -8380,11 +7453,6 @@
 "man with bag hallway"
 ],
 "tag": "pb:2338"
-},
-"why.4.3": {
-"h": "4ff234b4",
-"k": "gone",
-"a": []
 },
 "why.5.3": {
 "h": "824e184c",
@@ -8397,8 +7465,12 @@
 },
 "why.5.4": {
 "h": "1972d484",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"car dashboard warning light",
+"check engine light"
+],
+"tag": "pb:133698"
 },
 "why.6.1": {
 "h": "510028ea",
@@ -8438,8 +7510,12 @@
 },
 "praise.1.3": {
 "h": "79c4ad88",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"hands clapping people",
+"applause meeting"
+],
+"tag": "pb:46284"
 },
 "praise.1.4": {
 "h": "5f60cc69",
@@ -8459,24 +7535,14 @@
 ],
 "tag": "pb:190323"
 },
-"praise.2.2": {
-"h": "9b070647",
-"k": "s",
-"a": [
-"mud draining out",
-"brown liquid draining"
-],
-"tag": "pb:173059"
-},
 "praise.2.3": {
 "h": "7a3ce117",
-"k": "gone",
-"a": []
-},
-"praise.2.4": {
-"h": "b04e2ebd",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"sea water pouring",
+"clear water rushing pipe"
+],
+"tag": "pb:254450"
 },
 "call.1.1": {
 "h": "959f498a",
@@ -8487,11 +7553,6 @@
 ],
 "tag": "mk:39838"
 },
-"call.2.1": {
-"h": "5e782eab",
-"k": "gone",
-"a": []
-},
 "call.2.2": {
 "h": "38fe9134",
 "k": "s",
@@ -8500,11 +7561,6 @@
 "city skyline night office lights"
 ],
 "tag": "pb:3134"
-},
-"call.2.4": {
-"h": "78889b0b",
-"k": "gone",
-"a": []
 },
 "call.3.2": {
 "h": "72056848",
@@ -8524,16 +7580,6 @@
 ],
 "tag": "pb:397864"
 },
-"call.5.1": {
-"h": "7856cfab",
-"k": "gone",
-"a": []
-},
-"call.5.2": {
-"h": "9afd6a5d",
-"k": "gone",
-"a": []
-},
 "call.6.2": {
 "h": "81849f43",
 "k": "s",
@@ -8551,29 +7597,6 @@
 "putting phone receiver down"
 ],
 "tag": "pb:736"
-},
-"call.6.4": {
-"h": "75e1ce07",
-"k": "gone",
-"a": []
-},
-"thirtysix.2.1": {
-"h": "f94f9531",
-"k": "s",
-"a": [
-"hand near big red button",
-"control panel buttons dark"
-],
-"tag": "pb:8675"
-},
-"thirtysix.2.2": {
-"h": "5231d3be",
-"k": "s",
-"a": [
-"steel plates closing",
-"hydraulic shutter closing"
-],
-"tag": "pb:39"
 },
 "thirtysix.2.3": {
 "h": "e8a5c5f3",
@@ -8593,48 +7616,6 @@
 ],
 "tag": "pb:20837"
 },
-"thirtysix.3.2": {
-"h": "cf57acd2",
-"k": "gone",
-"a": []
-},
-"thirtysix.4.1": {
-"h": "c2a3af4b",
-"k": "s",
-"a": [
-"graph line rising screen",
-"rising line on monitor dark"
-],
-"tag": "pb:126946"
-},
-"thirtysix.4.2": {
-"h": "9a31adfc",
-"k": "s",
-"a": [
-"gauge creeping up",
-"needle slowly rising"
-],
-"tag": "pb:54897"
-},
-"thirtysix.4.3": {
-"h": "306aa3d3",
-"k": "gone",
-"a": []
-},
-"thirtysix.5.1": {
-"h": "26f6d18f",
-"k": "s",
-"a": [
-"tired eyes watching screens",
-"man watching many monitors"
-],
-"tag": "pb:215188"
-},
-"thirtysix.5.2": {
-"h": "50934d87",
-"k": "gone",
-"a": []
-},
 "thirtysix.5.4": {
 "h": "cc043aa8",
 "k": "s",
@@ -8643,16 +7624,6 @@
 "man biting lip dark"
 ],
 "tag": "mk:42748"
-},
-"thirtysix.6.1": {
-"h": "19cff13c",
-"k": "gone",
-"a": []
-},
-"thirtysix.6.3": {
-"h": "28574d1f",
-"k": "gone",
-"a": []
 },
 "thirtysix.6.4": {
 "h": "4da0b814",
@@ -8671,15 +7642,6 @@
 "ship corridor cabins night"
 ],
 "tag": "pb:4723"
-},
-"ninetwenty.1.2": {
-"h": "65bb04da",
-"k": "s",
-"a": [
-"man yawning tired",
-"tired older man rubs eyes"
-],
-"tag": "mk:51385"
 },
 "ninetwenty.1.3": {
 "h": "a3ec8e6d",
@@ -8708,30 +7670,6 @@
 ],
 "tag": "mk:28886"
 },
-"ninetwenty.3.1": {
-"h": "9ffecc86",
-"k": "gone",
-"a": []
-},
-"ninetwenty.4.1": {
-"h": "174be9b5",
-"k": "gone",
-"a": []
-},
-"ninetwenty.5.1": {
-"h": "1fb4e6a6",
-"k": "s",
-"a": [
-"man calling home at night",
-"man on phone sitting on bed"
-],
-"tag": "mk:51404"
-},
-"ninetwenty.6.1": {
-"h": "974ccb9b",
-"k": "gone",
-"a": []
-},
 "bridge.2.1": {
 "h": "b8ba06c5",
 "k": "s",
@@ -8752,36 +7690,21 @@
 },
 "bridge.3.1": {
 "h": "dbf4e269",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"ship bridge night screens",
+"captain bridge ship night"
+],
+"tag": "pb:359250"
 },
 "bridge.4.3": {
 "h": "eab466d6",
-"k": "gone",
-"a": []
-},
-"bridge.5.1": {
-"h": "fdbdc374",
 "k": "s",
 "a": [
-"big underwater machine dark",
-"underwater steel structure lights"
+"calm man profile dark",
+"calm worker monitor light"
 ],
-"tag": "pb:48596"
-},
-"bridge.5.3": {
-"h": "12c7edde",
-"k": "gone",
-"a": []
-},
-"bridge.6.1": {
-"h": "ad03cb38",
-"k": "s",
-"a": [
-"mud bubbling overflow",
-"brown mud overflowing"
-],
-"tag": "pb:173059"
+"tag": "pb:71122"
 },
 "bridge.6.3": {
 "h": "05a74e83",
@@ -8794,13 +7717,12 @@
 },
 "bridge.6.4": {
 "h": "e2442bda",
-"k": "gone",
-"a": []
-},
-"bridge.7.1": {
-"h": "06893cc7",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"dead bird on ground",
+"seagull falling"
+],
+"tag": "pb:191159"
 },
 "curtis.1.1": {
 "h": "5e46c2eb",
@@ -8838,11 +7760,6 @@
 ],
 "tag": "mk:43839"
 },
-"curtis.3.2": {
-"h": "2d3d5f80",
-"k": "gone",
-"a": []
-},
 "curtis.4.1": {
 "h": "d23f422d",
 "k": "s",
@@ -8851,30 +7768,6 @@
 "gripping phone close"
 ],
 "tag": "pb:47743"
-},
-"curtis.5.1": {
-"h": "f1316e86",
-"k": "gone",
-"a": []
-},
-"curtis.5.3": {
-"h": "c07fe734",
-"k": "s",
-"a": [
-"running in corridor blurred",
-"running through hallway"
-],
-"tag": "pb:3593"
-},
-"shut.1.1": {
-"h": "746ba682",
-"k": "gone",
-"a": []
-},
-"shut.1.2": {
-"h": "7925d33e",
-"k": "gone",
-"a": []
 },
 "shut.2.3": {
 "h": "1835c69b",
@@ -8914,32 +7807,21 @@
 },
 "shut.3.3": {
 "h": "23693855",
-"k": "gone",
-"a": []
-},
-"shut.3.4": {
-"h": "1c0383ad",
-"k": "gone",
-"a": []
-},
-"shut.4.1": {
-"h": "38e6abe0",
 "k": "s",
 "a": [
-"crane at night cabin",
-"crane operator cabin"
+"light bulb bursting",
+"bulb exploding slow motion"
 ],
-"tag": "pb:285663"
-},
-"shut.4.2": {
-"h": "bd8b1f26",
-"k": "gone",
-"a": []
+"tag": "pb:102"
 },
 "shut.5.1": {
 "h": "07c62b8f",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"micro spark dark",
+"spark flash dark"
+],
+"tag": "pb:258061"
 },
 "dark.2.1": {
 "h": "2e2042c5",
@@ -8961,13 +7843,21 @@
 },
 "dark.2.3": {
 "h": "27fad3df",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"hand reaching out of rubble",
+"hand in debris dark"
+],
+"tag": "pb:73847"
 },
 "dark.3.1": {
 "h": "604197d4",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"man crawling in smoke",
+"crawling through dark tunnel"
+],
+"tag": "pb:306"
 },
 "dark.3.2": {
 "h": "30a5d6e0",
@@ -8980,13 +7870,12 @@
 },
 "dark.3.3": {
 "h": "e0bbc963",
-"k": "gone",
-"a": []
-},
-"dark.5.1": {
-"h": "68dde075",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"smoke moving in light beam",
+"air moving smoke dark"
+],
+"tag": "pb:2344"
 },
 "dark.5.2": {
 "h": "1ebe015d",
@@ -8997,11 +7886,6 @@
 ],
 "tag": "mk:41748"
 },
-"stay.1.2": {
-"h": "ea047eda",
-"k": "gone",
-"a": []
-},
 "stay.2.1": {
 "h": "306149df",
 "k": "s",
@@ -9010,15 +7894,6 @@
 "orange light smoke corridor"
 ],
 "tag": "pb:200716"
-},
-"stay.3.1": {
-"h": "f9eaf8b9",
-"k": "s",
-"a": [
-"hand holding another hand tight",
-"hands gripping rescue"
-],
-"tag": "pb:421"
 },
 "stay.3.2": {
 "h": "4c5ef4bb",
@@ -9040,18 +7915,30 @@
 },
 "stay.5.1": {
 "h": "fa754379",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"carrying stretcher smoke",
+"rescue stretcher dark corridor"
+],
+"tag": "pb:20837"
 },
 "stay.5.2": {
 "h": "6ea09e15",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"men carrying stretcher away",
+"stretcher away smoke"
+],
+"tag": "pb:200716"
 },
 "stay.6.1": {
 "h": "e43a4bd6",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"smoke filling dark hallway",
+"darkness smoke slow"
+],
+"tag": "pb:306"
 },
 "stay.6.2": {
 "h": "14a9b87e",
@@ -9071,11 +7958,6 @@
 ],
 "tag": "pb:78993"
 },
-"boats.1.3": {
-"h": "4d386c5f",
-"k": "gone",
-"a": []
-},
 "boats.2.1": {
 "h": "c84a3a71",
 "k": "s",
@@ -9094,16 +7976,6 @@
 ],
 "tag": "pb:27668"
 },
-"boats.2.3": {
-"h": "ae740859",
-"k": "gone",
-"a": []
-},
-"boats.3.1": {
-"h": "a602c18f",
-"k": "gone",
-"a": []
-},
 "boats.3.2": {
 "h": "9251a2b8",
 "k": "s",
@@ -9112,20 +7984,6 @@
 "empty lifeboat davit"
 ],
 "tag": "pb:3906"
-},
-"boats.4.2": {
-"h": "1928b6ce",
-"k": "gone",
-"a": []
-},
-"boats.4.3": {
-"h": "a883bbac",
-"k": "s",
-"a": [
-"flames reflecting on water",
-"fire reflection black water"
-],
-"tag": "mk:3149"
 },
 "boats.5.1": {
 "h": "489f2ba2",
@@ -9154,24 +8012,14 @@
 ],
 "tag": "pb:71122"
 },
-"boats.6.4": {
-"h": "fcddeccc",
-"k": "s",
-"a": [
-"small boat towing night",
-"rescue boat night water"
-],
-"tag": "pb:42669"
-},
 "madeit.1.1": {
 "h": "12803e64",
-"k": "gone",
-"a": []
-},
-"madeit.1.2": {
-"h": "fdcf7582",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"ship deck at night people blankets",
+"survivors wrapped in blankets"
+],
+"tag": "pb:42669"
 },
 "madeit.1.3": {
 "h": "790744d8",
@@ -9199,16 +8047,6 @@
 "man turns away silent"
 ],
 "tag": "mk:4701"
-},
-"madeit.4.4": {
-"h": "2f3eccd8",
-"k": "gone",
-"a": []
-},
-"madeit.5.1": {
-"h": "9751d7c5",
-"k": "gone",
-"a": []
 },
 "madeit.6.2": {
 "h": "63768da4",
@@ -9239,13 +8077,12 @@
 },
 "shore.1.4": {
 "h": "b513fa20",
-"k": "gone",
-"a": []
-},
-"phone.1.1": {
-"h": "881d054a",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"table with forms papers",
+"officials table clipboard"
+],
+"tag": "pb:87592"
 },
 "phone.1.2": {
 "h": "f50021d8",
@@ -9321,8 +8158,12 @@
 },
 "eleven.2.2": {
 "h": "9a5602a0",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"truck leaving driveway",
+"house porch evening"
+],
+"tag": "pb:273394"
 },
 "eleven.2.3": {
 "h": "42b53807",
@@ -9344,8 +8185,12 @@
 },
 "eleven.4.1": {
 "h": "35d66f3c",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"two children shoes by door",
+"little girls hands holding"
+],
+"tag": "pb:75055"
 },
 "eleven.5.1": {
 "h": "6c95bace",
@@ -9356,20 +8201,6 @@
 ],
 "tag": "mk:28780"
 },
-"eleven.5.2": {
-"h": "37816db4",
-"k": "s",
-"a": [
-"blue hard hat",
-"hard hat on hook"
-],
-"tag": "mk:1443"
-},
-"eleven.5.3": {
-"h": "d7ffc1e9",
-"k": "gone",
-"a": []
-},
 "eleven.6.1": {
 "h": "f8c94851",
 "k": "s",
@@ -9378,24 +8209,6 @@
 "empty porch chair evening"
 ],
 "tag": "pb:130229"
-},
-"walls.1.1": {
-"h": "a55c996c",
-"k": "s",
-"a": [
-"us capitol building",
-"capitol dome washington"
-],
-"tag": "mk:40700"
-},
-"walls.1.2": {
-"h": "34ab002a",
-"k": "s",
-"a": [
-"mother holding two children hands",
-"toddler and girl holding hands"
-],
-"tag": "pb:421"
 },
 "walls.2.1": {
 "h": "994dcc43",
@@ -9415,15 +8228,6 @@
 ],
 "tag": "mk:39790"
 },
-"walls.3.1": {
-"h": "242dd09d",
-"k": "s",
-"a": [
-"man looking at sleeping child",
-"father at child bedroom door"
-],
-"tag": "mk:23830"
-},
 "walls.3.2": {
 "h": "9099db76",
 "k": "s",
@@ -9432,47 +8236,6 @@
 "papers in folder on table"
 ],
 "tag": "pb:258536"
-},
-"oil.5.3": {
-"h": "60bf8b62",
-"k": "s",
-"a": [
-"people standing silent",
-"crowd silence heads down"
-],
-"tag": "pb:6387"
-},
-"report.2.1": {
-"h": "b741ecfc",
-"k": "s",
-"a": [
-"steel pipe bent",
-"bent metal pipe"
-],
-"tag": "pb:3522"
-},
-"report.2.2": {
-"h": "1508c06e",
-"k": "s",
-"a": [
-"industrial blades steel",
-"metal cutting blade"
-],
-"tag": "pb:12543"
-},
-"report.2.3": {
-"h": "f91ed6f2",
-"k": "s",
-"a": [
-"scissors cutting fail",
-"metal shears cutting"
-],
-"tag": "pb:4973"
-},
-"report.2.4": {
-"h": "a480232f",
-"k": "gone",
-"a": []
 },
 "report.3.1": {
 "h": "29f8ee9a",
@@ -9485,8 +8248,12 @@
 },
 "report.4.1": {
 "h": "8602d19e",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"executive signing papers",
+"man in suit signature"
+],
+"tag": "pb:198888"
 },
 "report.6.2": {
 "h": "8364bb03",
@@ -9508,8 +8275,12 @@
 },
 "report.7.1": {
 "h": "e7b4d7a3",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"court room witness",
+"wooden witness stand"
+],
+"tag": "pb:1191"
 },
 "report.7.2": {
 "h": "9556535f",
@@ -9538,11 +8309,6 @@
 ],
 "tag": "pb:164603"
 },
-"fair.2.3": {
-"h": "4deed38b",
-"k": "gone",
-"a": []
-},
 "fair.3.1": {
 "h": "8620dd42",
 "k": "s",
@@ -9552,15 +8318,14 @@
 ],
 "tag": "mk:2244"
 },
-"fair.3.2": {
-"h": "3103e822",
-"k": "gone",
-"a": []
-},
 "fair.3.3": {
 "h": "c405a3a5",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"single light on empty chair",
+"empty control room seat"
+],
+"tag": "pb:113115"
 },
 "fair.4.2": {
 "h": "6a182bac",
@@ -9582,22 +8347,12 @@
 },
 "fair.6.2": {
 "h": "d1a7e9eb",
-"k": "gone",
-"a": []
-},
-"fair.7.1": {
-"h": "a9106835",
-"k": "gone",
-"a": []
-},
-"trial.1.1": {
-"h": "405c6acc",
 "k": "s",
 "a": [
-"courthouse steps new orleans",
-"federal courthouse exterior"
+"envelope flying",
+"letter in water"
 ],
-"tag": "pb:272519"
+"tag": "pb:244839"
 },
 "trial.1.2": {
 "h": "02e58a34",
@@ -9625,11 +8380,6 @@
 "courtroom wooden benches"
 ],
 "tag": "pb:2709"
-},
-"trial.3.1": {
-"h": "9ecbb4a5",
-"k": "gone",
-"a": []
 },
 "trial.3.2": {
 "h": "56e15799",
@@ -9676,11 +8426,6 @@
 ],
 "tag": "pb:84006"
 },
-"after.3.1": {
-"h": "3384341c",
-"k": "gone",
-"a": []
-},
 "after.4.1": {
 "h": "45a1dd30",
 "k": "s",
@@ -9710,13 +8455,21 @@
 },
 "brothers.2.2": {
 "h": "6622a721",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"dark control room phone",
+"phone ringing control room"
+],
+"tag": "pb:33517"
 },
 "brothers.3.2": {
 "h": "7d13a6cb",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"small light in darkness",
+"flashlight dark tunnel"
+],
+"tag": "pb:200941"
 },
 "brothers.3.3": {
 "h": "40bd938e",
@@ -9736,15 +8489,6 @@
 ],
 "tag": "pb:122355"
 },
-"last.1.2": {
-"h": "9574dc42",
-"k": "s",
-"a": [
-"eyes looking close up dark",
-"man looking at gauge"
-],
-"tag": "mk:43853"
-},
 "last.2.1": {
 "h": "f0fb9250",
 "k": "s",
@@ -9753,11 +8497,6 @@
 "pressure gauge dark close"
 ],
 "tag": "pb:7243"
-},
-"last.3.1": {
-"h": "74b856d9",
-"k": "gone",
-"a": []
 },
 "last.3.2": {
 "h": "4c3ce134",
@@ -9771,18 +8510,6 @@
 },
 "flags": [
 {
-"key": "open.6.2",
-"say": "They're the best you know.",
-"why": "No picture really showed \"group of workers arms crossed\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "open.6.2",
-"say": "They're the best you know.",
-"why": "Not sure that this picture fits \"group of workers arms crossed\" (it shows: no fitting picture found).",
-"how": 2
-},
-{
 "key": "rig.4.3",
 "say": "One of them, Steve Curtis, can do a turkey call so real that you'd look up to see if it's ",
 "why": "No picture really showed \"wild turkey walking field\". The nearest one was used.",
@@ -9795,18 +8522,6 @@
 "how": 2
 },
 {
-"key": "rig.5.1",
-"say": "Seven years, without one serious injury that kept a man off work. They were good.",
-"why": "No picture really showed \"safety sign industrial\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "rig.5.1",
-"say": "Seven years, without one serious injury that kept a man off work. They were good.",
-"why": "Not sure that this picture fits \"safety sign industrial\" (it shows: no matching picture).",
-"how": 2
-},
-{
 "key": "cement.1.1",
 "say": "One of those choices was about cement. When you're done drilling, you have to close the bo",
 "why": "No picture really showed \"concrete pouring slow motion\". The nearest one was used.",
@@ -9816,18 +8531,6 @@
 "key": "cement.1.1",
 "say": "One of those choices was about cement. When you're done drilling, you have to close the bo",
 "why": "Not sure that this picture fits \"concrete pouring slow motion\" (it shows: no matching picture found).",
-"how": 2
-},
-{
-"key": "northsea.2.6",
-"say": "Nobody dies.",
-"why": "No picture really showed \"workers catching breath\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "northsea.2.6",
-"say": "Nobody dies.",
-"why": "Not sure that this picture fits \"workers catching breath\" (it shows: ).",
 "how": 2
 },
 {
@@ -9849,12 +8552,6 @@
 "how": 3
 },
 {
-"key": "wheeler.4.1",
-"say": "And Jason, on his last night, says this. Man, you ain't got to do that. I've got this. Don",
-"why": "No picture really showed \"friendly pat on shoulder worker\". The nearest one was used.",
-"how": 3
-},
-{
 "key": "bladder.4.2",
 "say": "When one of the BP men explained it in an email, a few days after the accident, a vice pre",
 "why": "No picture really showed \"question mark\". The nearest one was used.",
@@ -9867,12 +8564,6 @@
 "how": 2
 },
 {
-"key": "bladder.6.1",
-"say": "And Jason? Jason can't tell us.",
-"why": "No picture really showed \"empty hard hat on table\". The nearest one was used.",
-"how": 3
-},
-{
 "key": "call.2.3",
 "say": "They talk about the next job, the cement plug.",
 "why": "No picture really showed \"notepad drawing pen\". The nearest one was used.",
@@ -9882,18 +8573,6 @@
 "key": "call.2.3",
 "say": "They talk about the next job, the cement plug.",
 "why": "Not sure that this picture fits \"notepad drawing pen\" (it shows: no fitting picture found).",
-"how": 2
-},
-{
-"key": "bridge.7.2",
-"say": "And then the hissing starts.",
-"why": "No picture really showed \"steam hiss valve\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "bridge.7.2",
-"say": "And then the hissing starts.",
-"why": "Not sure that this picture fits \"steam hiss valve\" (it shows: no matching picture found).",
 "how": 2
 },
 {
@@ -9915,268 +8594,10 @@
 "how": 1
 },
 {
-"key": "open.1.2",
-"say": "And in a small room, on top of an oil rig, a group of men are staring at a number.",
-"why": "No picture fitted \"men in hard hats control room\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "open.2.1",
-"say": "They're running a test. The last big one.",
-"why": "No picture fitted \"pressure gauge needle close up\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "open.2.3",
-"say": "It won't stay there.",
-"why": "No picture really showed \"pressure gauge needle rising\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "open.3.2",
-"say": "It comes back.",
-"why": "No picture fitted \"gauge needle climbing close\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "open.3.3",
-"say": "They let it out again.",
-"why": "No picture fitted \"hand opening valve pipe\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "open.3.4",
-"say": "It comes back.",
-"why": "No picture really showed \"red digital numbers increasing\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "ezell.1.2",
-"say": "The first one is Randy Ezell. He's what they call the senior toolpusher.",
-"why": "No picture fitted \"older worker in hard hat portrait back\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "ezell.1.3",
-"say": "It means he runs the drilling. He's been out on the water for thirty-three years.",
-"why": "No picture fitted \"supervisor walking on industrial platform\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "ezell.2.1",
 "say": "The second one is Jason Anderson. He's thirty-five. He played football in high school in T",
 "why": "No picture really showed \"two men shaking hands work clothes\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "rig.1.2",
-"say": "And the thing they're standing on is enormous.",
-"why": "The clips for \"oil platform huge from below\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "rig.3.3",
-"say": "Somebody makes your bed, and washes your clothes. A floating Hilton, the men call it.",
-"why": "The clips for \"laundry folded clean towels\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "rig.3.4",
-"say": "There are a hundred and twenty-six people on board.",
-"why": "No picture fitted \"workers eating in cafeteria\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "rig.3.6",
-"say": "And if you never went to college, it's one of the last jobs in America where you can still",
-"why": "No picture fitted \"suburban brick house usa\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "rig.4.1",
-"say": "They're close.",
-"why": "No picture fitted \"workers in overalls hugging\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "rig.5.2",
-"say": "Remember that. Because it makes the rest of this harder to understand.",
-"why": "No picture fitted \"man thinking serious dark portrait\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "well.2.2",
-"say": "It's hot, it's been squeezed for millions of years, and all it wants is to come up.",
-"why": "No picture fitted \"shaking soda bottle\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "well.3.2",
-"say": "As long as the cap is on, nothing happens.",
-"why": "No picture fitted \"hand holding bottle cap tight\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "well.4.2",
-"say": "They fill the whole pipe with it, miles of it,",
-"why": "No picture fitted \"mud filling pipe\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "well.4.3",
-"say": "and its weight keeps the oil down.",
-"why": "No picture fitted \"heavy weight pressing down\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "well.4.5",
-"say": "Four hundred tons. As tall as a five-story house.",
-"why": "No picture fitted \"large industrial valves stack\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "well.4.6",
-"say": "It's supposed to close the pipe, whatever happens.",
-"why": "No picture fitted \"steel gate closing\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "clock.4.3",
-"say": "Every day, there's a small choice. This one is safer. This one is faster.",
-"why": "No picture fitted \"hand choosing between two objects\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "clock.5.1",
-"say": "Afterwards, a presidential commission looked at those choices, one by one. It made a list ",
-"why": "No picture fitted \"commission report pages turning\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "cement.1.2",
-"say": "You push cement down the pipe, and it comes up around the outside, like the seal around a ",
-"why": "No picture fitted \"caulking gun sealing gap\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "cement.1.4",
-"say": "And then you have a gap.",
-"why": "No picture fitted \"water leaking through crack\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "cement.2.1",
-"say": "So they put rings on the pipe, to keep it centered. A computer said they needed twenty-one",
-"why": "No picture fitted \"metal rings springs hardware\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "cement.2.2",
-"say": "They had six.",
-"why": "No picture really showed \"six metal nuts on table\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "cement.2.5",
-"say": "So they left them off.",
-"why": "No picture fitted \"unused parts in box\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "cement.3.2",
-"say": "Will probably be fine.",
-"why": "The clips for \"shrugging man office\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "cement.5.4",
-"say": "One of those results was even in a report that went to BP. And nobody pointed at it.",
-"why": "No picture fitted \"papers on desk unread\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "helicopter.2.3",
-"say": "And three men are already on the rig to do exactly that. It takes about ten hours. It cost",
-"why": "No picture fitted \"three men in overalls waiting\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "northsea.1.2",
-"say": "Another rig, on the other side of the ocean. The same company owns it.",
-"why": "No picture fitted \"oil rig in storm waves\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "northsea.5.1",
-"say": "To the crew of the Deepwater Horizon? The company says it never got there.",
-"why": "No picture fitted \"empty mailbox\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "northsea.6.2",
-"say": "A different kind of job, they said.",
-"why": "No picture fitted \"two different valves\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "watch.4.2",
-"say": "Two from BP, two from the company that owns the rig.",
-"why": "No picture fitted \"men stepping out of helicopter\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "test.2.2",
-"say": "You want to know if the patch holds.",
-"why": "No picture fitted \"patch on rubber tire\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "test.2.3",
-"say": "So you let the pressure go, on purpose, and you watch.",
-"why": "No picture fitted \"air leaving tire valve\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "test.5.3",
-"say": "It won't go lower.",
-"why": "No picture fitted \"worker looking confused gauge\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "test.5.4",
-"say": "They close it. And it jumps to twelve hundred and sixty-two.",
-"why": "No picture fitted \"closing valve wheel\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "test.6.1",
-"say": "The little room is getting full. The day crew is still there,",
-"why": "No picture really showed \"men gathering around monitor\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "test.6.4",
-"say": "One of them taps the driller on the shoulder. Dewey Revette.",
-"why": "No picture fitted \"man tapping shoulder of colleague\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "test.6.5",
-"say": "He's been with the company for twenty-nine years.",
-"why": "No picture fitted \"older worker weathered face\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "wheeler.1.2",
-"say": "He's seen it come back, and come back again.",
-"why": "No picture fitted \"gauge needle repeats\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "wheeler.1.3",
-"say": "And he doesn't buy the explanations.",
-"why": "No picture fitted \"man shaking head no\", so the one before it stays on screen.",
-"how": 2
 },
 {
 "key": "wheeler.2.1",
@@ -10185,58 +8606,10 @@
 "how": 3
 },
 {
-"key": "wheeler.2.2",
-"say": "That's how a rig works. One man goes, the other one stays.",
-"why": "No picture fitted \"shift change workers\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "wheeler.2.3",
-"say": "About twenty minutes later, Wheeler goes below.",
-"why": "No picture fitted \"man walking down steel stairs\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "wheeler.3.1",
 "say": "That leaves Randy Ezell. And he offers to stay. But there's a meeting with the visitors at",
 "why": "No picture really showed \"two men talking on platform dusk\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "wheeler.3.2",
-"say": "And Jason says: Why don't you go eat? I can go eat and come back, Ezell says.",
-"why": "No picture fitted \"worker smiling dim light\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bladder.2.2",
-"say": "the way you'd press on a balloon.",
-"why": "The clips for \"squeezing rubber balloon water\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bladder.4.1",
-"say": "In the trial, years later, not one witness could say they'd ever heard of it, as a reason ",
-"why": "No picture fitted \"courtroom witness stand\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bladder.5.2",
-"say": "A trainee who was there said so too.",
-"why": "No picture fitted \"young man taking notes\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bladder.5.4",
-"say": "He thought that it more likely started with one of the BP men.",
-"why": "The clips for \"judge silhouette bench\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "pipes.1.1",
-"say": "BP's man for the night is Don Vidrine. He's in his sixties, and he's seen a lot of wells. ",
-"why": "No picture fitted \"night shift worker arrives\", so the one before it stays on screen.",
-"how": 2
 },
 {
 "key": "pipes.1.2",
@@ -10248,18 +8621,6 @@
 "key": "pipes.1.2",
 "say": "He says: do it again. On the other pipe.",
 "why": "Not sure that this picture fits \"man pointing finger at screen\" (it shows: none).",
-"how": 2
-},
-{
-"key": "pipes.2.1",
-"say": "Because there are two. There's the big one in the middle, and there's a thin one next to i",
-"why": "No picture fitted \"two parallel pipes\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "pipes.2.2",
-"say": "They go to the same place, deep down in the same well.",
-"why": "No picture fitted \"two glasses connected tube water\", so the one before it stays on screen.",
 "how": 2
 },
 {
@@ -10275,148 +8636,10 @@
 "how": 2
 },
 {
-"key": "pipes.3.4",
-"say": "Thirty minutes.",
-"why": "No picture fitted \"men waiting staring\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "pipes.3.5",
-"say": "Not a drop comes out. Zero.",
-"why": "No picture fitted \"dry pipe end nothing\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "pipes.4.1",
-"say": "You can feel the room breathe, can't you?",
-"why": "No picture really showed \"relieved man exhale\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "pipes.6.2",
-"say": "One of them says there's nothing. The other one says there's fourteen hundred pounds, on e",
-"why": "No picture fitted \"gauge at zero dark\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "pipes.7.3",
-"say": "It was in there because otherwise, BP would have had to pay to get rid of it.",
-"why": "No picture fitted \"industrial barrels waste\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "pipes.7.4",
-"say": "So they weren't looking at a quiet well. They were looking at",
-"why": "No picture fitted \"ear against door listening\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "why.3.1",
-"say": "Second, the BP man for the day shift was new here.",
-"why": "No picture fitted \"new employee looking around\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "why.4.3",
-"say": "And not one had ever failed.",
-"why": "No picture fitted \"tick marks on paper\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "why.5.4",
-"say": "It's the light on your dashboard, that you've decided is just a bad sensor.",
-"why": "The clips for \"car dashboard warning light\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "praise.1.3",
-"say": "and how proud they are of this rig.",
-"why": "The clips for \"hands clapping people\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "praise.2.3",
-"say": "the light seawater goes in.",
-"why": "No picture fitted \"sea water pouring\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "praise.2.4",
-"say": "With every minute, there's less weight on the oil. And that's only safe",
-"why": "No picture fitted \"scale balance tipping\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "call.1.1",
 "say": "And in that same minute, somebody picks up a telephone.",
 "why": "No picture really showed \"phone call at night office\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "call.2.1",
-"say": "It's Don Vidrine. The BP man. He's calling Houston.",
-"why": "No picture fitted \"man on telephone desk lamp\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "call.2.4",
-"say": "And then Vidrine mentions the test. Zero on the thin pipe, he says. But there was still pr",
-"why": "No picture fitted \"close up mouth talking phone\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "call.5.1",
-"say": "And Vidrine says that he's satisfied. Fully satisfied.",
-"why": "No picture fitted \"man nodding on phone\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "call.5.2",
-"say": "They watched it for thirty minutes, and not a drip came out.",
-"why": "No picture fitted \"dry metal pipe\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "call.6.4",
-"say": "Two minutes past nine. They hang up.",
-"why": "No picture fitted \"clock nine pm\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "thirtysix.2.2",
-"say": "You close the machine on the sea floor.",
-"why": "Not sure that this picture fits \"steel plates closing\" (it shows: industrial machinery drilling tool).",
-"how": 2
-},
-{
-"key": "thirtysix.3.2",
-"say": "At fourteen minutes past nine, he gives the order to go on pumping.",
-"why": "No picture fitted \"pump machine running\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "thirtysix.4.3",
-"say": "And it still went up. Two hundred and forty-six pounds, with everything switched off.",
-"why": "No picture fitted \"slow rising line graph\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "thirtysix.5.2",
-"say": "It didn't jump. It crept.",
-"why": "The clips for \"shadow moving wall slow\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "thirtysix.6.1",
-"say": "Then something goes wrong with a pump. The driller calls for hands.",
-"why": "No picture fitted \"radio walkie talkie hand\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "thirtysix.6.3",
-"say": "He's twenty-four.",
-"why": "No picture fitted \"young man portrait helmet\", so the one before it stays on screen.",
-"how": 2
 },
 {
 "key": "thirtysix.6.4",
@@ -10425,130 +8648,10 @@
 "how": 3
 },
 {
-"key": "ninetwenty.3.1",
-"say": "Do you need any help from me? No, man. I've got this. Go to bed.",
-"why": "No picture fitted \"man relaxed on phone\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "ninetwenty.4.1",
-"say": "Okay, says Ezell.",
-"why": "No picture fitted \"hanging up phone slowly\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "ninetwenty.5.1",
-"say": "He goes to his cabin.",
-"why": "No picture really showed \"man calling home at night\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "ninetwenty.6.1",
-"say": "And under him, hundreds of barrels of oil and gas are on their way up. Gas is a strange th",
-"why": "No picture fitted \"black water rushing\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bridge.3.1",
-"say": "Up on the bridge, the visitors are playing with the simulator. It's a kind of video game, ",
-"why": "The clips for \"ship bridge night screens\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bridge.4.3",
-"say": "And he says they were calm.",
-"why": "No picture fitted \"calm man profile dark\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bridge.5.3",
-"say": "Just five thousand feet of open pipe. And them.",
-"why": "No picture fitted \"long pipe going up through water\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bridge.6.4",
-"say": "Birds are falling onto his deck, covered in mud.",
-"why": "No picture fitted \"dead bird on ground\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "bridge.7.1",
-"say": "On the bridge, the captain of the rig looks up. What's that?",
-"why": "No picture fitted \"captain turning head ship bridge\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "curtis.3.2",
-"say": "Jason is shutting it in now.",
-"why": "The clips for \"hand pulling lever\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "curtis.5.1",
-"say": "Steve, I'll be right there. He pulls on his clothes.",
-"why": "The clips for \"man pulling on boots hurry\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "shut.1.1",
-"say": "In the little room, Jason Anderson and Dewey Revette are doing what they're trained to do.",
-"why": "No picture fitted \"hands on emergency controls\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "shut.1.2",
-"say": "They close the next one. But it's too late to hold it all. The gas is already above it.",
-"why": "No picture fitted \"steel jaws closing machine\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "shut.2.3",
 "say": "He grabs his radio. Dewey! What do I do?",
 "why": "No picture really showed \"hand grabbing radio\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "shut.3.3",
-"say": "The lights get so bright that they burst, one after the other. And the big alarm stays sil",
-"why": "No picture fitted \"light bulb bursting\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "shut.3.4",
-"say": "It had been set so that somebody has to press it by hand. One of the technicians said late",
-"why": "The clips for \"switch on panel off\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "shut.4.1",
-"say": "Dale Burkeen is up in his crane. He's thirty-seven. A man below looks up. Is he getting ou",
-"why": "No picture really showed \"crane at night cabin\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "shut.4.2",
-"say": "First, he's trying to lay the crane down, the way it's supposed to be.",
-"why": "No picture fitted \"crane boom moving\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "shut.5.1",
-"say": "Nine forty-nine.",
-"why": "No picture fitted \"micro spark dark\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "dark.2.3",
-"say": "And he says to himself: Either you get up, or you're going to lay here and die.",
-"why": "No picture fitted \"hand reaching out of rubble\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "dark.3.1",
-"say": "The third time, he gets his leg out. He stands up, straight into the smoke. So he drops do",
-"why": "No picture fitted \"man crawling in smoke\", so the one before it stays on screen.",
-"how": 2
 },
 {
 "key": "dark.3.2",
@@ -10557,45 +8660,9 @@
 "how": 3
 },
 {
-"key": "dark.3.3",
-"say": "Then he feels air on his face, and he crawls towards it. It isn't air. It's gas.",
-"why": "No picture fitted \"smoke moving in light beam\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "dark.5.1",
-"say": "A flashlight comes around the corner.",
-"why": "No picture fitted \"flashlight beam in smoke\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "dark.5.2",
 "say": "Two other men. They pull the ceiling off him, piece by piece. And they see who it is.",
 "why": "No picture really showed \"men with flashlights\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "stay.1.2",
-"say": "But his leg is shattered. Ezell gets an arm around him, and tries to walk him out.",
-"why": "No picture fitted \"man in pain silhouette\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "stay.5.1",
-"say": "They have one stretcher.",
-"why": "No picture fitted \"carrying stretcher smoke\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "stay.5.2",
-"say": "So the two others carry him out first. And that means that somebody has to wait.",
-"why": "No picture fitted \"men carrying stretcher away\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "stay.6.1",
-"say": "So Ezell sits there, in the dark, with a man who's told him to leave. It was only a couple",
-"why": "The clips for \"smoke filling dark hallway\" were too short or too dark, so the one before it stays on screen.",
 "how": 3
 },
 {
@@ -10603,24 +8670,6 @@
 "say": "He could go. Anybody would understand it. I told him I wasn't going to leave him, he said.",
 "why": "No picture really showed \"exit light smoke\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "boats.1.3",
-"say": "Some are screaming to go. Some are jumping into a black sea, with fire on it.",
-"why": "The clips for \"shouting man night\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "boats.2.3",
-"say": "And nothing happens.",
-"why": "No picture fitted \"dead machine underwater\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "boats.3.1",
-"say": "The stretcher comes back. They carry Wheeler out, to the front of the rig. And Ezell looks",
-"why": "No picture fitted \"stretcher carried outside night\", so the one before it stays on screen.",
-"how": 2
 },
 {
 "key": "boats.3.2",
@@ -10635,106 +8684,10 @@
 "how": 2
 },
 {
-"key": "boats.4.2",
-"say": "They push Wheeler in. It swings down, spinning, through the smoke.",
-"why": "No picture fitted \"life raft lowered\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "madeit.1.1",
-"say": "The supply ship takes them all in. People are sitting on the floor, half dressed, covered ",
-"why": "No picture fitted \"ship deck at night people blankets\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "madeit.1.2",
-"say": "Have you seen my guys?",
-"why": "No picture fitted \"young man searching faces\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "madeit.4.4",
-"say": "So they have to sit on that deck, all night, and watch it burn.",
-"why": "No picture fitted \"men sitting ship deck night\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "madeit.5.1",
-"say": "Randy Ezell said: It would be like seeing your children, or your brothers or sisters, peri",
-"why": "No picture fitted \"older man face lit by fire\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "madeit.6.2",
 "say": "And everybody joined in.",
 "why": "No picture really showed \"hands together prayer circle\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "shore.1.4",
-"say": "There was a table there with papers, and people in uniform. And everyone who walked off th",
-"why": "No picture fitted \"table with forms papers\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "phone.1.1",
-"say": "Go back one day. It's half past four in the morning, in a small town in Louisiana. Courtne",
-"why": "The clips for \"phone ringing at night bedside\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "eleven.2.2",
-"say": "and he never liked leaving home.",
-"why": "No picture fitted \"truck leaving driveway\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "eleven.4.1",
-"say": "Wyatt Kemp.",
-"why": "No picture fitted \"two children shoes by door\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "eleven.5.3",
-"say": "The day he got married. And the day his son was born.",
-"why": "No picture fitted \"child small hand father's hand\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "report.2.4",
-"say": "There were wires connected the wrong way. There were two dead batteries.",
-"why": "No picture fitted \"dead battery\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "report.4.1",
-"say": "BP and the owner of the rig both pleaded guilty. And both admitted it, in writing. The tes",
-"why": "No picture fitted \"executive signing papers\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "report.7.1",
-"say": "They were asked about that, in court.",
-"why": "No picture fitted \"court room witness\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "fair.2.3",
-"say": "And I found tired people, who trusted each other.",
-"why": "No picture fitted \"tired worker face\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "fair.3.2",
-"say": "Every man on that rig had the right to say stop. The judge says so, and he says that the c",
-"why": "No picture fitted \"line of workers\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "fair.3.3",
-"say": "But Jason was in that room until the end. And the last thing he did was try to close the w",
-"why": "The clips for \"single light on empty chair\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
 },
 {
 "key": "fair.4.2",
@@ -10743,58 +8696,10 @@
 "how": 3
 },
 {
-"key": "fair.6.2",
-"say": "And sent it to the wrong sea.",
-"why": "No picture fitted \"envelope flying\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "fair.7.1",
-"say": "Do you see it? Nobody cut the rope.",
-"why": "No picture fitted \"rope frayed strands breaking\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "trial.1.1",
-"say": "The government did try to hold people responsible. They charged the two BP men with mansla",
-"why": "No picture really showed \"courthouse steps new orleans\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "trial.3.1",
-"say": "For what happened that night, no one ever went to prison.",
-"why": "No picture fitted \"prison cell door open empty\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "after.3.1",
-"say": "Not explain it. Investigate it.",
-"why": "No picture fitted \"workers in meeting safety briefing\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "brothers.2.2",
-"say": "But that call came from Jason's room.",
-"why": "No picture fitted \"dark control room phone\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "brothers.3.2",
-"say": "But there was one man in the dark that he could reach.",
-"why": "The clips for \"small light in darkness\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "brothers.3.3",
 "say": "And he didn't let go of him.",
 "why": "No picture really showed \"two hands holding tight\". The nearest one was used.",
 "how": 3
-},
-{
-"key": "last.3.1",
-"say": "They let the pressure out, and it came back.",
-"why": "No picture fitted \"worker lamp turning off\", so the one before it stays on screen.",
-"how": 2
 }
 ]
 }

@@ -107,24 +107,12 @@
 "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Oil_Platform_Crew_Transfer.jpg",
 "credit": "Crew transfer in the Gulf, 2024. Photo by GuavaTrain, CC0"
 },
-"NASA_Aeronautics_Green_Clip26_HD": {
-"url": "https://archive.org/download/NASA_Aeronautics_Green_Clip26_HD/NASA_Aeronautics_Green_Clip26_HD.mp4",
-"credit": "NASA film, 2008",
-"title": "Offshore Oil Drilling",
-"page": "https://archive.org/details/NASA_Aeronautics_Green_Clip26_HD"
-},
 "Deepwater_Horizon_Blowout_Animation": {
 "url": "https://archive.org/download/Deepwater_Horizon_Blowout_Animation/FCVCOWejlag.mp4",
-"credit": "Archive film, 2014",
+"credit": "U.S. Chemical Safety Board",
 "title": "Deepwater Horizon Blowout Animation",
 "page": "https://archive.org/details/Deepwater_Horizon_Blowout_Animation",
 "maker": "U.S. Chemical Safety Board"
-},
-"nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q": {
-"url": "https://archive.org/download/nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q/nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q.mp4",
-"credit": "NASA film, 2010",
-"title": "NASA Satellites Capture Growing Oil Spill",
-"page": "https://archive.org/details/nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q"
 },
 "Deepwater_Horizon_oil_spill_-_May_24_2010": {
 "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Deepwater_Horizon_oil_spill_-_May_24%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -141,5 +129,21 @@
 "page": "https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg",
 "licence": "Public domain (Wikimedia Commons)",
 "maker": "Unknown author Unknown author"
+},
+"DeepwaterHorizonFire": {
+"url": "https://archive.org/download/DeepwaterHorizonFire/Deepwater_Horizon_fire.ogv",
+"credit": "U.S. Coast Guard, April 2010",
+"title": "Deepwater Horizon fire",
+"page": "https://archive.org/details/DeepwaterHorizonFire",
+"licence": "Public domain",
+"maker": "U.S. Coast Guard Air Station New Orleans"
+},
+"gauge": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/005-deepwater/own/gauge.mp4",
+"credit": "Page 157",
+"title": "The pressure test, drawn from the reported numbers",
+"page": "",
+"licence": "Our own",
+"maker": "Page 157"
 }
 }

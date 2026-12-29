@@ -3,14 +3,11 @@
 film-id: Deepwater_Horizon_Blowout_Animation
 film-id: DeepwaterHorizonFire
 film-id: nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw
-film-id: nasa-satellites-capture-growing-oil-spill-M6i1eKW8M6Q
 film-id: org.c-span.293924-1
 photo: Deepwater Horizon oil spill
 photo: Gulf of Mexico oil slick May 2010
 photo: Gulf of Mexico night lights from space
 photo: Louisiana coast from space
-film: oil well drilling
-film: offshore drilling
 # Coast Guard film, public domain, on dvidshub.net (page, what it is):
 #   https://www.dvidshub.net/video/315070  search for survivors at the burning rig
 #   https://www.dvidshub.net/video/315071  a survivor is lifted from the supply ship by helicopter
