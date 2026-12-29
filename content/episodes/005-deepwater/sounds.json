@@ -83,6 +83,13 @@
 "url": "https://assets.mixkit.co/active_storage/sfx/1278/1278-preview.mp3",
 "maker": "Mixkit",
 "license": "Mixkit Sound Effects Free License"
+},
+"gas hiss loud": {
+"id": "own-gas-hiss",
+"title": "Gas hiss, made for this film",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/005-deepwater/own/gas-hiss.mp3",
+"maker": "Page 157",
+"license": "Our own"
 }
 },
 "pool": {
