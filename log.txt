@@ -1,0 +1,16 @@
+Deepwater_Horizon_Blowout_Animation: file: FCVCOWejlag.mp4
+Deepwater_Horizon_Blowout_Animation: https://archive.org/download/Deepwater_Horizon_Blowout_Animation/FCVCOWejlag.mp4
+1920,1080
+
+684.501043
+DeepwaterHorizonFire: file: Deepwater_Horizon_fire.ogv
+DeepwaterHorizonFire: https://archive.org/download/DeepwaterHorizonFire/Deepwater_Horizon_fire.ogv
+400,300
+
+134.167501
+nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw: file: nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw.mp4
+nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw: https://archive.org/download/nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw/nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw.mp4
+640,360
+
+166.333000
+peek: ready
