@@ -1,0 +1,102 @@
+to decide again: 328 | kept: 147 | films left out: ['American1956', 'Assignme1956', 'Destinat1956', 'MorePowe1930', 'WhiteWon1958']
+[ WARN:0@0.249] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+second look 6 / 327
+[gemini] reply was not valid JSON, asking again
+second look 12 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 18 / 327
+second look 24 / 327
+second look 30 / 327
+second look 36 / 327
+second look 42 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+second look 48 / 327
+second look 54 / 327
+second look 60 / 327
+second look 66 / 327
+[gemini] reply was not valid JSON, asking again
+second look 72 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 78 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 84 / 327
+second look 90 / 327
+second look 96 / 327
+second look 102 / 327
+second look 108 / 327
+second look 114 / 327
+second look 120 / 327
+[gemini] reply was not valid JSON, asking again
+second look 126 / 327
+[gemini] reply was not valid JSON, asking again
+[gemini] reply was not valid JSON, asking again
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 45s)
+[gemini] reply was not valid JSON, asking again
+second look 132 / 327
+second look 138 / 327
+second look 144 / 327
+[gemini] reply was not valid JSON, asking again
+second look 150 / 327
+second look 156 / 327
+second look 162 / 327
+second look 168 / 327
+second look 174 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 180 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 186 / 327
+second look 192 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 198 / 327
+second look 204 / 327
+second look 210 / 327
+second look 216 / 327
+second look 222 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 228 / 327
+second look 234 / 327
+second look 240 / 327
+second look 246 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] reply was not valid JSON, asking again
+second look 252 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 258 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] reply was not valid JSON, asking again
+[gemini] reply was not valid JSON, asking again
+second look 264 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 270 / 327
+[gemini] reply was not valid JSON, asking again
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+[gemini] reply was not valid JSON, asking again
+[gemini] reply was not valid JSON, asking again
+second look 276 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+second look 282 / 327
+second look 288 / 327
+second look 294 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 300 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 306 / 327
+second look 312 / 327
+second look 318 / 327
+[gemini] reply was not valid JSON, asking again
+second look 324 / 327
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+second look 327 / 327
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+CHOSEN: {'left out': 120, 'stock': 205, 'real photo': 2, 'real film': 1} | second look on 327 of 328
+saved
+chosen again: ready
