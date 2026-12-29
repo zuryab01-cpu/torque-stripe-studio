@@ -1,129 +1,556 @@
 {
-"2010-3641": {"url": "https://images-assets.nasa.gov/image/2010-3641/2010-3641~large.jpg", "credit": "NASA photo, May 28, 2010"},
-"2010-3642": {"url": "https://images-assets.nasa.gov/image/2010-3642/2010-3642~large.jpg", "credit": "NASA photo, May 28, 2010"},
-"2010-3768": {"url": "https://images-assets.nasa.gov/image/2010-3768/2010-3768~large.jpg", "credit": "NASA photo, June 8, 2010"},
-"2010-3771": {"url": "https://images-assets.nasa.gov/image/2010-3771/2010-3771~large.jpg", "credit": "NASA photo, June 8, 2010"},
-"2014-1271": {"url": "https://images-assets.nasa.gov/image/2014-1271/2014-1271~large.jpg", "credit": "NASA photo, January 28, 2014"},
-"41c-07-250": {"url": "https://images-assets.nasa.gov/image/41c-07-250/41c-07-250~large.jpg", "credit": "NASA photo, April 1984"},
-"41c-3002": {"url": "https://images-assets.nasa.gov/image/41c-3002/41c-3002~large.jpg", "credit": "NASA photo, April 3, 1984"},
-"41d-012-020": {"url": "https://images-assets.nasa.gov/image/41d-012-020/41d-012-020~large.jpg", "credit": "NASA photo, 1984"},
-"41d-13-025": {"url": "https://images-assets.nasa.gov/image/41d-13-025/41d-13-025~large.jpg", "credit": "NASA photo, August 1984"},
-"51F-S-157": {"url": "https://images-assets.nasa.gov/image/51F-S-157/51F-S-157~large.jpg", "credit": "NASA photo, July 29, 1985"},
-"51F-S-157b": {"url": "https://images-assets.nasa.gov/image/51F-S-157/51F-S-157~large.jpg", "credit": "NASA photo, July 29, 1985"},
-"51L": {"url": "https://archive.org/download/51-L_challenger_investigation/51-L_challenger_investigation.mp4", "credit": "NASA investigation film, 1986"},
-"51L-10147": {"url": "https://images-assets.nasa.gov/image/51L-10147/51L-10147~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51L-10166": {"url": "https://images-assets.nasa.gov/image/51L-10166/51L-10166~large.jpg", "credit": "NASA photo, March 4, 1986"},
-"51L-S-002": {"url": "https://images-assets.nasa.gov/image/51L-S-002/51L-S-002~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51c-06-025": {"url": "https://images-assets.nasa.gov/image/51c-06-025/51c-06-025~large.jpg", "credit": "NASA photo, January 1985"},
-"51c-08-017": {"url": "https://images-assets.nasa.gov/image/51c-08-017/51c-08-017~large.jpg", "credit": "NASA photo, January 1985"},
-"51f-s-038": {"url": "https://images-assets.nasa.gov/image/51f-s-038/51f-s-038~large.jpg", "credit": "NASA photo, July 29, 1985"},
-"51g-s-100": {"url": "https://images-assets.nasa.gov/image/51g-s-100/51g-s-100~large.jpg", "credit": "NASA photo, June 17, 1985"},
-"51l-10096": {"url": "https://images-assets.nasa.gov/image/51l-10096/51l-10096~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51l-s-029": {"url": "https://images-assets.nasa.gov/image/51l-s-029/51l-s-029~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51l-s-154": {"url": "https://images-assets.nasa.gov/image/51l-s-154/51l-s-154~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51l-s-155": {"url": "https://images-assets.nasa.gov/image/51l-s-155/51l-s-155~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51l-s-156": {"url": "https://images-assets.nasa.gov/image/51l-s-156/51l-s-156~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"51l-s-157": {"url": "https://images-assets.nasa.gov/image/51l-s-157/51l-s-157~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"7884995": {"url": "https://images-assets.nasa.gov/image/7884995/7884995~orig.jpg", "credit": "NASA photo, 1977"},
-"7997301": {"url": "https://images-assets.nasa.gov/image/7997301/7997301~large.jpg", "credit": "NASA photo, 1979"},
-"8225524": {"url": "https://images-assets.nasa.gov/image/8225524/8225524~large.jpg", "credit": "NASA photo, 1982"},
-"83pc0147": {"url": "https://images-assets.nasa.gov/image/83pc0147/83pc0147~large.jpg", "credit": "NASA photo, April 4, 1983"},
-"86pc0081": {"url": "https://images-assets.nasa.gov/image/86pc0081/86pc0081~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"8895910": {"url": "https://images-assets.nasa.gov/image/8895910/8895910~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"8903737": {"url": "https://images-assets.nasa.gov/image/8903737/8903737~large.jpg", "credit": "NASA photo, January 20, 1989"},
-"ARC-1980-AC80-0107-2": {"url": "https://images-assets.nasa.gov/image/ARC-1980-AC80-0107-2/ARC-1980-AC80-0107-2~large.jpg", "credit": "NASA photo, 1980"},
-"EC88-0197-1": {"url": "https://images-assets.nasa.gov/image/EC88-0197-1/EC88-0197-1~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"KSC-00pp0812": {"url": "https://images-assets.nasa.gov/image/KSC-00pp0812/KSC-00pp0812~orig.jpg", "credit": "NASA photo, 2000"},
-"KSC-00pp0813": {"url": "https://images-assets.nasa.gov/image/KSC-00pp0813/KSC-00pp0813~orig.jpg", "credit": "NASA photo, 2000"},
-"KSC-04pd2132": {"url": "https://images-assets.nasa.gov/image/KSC-04pd2132/KSC-04pd2132~large.jpg", "credit": "NASA photo, 2004"},
-"KSC-07pd1967": {"url": "https://images-assets.nasa.gov/image/KSC-07pd1967/KSC-07pd1967~large.jpg", "credit": "NASA photo, July 2007"},
-"KSC-07pd3457": {"url": "https://images-assets.nasa.gov/image/KSC-07pd3457/KSC-07pd3457~large.jpg", "credit": "NASA photo, 2007"},
-"KSC-07pd3464": {"url": "https://images-assets.nasa.gov/image/KSC-07pd3464/KSC-07pd3464~large.jpg", "credit": "NASA photo, 2007"},
-"KSC-2011-1210": {"url": "https://images-assets.nasa.gov/image/KSC-2011-1210/KSC-2011-1210~large.jpg", "credit": "NASA photo, January 27, 2011"},
-"KSC00pp0811": {"url": "https://images-assets.nasa.gov/image/KSC00pp0811/KSC00pp0811~orig.jpg", "credit": "NASA photo, 2000"},
-"KSC00pp0817": {"url": "https://images-assets.nasa.gov/image/KSC00pp0817/KSC00pp0817~orig.jpg", "credit": "NASA photo, 2000"},
-"KSC00pp0818": {"url": "https://images-assets.nasa.gov/image/KSC00pp0818/KSC00pp0818~orig.jpg", "credit": "NASA photo, 2000"},
-"S81-30953": {"url": "https://images-assets.nasa.gov/image/S81-30953/S81-30953~large.jpg", "credit": "NASA photo, April 13, 1981"},
-"S81-39551": {"url": "https://images-assets.nasa.gov/image/S81-39551/S81-39551~large.jpg", "credit": "NASA photo, November 12, 1981"},
-"S83-25132": {"url": "https://images-assets.nasa.gov/image/S83-25132/S83-25132~large.jpg", "credit": "NASA photo, December 18, 1982"},
-"S84-27211": {"url": "https://images-assets.nasa.gov/image/S84-27211/S84-27211~large.jpg", "credit": "NASA photo, February 8, 1984"},
-"S84-39408": {"url": "https://images-assets.nasa.gov/image/S84-39408/S84-39408~large.jpg", "credit": "NASA photo, 1984"},
-"S85-25624": {"url": "https://images-assets.nasa.gov/image/S85-25624/S85-25624~large.jpg", "credit": "NASA photo, 1985"},
-"S85-26106": {"url": "https://images-assets.nasa.gov/image/S85-26106/S85-26106~large.jpg", "credit": "NASA photo, January 25, 1985"},
-"S85-26933": {"url": "https://images-assets.nasa.gov/image/S85-26933/S85-26933~large.jpg", "credit": "NASA photo, January 27, 1985"},
-"S85-28161": {"url": "https://images-assets.nasa.gov/image/S85-28161/S85-28161~large.jpg", "credit": "NASA photo, March 1, 1985"},
-"S85-36539": {"url": "https://images-assets.nasa.gov/image/S85-36539/S85-36539~large.jpg", "credit": "NASA photo, July 2, 1985"},
-"S85-37164": {"url": "https://images-assets.nasa.gov/image/S85-37164/S85-37164~large.jpg", "credit": "NASA photo, July 1985"},
-"S85-39943": {"url": "https://images-assets.nasa.gov/image/S85-39943/S85-39943~large.jpg", "credit": "NASA photo, September 9, 1985"},
-"S85-39978": {"url": "https://images-assets.nasa.gov/image/S85-39978/S85-39978~large.jpg", "credit": "NASA photo, September 10, 1985"},
-"S85-40030": {"url": "https://images-assets.nasa.gov/image/S85-40030/S85-40030~large.jpg", "credit": "NASA photo, 1985"},
-"S85-40171": {"url": "https://images-assets.nasa.gov/image/S85-40171/S85-40171~large.jpg", "credit": "NASA photo, September 5, 1985"},
-"S85-40174": {"url": "https://images-assets.nasa.gov/image/S85-40174/S85-40174~large.jpg", "credit": "NASA photo, September 5, 1985"},
-"S85-40175": {"url": "https://images-assets.nasa.gov/image/S85-40175/S85-40175~large.jpg", "credit": "NASA photo, September 1985"},
-"S85-40176": {"url": "https://images-assets.nasa.gov/image/S85-40176/S85-40176~large.jpg", "credit": "NASA photo, September 1985"},
-"S85-40669": {"url": "https://images-assets.nasa.gov/image/S85-40669/S85-40669~large.jpg", "credit": "NASA photo, September 18, 1985"},
-"S85-40670": {"url": "https://images-assets.nasa.gov/image/S85-40670/S85-40670~large.jpg", "credit": "NASA photo, September 18, 1985"},
-"S85-41239": {"url": "https://images-assets.nasa.gov/image/S85-41239/S85-41239~large.jpg", "credit": "NASA photo, September 26, 1985"},
-"S85-41443": {"url": "https://images-assets.nasa.gov/image/S85-41443/S85-41443~large.jpg", "credit": "NASA photo, 1985"},
-"S85-42473": {"url": "https://images-assets.nasa.gov/image/S85-42473/S85-42473~large.jpg", "credit": "NASA photo, October 16, 1985"},
-"S85-42474": {"url": "https://images-assets.nasa.gov/image/S85-42474/S85-42474~large.jpg", "credit": "NASA photo, October 16, 1985"},
-"S85-44253": {"url": "https://images-assets.nasa.gov/image/S85-44253/S85-44253~large.jpg", "credit": "NASA photo, November 1985"},
-"S85-46207": {"url": "https://images-assets.nasa.gov/image/S85-46207/S85-46207~large.jpg", "credit": "NASA photo, December 1985"},
-"S85-46208": {"url": "https://images-assets.nasa.gov/image/S85-46208/S85-46208~large.jpg", "credit": "NASA photo, December 1985"},
-"S85-46260": {"url": "https://images-assets.nasa.gov/image/S85-46260/S85-46260~large.jpg", "credit": "NASA photo, December 20, 1985"},
-"S85-46693": {"url": "https://images-assets.nasa.gov/image/S85-46693/S85-46693~large.jpg", "credit": "NASA photo, December 26, 1985"},
-"S85-46694": {"url": "https://images-assets.nasa.gov/image/S85-46694/S85-46694~large.jpg", "credit": "NASA photo, December 26, 1985"},
-"S86-25183": {"url": "https://images-assets.nasa.gov/image/S86-25183/S86-25183~large.jpg", "credit": "NASA photo, January 1986"},
-"S86-25191": {"url": "https://images-assets.nasa.gov/image/S86-25191/S86-25191~large.jpg", "credit": "NASA photo, January 1986"},
-"S86-25196": {"url": "https://images-assets.nasa.gov/image/S86-25196/S86-25196~large.jpg", "credit": "NASA photo, January 1986"},
-"S86-25199": {"url": "https://images-assets.nasa.gov/image/S86-25199/S86-25199~large.jpg", "credit": "NASA photo, September 1985"},
-"S86-25293": {"url": "https://images-assets.nasa.gov/image/S86-25293/S86-25293~large.jpg", "credit": "NASA photo, October 30, 1985"},
-"S86-25294": {"url": "https://images-assets.nasa.gov/image/S86-25294/S86-25294~large.jpg", "credit": "NASA photo, October 30, 1985"},
-"S86-25964": {"url": "https://images-assets.nasa.gov/image/S86-25964/S86-25964~large.jpg", "credit": "NASA photo, 1986"},
-"S86-26436": {"url": "https://images-assets.nasa.gov/image/S86-26436/S86-26436~large.jpg", "credit": "NASA photo, January 31, 1986"},
-"S86-28749": {"url": "https://images-assets.nasa.gov/image/S86-28749/S86-28749~large.jpg", "credit": "NASA photo, March 5, 1986"},
-"S86-28750": {"url": "https://images-assets.nasa.gov/image/S86-28750/S86-28750~large.jpg", "credit": "NASA photo, March 5, 1986"},
-"S86-28751": {"url": "https://images-assets.nasa.gov/image/S86-28751/S86-28751~large.jpg", "credit": "NASA photo, March 5, 1986"},
-"S86-28889": {"url": "https://images-assets.nasa.gov/image/S86-28889/S86-28889~large.jpg", "credit": "NASA photo, February 14, 1986"},
-"S86-30363": {"url": "https://images-assets.nasa.gov/image/S86-30363/S86-30363~large.jpg", "credit": "NASA photo, March 13, 1986"},
-"S86-30363b": {"url": "https://images-assets.nasa.gov/image/S86-30363/S86-30363~large.jpg", "credit": "NASA photo, March 13, 1986"},
-"S86-30460": {"url": "https://images-assets.nasa.gov/image/S86-30460/S86-30460~large.jpg", "credit": "NASA photo, January 9, 1986"},
-"S86-30503": {"url": "https://images-assets.nasa.gov/image/S86-30503/S86-30503~large.jpg", "credit": "NASA photo, April 16, 1986"},
-"S86-38989": {"url": "https://images-assets.nasa.gov/image/S86-38989/S86-38989~large.jpg", "credit": "Real NASA photo, January 28, 1986"},
-"S88-34564": {"url": "https://images-assets.nasa.gov/image/S88-34564/S88-34564~large.jpg", "credit": "NASA photo, April 20, 1988"},
-"S88-42098": {"url": "https://images-assets.nasa.gov/image/S88-42098/S88-42098~large.jpg", "credit": "NASA photo, July 4, 1988"},
-"STS114-S-024": {"url": "https://images-assets.nasa.gov/image/STS114-S-024/STS114-S-024~large.jpg", "credit": "NASA photo, July 26, 2005"},
-"cb": {"url": "https://archive.org/download/Christa-McAuliffe_B-Roll-Resource-Reel.mp4/Christa-McAuliffe_B-Roll-Resource-Reel.mp4", "credit": "NASA film, 1985", "pre": "crop=iw*0.74:ih*0.97"},
-"ct": {"url": "https://archive.org/download/25_years_of_progress_13_space_shuttle_matures/25_years_of_progress_13_space_shuttle_matures.mp4", "credit": "NASA film, 1983", "pre": "crop=iw*0.96:ih*0.97"},
-"iss050e033912": {"url": "https://images-assets.nasa.gov/image/iss050e033912/iss050e033912~large.jpg", "credit": "NASA photo, 2017"},
-"jsc2007e03715": {"url": "https://images-assets.nasa.gov/image/jsc2007e03715/jsc2007e03715~large.jpg", "credit": "NASA photo, January 19, 2007"},
-"ksc-88pc-1176": {"url": "https://images-assets.nasa.gov/image/ksc-88pc-1176/ksc-88pc-1176~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"ksc-88pc-1176b": {"url": "https://images-assets.nasa.gov/image/ksc-88pc-1176/ksc-88pc-1176~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"lost": {"url": "https://archive.org/download/Challenger-Center-Videos_Christas-Lost-Lessons/jsc2019m000134-Christas_Lost_Lessons_Newtons_Laws_MP4.mp4", "credit": "NASA film, 2018"},
-"mem": {"url": "https://archive.org/download/STS51-L_Memorial_Service/STS51-L_Memorial_Service_803129.mp4", "credit": "NASA film, January 31, 1986", "pre": "crop=iw*0.74:ih*0.97"},
-"rr112": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p112.jpg", "credit": "Commission report, page 112"},
-"rr112b": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p112.jpg", "credit": "Commission report, page 112"},
-"rr113": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p113.jpg", "credit": "Commission report, page 113"},
-"rr146": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p146.jpg", "credit": "Commission report, page 146"},
-"rr157": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p157.jpg", "credit": "Commission report, page 157"},
-"rr157b": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p157.jpg", "credit": "Commission report, page 157"},
-"rr26": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p26.jpg", "credit": "Commission report, page 26"},
-"rr34": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p34.jpg", "credit": "Commission report, page 34"},
-"rr67": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p67.jpg", "credit": "Commission report, page 67"},
-"rr89": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p89.jpg", "credit": "Commission report, page 89"},
-"rr90": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p90.jpg", "credit": "Commission report, page 90"},
-"rr90b": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p90.jpg", "credit": "Commission report, page 90"},
-"rr97": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p97.jpg", "credit": "Commission report, page 97"},
-"rr97b": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p97.jpg", "credit": "Commission report, page 97"},
-"rts": {"url": "https://archive.org/download/return_to_space/return_to_space.mp4", "credit": "NASA film, 1988", "pre": "crop=iw*0.97:ih*0.97"},
-"s118e09271": {"url": "https://images-assets.nasa.gov/image/s118e09271/s118e09271~large.jpg", "credit": "NASA photo, August 18, 2007"},
-"s118e10126": {"url": "https://images-assets.nasa.gov/image/s118e10126/s118e10126~large.jpg", "credit": "NASA photo, August 20, 2007"},
-"s26-s-026": {"url": "https://images-assets.nasa.gov/image/s26-s-026/s26-s-026~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"s26-s-030": {"url": "https://images-assets.nasa.gov/image/s26-s-030/s26-s-030~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"s26-s-050": {"url": "https://images-assets.nasa.gov/image/s26-s-050/s26-s-050~large.jpg", "credit": "NASA photo, September 29, 1988"},
-"s26-s-102b": {"url": "https://images-assets.nasa.gov/image/s26-s-102/s26-s-102~large.jpg", "credit": "NASA photo, 1988"},
-"s78-35293": {"url": "https://images-assets.nasa.gov/image/s78-35293/s78-35293~large.jpg", "credit": "NASA photo, 1978"},
-"s85-26185": {"url": "https://images-assets.nasa.gov/image/s85-26185/s85-26185~large.jpg", "credit": "NASA photo, January 24, 1985"},
-"s85-40820": {"url": "https://images-assets.nasa.gov/image/s85-40820/s85-40820~large.jpg", "credit": "NASA photo, September 1985"},
-"v1p57": {"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p57.jpg", "credit": "Commission report, page 57"}
+"2010-3641": {
+"url": "https://images-assets.nasa.gov/image/2010-3641/2010-3641~large.jpg",
+"credit": "NASA photo, May 28, 2010"
+},
+"2010-3642": {
+"url": "https://images-assets.nasa.gov/image/2010-3642/2010-3642~large.jpg",
+"credit": "NASA photo, May 28, 2010"
+},
+"2010-3768": {
+"url": "https://images-assets.nasa.gov/image/2010-3768/2010-3768~large.jpg",
+"credit": "NASA photo, June 8, 2010"
+},
+"2010-3771": {
+"url": "https://images-assets.nasa.gov/image/2010-3771/2010-3771~large.jpg",
+"credit": "NASA photo, June 8, 2010"
+},
+"2014-1271": {
+"url": "https://images-assets.nasa.gov/image/2014-1271/2014-1271~large.jpg",
+"credit": "NASA photo, January 28, 2014"
+},
+"41c-07-250": {
+"url": "https://images-assets.nasa.gov/image/41c-07-250/41c-07-250~large.jpg",
+"credit": "NASA photo, April 1984"
+},
+"41c-3002": {
+"url": "https://images-assets.nasa.gov/image/41c-3002/41c-3002~large.jpg",
+"credit": "NASA photo, April 3, 1984"
+},
+"41d-012-020": {
+"url": "https://images-assets.nasa.gov/image/41d-012-020/41d-012-020~large.jpg",
+"credit": "NASA photo, 1984"
+},
+"41d-13-025": {
+"url": "https://images-assets.nasa.gov/image/41d-13-025/41d-13-025~large.jpg",
+"credit": "NASA photo, August 1984"
+},
+"51F-S-157": {
+"url": "https://images-assets.nasa.gov/image/51F-S-157/51F-S-157~large.jpg",
+"credit": "NASA photo, July 29, 1985"
+},
+"51F-S-157b": {
+"url": "https://images-assets.nasa.gov/image/51F-S-157/51F-S-157~large.jpg",
+"credit": "NASA photo, July 29, 1985"
+},
+"51L": {
+"url": "https://archive.org/download/51-L_challenger_investigation/51-L_challenger_investigation.mp4",
+"credit": "NASA investigation film, 1986"
+},
+"51L-10147": {
+"url": "https://images-assets.nasa.gov/image/51L-10147/51L-10147~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51L-10166": {
+"url": "https://images-assets.nasa.gov/image/51L-10166/51L-10166~large.jpg",
+"credit": "NASA photo, March 4, 1986"
+},
+"51L-S-002": {
+"url": "https://images-assets.nasa.gov/image/51L-S-002/51L-S-002~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51c-06-025": {
+"url": "https://images-assets.nasa.gov/image/51c-06-025/51c-06-025~large.jpg",
+"credit": "NASA photo, January 1985"
+},
+"51c-08-017": {
+"url": "https://images-assets.nasa.gov/image/51c-08-017/51c-08-017~large.jpg",
+"credit": "NASA photo, January 1985"
+},
+"51f-s-038": {
+"url": "https://images-assets.nasa.gov/image/51f-s-038/51f-s-038~large.jpg",
+"credit": "NASA photo, July 29, 1985"
+},
+"51g-s-100": {
+"url": "https://images-assets.nasa.gov/image/51g-s-100/51g-s-100~large.jpg",
+"credit": "NASA photo, June 17, 1985"
+},
+"51l-10096": {
+"url": "https://images-assets.nasa.gov/image/51l-10096/51l-10096~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51l-s-029": {
+"url": "https://images-assets.nasa.gov/image/51l-s-029/51l-s-029~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51l-s-154": {
+"url": "https://images-assets.nasa.gov/image/51l-s-154/51l-s-154~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51l-s-155": {
+"url": "https://images-assets.nasa.gov/image/51l-s-155/51l-s-155~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51l-s-156": {
+"url": "https://images-assets.nasa.gov/image/51l-s-156/51l-s-156~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"51l-s-157": {
+"url": "https://images-assets.nasa.gov/image/51l-s-157/51l-s-157~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"7884995": {
+"url": "https://images-assets.nasa.gov/image/7884995/7884995~orig.jpg",
+"credit": "NASA photo, 1977"
+},
+"7997301": {
+"url": "https://images-assets.nasa.gov/image/7997301/7997301~large.jpg",
+"credit": "NASA photo, 1979"
+},
+"8225524": {
+"url": "https://images-assets.nasa.gov/image/8225524/8225524~large.jpg",
+"credit": "NASA photo, 1982"
+},
+"83pc0147": {
+"url": "https://images-assets.nasa.gov/image/83pc0147/83pc0147~large.jpg",
+"credit": "NASA photo, April 4, 1983"
+},
+"86pc0081": {
+"url": "https://images-assets.nasa.gov/image/86pc0081/86pc0081~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"8895910": {
+"url": "https://images-assets.nasa.gov/image/8895910/8895910~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"8903737": {
+"url": "https://images-assets.nasa.gov/image/8903737/8903737~large.jpg",
+"credit": "NASA photo, January 20, 1989"
+},
+"ARC-1980-AC80-0107-2": {
+"url": "https://images-assets.nasa.gov/image/ARC-1980-AC80-0107-2/ARC-1980-AC80-0107-2~large.jpg",
+"credit": "NASA photo, 1980"
+},
+"EC88-0197-1": {
+"url": "https://images-assets.nasa.gov/image/EC88-0197-1/EC88-0197-1~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"KSC-00pp0812": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0812/KSC-00pp0812~orig.jpg",
+"credit": "NASA photo, 2000"
+},
+"KSC-00pp0813": {
+"url": "https://images-assets.nasa.gov/image/KSC-00pp0813/KSC-00pp0813~orig.jpg",
+"credit": "NASA photo, 2000"
+},
+"KSC-04pd2132": {
+"url": "https://images-assets.nasa.gov/image/KSC-04pd2132/KSC-04pd2132~large.jpg",
+"credit": "NASA photo, 2004"
+},
+"KSC-07pd1967": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd1967/KSC-07pd1967~large.jpg",
+"credit": "NASA photo, July 2007"
+},
+"KSC-07pd3457": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd3457/KSC-07pd3457~large.jpg",
+"credit": "NASA photo, 2007"
+},
+"KSC-07pd3464": {
+"url": "https://images-assets.nasa.gov/image/KSC-07pd3464/KSC-07pd3464~large.jpg",
+"credit": "NASA photo, 2007"
+},
+"KSC-2011-1210": {
+"url": "https://images-assets.nasa.gov/image/KSC-2011-1210/KSC-2011-1210~large.jpg",
+"credit": "NASA photo, January 27, 2011"
+},
+"KSC00pp0811": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0811/KSC00pp0811~orig.jpg",
+"credit": "NASA photo, 2000"
+},
+"KSC00pp0817": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0817/KSC00pp0817~orig.jpg",
+"credit": "NASA photo, 2000"
+},
+"KSC00pp0818": {
+"url": "https://images-assets.nasa.gov/image/KSC00pp0818/KSC00pp0818~orig.jpg",
+"credit": "NASA photo, 2000"
+},
+"S81-30953": {
+"url": "https://images-assets.nasa.gov/image/S81-30953/S81-30953~large.jpg",
+"credit": "NASA photo, April 13, 1981"
+},
+"S81-39551": {
+"url": "https://images-assets.nasa.gov/image/S81-39551/S81-39551~large.jpg",
+"credit": "NASA photo, November 12, 1981"
+},
+"S83-25132": {
+"url": "https://images-assets.nasa.gov/image/S83-25132/S83-25132~large.jpg",
+"credit": "NASA photo, December 18, 1982"
+},
+"S84-27211": {
+"url": "https://images-assets.nasa.gov/image/S84-27211/S84-27211~large.jpg",
+"credit": "NASA photo, February 8, 1984"
+},
+"S84-39408": {
+"url": "https://images-assets.nasa.gov/image/S84-39408/S84-39408~large.jpg",
+"credit": "NASA photo, 1984"
+},
+"S85-25624": {
+"url": "https://images-assets.nasa.gov/image/S85-25624/S85-25624~large.jpg",
+"credit": "NASA photo, 1985"
+},
+"S85-26106": {
+"url": "https://images-assets.nasa.gov/image/S85-26106/S85-26106~large.jpg",
+"credit": "NASA photo, January 25, 1985"
+},
+"S85-26933": {
+"url": "https://images-assets.nasa.gov/image/S85-26933/S85-26933~large.jpg",
+"credit": "NASA photo, January 27, 1985"
+},
+"S85-28161": {
+"url": "https://images-assets.nasa.gov/image/S85-28161/S85-28161~large.jpg",
+"credit": "NASA photo, March 1, 1985"
+},
+"S85-36539": {
+"url": "https://images-assets.nasa.gov/image/S85-36539/S85-36539~large.jpg",
+"credit": "NASA photo, July 2, 1985"
+},
+"S85-37164": {
+"url": "https://images-assets.nasa.gov/image/S85-37164/S85-37164~large.jpg",
+"credit": "NASA photo, July 1985"
+},
+"S85-39943": {
+"url": "https://images-assets.nasa.gov/image/S85-39943/S85-39943~large.jpg",
+"credit": "NASA photo, September 9, 1985"
+},
+"S85-39978": {
+"url": "https://images-assets.nasa.gov/image/S85-39978/S85-39978~large.jpg",
+"credit": "NASA photo, September 10, 1985"
+},
+"S85-40030": {
+"url": "https://images-assets.nasa.gov/image/S85-40030/S85-40030~large.jpg",
+"credit": "NASA photo, 1985"
+},
+"S85-40171": {
+"url": "https://images-assets.nasa.gov/image/S85-40171/S85-40171~large.jpg",
+"credit": "NASA photo, September 5, 1985"
+},
+"S85-40174": {
+"url": "https://images-assets.nasa.gov/image/S85-40174/S85-40174~large.jpg",
+"credit": "NASA photo, September 5, 1985"
+},
+"S85-40175": {
+"url": "https://images-assets.nasa.gov/image/S85-40175/S85-40175~large.jpg",
+"credit": "NASA photo, September 1985"
+},
+"S85-40176": {
+"url": "https://images-assets.nasa.gov/image/S85-40176/S85-40176~large.jpg",
+"credit": "NASA photo, September 1985"
+},
+"S85-40669": {
+"url": "https://images-assets.nasa.gov/image/S85-40669/S85-40669~large.jpg",
+"credit": "NASA photo, September 18, 1985"
+},
+"S85-40670": {
+"url": "https://images-assets.nasa.gov/image/S85-40670/S85-40670~large.jpg",
+"credit": "NASA photo, September 18, 1985"
+},
+"S85-41239": {
+"url": "https://images-assets.nasa.gov/image/S85-41239/S85-41239~large.jpg",
+"credit": "NASA photo, September 26, 1985"
+},
+"S85-41443": {
+"url": "https://images-assets.nasa.gov/image/S85-41443/S85-41443~large.jpg",
+"credit": "NASA photo, 1985"
+},
+"S85-42473": {
+"url": "https://images-assets.nasa.gov/image/S85-42473/S85-42473~large.jpg",
+"credit": "NASA photo, October 16, 1985"
+},
+"S85-42474": {
+"url": "https://images-assets.nasa.gov/image/S85-42474/S85-42474~large.jpg",
+"credit": "NASA photo, October 16, 1985"
+},
+"S85-44253": {
+"url": "https://images-assets.nasa.gov/image/S85-44253/S85-44253~large.jpg",
+"credit": "NASA photo, November 1985"
+},
+"S85-46207": {
+"url": "https://images-assets.nasa.gov/image/S85-46207/S85-46207~large.jpg",
+"credit": "NASA photo, December 1985"
+},
+"S85-46208": {
+"url": "https://images-assets.nasa.gov/image/S85-46208/S85-46208~large.jpg",
+"credit": "NASA photo, December 1985"
+},
+"S85-46260": {
+"url": "https://images-assets.nasa.gov/image/S85-46260/S85-46260~large.jpg",
+"credit": "NASA photo, December 20, 1985"
+},
+"S85-46693": {
+"url": "https://images-assets.nasa.gov/image/S85-46693/S85-46693~large.jpg",
+"credit": "NASA photo, December 26, 1985"
+},
+"S85-46694": {
+"url": "https://images-assets.nasa.gov/image/S85-46694/S85-46694~large.jpg",
+"credit": "NASA photo, December 26, 1985"
+},
+"S86-25183": {
+"url": "https://images-assets.nasa.gov/image/S86-25183/S86-25183~large.jpg",
+"credit": "NASA photo, January 1986"
+},
+"S86-25191": {
+"url": "https://images-assets.nasa.gov/image/S86-25191/S86-25191~large.jpg",
+"credit": "NASA photo, January 1986"
+},
+"S86-25196": {
+"url": "https://images-assets.nasa.gov/image/S86-25196/S86-25196~large.jpg",
+"credit": "NASA photo, January 1986"
+},
+"S86-25199": {
+"url": "https://images-assets.nasa.gov/image/S86-25199/S86-25199~large.jpg",
+"credit": "NASA photo, September 1985"
+},
+"S86-25293": {
+"url": "https://images-assets.nasa.gov/image/S86-25293/S86-25293~large.jpg",
+"credit": "NASA photo, October 30, 1985"
+},
+"S86-25294": {
+"url": "https://images-assets.nasa.gov/image/S86-25294/S86-25294~large.jpg",
+"credit": "NASA photo, October 30, 1985"
+},
+"S86-25964": {
+"url": "https://images-assets.nasa.gov/image/S86-25964/S86-25964~large.jpg",
+"credit": "NASA photo, 1986"
+},
+"S86-26436": {
+"url": "https://images-assets.nasa.gov/image/S86-26436/S86-26436~large.jpg",
+"credit": "NASA photo, January 31, 1986"
+},
+"S86-28749": {
+"url": "https://images-assets.nasa.gov/image/S86-28749/S86-28749~large.jpg",
+"credit": "NASA photo, March 5, 1986"
+},
+"S86-28750": {
+"url": "https://images-assets.nasa.gov/image/S86-28750/S86-28750~large.jpg",
+"credit": "NASA photo, March 5, 1986"
+},
+"S86-28751": {
+"url": "https://images-assets.nasa.gov/image/S86-28751/S86-28751~large.jpg",
+"credit": "NASA photo, March 5, 1986"
+},
+"S86-28889": {
+"url": "https://images-assets.nasa.gov/image/S86-28889/S86-28889~large.jpg",
+"credit": "NASA photo, February 14, 1986"
+},
+"S86-30363": {
+"url": "https://images-assets.nasa.gov/image/S86-30363/S86-30363~large.jpg",
+"credit": "NASA photo, March 13, 1986"
+},
+"S86-30363b": {
+"url": "https://images-assets.nasa.gov/image/S86-30363/S86-30363~large.jpg",
+"credit": "NASA photo, March 13, 1986"
+},
+"S86-30460": {
+"url": "https://images-assets.nasa.gov/image/S86-30460/S86-30460~large.jpg",
+"credit": "NASA photo, January 9, 1986"
+},
+"S86-30503": {
+"url": "https://images-assets.nasa.gov/image/S86-30503/S86-30503~large.jpg",
+"credit": "NASA photo, April 16, 1986"
+},
+"S86-38989": {
+"url": "https://images-assets.nasa.gov/image/S86-38989/S86-38989~large.jpg",
+"credit": "Real NASA photo, January 28, 1986"
+},
+"S88-34564": {
+"url": "https://images-assets.nasa.gov/image/S88-34564/S88-34564~large.jpg",
+"credit": "NASA photo, April 20, 1988"
+},
+"S88-42098": {
+"url": "https://images-assets.nasa.gov/image/S88-42098/S88-42098~large.jpg",
+"credit": "NASA photo, July 4, 1988"
+},
+"STS114-S-024": {
+"url": "https://images-assets.nasa.gov/image/STS114-S-024/STS114-S-024~large.jpg",
+"credit": "NASA photo, July 26, 2005"
+},
+"cb": {
+"url": "https://archive.org/download/Christa-McAuliffe_B-Roll-Resource-Reel.mp4/Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"credit": "NASA film, 1985",
+"pre": "crop=iw*0.74:ih*0.97"
+},
+"ct": {
+"url": "https://archive.org/download/25_years_of_progress_13_space_shuttle_matures/25_years_of_progress_13_space_shuttle_matures.mp4",
+"credit": "NASA film, 1983",
+"pre": "crop=iw*0.96:ih*0.97"
+},
+"iss050e033912": {
+"url": "https://images-assets.nasa.gov/image/iss050e033912/iss050e033912~large.jpg",
+"credit": "NASA photo, 2017"
+},
+"jsc2007e03715": {
+"url": "https://images-assets.nasa.gov/image/jsc2007e03715/jsc2007e03715~large.jpg",
+"credit": "NASA photo, January 19, 2007"
+},
+"ksc-88pc-1176": {
+"url": "https://images-assets.nasa.gov/image/ksc-88pc-1176/ksc-88pc-1176~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"ksc-88pc-1176b": {
+"url": "https://images-assets.nasa.gov/image/ksc-88pc-1176/ksc-88pc-1176~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"lost": {
+"url": "https://archive.org/download/Challenger-Center-Videos_Christas-Lost-Lessons/jsc2019m000134-Christas_Lost_Lessons_Newtons_Laws_MP4.mp4",
+"credit": "NASA film, 2018"
+},
+"mem": {
+"url": "https://archive.org/download/STS51-L_Memorial_Service/STS51-L_Memorial_Service_803129.mp4",
+"credit": "NASA film, January 31, 1986",
+"pre": "crop=iw*0.74:ih*0.97"
+},
+"rr112": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p112.jpg",
+"credit": "Commission report, page 112"
+},
+"rr112b": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p112.jpg",
+"credit": "Commission report, page 112"
+},
+"rr113": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p113.jpg",
+"credit": "Commission report, page 113"
+},
+"rr146": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p146.jpg",
+"credit": "Commission report, page 146"
+},
+"rr157": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p157.jpg",
+"credit": "Commission report, page 157"
+},
+"rr157b": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p157.jpg",
+"credit": "Commission report, page 157"
+},
+"rr26": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p26.jpg",
+"credit": "Commission report, page 26"
+},
+"rr34": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p34.jpg",
+"credit": "Commission report, page 34"
+},
+"rr67": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p67.jpg",
+"credit": "Commission report, page 67"
+},
+"rr89": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p89.jpg",
+"credit": "Commission report, page 89"
+},
+"rr90": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p90.jpg",
+"credit": "Commission report, page 90"
+},
+"rr90b": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p90.jpg",
+"credit": "Commission report, page 90"
+},
+"rr97": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p97.jpg",
+"credit": "Commission report, page 97"
+},
+"rr97b": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p97.jpg",
+"credit": "Commission report, page 97"
+},
+"rts": {
+"url": "https://archive.org/download/return_to_space/return_to_space.mp4",
+"credit": "NASA film, 1988",
+"pre": "crop=iw*0.97:ih*0.97"
+},
+"s118e09271": {
+"url": "https://images-assets.nasa.gov/image/s118e09271/s118e09271~large.jpg",
+"credit": "NASA photo, August 18, 2007"
+},
+"s118e10126": {
+"url": "https://images-assets.nasa.gov/image/s118e10126/s118e10126~large.jpg",
+"credit": "NASA photo, August 20, 2007"
+},
+"s26-s-026": {
+"url": "https://images-assets.nasa.gov/image/s26-s-026/s26-s-026~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"s26-s-030": {
+"url": "https://images-assets.nasa.gov/image/s26-s-030/s26-s-030~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"s26-s-050": {
+"url": "https://images-assets.nasa.gov/image/s26-s-050/s26-s-050~large.jpg",
+"credit": "NASA photo, September 29, 1988"
+},
+"s26-s-102b": {
+"url": "https://images-assets.nasa.gov/image/s26-s-102/s26-s-102~large.jpg",
+"credit": "NASA photo, 1988"
+},
+"s78-35293": {
+"url": "https://images-assets.nasa.gov/image/s78-35293/s78-35293~large.jpg",
+"credit": "NASA photo, 1978"
+},
+"s85-26185": {
+"url": "https://images-assets.nasa.gov/image/s85-26185/s85-26185~large.jpg",
+"credit": "NASA photo, January 24, 1985"
+},
+"s85-40820": {
+"url": "https://images-assets.nasa.gov/image/s85-40820/s85-40820~large.jpg",
+"credit": "NASA photo, September 1985"
+},
+"v1p57": {
+"url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v1p57.jpg",
+"credit": "Commission report, page 57"
+},
+"25_years_of_progress_13_space_shuttle_matures": {
+"url": "https://archive.org/download/25_years_of_progress_13_space_shuttle_matures/25_years_of_progress_13_space_shuttle_matures.mp4",
+"credit": "NASA film, 1983",
+"title": "25 Years of Progress, Episode 13: Space Shuttle Matures",
+"page": "https://archive.org/details/25_years_of_progress_13_space_shuttle_matures",
+"maker": "NASA"
+},
+"return_to_space": {
+"url": "https://archive.org/download/return_to_space/return_to_space.mp4",
+"credit": "NASA film, 1988",
+"title": "Return To Space: STS-26",
+"page": "https://archive.org/details/return_to_space",
+"maker": "NASA"
+},
+"Christa-McAuliffe_B-Roll-Resource-Reel_mp4": {
+"url": "https://archive.org/download/Christa-McAuliffe_B-Roll-Resource-Reel.mp4/Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"credit": "NASA film, 2018",
+"title": "Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"page": "https://archive.org/details/Christa-McAuliffe_B-Roll-Resource-Reel.mp4",
+"maker": "john.l.stoll@nasa.gov"
+},
+"51-L_challenger_investigation": {
+"url": "https://archive.org/download/51-L_challenger_investigation/51-L_challenger_investigation.mp4",
+"credit": "NASA film",
+"title": "STS-51L: Challenger Investigation",
+"page": "https://archive.org/details/51-L_challenger_investigation",
+"maker": "NASA"
+},
+"STS51-L_Memorial_Service": {
+"url": "https://archive.org/download/STS51-L_Memorial_Service/STS51-L_Memorial_Service_803129.mp4",
+"credit": "NASA film",
+"title": "STS51-L_Memorial_Service",
+"page": "https://archive.org/details/STS51-L_Memorial_Service"
+},
+"STS-51L_riadiace_stredisko": {
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/STS-51L_riadiace_stredisko.jpg/1920px-STS-51L_riadiace_stredisko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"credit": "NASA photo, 1986",
+"title": "STS-51L riadiace stredisko.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:STS-51L_riadiace_stredisko.jpg",
+"licence": "Public domain (Wikimedia Commons)",
+"maker": "NASA"
+}
 }
