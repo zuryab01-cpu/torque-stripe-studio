@@ -1,83 +1,11 @@
 [
- {
-  "file": "open-a6be40.mp3",
-  "scenes": [
-   "open",
-   "ezell",
-   "rig",
-   "well"
-  ]
- },
- {
-  "file": "clock-2447c7.mp3",
-  "scenes": [
-   "clock",
-   "cement",
-   "helicopter",
-   "northsea"
-  ]
- },
- {
-  "file": "watch-ad9c40.mp3",
-  "scenes": [
-   "watch",
-   "test",
-   "wheeler"
-  ]
- },
- {
-  "file": "bladder-35f3e4.mp3",
-  "scenes": [
-   "bladder",
-   "pipes",
-   "why",
-   "praise"
-  ]
- },
- {
-  "file": "call-546428.mp3",
-  "scenes": [
-   "call",
-   "thirtysix",
-   "ninetwenty",
-   "bridge"
-  ]
- },
- {
-  "file": "curtis-d0de14.mp3",
-  "scenes": [
-   "curtis",
-   "shut",
-   "dark",
-   "stay",
-   "boats"
-  ]
- },
- {
-  "file": "madeit-1c678f.mp3",
-  "scenes": [
-   "madeit",
-   "shore",
-   "phone",
-   "eleven",
-   "walls"
-  ]
- },
- {
-  "file": "oil-b33e98.mp3",
-  "scenes": [
-   "oil",
-   "report",
-   "fair",
-   "trial"
-  ]
- },
- {
-  "file": "after-80cc77.mp3",
-  "scenes": [
-   "after",
-   "brothers",
-   "last"
-  ]
- }
+ {"file": "open-a6be40.mp3", "scenes": ["open", "ezell", "rig", "well"]},
+ {"file": "clock-2447c7.mp3", "scenes": ["clock", "cement", "helicopter", "northsea"]},
+ {"file": "watch-ad9c40.mp3", "scenes": ["watch", "test", "wheeler"]},
+ {"file": "bladder-35f3e4.mp3", "scenes": ["bladder", "pipes", "why", "praise"]},
+ {"file": "call-546428.mp3", "scenes": ["call", "thirtysix", "ninetwenty", "bridge"]},
+ {"file": "curtis-d0de14.mp3", "scenes": ["curtis", "shut", "dark", "stay", "boats"]},
+ {"file": "madeit-1c678f.mp3", "scenes": ["madeit", "shore", "phone", "eleven", "walls"]},
+ {"file": "oil-b33e98.mp3", "scenes": ["oil", "report", "fair", "trial"]},
+ {"file": "after-80cc77.mp3", "scenes": ["after", "brothers", "last"]}
 ]
