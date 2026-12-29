@@ -158,8 +158,9 @@ def listen(ep_dir):
     for t in json.loads((D / "takes.json").read_text()):
         p = D / t["file"]; mark = f"{p.stat().st_size}"
         if C.get(t["file"], {}).get("size") == mark: continue
-        M = M or WhisperModel("small.en", device="cpu", compute_type="int8"); seg, _ = M.transcribe(str(p), beam_size=3, condition_on_previous_text=False, vad_filter=True); seg = list(seg); text = " ".join(l["text"] for i in t["scenes"] for l in by[i]["lines"] if l["text"]); e, where = compare(text, " ".join(q.text for q in seg))
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout; x = np.frombuffer(raw, np.float32); hz = []
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout; x = np.frombuffer(raw, np.float32).copy()  # ffmpeg opens the file, so a new version of the listener's own reader cannot stop a film
+        M = M or WhisperModel("small.en", device="cpu", compute_type="int8"); seg, _ = M.transcribe(x, beam_size=3, condition_on_previous_text=False, vad_filter=True); seg = list(seg); text = " ".join(l["text"] for i in t["scenes"] for l in by[i]["lines"] if l["text"]); e, where = compare(text, " ".join(q.text for q in seg))
+        hz = []
         for q in seg:
             y = x[int(q.start * 16000):int(q.end * 16000)]; h = [pitch(y[i:i + 1024]) for i in range(0, len(y) - 1024, 1600)]; h = [v for v in h if v]; hz.append((q.start, float(np.median(h)) if len(h) > 4 else 0, q.text.strip()))
         mid = float(np.median([h for _, h, _ in hz if h] or [0])); jump = [f"at {s:.0f}s the voice jumps to another pitch: \"{w[:60]}\"" for s, h, w in hz if mid and h > 1.55 * mid]

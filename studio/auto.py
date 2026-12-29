@@ -288,6 +288,8 @@ def choose(ep, F, O):
         d = next(iter(F.glob(f"**/{w}.json")), None)
         for k, L in (rd(d) if d else {}).items(): C.setdefault(k, []).extend(dict(c, file=str(d.parent / "im" / c["im"]), w=w) for c in L)
     if any(not q["swap"].isdigit() for q in Q) and not next(iter(F.glob("**/stock.json")), None): raise SystemExit("STOPPED: the search for stock clips did not come back, so nothing was decided. Start the film again.")
+    since = int(os.getenv("SINCE") or meta.get("since") or 0)  # "since: 2000" at the top of film.txt: a story of today never shows old films
+    late = lambda c: not since or c["w"] == "stock" or (c["w"] == "real" and (c["id"].startswith("ph:") or all(int(y) >= since for y in re.findall(r"(?:19|20)\d\d", c.get("key", "") + " " + c.get("credit", ""))))); more = {}
     before = rd(F / "before.json")  # the choice sheet of the last run, for "open.2.1: 3" in swap.txt
     used = {}; last = {}; tag = lambda c: f"{c['id']}@{int(c['t'] // 4)}" if c["id"][:2] in ("ia", "fm") else c["id"]
     for i, q in enumerate(ALL):  # pictures that are fixed already count too
@@ -309,7 +311,7 @@ def choose(ep, F, O):
     for q in Q:
         L = []
         for c in C.get(q["key"], []):
-            if c.get("lum", .3) < .085: continue
+            if c.get("lum", .3) < .085 or not late(c): continue
             big = [z for z in fc(c) if z[2] > .15]; cap = c.get("title", "") + " " + c.get("about", ""); c["face"] = bool(big); named = [n for n in q["names"] if shows(n, cap)] if c["w"] == "real" else []
             if q["name"] and c["w"] == "real" and big and q["name"] not in named: continue
             if big and c["w"] != "real" and (q["names"] or q["near"]): continue  # never a stock face beside a real name
@@ -319,8 +321,8 @@ def choose(ep, F, O):
         for c in L:
             if tag(c) in one or (c["w"] == "real" and any(near2(same(c), same(z)) for z in top if z["w"] == "real")): continue
             one.add(tag(c)); top.append(c)
-        w = [c for c in top if c["w"] == "real"][:4 if q["k"] == "r" else 2]; rest = [c for c in top if c not in w]; k = 6 - min(len(w), 6); st = [c for c in rest if c["w"] == "stock"][:max(2, k - 2)]; od = [c for c in rest if c["w"] == "old"][:k - len(st)]; L = (w + st + od)[:6] if q["k"] != "old" else (w + od + st)[:6]; L.sort(key=lambda c: -c["rank"]); todo.append((q, L))
-    say = judge(meta.get("topic") or meta.get("title", ""), [z for z in todo if z[1] and not z[0]["swap"].isdigit()], O); sheets = {}; gone = 0; done = 0; shown = []
+        w = [c for c in top if c["w"] == "real"][:4 if q["k"] == "r" else 2]; rest = [c for c in top if c not in w]; k = 6 - min(len(w), 6); st = [c for c in rest if c["w"] == "stock"][:k if since else max(2, k - 2)]; od = [c for c in rest if c["w"] == "old"][:k - len(st)]; L = (w + st + od)[:6] if q["k"] != "old" else (w + od + st)[:6]; L.sort(key=lambda c: -c["rank"]); todo.append((q, L)); more[q["key"]] = top
+    say = judge(meta.get("topic") or meta.get("title", ""), [z for z in todo if z[1] and not z[0]["swap"].isdigit()], O); sheets = {}; left = []; gone = 0; done = 0; shown = []
     def flag(q, why, how=2): flags.append(dict(key=q["key"], say=q["say"][:90], why=why, how=how))
     for q, L in todo:
         num = q["swap"].isdigit(); L = [dict(c, file="", w=c.get("w", "stock")) for c in before.get(q["key"], [])] if num else L; fits, sure, sees = say.get(q["key"], (None, 0, "")); need = q["sec"] + .6
@@ -344,7 +346,7 @@ def choose(ep, F, O):
                 if c.get("face") and (q["names"] or q["near"]) or used.get(tag(c), 0) >= 2 or (c["id"].startswith("ph:") and not c["url"]) or (c["id"][:2] != "ph" and not steady(c, need)): continue
                 got = [c]; flag(q, f"No picture really showed \"{q['a'][0]}\". The nearest one was used.", 3); break
         if not got:
-            P["auto"][q["key"]] = dict(h=q["h"], k="gone", a=[]); gone += 1; flag(q, (f"The clips for \"{q['a'][0]}\" were too short or too dark" if unfit else f"No picture fitted \"{q['name'] or q['a'][0]}\"") + ", so the one before it stays on screen." + (" Nobody's caption proved the person." if q["name"] else ""), 2 if gone < 3 else 3); sheets[q["key"]] = L; continue
+            P["auto"][q["key"]] = dict(h=q["h"], k="gone", a=[]); gone += 1; flag(q, (f"The clips for \"{q['a'][0]}\" were too short or too dark" if unfit else f"No picture fitted \"{q['name'] or q['a'][0]}\"") + ", so the one before it stays on screen." + (" Nobody's caption proved the person." if q["name"] else ""), 2 if gone < 3 else 3); L = L + [c for c in more.get(q["key"], []) if c not in L][:12 - len(L)]; sheets[q["key"]] = L; left.append((q, L)); continue
         gone = 0; c = got[0]; done += 1; face = fc(c) if c["file"] else []; big = max(face, key=lambda z: z[2], default=None)
         for z in got: t = z.get("_tag") or tag(z); used[t] = used.get(t, 0) + 1; last[t] = q["n"]
         if c["id"].startswith("ph:"):
@@ -356,6 +358,7 @@ def choose(ep, F, O):
         if q["name"] and c["w"] == "real" and big and len([z for z in face if z[2] > .12]) > 1: flag(q, f"Is {q['name']} easy to recognise here? There are several people in the picture. Its caption: {(c.get('about') or c['title'])[:140]}", 1)
         if q["name"] and not shows(q["name"], c.get("title", "") + " " + c.get("about", "")): flag(q, f"There was no photo proven to be {q['name']}. A neutral picture is there instead.", 2)
         sheets[q["key"]] = L
+    for i in range(0, len(left), 8): board(left[i:i + 8], O / f"left-{i // 8 + 1:02}.jpg", 8)  # what still has no picture, with more to choose from: write "KEY: NUMBER" in swap.txt
     H = rd(ep / "sounds.json") or {"foley": {}, "pool": {}}; d = next(iter(F.glob("**/sounds.json")), None); N = rd(d) if d else {}; cl = lambda z: {k: z[k] for k in ("id", "title", "url", "maker", "license")}; quiet = []
     for k, L in N.get("foley", {}).items():
         ask = set(re.findall(r"[a-z]{3,}", k.lower())); own = lambda z: len(ask & set(re.findall(r"[a-z]{3,}", z["title"].lower()))) > 0; loud = lambda z: bool(re.search(r"explo|gun|scream|blast|spell|laser|game", z["title"].lower()) and not re.search(r"explo|gun|scream|blast", k.lower())); L = sorted(L, key=lambda z: -(z["score"] + .1 * own(z) - .25 * loud(z)))
