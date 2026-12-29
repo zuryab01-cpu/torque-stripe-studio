@@ -1,0 +1,617 @@
+setup: ready
+[voice] 16 parts by Vincent, all there
+[hear] open-8f8cfc.mp3: 162s, 460 words, 171 a minute, every word found: True, longest pauses: [(0.9, 'paper / tonight', 30), (0.8, 'gap / faster', 155), (0.7, 'rockets / so', 75), (0.7, 'paper / because', 15)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Allan McDonald",
+      "how_it_sounds": "Allan McDonald"
+    },
+    {
+      "name": "Morton Thiokol",
+      "how_it_sounds": "Morton Thiokol"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration is captivating, emotionally grounded, and effectively builds tension.",
+  "usable": true
+}
+[hear] history-744908.mp3: 110s, 285 words, 155 a minute, every word found: True, longest pauses: [(0.7, 'standing / so', 92), (0.6, 'flies / after', 58), (0.5, 'again / completely', 43), (0.5, 'inside / and', 67)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [], "names": [{"name": "NASA", "how_it_sounds": "nasa"}], "glitches": [{"time": "00:58", "what": "a different voice"}], "acting": "The narrator's voice has a compelling, storytelling cadence that draws the listener in, making the historical account feel immediate and cautionary.", "usable": true}
+[hear] cold-b79c7a.mp3: 158s, 417 words, 159 a minute, every word found: True, longest pauses: [(1.0, "black / that's", 43), (0.6, 'week / the', 8), (0.6, 'opened / and', 20), (0.6, 'numbers / between', 33)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:25",
+        "script": "Roger Boisjoly",
+        "heard": "Roger Bojole"
+      },
+      {
+        "time": "01:38",
+        "script": "It is my honest, and very real, fear.",
+        "heard": "It is my honest, and very real fear."
+      }
+    ],
+    "names": [
+      {
+        "name": "Ellison Onizuka",
+        "how_it_sounds": "Ellison Onizuka"
+      },
+      {
+        "name": "Roger Boisjoly",
+        "how_it_sounds": "Roger Bojole"
+      },
+      {
+        "name": "Bob Ebeling",
+        "how_it_sounds": "Bob Ebeling"
+      },
+      {
+        "name": "Allan McDonald",
+        "how_it_sounds": "Allan McDonald"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers the story with a somber and engaging tone that effectively conveys the gravity of the events.",
+    "usable": true
+  }
+]
+[hear] christa-efc6aa.mp3: 97s, 263 words, 162 a minute, every word found: True, longest pauses: [(0.8, 'this / i', 93), (0.5, 'born / and', 26), (0.5, 'future / i', 95), (0.5, 'children / one', 12)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [{"time": "0:36", "script": "body", "heard": "body,"}, {"time": "0:43", "script": "and she trains.", "heard": "and she trains."}, {"time": "0:56", "script": "live,", "heard": "live"}, {"time": "1:22", "script": "ship,", "heard": "ship"}], "names": [{"name": "Christa McAuliffe", "how_it_sounds": "Krisa Mc-Auliff"}, {"name": "Barbara Morgan", "how_it_sounds": "Barbara Morgan"}], "glitches": [], "acting": "The narrator delivers the inspirational and historical text with genuine warmth, reverence, and a steady, engaging pace.", "usable": true}
+[hear] crew-8ee82f.mp3: 120s, 317 words, 159 a minute, every word found: True, longest pauses: [(0.9, 'turn / they', 111), (0.8, "down / i'll", 86), (0.6, 'once / michael', 19), (0.6, 'space / judith', 36)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "0:58",
+      "script": "signed a ball for him",
+      "heard": "signed a ball for him. He's taking it to space."
+    }
+  ],
+  "names": [
+    {
+      "name": "Dick Scobee",
+      "how_it_sounds": "Dick Scobee"
+    },
+    {
+      "name": "Michael Smith",
+      "how_it_sounds": "Michael Smith"
+    },
+    {
+      "name": "Judith Resnik",
+      "how_it_sounds": "Judith Resnik"
+    },
+    {
+      "name": "Ellison Onizuka",
+      "how_it_sounds": "Ellison Onizuka"
+    },
+    {
+      "name": "Ronald McNair",
+      "how_it_sounds": "Ronald McNair"
+    },
+    {
+      "name": "Gregory Jarvis",
+      "how_it_sounds": "Gregory Jarvis"
+    }
+  ],
+  "glitches": [
+    {
+      "time": "0:59",
+      "what": "a sudden pause"
+    }
+  ],
+  "acting": "The narrator delivers the story with a somber and respectful tone, effectively conveying the gravity of the events.",
+  "usable": true
+}
+[hear] schedule-4916f8.mp3: 125s, 332 words, 159 a minute, every word found: True, longest pauses: [(0.7, 'decision / so', 106), (0.6, 'late / it', 20), (0.6, 'second / then', 23), (0.5, 'fifty / he', 81)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [], "names": [{"name": "NASA", "how_it_sounds": "NASA"}, {"name": "Christa", "how_it_sounds": "Christa"}, {"name": "Bob Ebeling", "how_it_sounds": "Bob Ebeling"}, {"name": "Roger", "how_it_sounds": "Roger"}, {"name": "Allan McDonald", "how_it_sounds": "Allan McDonald"}, {"name": "Bob Lund", "how_it_sounds": "Bob Lund"}, {"name": "Lund", "how_it_sounds": "Lund"}, {"name": "McDonald", "how_it_sounds": "McDonald"}, {"name": "Bob", "how_it_sounds": "Bob"}], "glitches": [], "acting": "The narrator delivers a dramatic and emotional performance that captures the tension and gravity of the historic event.", "usable": true}
+[hear] call-209204.mp3: 153s, 428 words, 168 a minute, every word found: True, longest pauses: [(0.9, 'brick / he', 36), (0.7, 'hand / roger', 20), (0.6, 'nine / but', 45), (0.6, 'one / nobody', 59)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Roger",
+      "how_it_sounds": "correct"
+    },
+    {
+      "name": "Bob Lund",
+      "how_it_sounds": "correct"
+    },
+    {
+      "name": "George Hardy",
+      "how_it_sounds": "correct"
+    },
+    {
+      "name": "Larry Mulloy",
+      "how_it_sounds": "correct"
+    },
+    {
+      "name": "Thiokol",
+      "how_it_sounds": "correct"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the dramatic historical account with a tense, engaging pace that effectively builds the tension of the fateful teleconference.",
+  "usable": true
+}
+[hear] hats-6fb47f.mp3: 172s, 472 words, 165 a minute, every word found: True, longest pauses: [(0.7, 'night / for', 63), (0.7, 'is / i', 111), (0.6, 'safe / that', 68), (0.6, 'stops / so', 18)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-flash-lite-latest {
+  "missing_or_changed_words": [
+    {
+      "time": "01:14-01:19",
+      "script": "The sound comes back on. And Joe Kilminster, for the company, reads a new list.",
+      "heard": "The sound comes back on and Joe Kilminster for the company reads a new list."
+    },
+    {
+      "time": "01:21-01:23",
+      "script": "The data isn't clear. Launch.",
+      "heard": "The data isn't clear. Launch."
+    }
+  ],
+  "names": [
+    {
+      "name": "Arnie Thompson",
+      "how_it_sounds": "Arnie Thompson"
+    },
+    {
+      "name": "Roger",
+      "how_it_sounds": "Roger"
+    },
+    {
+      "name": "Jerry Mason",
+      "how_it_sounds": "Jerry Mason"
+    },
+    {
+      "name": "Bob Lund",
+      "how_it_sounds": "Bob Lund"
+    },
+    {
+      "name": "Joe Kilminster",
+      "how_it_sounds": "Joe Kilminster"
+    },
+    {
+      "name": "Allan McDonald",
+      "how_it_sounds": "Allan McDonald"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a dramatic, slow-paced performance with a serious tone, effectively building tension throughout the story.",
+  "usable": true
+}
+[hear] night-9ebf0d.mp3: 133s, 384 words, 173 a minute, every word found: True, longest pauses: [(0.6, 'bottom / eight', 49), (0.6, "says / i'll", 101), (0.6, 'it / look', 63), (0.5, 'up / in', 8)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:49",
+      "script": "hate",
+      "heard": "eight"
+    }
+  ],
+  "names": [
+    {
+      "name": "Bob Ebeling",
+      "how_it_sounds": "Bob Ebeling"
+    },
+    {
+      "name": "Darlene",
+      "how_it_sounds": "Darlene"
+    },
+    {
+      "name": "Johnny Corlew",
+      "how_it_sounds": "Johnny Corlew"
+    },
+    {
+      "name": "Scobee",
+      "how_it_sounds": "Scobee"
+    },
+    {
+      "name": "Christa",
+      "how_it_sounds": "Christa"
+    },
+    {
+      "name": "Leslie",
+      "how_it_sounds": "Leslie"
+    },
+    {
+      "name": "Challenger",
+      "how_it_sounds": "Challenger"
+    },
+    {
+      "name": "Roger",
+      "how_it_sounds": "Roger"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a poignant and emotional performance that captures the mounting dread of the tragic event.",
+  "usable": true
+}
+[hear] watching-d6e8a4.mp3: 153s, 391 words, 154 a minute, every word found: True, longest pauses: [(0.8, 'there / black', 90), (0.7, "godspeed / it's", 56), (0.7, 'shaking / now', 84), (0.7, 'says / oh', 72)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Christa",
+      "how_it_sounds": "Chri-sta"
+    },
+    {
+      "name": "June Scobee",
+      "how_it_sounds": "June Sco-bee"
+    },
+    {
+      "name": "Utah",
+      "how_it_sounds": "U-tah"
+    },
+    {
+      "name": "Roger",
+      "how_it_sounds": "Ro-ger"
+    },
+    {
+      "name": "Bob",
+      "how_it_sounds": "Bob"
+    },
+    {
+      "name": "Dick Scobee",
+      "how_it_sounds": "Dick Sco-bee"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a poignant and emotionally heavy performance, effectively capturing the tension and sorrow of the historical event.",
+  "usable": true
+}
+[hear] silence-91d526.mp3: 148s, 375 words, 152 a minute, every word found: True, longest pauses: [(1.0, 'grass / and', 64), (0.6, 'happened / in', 49), (0.6, 'anything / then', 3), (0.6, 'months / and', 97)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "Christa",
+      "how_it_sounds": "Chri-sta"
+    },
+    {
+      "name": "Bob",
+      "how_it_sounds": "Bob"
+    },
+    {
+      "name": "Roger",
+      "how_it_sounds": "Ro-ger"
+    },
+    {
+      "name": "Dick Scobee",
+      "how_it_sounds": "Dick Sco-bee"
+    },
+    {
+      "name": "Michael Smith",
+      "how_it_sounds": "Mi-chael Smith"
+    },
+    {
+      "name": "Judith Resnik",
+      "how_it_sounds": "Ju-dith Res-nik"
+    },
+    {
+      "name": "Ellison Onizuka",
+      "how_it_sounds": "El-li-son O-ni-zu-ka"
+    },
+    {
+      "name": "Ronald McNair",
+      "how_it_sounds": "Ro-nald Mc-Nair"
+    },
+    {
+      "name": "Gregory Jarvis",
+      "how_it_sounds": "Gre-go-ry Jar-vis"
+    },
+    {
+      "name": "Christa McAuliffe",
+      "how_it_sounds": "Chri-sta Mc-Au-liffe"
+    },
+    {
+      "name": "Allan McDonald",
+      "how_it_sounds": "Al-lan Mc-Do-nald"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the tragic historical event with a solemn, engaging tone that feels deeply respectful and empathetic.",
+  "usable": true
+}
+[hear] hearing-c3caa1.mp3: 93s, 268 words, 174 a minute, every word found: True, longest pauses: [(0.7, 'it / and', 74), (0.6, 'launch / you', 62), (0.6, 'space / on', 16), (0.5, 'answer / four', 29)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [], "names": [{"name": "William Rogers", "how_it_sounds": "William Rogers"}, {"name": "Neil Armstrong", "how_it_sounds": "Neil Armstrong"}, {"name": "Sally Ride", "how_it_sounds": "Sally Ride"}, {"name": "Allan McDonald", "how_it_sounds": "Allan McDonald"}, {"name": "Larry Mulloy", "how_it_sounds": "Larry Mulloy"}, {"name": "NASA", "how_it_sounds": "NASA"}], "glitches": [], "acting": "The narrator delivers a dramatic and engaging performance that effectively builds tension.", "usable": true}
+[hear] icewater-cc2b2b.mp3: 159s, 460 words, 174 a minute, every word found: True, longest pauses: [(0.9, 'idea / but', 37), (0.7, 'know / one', 55), (0.7, 'waits / then', 21), (0.7, 'off / i', 113)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:30",
+      "script": "problems",
+      "heard": "problem"
+    },
+    {
+      "time": "00:52",
+      "script": "our problem",
+      "heard": "our problem?"
+    },
+    {
+      "time": "01:05",
+      "script": "him",
+      "heard": "his"
+    },
+    {
+      "time": "01:31",
+      "script": "had said",
+      "heard": "said"
+    },
+    {
+      "time": "01:39",
+      "script": "phone call",
+      "heard": "phone"
+    },
+    {
+      "time": "02:18",
+      "script": "shuttle will be lost",
+      "heard": "shuttle will be lost?"
+    }
+  ],
+  "names": [
+    {
+      "name": "Richard Feynman",
+      "how_it_sounds": "rich-erd fyn-man"
+    },
+    {
+      "name": "Sally Ride",
+      "how_it_sounds": "sa-lee ride"
+    },
+    {
+      "name": "Rogers",
+      "how_it_sounds": "ra-jers"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration was expressive and captured the emotion of the text well.",
+  "usable": true
+}
+[hear] price-0d9937.mp3: 153s, 451 words, 177 a minute, every word found: True, longest pauses: [(0.6, 'room / so', 68), (0.5, 'it / but', 58), (0.5, 'cold / and', 94), (0.5, 'boosters / sixty', 104)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [], "names": [{"name": "Allan McDonald", "how_it_sounds": "Alan McDonald"}, {"name": "Roger", "how_it_sounds": "Roger"}, {"name": "Larry Mulloy", "how_it_sounds": "Larry Mulloy"}, {"name": "Bob Lund", "how_it_sounds": "Bob Lund"}], "glitches": [], "acting": "The narrator delivers the story with empathy, tension, and a powerful emotional weight that fits the tragic history.", "usable": true}
+[hear] bob-62dec2.mp3: 154s, 422 words, 165 a minute, every word found: True, longest pauses: [(1.1, 'me / you', 46), (0.8, 'it / but', 23), (0.7, 'challenger / and', 78), (0.6, 'you / even', 124)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:03",
+        "script": "The one who wrote help.",
+        "heard": "The one who wrote help,"
+      },
+      {
+        "time": "00:04",
+        "script": "The one who cried.",
+        "heard": "the one who cried."
+      },
+      {
+        "time": "00:06",
+        "script": "He left the company soon after.",
+        "heard": "He left the company soon after,"
+      },
+      {
+        "time": "00:08",
+        "script": "And near his house, there was a place for wild birds that a flood had destroyed.",
+        "heard": "and near his house, there was a place for wild birds that a flood had destroyed,"
+      },
+      {
+        "time": "00:12",
+        "script": "And Bob loved ducks.",
+        "heard": "and Bob loved ducks."
+      },
+      {
+        "time": "00:14",
+        "script": "So he went there, and he started to repair it.",
+        "heard": "So he went there, and he started to repair it"
+      },
+      {
+        "time": "00:17",
+        "script": "For twenty-two years. For free.",
+        "heard": "for twenty-two years, for free."
+      },
+      {
+        "time": "00:20",
+        "script": "The president of the United States gave him an award for it.",
+        "heard": "The president of the United States gave him an award for it."
+      },
+      {
+        "time": "00:24",
+        "script": "But at home, at night, he was still in that room.",
+        "heard": "But at home, at night, he was still in that room."
+      },
+      {
+        "time": "00:28",
+        "script": "Thirty years after Challenger, a reporter knocks on his door again.",
+        "heard": "Thirty years after Challenger, a reporter knocks on his door again."
+      },
+      {
+        "time": "00:32",
+        "script": "Bob is eighty-nine. He can hardly see anymore.",
+        "heard": "Bob is eighty-nine. He can hardly see anymore."
+      },
+      {
+        "time": "00:36",
+        "script": "And he says that God made a mistake that night.",
+        "heard": "And he says that God made a mistake that night."
+      },
+      {
+        "time": "00:39",
+        "script": "He shouldn't have picked me for that job.",
+        "heard": "He shouldn't have picked me for that job."
+      },
+      {
+        "time": "00:42",
+        "script": "When I talk to him, I'm going to ask him: why me? You picked a loser.",
+        "heard": "When I talk to him, I'm going to ask him, why me? You picked a loser."
+      },
+      {
+        "time": "00:46",
+        "script": "You picked a loser.",
+        "heard": "You picked a loser."
+      },
+      {
+        "time": "00:48",
+        "script": "And people hear it, on the radio.",
+        "heard": "And people hear it on the radio."
+      },
+      {
+        "time": "00:51",
+        "script": "In North Carolina, an engineer called Jim Sides is sitting in his car, in a parking lot.",
+        "heard": "In North Carolina, an engineer called Jim Sides is sitting in his car in a parking lot,"
+      },
+      {
+        "time": "00:58",
+        "script": "And he cries. And then he goes, and he writes him a letter.",
+        "heard": "and he cries, and then he goes, and he writes him a letter."
+      },
+      {
+        "time": "01:03",
+        "script": "And he's not the only one.",
+        "heard": "And he's not the only one."
+      },
+      {
+        "time": "01:05",
+        "script": "Hundreds of letters come. Bob can't read them.",
+        "heard": "Hundreds of letters come. Bob can't read them."
+      },
+      {
+        "time": "01:08",
+        "script": "So his daughter Kathy sits with him at the kitchen table, and she reads them out, one by one.",
+        "heard": "So his daughter Kathy sits with him at the kitchen table, and she reads them out, one by one."
+      },
+      {
+        "time": "01:14",
+        "script": "You are not a loser, somebody wrote. You are a challenger.",
+        "heard": "You are not a loser, somebody wrote. You are a challenger."
+      },
+      {
+        "time": "01:19",
+        "script": "And he puts his hand on his heart. And he says: I still have that guilt. Right here.",
+        "heard": "And he puts his hand on his heart, and he says, I still have that guilt, right here."
+      },
+      {
+        "time": "01:25",
+        "script": "You're not NASA, he says. You're not my company. I never heard from any of them.",
+        "heard": "You're not NASA, he says. You're not my company. I never heard from any of them."
+      },
+      {
+        "time": "01:31",
+        "script": "And then the phone rings.",
+        "heard": "And then the phone rings."
+      },
+      {
+        "time": "01:32",
+        "script": "It's his old boss. Allan McDonald.",
+        "heard": "It's his old boss, Allan McDonald."
+      },
+      {
+        "time": "01:35",
+        "script": "And he tells him: a loser is somebody who does nothing. And worse than that, he doesn't care.",
+        "heard": "And he tells him, a loser is somebody who does nothing, and worse than that, he doesn't care."
+      },
+      {
+        "time": "01:41",
+        "script": "You did something. And you cared. That's the definition of a winner.",
+        "heard": "You did something, and you cared. That's the definition of a winner."
+      },
+      {
+        "time": "01:47",
+        "script": "And then there's a letter from George Hardy. Remember him? The man from NASA, who was appalled.",
+        "heard": "And then there's a letter from George Hardy. Remember him? The man from NASA who was appalled."
+      },
+      {
+        "time": "01:53",
+        "script": "He's old now, too. And he writes: you and your colleagues did everything that was expected of you. You should not torture yourself. And he ends it with, God bless you.",
+        "heard": "He's old now, too, and he writes, you and your colleagues did everything that was expected of you. You should not torture yourself. And he ends it with, God bless you."
+      },
+      {
+        "time": "02:04",
+        "script": "Even Bob Lund calls. The man with the hats. You did all that you could do, he says.",
+        "heard": "Even Bob Lund calls, the man with the hats. You did all that you could do, he says."
+      },
+      {
+        "time": "02:10",
+        "script": "And at last, NASA writes, too. We have to listen to people like Mr. Ebeling, who have the courage to speak up.",
+        "heard": "And at last, NASA writes, too. We have to listen to people like Mr. Ebeling, who have the courage to speak up."
+      },
+      {
+        "time": "02:18",
+        "script": "And his daughter sees something change. His eyes are brighter. You helped bring my worrisome mind to ease, he tells them all. You have to have an end to everything.",
+        "heard": "And his daughter sees something change. His eyes are brighter. You helped bring my worrisome mind to ease, he tells them all. You have to have an end to everything."
+      },
+      {
+        "time": "02:28",
+        "script": "A few weeks later, he died. And his family says, he was at peace.",
+        "heard": "A few weeks later, he died, and his family says he was at peace."
+      }
+    ],
+    "names": [
+      {
+        "name": "Bob Ebeling",
+        "how_it_sounds": "Bob Ebeling"
+      },
+      {
+        "name": "Kathy",
+        "how_it_sounds": "Kathy"
+      },
+      {
+        "name": "Allan McDonald",
+        "how_it_sounds": "Allan McDonald"
+      },
+      {
+        "name": "George Hardy",
+        "how_it_sounds": "George Hardy"
+      },
+      {
+        "name": "Bob Lund",
+        "how_it_sounds": "Bob Lund"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers the story with a somber, reflective tone that effectively captures the emotional weight of the narrative.",
+    "usable": true
+  }
+]
+[hear] kept-1ff691.mp3: 142s, 403 words, 170 a minute, every word found: True, longest pauses: [(0.7, 'pen / allan', 119), (0.5, 'fails / loss', 68), (0.5, 'too / not', 40), (0.5, 'it / and', 130)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "01:03-01:05",
+      "script": "And there it is. The rubber ring.",
+      "heard": "And there it is, the rubber ring."
+    },
+    {
+      "time": "01:22-01:25",
+      "script": "December seventeenth, nineteen eighty-two.",
+      "heard": "December 17th, 1982."
+    },
+    {
+      "time": "01:34-01:37",
+      "script": "She had never flown yet. Her name was Challenger.",
+      "heard": "She had never flown yet. Her name was Challenger."
+    }
+  ],
+  "names": [
+    {
+      "name": "Barbara Morgan",
+      "how_it_sounds": "bar-buh-ruh mor-guhn"
+    },
+    {
+      "name": "Challenger",
+      "how_it_sounds": "chal-uhn-jur"
+    },
+    {
+      "name": "Christa",
+      "how_it_sounds": "kris-tuh"
+    },
+    {
+      "name": "Allan McDonald",
+      "how_it_sounds": "al-uhn muhk-don-uhld"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivered a compelling and emotional performance, effectively capturing the gravity of the story.",
+  "usable": true
+}
