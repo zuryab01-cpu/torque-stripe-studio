@@ -1,0 +1,27 @@
+   0  falls to zero and stays
+  10  comes back up
+  20  stops at 266
+  30  jumps to 1,262
+  40  climbs to 773
+  50  1,000, 1,200, 1,400
+  62  stays at 1,400
+  72  two pipes
+  84  goes up while pumping
+  96  pumps off, up 246
+ 108  it crept
+ 120  two past nine
+   0  falls to zero and stays
+  10  comes back up
+  20  stops at 266
+  30  jumps to 1,262
+  40  climbs to 773
+  50  1,000, 1,200, 1,400
+  62  stays at 1,400
+  72  two pipes
+  84  goes up while pumping
+  96  pumps off, up 246
+ 108  it crept
+ 120  two past nine
+ready 5569390
+saved
+gauge: ready
