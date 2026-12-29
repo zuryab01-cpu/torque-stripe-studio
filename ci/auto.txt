@@ -1,2 +1,3 @@
 # One line for each film: FOLDER film, or FOLDER pictures. Saving this file starts the lines in it.
+# Dec 29: again, with the chosen pictures
 005-deepwater film

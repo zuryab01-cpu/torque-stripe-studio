@@ -1,0 +1,2 @@
+# FILE FROM TO   (seconds of the recording that fall silent)
+madeit-1c678f.mp3 209.12 210.52   # after "seventeen months old" the voice says two words that are not in the script
