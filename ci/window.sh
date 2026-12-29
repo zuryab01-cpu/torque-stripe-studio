@@ -1,6 +1,6 @@
-# Looks closely at a few seconds of one recording: "window FILE:FROM:TO" (seconds). Prints the loudness of every 40 ms and what is heard there. Keeps no sound.
+# Looks closely at a few seconds of one recording: "window FILE FROM-TO" (seconds). Prints the loudness of every 40 ms and what is heard there. Keeps no sound.
 . ci/setup.sh
-IFS=: read -r F A B <<< "$1"
+F=$1; A=${2%-*}; B=${2#*-}
 pip install -q faster-whisper; mkdir -p /tmp/v; gh release download "$EPISODE-voice" -D /tmp/v --clobber -p "$F.mp3"
 ffmpeg -v error -y -i "/tmp/v/$F.mp3" -ac 1 -ar 16000 -f f32le /tmp/v/x.raw
 A=$A B=$B python -u - <<'P'

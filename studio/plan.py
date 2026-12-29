@@ -23,7 +23,7 @@ def build(ep_dir, work):
     """voice/takes.json says which scenes each recording holds: [{"file": "take1.wav", "scenes": ["open", "bob"]}]"""
     D = Path(ep_dir); work = Path(work); work.mkdir(parents=True, exist_ok=True); meta, S = story.read(D / "film.txt"); by = {s["id"]: s for s in S}; A = {}; story.shots(S)
     for tk in json.loads((D / "voice" / "takes.json").read_text()):
-        x, sr = sf.read(D / "voice" / tk["file"], dtype="float32", always_2d=True); y = voice.polish(x.mean(1), sr); L = [(k, i) for k in tk["scenes"] for i, l in enumerate(by[k]["lines"]) if l["text"]]; w, ok = voice.align(y, " ".join(by[k]["lines"][i]["text"] for k, i in L)); print(f"[plan] {tk['file']}: {len(y) / SR:.0f}s, {len(w)} words, aligned {ok}"); p = 0
+        x, sr = sf.read(D / "voice" / tk["file"], dtype="float32", always_2d=True); y = voice.polish(voice.mend(x.mean(1), sr, D, tk["file"]), sr); L = [(k, i) for k in tk["scenes"] for i, l in enumerate(by[k]["lines"]) if l["text"]]; w, ok = voice.align(y, " ".join(by[k]["lines"][i]["text"] for k, i in L)); print(f"[plan] {tk['file']}: {len(y) / SR:.0f}s, {len(w)} words, aligned {ok}"); p = 0
         for k, i in L: n = len(words(by[k]["lines"][i]["text"])); A[k, i] = (y, w, p, n); p += n
         if p != len(w): raise SystemExit(f"{tk['file']}: {len(w)} words heard, {p} written")
     T = .5; vo = []; W = []; P = []; X = []; Z = []; sc = []; srt = []; mc = -1

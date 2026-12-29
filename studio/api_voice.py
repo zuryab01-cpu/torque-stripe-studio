@@ -158,7 +158,7 @@ def listen(ep_dir):
     for t in json.loads((D / "takes.json").read_text()):
         p = D / t["file"]; mark = f"{p.stat().st_size}"
         if C.get(t["file"], {}).get("size") == mark: continue
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout; x = np.frombuffer(raw, np.float32).copy()  # ffmpeg opens the file, so a new version of the listener's own reader cannot stop a film
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout; x = V.mend(np.frombuffer(raw, np.float32).copy(), 16000, ep, t["file"])  # ffmpeg opens the file, so a new version of the listener's own reader cannot stop a film
         M = M or WhisperModel("small.en", device="cpu", compute_type="int8"); seg, _ = M.transcribe(x, beam_size=3, condition_on_previous_text=False, vad_filter=True); seg = list(seg); text = " ".join(l["text"] for i in t["scenes"] for l in by[i]["lines"] if l["text"]); e, where = compare(text, " ".join(q.text for q in seg))
         hz = []
         for q in seg:

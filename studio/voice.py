@@ -158,6 +158,15 @@ def split(x, sr, texts):
     cuts.append(len(x) / sr); return [(x[int(a * sr):int(b * sr)], round(nx - b1, 2) if nx else 0) for a, b, (_, b1), nx in zip(cuts, cuts[1:], B, [q[0] for q in B[1:]] + [None])]
 
 
+def mend(x, sr, ep_dir, file):
+    """voice-fix.txt beside film.txt: "FILE FROM TO  why". Those seconds of a recording fall silent, for a stray sound the voice made between two sentences. The length stays the same."""
+    f = Path(ep_dir) / "voice-fix.txt"; k = int(.03 * sr)
+    for q in f.read_text().splitlines() if f.exists() else []:
+        q = q.split("#")[0].split()
+        if len(q) > 2 and q[0] == file: a, b = int(float(q[1]) * sr), int(float(q[2]) * sr); x = x.copy(); g = np.zeros(b - a, np.float32); g[:k] = np.linspace(1, 0, k); g[-k:] = np.linspace(0, 1, k); x[a:b] *= g; print(f"[voice] {file}: silent from {q[1]} to {q[2]}")
+    return x
+
+
 def _names(meta): SAY.update(tuple(z.strip() for z in q.split("=", 1)) for q in meta.get("say", "").split(",") if "=" in q)
 
 
