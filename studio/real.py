@@ -1,6 +1,6 @@
 """Places real footage. Every clip in the script names a source from media.json (with its licence) and the word it starts on.
 {"p":"51L-10147","m":"in","on":"icicles"}  a photo, moved in 3D        {"f":"51L","t":181,"on":"ice"}  seconds from a film"""
-import json, subprocess
+import json, subprocess, threading, time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from .config import CACHE, SR
@@ -11,6 +11,7 @@ from . import photo
 VHS = "crop=iw-20:ih-22:8:6,format=yuv444p,gblur=sigma=5:sigmaV=2:planes=6,hqdn3d=2:5:5:8,eq=saturation=0.5:contrast=1.05:gamma=1.0,hue=h=-6,colorbalance=rm=0.03:gm=-0.01:bm=-0.03:gs=-0.02:bs=0.01:rh=0.02:gh=-0.01:bh=-0.02"
 
 
+LINE = {}
 def fetch(m, work):
     """Where the source is on this machine: a local copy if there is one, else download once."""
     for l in (m.get("local"), m["url"]):
@@ -19,9 +20,13 @@ def fetch(m, work):
     p = CACHE / "media" / (m["id"].replace("/", "_") + Path(m["url"].split("?")[0]).suffix.lower()); p.parent.mkdir(parents=True, exist_ok=True)
     if not p.exists():
         print("[real] downloading", m["id"]); t = p.with_suffix(".part")
-        with requests.get(m["url"], stream=True, timeout=120, headers={"User-Agent": "torque-stripe-studio/1.0 (documentary research)"}) as r:
-            r.raise_for_status()
-            with open(t, "wb") as f: [f.write(b) for b in r.iter_content(1 << 20)]
+        for i in range(8):  # one site at a time, and when it says "too many requests", wait as long as it asks
+            with LINE.setdefault(m["url"].split("/")[2], threading.Lock()):
+                with requests.get(m["url"], stream=True, timeout=120, headers={"User-Agent": "torque-stripe-studio/1.0 (documentary research)"}) as r:
+                    if r.status_code in (429, 503) and i < 7: w = r.headers.get("retry-after") or ""; w = min(300, int(w) if w.isdigit() else 20 * (i + 1)) + 3; print("[real] wait", w, m["url"].split("/")[2], flush=True); time.sleep(w); continue
+                    r.raise_for_status()
+                    with open(t, "wb") as f: [f.write(b) for b in r.iter_content(1 << 20)]
+                time.sleep(1.5 if "wikimedia" in m["url"] else 0); break
         t.rename(p)
     return p
 
