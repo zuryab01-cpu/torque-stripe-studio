@@ -71,7 +71,7 @@ LEXICON = {"scobee": "S K OW B IY", "onizuka": "OW N IH Z UW K AH", "resnik": "R
 
 
 G2P = [("tion", "SH AH N"), ("igh", "AY"), ("sch", "SH"), ("tch", "CH"), ("eau", "OW"), ("th", "TH"), ("sh", "SH"), ("ch", "CH"), ("ph", "F"), ("ck", "K"), ("wh", "W"), ("qu", "K W"), ("ng", "NG"), ("ee", "IY"), ("ea", "IY"), ("oo", "UW"), ("ou", "AW"), ("ow", "OW"), ("oa", "OW"), ("ai", "EY"), ("ay", "EY"), ("ei", "AY"), ("ie", "IY"), ("oi", "OY"), ("oy", "OY"), ("au", "AO"), ("aw", "AO"), ("er", "ER"), ("ir", "ER"), ("ur", "ER"), ("ar", "AA R"), ("or", "AO R"), ("x", "K S")]
-ONE = dict(a="AE", b="B", c="K", d="D", e="EH", f="F", g="G", h="HH", i="IH", j="JH", k="K", l="L", m="M", n="N", o="AA", p="P", q="K", r="R", s="S", t="T", u="AH", v="V", w="W", y="IY", z="Z")
+ONE = dict(a="AE", b="B", c="K", d="D", e="EH", f="F", g="G", h="HH", i="IH", j="JH", k="K", l="L", m="M", n="N", o="AA", p="P", q="K", r="R", s="S", t="T", u="AH", v="V", w="W", x="K S", y="IY", z="Z")
 
 
 def guess(w):
@@ -102,7 +102,7 @@ def align(x, text):
         for w, ph in LEXICON.items():
             if not d.lookup_word(w): d.add_word(w, ph, True)
         for w in words:
-            ph = " ".join(d.lookup_word(z) or "" for z in number(w)).strip() if w.isdigit() else guess(w)
+            ph = "" if d.lookup_word(w) else " ".join(d.lookup_word(z) or "" for z in number(w)).strip() if w.isdigit() else guess(w)
             if not d.lookup_word(w) and ph: d.add_word(w, ph, True)
         if all(d.lookup_word(w) for w in words):
             pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-ar", "16000", "-f", "s16le", "-"], input=x.tobytes(), capture_output=True).stdout
