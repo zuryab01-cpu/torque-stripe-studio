@@ -2886,14 +2886,14 @@
 ],
 "crew.6.7": [
 {
-"id": "ia:fc-fc-1474a-e",
-"title": "Mrs. R. Dahlinger and Son John / Havana, Cuba, Harbor, and Panama Canal / Mrs. R. Dahlinger and Children / One Man Airplane / Sulky Driving",
-"page": "https://archive.org/details/fc-fc-1474a-e",
-"url": "https://archive.org/download/fc-fc-1474a-e/fc-fc-1474a-e.mp4",
+"id": "ia:SpecialD1963",
+"title": "Special Delivery",
+"page": "https://archive.org/details/SpecialD1963",
+"url": "https://archive.org/download/SpecialD1963/SpecialD1963.mp4",
 "license": "Public domain",
-"score": 0.3053,
-"t": 327.5,
-"dur": 4.65,
+"score": 0.3243,
+"t": 472.55,
+"dur": 6.2,
 "ok": true
 }
 ],
@@ -3073,14 +3073,14 @@
 ],
 "phone.2.4": [
 {
-"id": "ia:JustImag1947",
-"title": "Just Imagine",
-"page": "https://archive.org/details/JustImag1947",
-"url": "https://archive.org/download/JustImag1947/JustImag1947.mp4",
+"id": "ia:PlaneTal1965",
+"title": "Plane Talk",
+"page": "https://archive.org/details/PlaneTal1965",
+"url": "https://archive.org/download/PlaneTal1965/PlaneTal1965.mp4",
 "license": "Public domain",
-"score": 0.3619,
-"t": 518.5,
-"dur": 11.65,
+"score": 0.3173,
+"t": 605.5,
+"dur": 5.45,
 "ok": true
 }
 ],
@@ -3170,14 +3170,16 @@
 ],
 "call.1.5": [
 {
-"id": "ia:HearandN1958",
-"title": "Hear and Now",
-"page": "https://archive.org/details/HearandN1958",
-"url": "https://archive.org/download/HearandN1958/HearandN1958.mp4",
-"license": "Public domain",
-"score": 0.2554,
-"t": 458.75,
-"dur": 4.6,
+"id": "pb:108946",
+"title": "telephone, rotary-dial, vintage, retro, antique, black, handset, dial, telephone-cord, communication, analog, landline, old-fashioned, nostalgia, close-up, indoor, desk, still-life, low-light, shallow-depth-of-field",
+"page": "https://pixabay.com/videos/id-108946/",
+"small": "https://cdn.pixabay.com/video/2022/02/26/108946-683077028_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/02/26/108946-683077028_large.mp4",
+"maker": "mootlak on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3713,
+"t": 1.2,
+"dur": 14.3,
 "ok": true
 }
 ],
@@ -3446,16 +3448,14 @@
 ],
 "hats.5.4": [
 {
-"id": "pb:212557",
-"title": "hat, sunhat, straw-hat, wide-brimmed-hat, ribbon, bow, fashion, accessory, headwear, hat-display, market, shop, woven, summer, sun-protection, tourism, souvenir, beige, white, brown, close-up, outdoor",
-"page": "https://pixabay.com/videos/id-212557/",
-"small": "https://cdn.pixabay.com/video/2024/05/19/212557_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/05/19/212557_medium.mp4",
-"maker": "Engin_Akyurt on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2995,
-"t": 5.33,
-"dur": 21.3,
+"id": "ia:PlaneTal1965",
+"title": "Plane Talk",
+"page": "https://archive.org/details/PlaneTal1965",
+"url": "https://archive.org/download/PlaneTal1965/PlaneTal1965.mp4",
+"license": "Public domain",
+"score": 0.2947,
+"t": 349.75,
+"dur": 3.0,
 "ok": true
 }
 ],
@@ -3521,16 +3521,16 @@
 ],
 "signature.4.3": [
 {
-"id": "pb:129422",
-"title": "hand, help, partnership, offer, friendship, agreement, negotiations, polite, positive, professional, respect, acquaintance, success, business, support, team, trust, gesture, background, kindness",
-"page": "https://pixabay.com/videos/id-129422/",
-"small": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_large.mp4",
-"maker": "SYG_Anime on Pixabay",
+"id": "pb:131992",
+"title": "ballpoint pen, pen, writing, ink, paper, blank paper, stationery, office, study, education, desk, close-up, shallow depth of field, focus, black, blue, white, horizontal, still life, schoolwork, work tool",
+"page": "https://pixabay.com/videos/id-131992/",
+"small": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_large.mp4",
+"maker": "Dx21 on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2577,
-"t": 2.85,
-"dur": 8.1,
+"score": 0.3639,
+"t": 0.75,
+"dur": 9.0,
 "ok": true
 }
 ],
@@ -4447,6 +4447,34 @@
 "dur": 17.5,
 "ok": true
 }
+],
+"last.7.2": [
+{
+"id": "ia:OfficeEt1950",
+"title": "Office Etiquette",
+"page": "https://archive.org/details/OfficeEt1950",
+"url": "https://archive.org/download/OfficeEt1950/OfficeEt1950.mp4",
+"license": "Public domain",
+"score": 0.3329,
+"t": 146.5,
+"dur": 4.85,
+"ok": true
+}
+],
+"bob.3.3": [
+{
+"id": "mk:49910",
+"title": "face of an intellectual old man playing chess 49910",
+"page": "https://mixkit.co/free-stock-video/face-of-an-intellectual-old-man-playing-chess-49910/",
+"small": "https://assets.mixkit.co/videos/49910/49910-360.mp4",
+"url": "https://assets.mixkit.co/videos/49910/49910-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.2756,
+"t": 5.89,
+"dur": 14.1,
+"ok": true
+}
 ]
 },
 "auto": {
@@ -5260,9 +5288,10 @@
 "h": "33bf4847",
 "k": "s",
 "a": [
-"little boy sitting alone waiting"
+"child legs dangling sitting high",
+"boy sitting feet dangling"
 ],
-"tag": "ia:fc-fc-1474a-e@81"
+"tag": "ia:SpecialD1963@118"
 },
 "crew.7.1": {
 "h": "d8451cdb",
@@ -5423,9 +5452,10 @@
 "h": "b61a9207",
 "k": "s",
 "a": [
-"man talking on old telephone"
+"man holding phone listening serious dark",
+"man on telephone silhouette"
 ],
-"tag": "ia:JustImag1947@129"
+"tag": "ia:PlaneTal1965@151"
 },
 "phone.3.1": {
 "h": "943509d7",
@@ -5494,9 +5524,10 @@
 "h": "a33ca1c2",
 "k": "s",
 "a": [
-"conference phone speaker on table"
+"people listening around phone conference",
+"men sitting around conference table dark"
 ],
-"tag": "ia:HearandN1958@114"
+"tag": "pb:108946"
 },
 "call.1.6": {
 "h": "e3f60d58",
@@ -5839,9 +5870,10 @@
 "h": "6a690f89",
 "k": "s",
 "a": [
-"hat hanging on wall"
+"hat hanging on hook",
+"businessman hat on desk"
 ],
-"tag": "pb:212557"
+"tag": "ia:PlaneTal1965@87"
 },
 "hats.7.1": {
 "h": "2a3c9c29",
@@ -5937,9 +5969,10 @@
 "h": "a8fcd92a",
 "k": "s",
 "a": [
-"stop hand gesture man refusing"
+"man pushing paper away across table",
+"hand pushing document away"
 ],
-"tag": "pb:129422"
+"tag": "pb:131992"
 },
 "signature.5.1": {
 "h": "84eb0224",
@@ -6503,13 +6536,12 @@
 },
 "hearing.2.1": {
 "h": "ed23fdb2",
-"k": "p",
+"k": "f",
 "a": [
-"05pd1675",
-"right",
-".5 .45"
+"return_to_space@409.75",
+".5"
 ],
-"tag": "ph:05pd1675"
+"tag": "fm:return_to_space@102"
 },
 "hearing.2.2": {
 "h": "0f6596e3",
@@ -7215,8 +7247,12 @@
 },
 "bob.3.3": {
 "h": "356fdf52",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"thick glasses on table",
+"old man glasses blurred view"
+],
+"tag": "mk:49910"
 },
 "bob.3.4": {
 "h": "bf1e360b",
@@ -7455,8 +7491,12 @@
 },
 "last.7.2": {
 "h": "73f123b0",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"photos burnt black hands dark",
+"hands holding old photograph"
+],
+"tag": "ia:OfficeEt1950@36"
 },
 "last.7.3": {
 "h": "9cf9b7df",
@@ -7704,12 +7744,6 @@
 "how": 2
 },
 {
-"key": "bob.3.3",
-"say": "He can hardly see anymore. And he says that God made a mistake that night.",
-"why": "No picture fitted \"eyeglasses on table\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "bob.3.4",
 "say": "He shouldn't have picked me for that job. When I talk to him, I'm going to ask him: why me",
 "why": "No picture really showed \"old man praying hands\". The nearest one was used.",
@@ -7737,12 +7771,6 @@
 "key": "last.5.1",
 "say": "And there's a date on it. December seventeenth, nineteen eighty-two. That's more than thre",
 "why": "No picture fitted \"old typewritten document paper\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "last.7.2",
-"say": "One man held up the photos. And one man looked at the line where his name should go.",
-"why": "No picture fitted \"hand holding old photograph\", so the one before it stays on screen.",
 "how": 2
 },
 {

@@ -1,3 +1,4 @@
+# Corrections after looking at every picture. A number takes that picture of the choice sheet.
 open.4.1: 2
 open.4.3: 1
 mcdonald.5.6: 8
@@ -31,7 +32,7 @@ call.1.1: 1
 call.2.3: 8
 call.5.4: 1
 call.7.1: 5
-april.2.3: frustrated man papers desk
+april.2.3: 6
 april.4.1: 7
 april.5.2: 2
 hats.4.1: 3
@@ -84,21 +85,20 @@ history.6.2: glowing ember burning edge black
 history.6.1: flashlight in dark
 schedule.3.4: empty battery charging
 schedule.4.3: looking up at sky clouds passing
-call.3.1: old photographs on table
-cold.3.1: grease on metal machine
+call.3.1: 3
+cold.3.1: 5
 cold.3.2: dirty hands mechanic oil
 april.5.1: old telephone close up
 hats.5.1: worried man thinking hands on face
 hats.5.4: hat hanging on wall
-search.5.1: air tank valve
 hearing.5.4: angry eyes close up man
 icewater.2.1: metal clamp vise
-price.4.2: graffiti spray paint wall
+price.4.2: 1
 bob.3.3: eyeglasses on table
-bob.5.1: pile of old letters envelopes
-winner.4.1: old rotary phone sunlight
+bob.5.1: 1
+winner.4.1: 1
 last.7.2: hand holding old photograph
-open.3.1: man in suit arms crossed
+open.3.1: 6
 open.4.2: family walking together silhouette
 mcdonald.4.3: roaring flames dark background
 mcdonald.7.2: 2
@@ -107,21 +107,21 @@ history.4.3: 3
 history.6.4: 2
 history.7.3: suburban house night windows light
 cold.1.2: frost on grass morning
-cold.2.4: calculator and paper numbers
+cold.2.4: 1
 cold.5.2: thermometer outdoor winter
-christa.1.1: snow covered street small town
+christa.1.1: 3
 cold.6.4: 5
 cold.6.5: 4
 warnings.3.4: 3
 warnings.4.1: 6
-warnings.4.4: man sitting alone dark room
+warnings.4.4: 3
 christa.2.3: 1
 crew.2.3: 2
 crew.6.4: 5
-crew.6.5: boy holding book library
+crew.6.5: 1
 crew.6.7: little boy sitting alone waiting
 crew.7.1: 2
-crew.7.2: 4
+crew.7.2: 2
 schedule.3.3: electric drill drilling metal
 phone.2.1: 2
 phone.2.2: 1
@@ -130,15 +130,15 @@ phone.2.4: man talking on old telephone
 phone.3.1: 3
 phone.3.2: 1
 call.1.5: conference phone speaker on table
-call.2.1: man gesturing with hands while talking meeting
+call.2.1: 5
 call.3.2: 3
 call.4.3: 6
 april.1.2: 2
 april.2.2: 6
-april.3.1: man in suit speaking interview
+april.3.1: 4
 april.3.2: hands turning paper documents
-hats.1.1: empty meeting room table chairs
-hats.2.3: businessman bored looking away
+hats.1.1: 1
+hats.2.3: 5
 hats.3.1: 5
 hats.3.2: black soot charcoal hand
 hats.5.3: hard hat construction helmet
@@ -151,14 +151,14 @@ silence.4.2: 4
 names.1.1: white house washington
 names.4.2: 5
 names.4.3: 6
-search.1.3: scuba diver underwater dark
+search.1.3: 1
 search.2.2: 4
 hearing.2.1: press conference microphones
 hearing.6.2: man standing silhouette window
-hearing.8.1: businessman walking corridor from behind
-icewater.3.1: ice cubes water glass close up
-flawed.2.2: serious man in suit dark
-price.1.2: man carrying box leaving office
+hearing.8.1: 4
+icewater.3.1: 2
+flawed.2.2: 6
+price.1.2: 2
 price.4.1: 1
 price.5.1: 1
 price.5.2: 2
@@ -168,11 +168,13 @@ price.6.2: 3
 discovery.3.3: space shuttle launch
 managers.1.2: 5
 managers.1.3: 1
-managers.2.1: old man looking out window
+managers.2.1: 3
 bob.1.1: 1
-bob.3.1: old man alone dark room
+bob.3.1: 1
 bob.3.4: old man praying hands
-winner.3.1: opening envelope letter
+winner.3.1: 1
 winner.3.3: 2
-last.5.1: old typewritten document paper
+last.5.1: 4
 signature.6.2: 4
+silence.3.3: 6
+phone.5.1: 2

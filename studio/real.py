@@ -23,10 +23,10 @@ def fetch(m, work):
         for i in range(8):  # one site at a time, and when it says "too many requests", wait as long as it asks
             with LINE.setdefault(m["url"].split("/")[2], threading.Lock()):
                 with requests.get(m["url"], stream=True, timeout=120, headers={"User-Agent": "torque-stripe-studio/1.0 (documentary research)"}) as r:
-                    if r.status_code in (429, 503) and i < 4: w = r.headers.get("retry-after") or ""; w = min(300, int(w) if w.isdigit() else 20 * (i + 1)) + 3; print("[real] wait", w, m["url"].split("/")[2], flush=True); time.sleep(w); continue
+                    if r.status_code in (429, 503) and i < 7: w = r.headers.get("retry-after") or ""; w = min(600, int(w) if w.isdigit() else 30 * (i + 1)) + 3; print("[real] wait", w, m["url"].split("/")[2], flush=True); time.sleep(w); continue
                     r.raise_for_status()
                     with open(t, "wb") as f: [f.write(b) for b in r.iter_content(1 << 20)]
-                time.sleep(1.5 if "wikimedia" in m["url"] else 0); break
+                time.sleep(1.5 if "wikimedia" in m["url"] else 4 if "www.nasa.gov" in m["url"] else 0); break
         t.rename(p)
     return p
 
