@@ -4324,18 +4324,6 @@
 "ok": true
 }
 ],
-"danielle.4.1": [
-{
-"id": "ph:Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029",
-"title": "Wheelhouse of Hikawa Maru DSCN7982 20091029.JPG",
-"page": "https://commons.wikimedia.org/wiki/File:Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029.JPG",
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"maker": "Ogiyoshisan",
-"score": 0.362,
-"dur": null,
-"ok": true
-}
-],
 "danielle.6.1": [
 {
 "id": "pb:204741",
@@ -4506,18 +4494,6 @@
 "license": "Public domain (US government)",
 "t": 82.0,
 "dur": 125.0,
-"ok": true
-}
-],
-"noon.7.3": [
-{
-"id": "ph:GSFC_20171208_Archive_e000597",
-"title": "Hurricane Joaquin 9/30/15",
-"page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000597",
-"url": "",
-"maker": "NASA",
-"score": 0.4405,
-"dur": null,
 "ok": true
 }
 ],
@@ -5578,44 +5554,29 @@
 ],
 "riehm.7.1": [
 {
-"id": "mk:234",
-"title": "hand dialing a phone 234",
-"page": "https://mixkit.co/free-stock-video/hand-dialing-a-phone-234/",
-"small": "https://assets.mixkit.co/videos/234/234-360.mp4",
-"url": "https://assets.mixkit.co/videos/234/234-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3553,
-"t": 5.92,
-"dur": 10.2,
-"ok": true
-},
-{
-"id": "pb:9490",
-"title": "mobile, phone, message, man, person, sms, young, happy, lifestyle, smartphone, technology, communication, internet, texting, looking, business, network, wireless, chat, reading",
-"page": "https://pixabay.com/videos/id-9490/",
-"small": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
-"maker": "chayka1270 on Pixabay",
+"id": "pb:230087",
+"title": "landline, telephone, handset, keypad, office-phone, desk, office, communication, call, answering, pickup, hand, document, business, technology, close-up, indoor, gray, dialing, workspace",
+"page": "https://pixabay.com/videos/id-230087/",
+"small": "https://cdn.pixabay.com/video/2024/09/06/230087_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/09/06/230087_large.mp4",
+"maker": "u_bziv55ajln on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2783,
-"t": 4.92,
-"dur": 9.4,
+"score": 0.332,
+"t": 0.44,
+"dur": 5.3,
 "ok": true
 }
 ],
 "riehm.10.1": [
 {
-"id": "pb:224245",
-"title": "compass, solution, problem, direction, navigation, guidance, path, decision, business, concept, success, orientation, needle, north, strategy, problem-solving, 3D-animation, yellow, close-up, rotation",
-"page": "https://pixabay.com/videos/id-224245/",
-"small": "https://cdn.pixabay.com/video/2024/08/01/224245_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/08/01/224245_medium.mp4",
-"maker": "Natures_Embrace on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2636,
-"t": 16.3,
-"dur": 20.0,
+"id": "dv:1010657",
+"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
+"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 6.5,
+"dur": 161.0,
 "ok": true
 }
 ],
@@ -5636,57 +5597,31 @@
 ],
 "email.1.1": [
 {
-"id": "pb:201748",
-"title": "hacker, hood, computer, keyboard, monitor, typing, coding, cybersecurity, cybercrime, data, security, technology, desktop, computer-tower, green-light, dark-room, anonymous, network, surveillance, digital",
-"page": "https://pixabay.com/videos/id-201748/",
-"small": "https://cdn.pixabay.com/video/2024/02/23/201748-916318955_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/02/23/201748-916318955_medium.mp4",
-"maker": "conte_public on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3053,
-"t": 6.01,
-"dur": 24.0,
-"ok": true
-},
-{
-"id": "pb:189987",
-"title": "video editing, workstation, computer, monitor, keyboard, headphone, camera lens, audio equipment, cable, editing suite, post-production, video production, media file, software, control room, studio, desk, technology, digital workflow, dark interior",
-"page": "https://pixabay.com/videos/id-189987/",
-"small": "https://cdn.pixabay.com/video/2023/11/21/189987-887067348_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/11/21/189987-887067348_medium.mp4",
+"id": "pb:26537",
+"title": "video, recording, cinema, camera, technology, monitoring, production, notebook, monitor, internet, computer, screen, laptop, digital, keyboard, pc, editing, media, control, interface",
+"page": "https://pixabay.com/videos/id-26537/",
+"small": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/09/04/26537-357886155_large.mp4",
 "maker": "ninosouza on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.282,
-"t": 5.28,
-"dur": 10.0,
+"score": 0.314,
+"t": 1.52,
+"dur": 18.2,
 "ok": true
 }
 ],
 "alaska.2.1": [
 {
-"id": "pb:329383",
-"title": "sea, waves, nature, landscape, winter, frost, ice, snow, icy, rocks, blue, sky, cold, beach, coast, shore, splash, ocean, movement",
-"page": "https://pixabay.com/videos/id-329383/",
-"small": "https://cdn.pixabay.com/video/2026/01/21/329383_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/01/21/329383_medium.mp4",
-"maker": "TatianaTz on Pixabay",
+"id": "pb:120141",
+"title": "icy shoreline, wave, sea, water, winter, snow, ice, foam, cold, blue, coast, seascape, frozen, nature, tide, slush, ice floe, shore ice, remote, winter landscape",
+"page": "https://pixabay.com/videos/id-120141/",
+"small": "https://cdn.pixabay.com/video/2022/06/12/120141-719686626_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/06/12/120141-719686626_medium.mp4",
+"maker": "sahilstudio on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3376,
-"t": 3.44,
-"dur": 8.3,
-"ok": true
-},
-{
-"id": "pb:205009",
-"title": "ocean, wave, storm, sea, rocky-coast, rock, surf, breaking-wave, sea-spray, sea-foam, whitewater, rough-sea, nature, coastline, surf-zone, coastal-rock, overcast, dramatic, force-of-nature, surf-wave, coastal-landscape",
-"page": "https://pixabay.com/videos/id-205009/",
-"small": "https://cdn.pixabay.com/video/2024/03/21/205009-926015715_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/03/21/205009-926015715_large.mp4",
-"maker": "Stek59 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.332,
-"t": 2.75,
-"dur": 33.0,
+"score": 0.3366,
+"t": 5.23,
+"dur": 7.0,
 "ok": true
 }
 ],
@@ -5707,16 +5642,16 @@
 ],
 "please.1.2": [
 {
-"id": "pb:138499",
-"title": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
-"page": "https://pixabay.com/videos/id-138499/",
-"small": "https://cdn.pixabay.com/video/2022/11/10/138499-769724711_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/11/10/138499-769724711_medium.mp4",
-"maker": "Matthias_Groeneveld on Pixabay",
+"id": "pb:107573",
+"title": "fireplace, room, home, snow, winter, cozy, interior, cabin, ambient, bedroom, night, bed, evening, lamp, warm, relaxing, sheets, blankets, curtains, comfort",
+"page": "https://pixabay.com/videos/id-107573/",
+"small": "https://cdn.pixabay.com/video/2022/02/13/107573-678540733_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/02/13/107573-678540733_medium.mp4",
+"maker": "soundsrelaxing89 on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2557,
-"t": 27.04,
-"dur": 36.1,
+"score": 0.2417,
+"t": 17.42,
+"dur": 29.9,
 "ok": true
 }
 ],
@@ -5780,16 +5715,16 @@
 ],
 "plant.5.1": [
 {
-"id": "pb:205009",
-"title": "ocean, wave, storm, sea, rocky-coast, rock, surf, breaking-wave, sea-spray, sea-foam, whitewater, rough-sea, nature, coastline, surf-zone, coastal-rock, overcast, dramatic, force-of-nature, surf-wave, coastal-landscape",
-"page": "https://pixabay.com/videos/id-205009/",
-"small": "https://cdn.pixabay.com/video/2024/03/21/205009-926015715_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/03/21/205009-926015715_large.mp4",
-"maker": "Stek59 on Pixabay",
+"id": "pb:200244",
+"title": "sea, ocean, waves, storm, thunderstorm, weather, lightning, hurricane, tsunami, cyclone, rain, wind, cloudy, dark, rough, turbulent, nature, intense, marine, stormy",
+"page": "https://pixabay.com/videos/id-200244/",
+"small": "https://cdn.pixabay.com/video/2024/02/12/200244-912370046_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/02/12/200244-912370046_medium.mp4",
+"maker": "harrisonmiller on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3425,
-"t": 13.73,
-"dur": 33.0,
+"score": 0.3424,
+"t": 27.32,
+"dur": 29.8,
 "ok": true
 }
 ],
@@ -5851,21 +5786,6 @@
 "ok": true
 }
 ],
-"threemiles.2.2": [
-{
-"id": "pb:37712",
-"title": "underwater, sea, ocean, water, bubbles, blue, deep, nature, marine, aquatic, diving, bubbling, fluid, serene, calming, immersive, dark, ethereal, peaceful, tranquil",
-"page": "https://pixabay.com/videos/id-37712/",
-"small": "https://cdn.pixabay.com/video/2020/04/30/37712-414754673_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/04/30/37712-414754673_large.mp4",
-"maker": "Relaxing_Guru on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3292,
-"t": 2.23,
-"dur": 26.8,
-"ok": true
-}
-],
 "why.4.3": [
 {
 "id": "mk:40070",
@@ -5913,31 +5833,29 @@
 ],
 "frank.3.1": [
 {
-"id": "pb:30495",
-"title": "Austin, Texas, capitol, state capitol, capitol building, dome, architecture, government, legislature, landmark, historic, neoclassical, exterior, road, tree, lawn, blue sky, sunlight, travel, forward-motion",
-"page": "https://pixabay.com/videos/id-30495/",
-"small": "https://cdn.pixabay.com/video/2019/12/23/30495-381526144_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2019/12/23/30495-381526144_large.mp4",
-"maker": "3632036 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3121,
-"t": 1.3,
-"dur": 12.1,
+"id": "ia:BigTrain1955",
+"title": "Big Trains Rolling",
+"page": "https://archive.org/details/BigTrain1955",
+"url": "https://archive.org/download/BigTrain1955/BigTrain1955.mp4",
+"license": "Public domain",
+"score": 0.3561,
+"t": 1332.5,
+"dur": 4.85,
 "ok": true
 }
 ],
 "frank.3.2": [
 {
-"id": "pb:47177",
-"title": "facade, architecture, building, germany, city, capital, berlin, munich, government, authority, hamburg, frankfurt, houses, landmark, travel, bavaria, arch, stone, castle",
-"page": "https://pixabay.com/videos/id-47177/",
-"small": "https://cdn.pixabay.com/video/2020/08/14/47177-450995665_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/08/14/47177-450995665_large.mp4",
-"maker": "caelan on Pixabay",
+"id": "pb:30506",
+"title": "staircase, interior, architecture, capitol, Austin, Texas, Texas State Capitol, government, landmark, historic, visitor, walking, balustrade, column, window, ornate, wooden, classical, daylight, tourism, grand, government building",
+"page": "https://pixabay.com/videos/id-30506/",
+"small": "https://cdn.pixabay.com/video/2019/12/23/30506-381526162_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/12/23/30506-381526162_large.mp4",
+"maker": "3632036 on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2988,
-"t": 16.08,
-"dur": 27.6,
+"score": 0.2804,
+"t": 8.26,
+"dur": 14.2,
 "ok": true
 }
 ],
@@ -5958,16 +5876,106 @@
 ],
 "lighthouse.4.1": [
 {
-"id": "mk:5044",
-"title": "panorama of a village between hills full of mist 5044",
-"page": "https://mixkit.co/free-stock-video/panorama-of-a-village-between-hills-full-of-mist-5044/",
-"small": "https://assets.mixkit.co/videos/5044/5044-360.mp4",
-"url": "https://assets.mixkit.co/videos/5044/5044-720.mp4",
+"id": "pb:132478",
+"title": "sailboat, boat, mast, vessel, water, estuary, river, shoreline, waterfront, Seixal, Portugal, harbor, beach, cityscape, cloud, sky, summer, sailing, traditional boat, small-sailboat, landscape",
+"page": "https://pixabay.com/videos/id-132478/",
+"small": "https://cdn.pixabay.com/video/2022/09/25/132478-753631583_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/09/25/132478-753631583_large.mp4",
+"maker": "SVVIDEOS on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3128,
+"t": 26.95,
+"dur": 30.8,
+"ok": true
+}
+],
+"danielle.1.3": [
+{
+"id": "mk:44400",
+"title": "waves on the sand of a sunny beach 44400",
+"page": "https://mixkit.co/free-stock-video/waves-on-the-sand-of-a-sunny-beach-44400/",
+"small": "https://assets.mixkit.co/videos/44400/44400-360.mp4",
+"url": "https://assets.mixkit.co/videos/44400/44400-720.mp4",
 "maker": "Mixkit",
 "license": "Mixkit Free License",
-"score": 0.212,
-"t": 8.05,
-"dur": 13.1,
+"score": 0.3496,
+"t": 8.45,
+"dur": 20.3,
+"ok": true
+}
+],
+"crew.3.1": [
+{
+"id": "pb:73613",
+"title": "feet, toes, infant, baby, newborn, cute, barefoot, child, small, soft, tender, delicate, adorable, sleeping, peaceful, tiny, innocence, nurture, family, comfort",
+"page": "https://pixabay.com/videos/id-73613/",
+"small": "https://cdn.pixabay.com/video/2021/05/09/73613-549518954_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/05/09/73613-549518954_large.mp4",
+"maker": "ravinems on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3731,
+"t": 0.56,
+"dur": 6.7,
+"ok": true
+}
+],
+"polite.5.1": [
+{
+"id": "pb:20837",
+"title": "hallway, dark, corridor, dim, mystery, scary, path, hall, old, walls, building, decay, broken, lights, flickering, abandoned, eerie, shadowy, gloomy, claustrophobic",
+"page": "https://pixabay.com/videos/id-20837/",
+"small": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_large.mp4",
+"maker": "harambewashere2016 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3057,
+"t": 5.2,
+"dur": 6.9,
+"ok": true
+}
+],
+"underneath.5.2": [
+{
+"id": "pb:3068",
+"title": "smoke, rising, mist, blue, ethereal, vapor, swirl, dark, atmospheric, motion, ghostly, cloud, wispy, floating, dreamlike, hazy, shadowy, smooth, billowing, soft",
+"page": "https://pixabay.com/videos/id-3068/",
+"small": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2016/05/08/3068-165796695_large.mp4",
+"maker": "TH-DARK-Media on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3054,
+"t": 5.83,
+"dur": 10.0,
+"ok": true
+}
+],
+"clock.1.3": [
+{
+"id": "pb:1360",
+"title": "social, media, smartphone, internet, technology, business, communication, network, mobile, connection, screen, wireless, design, icon, symbol, global, messaging, people, information, email",
+"page": "https://pixabay.com/videos/id-1360/",
+"small": "https://cdn.pixabay.com/video/2015/11/25/1360-147055409_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/11/25/1360-147055409_large.mp4",
+"maker": "Activedia on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2802,
+"t": 18.37,
+"dur": 20.0,
+"ok": true
+}
+],
+"threemiles.9.2": [
+{
+"id": "pb:84006",
+"title": "book, reading, literature, pages, text, learning, knowledge, information, history, vintage, hand, paper, open-book, story, education, fingers, words, novel, reading-material, close-up",
+"page": "https://pixabay.com/videos/id-84006/",
+"small": "https://cdn.pixabay.com/video/2021/08/05/84006-584870923_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/08/05/84006-584870923_large.mp4",
+"maker": "Oliver_GR on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3059,
+"t": 16.52,
+"dur": 18.0,
 "ok": true
 }
 ]
@@ -6184,10 +6192,11 @@
 },
 "danielle.4.1": {
 "h": "cd77575c",
-"k": "s",
+"k": "p",
 "a": [
-"ship bridge interior wheelhouse",
-"ship bridge interior chart table"
+"Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029",
+"in",
+".5 .45"
 ],
 "tag": "ph:Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029"
 },
@@ -7051,10 +7060,11 @@
 },
 "noon.7.3": {
 "h": "5c25249f",
-"k": "s",
+"k": "p",
 "a": [
-"Hurricane Joaquin near the Bahamas satellite",
-"hurricane satellite view clouds"
+"GSFC_20171208_Archive_e000597",
+"in",
+".5 .45"
 ],
 "tag": "ph:GSFC_20171208_Archive_e000597"
 },
@@ -9283,8 +9293,12 @@
 },
 "danielle.1.3": {
 "h": "7523f04c",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"little girl beach",
+"child running beach"
+],
+"tag": "mk:44400"
 },
 "danielle.1.4": {
 "h": "0f825785",
@@ -9306,8 +9320,12 @@
 },
 "crew.3.1": {
 "h": "be179b25",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"newborn baby feet",
+"baby shoes"
+],
+"tag": "pb:73613"
 },
 "captain.1.2": {
 "h": "89f74701",
@@ -9329,8 +9347,13 @@
 },
 "twostorms.4.2": {
 "h": "434c66d5",
-"k": "gone",
-"a": []
+"k": "p",
+"a": [
+"bvs-screen",
+"right",
+".5 .5"
+],
+"tag": "ph:bvs-screen"
 },
 "twostorms.5.1": {
 "h": "25a34f10",
@@ -9357,7 +9380,7 @@
 "hand telephone receiver",
 "landline phone hand"
 ],
-"tag": "mk:234"
+"tag": "pb:230087"
 },
 "riehm.10.1": {
 "h": "8f108fa4",
@@ -9366,7 +9389,7 @@
 "compass needle",
 "ship compass"
 ],
-"tag": "pb:224245"
+"tag": "dv:1010657@1"
 },
 "polite.4.1": {
 "h": "56ed1d0c",
@@ -9379,8 +9402,12 @@
 },
 "polite.5.1": {
 "h": "c6948874",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"closed door dark",
+"door handle dark"
+],
+"tag": "pb:20837"
 },
 "email.1.1": {
 "h": "770b80c7",
@@ -9389,7 +9416,7 @@
 "laptop night desk",
 "laptop dark room"
 ],
-"tag": "pb:201748"
+"tag": "pb:26537"
 },
 "alaska.2.1": {
 "h": "413229b3",
@@ -9398,7 +9425,7 @@
 "winter storm sea",
 "icy sea waves"
 ],
-"tag": "pb:329383"
+"tag": "pb:120141"
 },
 "alaska.9.2": {
 "h": "fc257128",
@@ -9416,7 +9443,7 @@
 "bunk bed",
 "empty bed dark"
 ],
-"tag": "pb:138499"
+"tag": "pb:107573"
 },
 "please.4.1": {
 "h": "1b4c063e",
@@ -9457,17 +9484,25 @@
 "big waves ocean storm",
 "rough sea waves"
 ],
-"tag": "pb:205009"
+"tag": "pb:200244"
 },
 "underneath.5.2": {
 "h": "1cd8f7ab",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"car exhaust",
+"exhaust pipe smoke"
+],
+"tag": "pb:3068"
 },
 "clock.1.3": {
 "h": "ae15965e",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"phone vibrating table",
+"smartphone lying table"
+],
+"tag": "pb:1360"
 },
 "abandon.6.2": {
 "h": "5d8f7df2",
@@ -9498,17 +9533,17 @@
 },
 "threemiles.2.2": {
 "h": "660e45f2",
-"k": "s",
-"a": [
-"dark sea floor",
-"deep ocean floor sand"
-],
-"tag": "pb:37712"
+"k": "gone",
+"a": []
 },
 "threemiles.9.2": {
 "h": "f0f19a34",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"hands old letter",
+"letter paper hands"
+],
+"tag": "pb:84006"
 },
 "why.4.3": {
 "h": "60199156",
@@ -9544,7 +9579,7 @@
 "us capitol washington",
 "capitol building"
 ],
-"tag": "pb:30495"
+"tag": "ia:BigTrain1955"
 },
 "frank.3.2": {
 "h": "b2fd473e",
@@ -9553,7 +9588,7 @@
 "government building columns",
 "washington dc"
 ],
-"tag": "pb:47177"
+"tag": "pb:30506"
 },
 "lighthouse.1.1": {
 "h": "ce2bc3c5",
@@ -9571,7 +9606,7 @@
 "harbor boats morning mist",
 "fishing harbor calm"
 ],
-"tag": "mk:5044"
+"tag": "pb:132478"
 }
 },
 "flags": [
@@ -9612,51 +9647,9 @@
 "how": 1
 },
 {
-"key": "danielle.1.3",
-"say": "On her very first day of kindergarten, her mother remembers, she said it out loud.",
-"why": "No picture fitted \"little girl beach\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "crew.3.1",
-"say": "There's an engineer named Keith Griffin. His wife is at home, and she's expecting twins.",
-"why": "The clips for \"newborn baby feet\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "twostorms.4.2",
-"say": "And the beautiful one is old.",
-"why": "The clips for \"weather map screen\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "polite.5.1",
-"say": "But the captain chose not to listen.",
-"why": "No picture fitted \"closed door dark\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "plant.4.2",
 "say": "The oil is still there. It's just on the wrong side.",
 "why": "No picture fitted \"motor oil pouring\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "underneath.5.2",
-"say": "They have to be open, because of the fumes from the cars. The rules say so. On a normal da",
-"why": "The clips for \"car exhaust\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "clock.1.3",
-"say": "And he gets his voicemail.",
-"why": "No picture fitted \"phone vibrating table\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "threemiles.9.2",
-"say": "Every time that somebody had said it.",
-"why": "No picture fitted \"hands old letter\", so the one before it stays on screen.",
 "how": 2
 },
 {
