@@ -1,0 +1,51 @@
+draft 503908329
+2026-12-30T12:37:14Z
+captions.srt  64455
+check-1.jpg  570111
+check-10.jpg  547573
+check-11.jpg  567649
+check-12.jpg  624519
+check-13.jpg  664687
+check-14.jpg  636032
+check-15.jpg  294610
+check-2.jpg  550626
+check-3.jpg  616874
+check-4.jpg  582051
+check-5.jpg  582066
+check-6.jpg  549772
+check-7.jpg  589858
+check-8.jpg  582767
+check-9.jpg  596145
+film.mp4  1363091120
+spots.jpg  237030
+thumbnail-1.jpg  217035
+thumbnail-2.jpg  257313
+thumbnail-3.jpg  265057
+youtube.txt  4653
+codec_name=h264
+width=1920
+height=1080
+r_frame_rate=30/1
+codec_name=aac
+channels=2
+r_frame_rate=0/0
+duration=2440.600000
+bit_rate=4468052
+== silent for more than 1.8 s
+silence_end: 1894.735625 | silence_duration: 2.037229
+== loudness
+    I:         -14.0 LUFS
+    LRA:         3.0 LU
+    Peak:       -0.9 dBFS
+== black for more than 2.5 s
+black_start:70 black_end:75.5 black_duration:5.5
+black_start:597.833333 black_end:601.5 black_duration:3.666667
+black_start:880.166667 black_end:883.833333 black_duration:3.666667
+black_start:1004.833333 black_end:1008.5 black_duration:3.666667
+black_start:1126.333333 black_end:1128.833333 black_duration:2.5
+black_start:1243.5 black_end:1246.666667 black_duration:3.166667
+black_start:1541.166667 black_end:1545.833333 black_duration:4.666667
+black_start:1551.166667 black_end:1555.666667 black_duration:4.5
+black_start:1605.833333 black_end:1609.166667 black_duration:3.333333
+black_start:1891.5 black_end:1895 black_duration:3.5
+black_start:2427.166667 black_end:2433.166667 black_duration:6
