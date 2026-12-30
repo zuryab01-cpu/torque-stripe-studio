@@ -1,0 +1,48 @@
+draft 504643905
+2026-12-30T23:25:59Z
+captions.srt  64727
+check-1.jpg  608004
+check-10.jpg  591132
+check-11.jpg  625966
+check-12.jpg  574159
+check-13.jpg  645115
+check-14.jpg  634490
+check-15.jpg  602428
+check-16.jpg  86945
+check-2.jpg  621210
+check-3.jpg  668554
+check-4.jpg  607933
+check-5.jpg  675861
+check-6.jpg  585486
+check-7.jpg  566534
+check-8.jpg  604186
+check-9.jpg  573725
+film.mp4  1429179099
+spots.jpg  224013
+thumbnail-1.jpg  188485
+thumbnail-2.jpg  187710
+thumbnail-3.jpg  166431
+youtube.txt  6054
+codec_name=h264
+width=1920
+height=1080
+r_frame_rate=30/1
+codec_name=aac
+channels=2
+r_frame_rate=0/0
+duration=2487.166667
+bit_rate=4596970
+== silent for more than 1.8 s
+silence_end: 1538.268187 | silence_duration: 1.906396
+silence_end: 1940.673583 | silence_duration: 2.633854
+== loudness
+    I:         -14.0 LUFS
+    LRA:         3.2 LU
+    Peak:        0.8 dBFS
+== black for more than 2.5 s
+black_start:1135.166667 black_end:1138.5 black_duration:3.333333
+black_start:1279.666667 black_end:1286.166667 black_duration:6.5
+black_start:1534.333333 black_end:1538.5 black_duration:4.166667
+black_start:1893.666667 black_end:1898.833333 black_duration:5.166667
+black_start:1914.833333 black_end:1925.333333 black_duration:10.5
+black_start:1931 black_end:1941 black_duration:10
