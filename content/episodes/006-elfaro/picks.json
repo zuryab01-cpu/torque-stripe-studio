@@ -58,14 +58,14 @@
 ],
 "open.2.2": [
 {
-"id": "dv:1010654",
-"title": "B-Roll: MV Roy Benavidez: The Bridge",
-"page": "https://www.dvidshub.net/video/1010654/b-roll-mv-roy-benavidez-bridge",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769833/DOD_111769833.mp4",
-"maker": "U.S. Department of War on DVIDS",
-"license": "Public domain (US government)",
-"t": 266.3,
-"dur": 273.0,
+"id": "ia:OnceUpon1956",
+"title": "Once Upon a Honeymoon",
+"page": "https://archive.org/details/OnceUpon1956",
+"url": "https://archive.org/download/OnceUpon1956/OnceUpon1956.mp4",
+"license": "Public domain",
+"score": 0.3695,
+"t": 687.35,
+"dur": 3.6,
 "ok": true
 }
 ],
@@ -387,29 +387,16 @@
 ],
 "danielle.7.1": [
 {
-"id": "mk:51121",
-"title": "a young smiling woman is texting on a mobile phone 51121",
-"page": "https://mixkit.co/free-stock-video/a-young-smiling-woman-is-texting-on-a-mobile-phone-51121/",
-"small": "https://assets.mixkit.co/videos/51121/51121-360.mp4",
-"url": "https://assets.mixkit.co/videos/51121/51121-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.362,
-"t": 1.3,
-"dur": 10.3,
-"ok": true
-},
-{
-"id": "mk:10452",
-"title": "annoyed woman talking on the phone 10452",
-"page": "https://mixkit.co/free-stock-video/annoyed-woman-talking-on-the-phone-10452/",
-"small": "https://assets.mixkit.co/videos/10452/10452-360.mp4",
-"url": "https://assets.mixkit.co/videos/10452/10452-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.324,
-"t": 3.15,
-"dur": 7.0,
+"id": "pb:9490",
+"title": "mobile, phone, message, man, person, sms, young, happy, lifestyle, smartphone, technology, communication, internet, texting, looking, business, network, wireless, chat, reading",
+"page": "https://pixabay.com/videos/id-9490/",
+"small": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+"maker": "chayka1270 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3316,
+"t": 5.51,
+"dur": 9.4,
 "ok": true
 }
 ],
@@ -695,16 +682,16 @@
 ],
 "crew.3.2": [
 {
-"id": "pb:227134",
-"title": "seafood, shrimp, wok, cook, cooking, chef, stir-fry, flame, gas-stove, restaurant-kitchen, steam, frying, ladle, food-preparation, hot, fire, stove, kitchen, pan, cuisine, flame-cooking",
-"page": "https://pixabay.com/videos/id-227134/",
-"small": "https://cdn.pixabay.com/video/2024/08/18/227134_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/08/18/227134_medium.mp4",
+"id": "pb:227131",
+"title": "chicken, fried-chicken, wok, frying, cooking, stir-frying, flame, gas-stove, pan, meat, food, restaurant-kitchen, cook, spatula, steam, sizzling, hot, dinner, poultry, oil, burner-flame",
+"page": "https://pixabay.com/videos/id-227131/",
+"small": "https://cdn.pixabay.com/video/2024/08/18/227131_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/08/18/227131_medium.mp4",
 "maker": "kurt_BID on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3083,
-"t": 6.58,
-"dur": 12.5,
+"score": 0.3028,
+"t": 9.48,
+"dur": 10.3,
 "ok": true
 }
 ],
@@ -796,16 +783,14 @@
 ],
 "captain.1.1": [
 {
-"id": "pb:192667",
-"title": "woman, model, sunset, dress, sky, silhouette, bridge, water, twilight, peaceful, evening, scenic, fashion, outdoors, calm, gown, reflection, clouds, graceful, beautiful",
-"page": "https://pixabay.com/videos/id-192667/",
-"small": "https://cdn.pixabay.com/video/2023/12/10/192667-893427260_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/12/10/192667-893427260_medium.mp4",
-"maker": "Kmeel_com on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.302,
-"t": 6.86,
-"dur": 8.5,
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 64.5,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -951,16 +936,16 @@
 ],
 "captain.5.1": [
 {
-"id": "pb:3588",
-"title": "boat, cruise, ship, waves, travel, ocean, sailing, nautical, vessel, voyage, transport, water, seascape, sea, deck, horizon, adventure, maritime, journey, holiday",
-"page": "https://pixabay.com/videos/id-3588/",
-"small": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
+"id": "pb:26881",
+"title": "sea, cruise, ocean, travel, water, vacation, nautical, sky, blue, horizon, relaxation, summer, ship, holiday, maritime, waves, scenic, peaceful, deck, vessel",
+"page": "https://pixabay.com/videos/id-26881/",
+"small": "https://cdn.pixabay.com/video/2019/09/15/26881-361107808_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/09/15/26881-361107808_medium.mp4",
+"maker": "LAWJR on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3071,
-"t": 12.03,
-"dur": 28.9,
+"score": 0.3016,
+"t": 8.34,
+"dur": 20.0,
 "ok": true
 }
 ],
@@ -1160,31 +1145,31 @@
 ],
 "storm.6.1": [
 {
-"id": "pb:380829",
-"title": "cruise, ship, port, harbor, night, docked, maritime, ocean, sea, vessel, terminal, cranes, industrial, travel, tourism, transport, water, reflections, lights, twilight",
-"page": "https://pixabay.com/videos/id-380829/",
-"small": "https://cdn.pixabay.com/video/2026/10/05/380829_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/10/05/380829_medium.mp4",
-"maker": "doktorkleinmusic on Pixabay",
+"id": "pb:23759",
+"title": "cargo port, container, container ship, harbor, crane, dock, shipping, freight, logistics, maritime, trade, export, industry, transport, water, night, aerial view, illumination, reflection, cityscape, waterfront",
+"page": "https://pixabay.com/videos/id-23759/",
+"small": "https://cdn.pixabay.com/video/2019/05/17/23759-337232393_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/05/17/23759-337232393_medium.mp4",
+"maker": "bellergy on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.326,
-"t": 1.3,
-"dur": 13.4,
+"score": 0.3334,
+"t": 17.63,
+"dur": 19.2,
 "ok": true
 }
 ],
 "storm.6.2": [
 {
-"id": "mk:4446",
-"title": "a luxury yacht during a dusk in a port 4446",
-"page": "https://mixkit.co/free-stock-video/a-luxury-yacht-during-a-dusk-in-a-port-4446/",
-"small": "https://assets.mixkit.co/videos/4446/4446-360.mp4",
-"url": "https://assets.mixkit.co/videos/4446/4446-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3452,
-"t": 3.43,
-"dur": 13.8,
+"id": "pb:134173",
+"title": "river, ship, boat, city",
+"page": "https://pixabay.com/videos/id-134173/",
+"small": "https://cdn.pixabay.com/video/2022/10/09/134173-764361495_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/10/09/134173-764361495_large.mp4",
+"maker": "fabianrg11 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3203,
+"t": 3.74,
+"dur": 44.9,
 "ok": true
 }
 ],
@@ -1389,17 +1374,6 @@
 "t": 3.96,
 "dur": 15.8,
 "ok": true
-},
-{
-"id": "ia:American1956_2",
-"title": "American Engineer (Part II)",
-"page": "https://archive.org/details/American1956_2",
-"url": "https://archive.org/download/American1956_2/American1956_2.mp4",
-"license": "Public domain",
-"score": 0.3295,
-"t": 250.5,
-"dur": 4.25,
-"ok": true
 }
 ],
 "redsky.5.2": [
@@ -1432,19 +1406,6 @@
 ],
 "twostorms.1.1": [
 {
-"id": "pb:223892",
-"title": "computer monitor, computer, keyboard, computer mouse, desk, office chair, speaker, workstation, home office, interior design, technology, ergonomics, ambient lighting, red light, houseplant, wall art, poster, modern, workspace, audio equipment, computer setup",
-"page": "https://pixabay.com/videos/id-223892/",
-"small": "https://cdn.pixabay.com/video/2024/07/30/223892_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/07/30/223892_medium.mp4",
-"maker": "ZT_OSCAR on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3045,
-"t": 3.3,
-"dur": 5.2,
-"ok": true
-},
-{
 "id": "pb:87307",
 "title": "computer, monitor, screen, desktop, display, pixel, animation, digital, technology, abstract, colorful, square, light, glow, dark, blue, cyan, motion, workstation, electronics",
 "page": "https://pixabay.com/videos/id-87307/",
@@ -1460,14 +1421,14 @@
 ],
 "twostorms.1.2": [
 {
-"id": "dv:1032096",
-"title": "Sector Houston-Galveston Command Center",
-"page": "https://www.dvidshub.net/video/1032096/sector-houston-galveston-command-center",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112198952/DOD_112198952.mp4",
-"maker": "U.S. Coast Guard on DVIDS",
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
+"maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 5.0,
-"dur": 77.0,
+"t": 100.5,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -1587,27 +1548,14 @@
 ],
 "noon.2.1": [
 {
-"id": "mk:43853",
-"title": "look of a sad woman 43853",
-"page": "https://mixkit.co/free-stock-video/look-of-a-sad-woman-43853/",
-"small": "https://assets.mixkit.co/videos/43853/43853-360.mp4",
-"url": "https://assets.mixkit.co/videos/43853/43853-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3182,
-"t": 9.01,
-"dur": 14.6,
-"ok": true
-},
-{
-"id": "ia:OfficeCo1952",
-"title": "Office Courtesy: Meeting the Public",
-"page": "https://archive.org/details/OfficeCo1952",
-"url": "https://archive.org/download/OfficeCo1952/OfficeCo1952.mp4",
-"license": "Public domain",
-"score": 0.3,
-"t": 407.55,
-"dur": 10.4,
+"id": "dv:1010657",
+"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
+"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 130.5,
+"dur": 161.0,
 "ok": true
 }
 ],
@@ -1979,16 +1927,14 @@
 ],
 "handover.6.2": [
 {
-"id": "pb:102852",
-"title": "ocean, sea, water, nature, ship, moon, dark, night, sky, reflection, sailing, calm, serene, blue, horizon, mystery, tranquil, voyage, stars",
-"page": "https://pixabay.com/videos/id-102852/",
-"small": "https://cdn.pixabay.com/video/2021/12/29/102852-661022019_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2021/12/29/102852-661022019_large.mp4",
-"maker": "RaniRamli on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3185,
-"t": 15.57,
-"dur": 20.8,
+"id": "dv:909792",
+"title": "Coast Guard Cutter Alex Haley (WMEC-39) crew rescues disabled vessel in Bering Sea",
+"page": "https://www.dvidshub.net/video/909792/coast-guard-cutter-alex-haley-wmec-39-crew-rescues-disabled-vessel-bering-sea",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2401/DOD_110070109/DOD_110070109.mp4",
+"maker": "U.S. Coast Guard on DVIDS",
+"license": "Public domain (US government)",
+"t": 110.5,
+"dur": 156.0,
 "ok": true
 }
 ],
@@ -2078,16 +2024,14 @@
 ],
 "riehm.4.4": [
 {
-"id": "pb:387872",
-"title": "lonely, man, sadness, rain, window, silhouette, introspection, dark, emotional, contemplation, blue, solitude, night, reflection, melancholy, overcast, mood, indoors, quiet, intimate",
-"page": "https://pixabay.com/videos/id-387872/",
-"small": "https://cdn.pixabay.com/video/2026/11/08/387872_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/11/08/387872_large.mp4",
-"maker": "langerik on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3491,
-"t": 8.98,
-"dur": 15.0,
+"id": "dv:1010657",
+"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
+"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 136.0,
+"dur": 161.0,
 "ok": true
 }
 ],
@@ -2157,7 +2101,7 @@
 "url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 79.0,
+"t": 66.8,
 "dur": 161.0,
 "ok": true
 }
@@ -2177,16 +2121,14 @@
 ],
 "riehm.10.2": [
 {
-"id": "pb:385079",
-"title": "businessman, phone, night, city, silhouette, window, conversation, urban, professional, suit, work, evening, dark, serious, communication, decision, glass, reflection, street, lights",
-"page": "https://pixabay.com/videos/id-385079/",
-"small": "https://cdn.pixabay.com/video/2026/10/25/385079_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/10/25/385079_large.mp4",
-"maker": "u_xw7yvkis2r on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3674,
-"t": 1.88,
-"dur": 22.5,
+"id": "ia:JustImag1947",
+"title": "Just Imagine",
+"page": "https://archive.org/details/JustImag1947",
+"url": "https://archive.org/download/JustImag1947/JustImag1947.mp4",
+"license": "Public domain",
+"score": 0.3561,
+"t": 508.5,
+"dur": 4.65,
 "ok": true
 }
 ],
@@ -2489,29 +2431,38 @@
 ],
 "thirdcall.2.2": [
 {
-"id": "dv:1010654",
-"title": "B-Roll: MV Roy Benavidez: The Bridge",
-"page": "https://www.dvidshub.net/video/1010654/b-roll-mv-roy-benavidez-bridge",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769833/DOD_111769833.mp4",
-"maker": "U.S. Department of War on DVIDS",
-"license": "Public domain (US government)",
-"t": 266.3,
-"dur": 273.0,
+"id": "ia:OnceUpon1956",
+"title": "Once Upon a Honeymoon",
+"page": "https://archive.org/details/OnceUpon1956",
+"url": "https://archive.org/download/OnceUpon1956/OnceUpon1956.mp4",
+"license": "Public domain",
+"score": 0.3695,
+"t": 687.35,
+"dur": 3.6,
+"ok": true
+},
+{
+"id": "ia:JustImag1947",
+"title": "Just Imagine",
+"page": "https://archive.org/details/JustImag1947",
+"url": "https://archive.org/download/JustImag1947/JustImag1947.mp4",
+"license": "Public domain",
+"score": 0.3561,
+"t": 508.5,
+"dur": 4.65,
 "ok": true
 }
 ],
 "thirdcall.3.2": [
 {
-"id": "mk:1987",
-"title": "scary woman seeing through the window 1987",
-"page": "https://mixkit.co/free-stock-video/scary-woman-seeing-through-the-window-1987/",
-"small": "https://assets.mixkit.co/videos/1987/1987-360.mp4",
-"url": "https://assets.mixkit.co/videos/1987/1987-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3295,
-"t": 6.67,
-"dur": 16.0,
+"id": "dv:1010657",
+"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
+"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 151.0,
+"dur": 161.0,
 "ok": true
 }
 ],
@@ -2586,16 +2537,16 @@
 ],
 "committed.3.2": [
 {
-"id": "pb:138500",
-"title": "shopping mall, corridor, staircase, storefront, empty, dark, eerie, horror, flickering light, tiled floor, glass door, interior, abandoned, shadow, suspense, haunting, nighttime, cinematic, low light, architecture, abandoned shopping mall",
-"page": "https://pixabay.com/videos/id-138500/",
-"small": "https://cdn.pixabay.com/video/2022/11/10/138500-769724717_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/11/10/138500-769724717_medium.mp4",
-"maker": "Matthias_Groeneveld on Pixabay",
+"id": "pb:6714",
+"title": "door, creak, open, dark, light, shadow, wood, entrance, mystery, glow, blue, beam, interior, frame, night, silhouette, eerie, transition, empty, space",
+"page": "https://pixabay.com/videos/id-6714/",
+"small": "https://cdn.pixabay.com/video/2016/12/09/6714-195124800_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2016/12/09/6714-195124800_large.mp4",
+"maker": "tv84 on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2897,
-"t": 39.04,
-"dur": 52.1,
+"score": 0.347,
+"t": 6.19,
+"dur": 10.6,
 "ok": true
 }
 ],
@@ -2629,14 +2580,14 @@
 ],
 "committed.7.1": [
 {
-"id": "dv:718610",
-"title": "Life on a Destroyer - Heavy Seas",
-"page": "https://www.dvidshub.net/video/718610/life-destroyer-heavy-seas",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/1910/DOD_107387655/DOD_107387655-1024x576-1769k.mp4",
-"maker": "U.S. Navy on DVIDS",
+"id": "dv:1010657",
+"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
+"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 22.5,
-"dur": 78.0,
+"t": 115.0,
+"dur": 161.0,
 "ok": true
 }
 ],
@@ -2713,16 +2664,16 @@
 ],
 "alaska.3.1": [
 {
-"id": "pb:3588",
-"title": "boat, cruise, ship, waves, travel, ocean, sailing, nautical, vessel, voyage, transport, water, seascape, sea, deck, horizon, adventure, maritime, journey, holiday",
-"page": "https://pixabay.com/videos/id-3588/",
-"small": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
+"id": "pb:200244",
+"title": "sea, ocean, waves, storm, thunderstorm, weather, lightning, hurricane, tsunami, cyclone, rain, wind, cloudy, dark, rough, turbulent, nature, intense, marine, stormy",
+"page": "https://pixabay.com/videos/id-200244/",
+"small": "https://cdn.pixabay.com/video/2024/02/12/200244-912370046_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/02/12/200244-912370046_medium.mp4",
+"maker": "harrisonmiller on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3586,
-"t": 20.17,
-"dur": 28.9,
+"score": 0.3805,
+"t": 22.35,
+"dur": 29.8,
 "ok": true
 }
 ],
@@ -3009,31 +2960,42 @@
 ],
 "coffee.3.1": [
 {
-"id": "mk:43941",
-"title": "pouring coffee in a cup 43941",
-"page": "https://mixkit.co/free-stock-video/pouring-coffee-in-a-cup-43941/",
-"small": "https://assets.mixkit.co/videos/43941/43941-360.mp4",
-"url": "https://assets.mixkit.co/videos/43941/43941-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3276,
-"t": 13.97,
-"dur": 15.4,
+"id": "pb:82042",
+"title": "coffee, milk, pouring, glass, cup, beverage, espresso, latte, caffeine, foam, crema, hot-drink, liquid, close-up, preparation, brown, transparent, handle, stream, coffee-making, dark-background",
+"page": "https://pixabay.com/videos/id-82042/",
+"small": "https://cdn.pixabay.com/video/2021/07/19/82042-577017487_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/07/19/82042-577017487_large.mp4",
+"maker": "TPMotion on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.283,
+"t": 7.01,
+"dur": 28.1,
+"ok": true
+},
+{
+"id": "pb:82041",
+"title": "coffee, milk, pouring, glass, beverage, drink, caffeine, brown, creamy, mixing, liquid, close-up, stream, foam, coffee-with-milk, latte, preparation, transformation, minimalism, macro",
+"page": "https://pixabay.com/videos/id-82041/",
+"small": "https://cdn.pixabay.com/video/2021/07/19/82041-577017485_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/07/19/82041-577017485_large.mp4",
+"maker": "TPMotion on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2903,
+"t": 15.49,
+"dur": 20.6,
 "ok": true
 }
 ],
 "coffee.5.1": [
 {
-"id": "pb:209420",
-"title": "coffee, ground coffee, coffee bean, pour-over, coffee dripper, paper filter, coffee brewing, hand, barista, manual brewing, coffee maker, caffeine, beverage, coffee preparation, kitchen, wooden table, specialty coffee, close-up, brew, filter coffee",
-"page": "https://pixabay.com/videos/id-209420/",
-"small": "https://cdn.pixabay.com/video/2024/04/25/209420_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/04/25/209420_medium.mp4",
-"maker": "NGUYENTHONG7997 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3054,
-"t": 10.55,
-"dur": 25.3,
+"id": "ia:WritingB1950",
+"title": "Writing Better Social Letters",
+"page": "https://archive.org/details/WritingB1950",
+"url": "https://archive.org/download/WritingB1950/WritingB1950.mp4",
+"license": "Public domain",
+"score": 0.3241,
+"t": 432.5,
+"dur": 3.85,
 "ok": true
 }
 ],
@@ -3458,16 +3420,14 @@
 ],
 "abandon.1.2": [
 {
-"id": "pb:170006",
-"title": "classic car, muscle car, vintage car, coupe, sports car, automobile, black car, dark blue, water, underwater, ocean, 3D render, digital art, cinematic, overhead view, automotive, retro, sleek, mysterious, floating car",
-"page": "https://pixabay.com/videos/id-170006/",
-"small": "https://cdn.pixabay.com/video/2023/07/04/170006-842348810_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/07/04/170006-842348810_medium.mp4",
-"maker": "shahu17 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.273,
-"t": 0.5,
-"dur": 6.0,
+"id": "ia:American1956_3",
+"title": "American Engineer (Part III)",
+"page": "https://archive.org/details/American1956_3",
+"url": "https://archive.org/download/American1956_3/American1956_3.mp4",
+"license": "Public domain",
+"score": 0.3214,
+"t": 336.5,
+"dur": 4.25,
 "ok": true
 }
 ],
@@ -3499,14 +3459,16 @@
 ],
 "abandon.8.1": [
 {
-"id": "dv:718610",
-"title": "Life on a Destroyer - Heavy Seas",
-"page": "https://www.dvidshub.net/video/718610/life-destroyer-heavy-seas",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/1910/DOD_107387655/DOD_107387655-1024x576-1769k.mp4",
-"maker": "U.S. Navy on DVIDS",
-"license": "Public domain (US government)",
-"t": 64.5,
-"dur": 78.0,
+"id": "pb:176698",
+"title": "ocean, storm, lightning, storm cloud, ocean storm, rough sea, wave, dark sky, night, cloud, horizon, seascape, weather, thunderstorm, lightning flash, stormy sea, turbulent water, nature, blue, dramatic, open sea",
+"page": "https://pixabay.com/videos/id-176698/",
+"small": "https://cdn.pixabay.com/video/2023/08/18/176698-855914698_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/08/18/176698-855914698_large.mp4",
+"maker": "Sikandar09 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3268,
+"t": 29.93,
+"dur": 39.9,
 "ok": true
 }
 ],
@@ -3729,16 +3691,16 @@
 ],
 "why.3.1": [
 {
-"id": "pb:164603",
-"title": "archive, file, folder, document, record, library, shelf, storage, retrieval, hand, search, catalog, paperwork, historical, organization, label, binder, close-up, office, repository",
-"page": "https://pixabay.com/videos/id-164603/",
-"small": "https://cdn.pixabay.com/video/2023/05/26/164603-830873644_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/05/26/164603-830873644_medium.mp4",
-"maker": "luciusfelix on Pixabay",
+"id": "pb:143683",
+"title": "book, page, page-turning, reading, printed-text, paper, hand, close-up, stacked-book, novel, literature, chapter, education, study, knowledge, storytelling, print, book-stack, text, leafing",
+"page": "https://pixabay.com/videos/id-143683/",
+"small": "https://cdn.pixabay.com/video/2022/12/20/143683-784129669_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/12/20/143683-784129669_medium.mp4",
+"maker": "AttilaPergel on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.31,
-"t": 4.72,
-"dur": 11.3,
+"score": 0.3168,
+"t": 4.13,
+"dur": 16.5,
 "ok": true
 }
 ],
@@ -4354,14 +4316,14 @@
 ],
 "crew.5.2": [
 {
-"id": "dv:934714",
-"title": "Coast Guard Cutters Northland, John Patterson conduct towing exercise at sea",
-"page": "https://www.dvidshub.net/video/934714/coast-guard-cutters-northland-john-patterson-conduct-towing-exercise-sea",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2408/DOD_110522602/DOD_110522602.mp4",
-"maker": "U.S. Coast Guard on DVIDS",
+"id": "dv:1010650",
+"title": "B-Roll: MV Roy Benavidez: The Deck Department",
+"page": "https://www.dvidshub.net/video/1010650/b-roll-mv-roy-benavidez-deck-department",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769802/DOD_111769802.mp4",
+"maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 5.2,
-"dur": 39.0,
+"t": 87.3,
+"dur": 115.0,
 "ok": true
 }
 ],
@@ -4486,14 +4448,14 @@
 ],
 "noon.7.1": [
 {
-"id": "dv:574615",
-"title": "CURV-21 Team Supports Argentine Search for A.R.A. San Juan",
-"page": "https://www.dvidshub.net/video/574615/curv-21-team-supports-argentine-search-ara-san-juan",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/1712/DOD_105186892/DOD_105186892-1024x576-1769k.mp4",
-"maker": "U.S. Navy on DVIDS",
+"id": "dv:1010654",
+"title": "B-Roll: MV Roy Benavidez: The Bridge",
+"page": "https://www.dvidshub.net/video/1010654/b-roll-mv-roy-benavidez-bridge",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769833/DOD_111769833.mp4",
+"maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 82.0,
-"dur": 125.0,
+"t": 202.0,
+"dur": 273.0,
 "ok": true
 }
 ],
@@ -4538,70 +4500,70 @@
 ],
 "riehm.1.2": [
 {
-"id": "dv:1010657",
-"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
-"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 75.0,
-"dur": 161.0,
+"t": 118.5,
+"dur": 527.0,
 "ok": true
 }
 ],
 "riehm.5.1": [
 {
-"id": "pb:15604",
-"title": "analog clock, wall clock, clock, time, time-lapse, moving hand, minute hand, hour hand, second hand, black background, isolated object, countdown, time passing, deadline, business, schedule, urgency, white clock face, silver frame, clock face, numeral",
-"page": "https://pixabay.com/videos/id-15604/",
-"small": "https://cdn.pixabay.com/video/2018/04/15/15604-265015199_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2018/04/15/15604-265015199_large.mp4",
-"maker": "maraexsoft on Pixabay",
+"id": "pb:137237",
+"title": "clock, time, clock-face, clock-hand, second-hand, quartz, countdown, timekeeping, close-up, macro, animation, motion-graphics, futuristic, digital-city, skyscraper, night, glowing, gold, blue, technology, intro",
+"page": "https://pixabay.com/videos/id-137237/",
+"small": "https://cdn.pixabay.com/video/2022/10/31/137237-766503036_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/10/31/137237-766503036_large.mp4",
+"maker": "olenchic on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3339,
-"t": 16.8,
-"dur": 28.8,
+"score": 0.3522,
+"t": 7.5,
+"dur": 30.0,
 "ok": true
 }
 ],
 "riehm.8.2": [
 {
-"id": "dv:1010647",
-"title": "B-Roll: MV Roy Benavidez: The Engine Department",
-"page": "https://www.dvidshub.net/video/1010647/b-roll-mv-roy-benavidez-engine-department",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769755/DOD_111769755.mp4",
-"maker": "U.S. Department of War on DVIDS",
-"license": "Public domain (US government)",
-"t": 296.0,
-"dur": 347.0,
+"id": "pb:251337",
+"title": "mystery, mysterious, hallway, door, corridor, creepy, horror, dark, scary, fear, spooky, shadow, eerie, paranormal, ghost, isolation, unknown, secret, ai generated",
+"page": "https://pixabay.com/videos/id-251337/",
+"small": "https://cdn.pixabay.com/video/2025/01/07/251337_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/01/07/251337_medium.mp4",
+"maker": "Echoes_of_myth on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3603,
+"t": 1.3,
+"dur": 5.6,
 "ok": true
 }
 ],
 "riehm.11.1": [
 {
-"id": "dv:1010657",
-"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
-"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"id": "dv:1010654",
+"title": "B-Roll: MV Roy Benavidez: The Bridge",
+"page": "https://www.dvidshub.net/video/1010654/b-roll-mv-roy-benavidez-bridge",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769833/DOD_111769833.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 18.0,
-"dur": 161.0,
+"t": 32.0,
+"dur": 273.0,
 "ok": true
 }
 ],
 "riehm.11.2": [
 {
-"id": "pb:40797",
-"title": "silhouette, cityscape, night, urban, thinking, reflection, window, light, traffic, buildings, contemplation, darkness, lonely, skyline, view, streetlights, moody, silence, solitude",
-"page": "https://pixabay.com/videos/id-40797/",
-"small": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_medium.mp4",
-"maker": "yogobunny on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3129,
-"t": 1.35,
-"dur": 16.2,
+"id": "dv:1010650",
+"title": "B-Roll: MV Roy Benavidez: The Deck Department",
+"page": "https://www.dvidshub.net/video/1010650/b-roll-mv-roy-benavidez-deck-department",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769802/DOD_111769802.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 14.5,
+"dur": 115.0,
 "ok": true
 }
 ],
@@ -4650,16 +4612,14 @@
 ],
 "solution.5.3": [
 {
-"id": "pb:237249",
-"title": "ship, vessel, sea, boat, ocean, water, port, transport, sunset, calm, silence, evening, bay, calmness, nature, landscape, drone, sky, horizon, tranquil",
-"page": "https://pixabay.com/videos/id-237249/",
-"small": "https://cdn.pixabay.com/video/2024/10/20/237249_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/10/20/237249_medium.mp4",
-"maker": "Valentin_Aleksandrov on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3746,
-"t": 10.5,
-"dur": 18.0,
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 289.0,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -4745,14 +4705,14 @@
 ],
 "committed.2.1": [
 {
-"id": "dv:1010650",
-"title": "B-Roll: MV Roy Benavidez: The Deck Department",
-"page": "https://www.dvidshub.net/video/1010650/b-roll-mv-roy-benavidez-deck-department",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769802/DOD_111769802.mp4",
-"maker": "U.S. Department of War on DVIDS",
+"id": "dv:718610",
+"title": "Life on a Destroyer - Heavy Seas",
+"page": "https://www.dvidshub.net/video/718610/life-destroyer-heavy-seas",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/1910/DOD_107387655/DOD_107387655-1024x576-1769k.mp4",
+"maker": "U.S. Navy on DVIDS",
 "license": "Public domain (US government)",
-"t": 25.0,
-"dur": 115.0,
+"t": 37.5,
+"dur": 78.0,
 "ok": true
 }
 ],
@@ -4907,14 +4867,14 @@
 ],
 "scuttle.6.2": [
 {
-"id": "dv:562980",
-"title": "Damage Control Wet Trainer",
-"page": "https://www.dvidshub.net/video/562980/damage-control-wet-trainer",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/1711/DOD_105046401/DOD_105046401-1024x576-1769k.mp4",
-"maker": "U.S. Navy on DVIDS",
-"license": "Public domain (US government)",
-"t": 96.5,
-"dur": 119.0,
+"id": "ia:GoldenHa1950",
+"title": "Golden Harvest...Fifty Years of Calpak Progress",
+"page": "https://archive.org/details/GoldenHa1950",
+"url": "https://archive.org/download/GoldenHa1950/GoldenHa1950.mp4",
+"license": "Public domain",
+"score": 0.3344,
+"t": 828.5,
+"dur": 5.05,
 "ok": true
 }
 ],
@@ -5397,14 +5357,16 @@
 ],
 "lighthouse.4.3": [
 {
-"id": "dv:1010650",
-"title": "B-Roll: MV Roy Benavidez: The Deck Department",
-"page": "https://www.dvidshub.net/video/1010650/b-roll-mv-roy-benavidez-deck-department",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769802/DOD_111769802.mp4",
-"maker": "U.S. Department of War on DVIDS",
-"license": "Public domain (US government)",
-"t": 61.0,
-"dur": 115.0,
+"id": "pb:50784",
+"title": "moon, sea, moonlight, waves, water",
+"page": "https://pixabay.com/videos/id-50784/",
+"small": "https://cdn.pixabay.com/video/2020/09/24/50784-461709586_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/09/24/50784-461709586_large.mp4",
+"maker": "Veniamin_Danchek on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3878,
+"t": 8.99,
+"dur": 36.0,
 "ok": true
 }
 ],
@@ -5627,16 +5589,14 @@
 ],
 "alaska.9.2": [
 {
-"id": "pb:229069",
-"title": "elderly woman, senior, caregiver, nurse, wheelchair, support, compassion, care, comfort, hand, shoulder, touch, assistance, patient, healthcare, smile, trust, close-up, indoor, mobility",
-"page": "https://pixabay.com/videos/id-229069/",
-"small": "https://cdn.pixabay.com/video/2024/08/31/229069_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/08/31/229069_medium.mp4",
-"maker": "Amorn_mimi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3125,
-"t": 4.55,
-"dur": 18.2,
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 46.0,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -5668,20 +5628,31 @@
 "t": 8.33,
 "dur": 20.0,
 "ok": true
+},
+{
+"id": "pb:154210",
+"title": "rain, downpour, rainstorm, night, streetlight, lamp, blue light, darkness, tree, foliage, wind, rainfall, weather, storm, outdoor, cinematic, moody, wet, nightscape, illumination",
+"page": "https://pixabay.com/videos/id-154210/",
+"small": "https://cdn.pixabay.com/video/2023/03/11/154210-807166874_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/03/11/154210-807166874_large.mp4",
+"maker": "Didiabi on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3484,
+"t": 12.51,
+"dur": 30.0,
+"ok": true
 }
 ],
 "plant.1.2": [
 {
-"id": "pb:166808",
-"title": "carpentry, woodworking, handmade, craftsmanship, wood, planer, tools, manual, artisan, industry, factory, carpenter, working, smoothing, planing, timber, craft, manual, tool use, focus",
-"page": "https://pixabay.com/videos/id-166808/",
-"small": "https://cdn.pixabay.com/video/2023/06/11/166808-835670743_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/06/11/166808-835670743_large.mp4",
-"maker": "AndyWolares on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2998,
-"t": 2.1,
-"dur": 8.6,
+"id": "dv:909792",
+"title": "Coast Guard Cutter Alex Haley (WMEC-39) crew rescues disabled vessel in Bering Sea",
+"page": "https://www.dvidshub.net/video/909792/coast-guard-cutter-alex-haley-wmec-39-crew-rescues-disabled-vessel-bering-sea",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2401/DOD_110070109/DOD_110070109.mp4",
+"maker": "U.S. Coast Guard on DVIDS",
+"license": "Public domain (US government)",
+"t": 12.5,
+"dur": 156.0,
 "ok": true
 }
 ],
@@ -5756,33 +5727,20 @@
 "t": 3.29,
 "dur": 13.2,
 "ok": true
-},
-{
-"id": "pb:258614",
-"title": "rain, window, thunder, deep sleep, relaxation, meditation, soothing, calming, stress relief, rain sounds, asmr, tranquil, peaceful, nature, dark room, cozy, atmosphere, serenity, ambient sound, night",
-"page": "https://pixabay.com/videos/id-258614/",
-"small": "https://cdn.pixabay.com/video/2025/02/16/258614_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/02/16/258614_medium.mp4",
-"maker": "RainyVibes500 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3519,
-"t": 23.17,
-"dur": 30.9,
-"ok": true
 }
 ],
 "families.1.1": [
 {
-"id": "mk:31409",
-"title": "woman using her cell phone while drinking morning coffee 31409",
-"page": "https://mixkit.co/free-stock-video/woman-using-her-cell-phone-while-drinking-morning-coffee-31409/",
-"small": "https://assets.mixkit.co/videos/31409/31409-360.mp4",
-"url": "https://assets.mixkit.co/videos/31409/31409-720.mp4",
+"id": "mk:31408",
+"title": "cup with hot morning coffee in the foreground 31408",
+"page": "https://mixkit.co/free-stock-video/cup-with-hot-morning-coffee-in-the-foreground-31408/",
+"small": "https://assets.mixkit.co/videos/31408/31408-360.mp4",
+"url": "https://assets.mixkit.co/videos/31408/31408-720.mp4",
 "maker": "Mixkit",
 "license": "Mixkit Free License",
-"score": 0.3068,
-"t": 4.12,
-"dur": 8.3,
+"score": 0.3222,
+"t": 4.18,
+"dur": 7.2,
 "ok": true
 }
 ],
@@ -5978,6 +5936,19 @@
 "dur": 18.0,
 "ok": true
 }
+],
+"danielle.4.1": [
+{
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 74.0,
+"dur": 527.0,
+"ok": true
+}
 ]
 },
 "auto": {
@@ -6034,7 +6005,7 @@
 "hand drawing line on nautical chart",
 "nautical chart compass pencil"
 ],
-"tag": "dv:1010654@66"
+"tag": "ia:OnceUpon1956"
 },
 "open.3.1": {
 "h": "c6a94a5d",
@@ -6192,13 +6163,12 @@
 },
 "danielle.4.1": {
 "h": "cd77575c",
-"k": "p",
+"k": "s",
 "a": [
-"Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029",
-"in",
-".5 .45"
+"ship bridge interior wheelhouse",
+"ship bridge interior chart table"
 ],
-"tag": "ph:Wheelhouse_of_Hikawa_Maru_DSCN7982_20091029"
+"tag": "dv:1010648@18"
 },
 "danielle.4.2": {
 "h": "f0439d92",
@@ -6265,7 +6235,7 @@
 "young woman smiling looking at phone by window",
 "woman smiling reading phone"
 ],
-"tag": "mk:51121"
+"tag": "pb:9490"
 },
 "danielle.7.2": {
 "h": "54f786f7",
@@ -6424,7 +6394,7 @@
 "chef cooking in ship kitchen",
 "cook in industrial kitchen"
 ],
-"tag": "pb:227134"
+"tag": "pb:227131"
 },
 "crew.4.1": {
 "h": "4af328db",
@@ -6460,7 +6430,7 @@
 "marker writing",
 "black marker close up"
 ],
-"tag": "dv:934714@1"
+"tag": "dv:1010650@21"
 },
 "crew.6.1": {
 "h": "3cf0a310",
@@ -6487,7 +6457,7 @@
 "ship captain hat",
 "captain silhouette on bridge"
 ],
-"tag": "pb:192667"
+"tag": "dv:1010648@16"
 },
 "captain.1.3": {
 "h": "0eb0e919",
@@ -6595,7 +6565,7 @@
 "man alone looking at sea from ship",
 "man standing on deck looking at ocean"
 ],
-"tag": "pb:3588"
+"tag": "pb:26881"
 },
 "captain.5.2": {
 "h": "e2c6e1b3",
@@ -6712,7 +6682,7 @@
 "port at night cargo ship lights",
 "harbor night ship lights"
 ],
-"tag": "pb:380829"
+"tag": "pb:23759"
 },
 "storm.6.2": {
 "h": "fb6e09eb",
@@ -6721,7 +6691,7 @@
 "pilot boat at night",
 "small boat beside big ship night"
 ],
-"tag": "mk:4446"
+"tag": "pb:134173"
 },
 "storm.7.1": {
 "h": "38f4e13e",
@@ -6848,7 +6818,7 @@
 "two computer monitors dark room",
 "screens glowing in dark office"
 ],
-"tag": "pb:223892"
+"tag": "pb:87307"
 },
 "twostorms.1.2": {
 "h": "a31bee2a",
@@ -6857,7 +6827,7 @@
 "man looking at two screens",
 "eyes reflecting computer screen"
 ],
-"tag": "dv:1032096@1"
+"tag": "dv:1010648@25"
 },
 "twostorms.2.3": {
 "h": "fd58e843",
@@ -6929,7 +6899,7 @@
 "woman rolling her eyes",
 "woman shaking head skeptical"
 ],
-"tag": "mk:43853"
+"tag": "dv:1010657@32"
 },
 "noon.2.2": {
 "h": "c5172586",
@@ -7046,7 +7016,7 @@
 "radio handset ship bridge",
 "marine radio close up"
 ],
-"tag": "dv:574615@20"
+"tag": "dv:1010654@50"
 },
 "noon.7.2": {
 "h": "43c91d71",
@@ -7251,7 +7221,7 @@
 "ship lights in the dark ocean",
 "single ship light at night sea"
 ],
-"tag": "pb:102852"
+"tag": "dv:909792@27"
 },
 "riehm.1.2": {
 "h": "38d08a89",
@@ -7260,7 +7230,7 @@
 "man looking at computer screen dark ship",
 "face lit by screen dark"
 ],
-"tag": "dv:1010657@18"
+"tag": "dv:1010648@29"
 },
 "riehm.2.1": {
 "h": "35ddbd5f",
@@ -7314,7 +7284,7 @@
 "man looking down thinking dark",
 "man silhouette by window night"
 ],
-"tag": "pb:387872"
+"tag": "dv:1010657@34"
 },
 "riehm.5.1": {
 "h": "f046c955",
@@ -7323,7 +7293,7 @@
 "clock near eleven night",
 "clock at night close up"
 ],
-"tag": "pb:15604"
+"tag": "pb:137237"
 },
 "riehm.6.1": {
 "h": "4b159efd",
@@ -7390,7 +7360,7 @@
 "empty stairs ship night",
 "empty dark stairway"
 ],
-"tag": "dv:1010647@74"
+"tag": "pb:251337"
 },
 "riehm.9.1": {
 "h": "8d2683d8",
@@ -7399,7 +7369,7 @@
 "ruler and pencil drawing on chart",
 "nautical chart lamp night"
 ],
-"tag": "dv:1010657@19"
+"tag": "dv:1010657@16"
 },
 "riehm.9.2": {
 "h": "66eef062",
@@ -7428,7 +7398,7 @@
 "man on phone silhouette dark",
 "phone conversation silhouette"
 ],
-"tag": "pb:385079"
+"tag": "ia:JustImag1947"
 },
 "riehm.11.1": {
 "h": "43e91326",
@@ -7437,7 +7407,7 @@
 "hand putting phone down slowly",
 "phone on hook dark"
 ],
-"tag": "dv:1010657@4"
+"tag": "dv:1010654@8"
 },
 "riehm.11.2": {
 "h": "aedffc2a",
@@ -7446,7 +7416,7 @@
 "man looking at dark sea from window",
 "dark window reflection man"
 ],
-"tag": "pb:40797"
+"tag": "dv:1010650@3"
 },
 "riehm.11.3": {
 "h": "507b9286",
@@ -7628,7 +7598,7 @@
 "calm sea lane ships morning",
 "calm blue channel ship"
 ],
-"tag": "pb:237249"
+"tag": "dv:1010648@72"
 },
 "solution.5.4": {
 "h": "cc0c6d08",
@@ -7718,7 +7688,7 @@
 "hand on telephone hesitating dark",
 "hand on telephone"
 ],
-"tag": "dv:1010654@66"
+"tag": "ia:OnceUpon1956"
 },
 "thirdcall.3.2": {
 "h": "36ac1bf2",
@@ -7727,7 +7697,7 @@
 "woman silhouette phone dark window",
 "woman on phone night silhouette"
 ],
-"tag": "mk:1987"
+"tag": "dv:1010657@37"
 },
 "thirdcall.5.1": {
 "h": "38da563b",
@@ -7799,7 +7769,7 @@
 "orange life jacket hanging",
 "life jackets on hook"
 ],
-"tag": "dv:1010650@6"
+"tag": "dv:718610@9"
 },
 "committed.2.3": {
 "h": "68cd2be7",
@@ -7826,7 +7796,7 @@
 "ship stairs dark empty",
 "door ship bridge dark"
 ],
-"tag": "pb:138500"
+"tag": "pb:6714"
 },
 "committed.4.1": {
 "h": "f71cd8e6",
@@ -7871,7 +7841,7 @@
 "ship corridor swaying dark",
 "person walking in ship corridor"
 ],
-"tag": "dv:718610@5"
+"tag": "dv:1010657@28"
 },
 "committed.7.2": {
 "h": "50dc5304",
@@ -7925,7 +7895,7 @@
 "tilted horizon at sea storm",
 "rough sea from ship deck"
 ],
-"tag": "pb:3588"
+"tag": "pb:200244"
 },
 "alaska.3.2": {
 "h": "62320da7",
@@ -8112,7 +8082,7 @@
 "water pouring down hole",
 "water pouring into dark opening"
 ],
-"tag": "dv:562980@24"
+"tag": "ia:GoldenHa1950"
 },
 "scuttle.7.1": {
 "h": "3f4d3692",
@@ -8311,7 +8281,7 @@
 "coffee pouring into mug close up",
 "hands making coffee"
 ],
-"tag": "mk:43941"
+"tag": "pb:82042"
 },
 "coffee.5.1": {
 "h": "b4b91869",
@@ -8320,7 +8290,7 @@
 "sugar packets",
 "hand putting sweetener in coffee"
 ],
-"tag": "pb:209420"
+"tag": "ia:WritingB1950"
 },
 "coffee.5.3": {
 "h": "97b06770",
@@ -8581,7 +8551,7 @@
 "car under water headlights",
 "car floating dark water"
 ],
-"tag": "pb:170006"
+"tag": "ia:American1956_3"
 },
 "abandon.2.2": {
 "h": "dc833190",
@@ -8617,7 +8587,7 @@
 "empty bridge window rain",
 "empty chair by rainy window"
 ],
-"tag": "dv:718610@16"
+"tag": "pb:176698"
 },
 "notleaving.1.1": {
 "h": "4118884d",
@@ -8927,7 +8897,7 @@
 "folder files stack documents",
 "hand flipping through files"
 ],
-"tag": "pb:164603"
+"tag": "pb:143683"
 },
 "why.4.1": {
 "h": "b4467637",
@@ -9235,7 +9205,7 @@
 "El Faro memorial Rockland Maine sculpture",
 "steel monument by the sea"
 ],
-"tag": "dv:1010650@15"
+"tag": "pb:50784"
 },
 "last.1.1": {
 "h": "beffbb6b",
@@ -9434,7 +9404,7 @@
 "hand on shoulder",
 "comforting hands"
 ],
-"tag": "pb:229069"
+"tag": "dv:1010648@11"
 },
 "please.1.2": {
 "h": "d9614822",
@@ -9461,7 +9431,7 @@
 "spirit level",
 "bubble level tool"
 ],
-"tag": "pb:166808"
+"tag": "dv:909792@3"
 },
 "plant.3.3": {
 "h": "3a7ae511",
@@ -9529,7 +9499,7 @@
 "coffee table morning phone",
 "kitchen morning light"
 ],
-"tag": "mk:31409"
+"tag": "mk:31408"
 },
 "threemiles.2.2": {
 "h": "660e45f2",

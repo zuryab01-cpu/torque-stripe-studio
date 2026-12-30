@@ -1,0 +1,4 @@
+# FILE FROM TO   (seconds of the recording that fall silent)
+scuttle-3730e7.mp3 109.90 110.92   # after "the shuttle has been scut" the voice says three words that are not in the script
+underneath-2e34b5.mp3 161.38 162.52   # after "Abandon ship!" the same three stray words
+open-fb4c17.mp3 210.02 210.80   # a stray "whoa" between two sentences
