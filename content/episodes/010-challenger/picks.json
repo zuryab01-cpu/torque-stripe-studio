@@ -814,16 +814,14 @@
 ],
 "hats.3.3": [
 {
-"id": "pb:170068",
-"title": "office, man, employee, work, laptop, computer, desk, document, paperwork, telephone, business, workplace, seated, office chair, window, daylight, interior, shirt, glasses, professional, work desk, work environment",
-"page": "https://pixabay.com/videos/id-170068/",
-"small": "https://cdn.pixabay.com/video/2023/07/04/170068-842720169_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/07/04/170068-842720169_large.mp4",
-"maker": "ugotronic74 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.332,
-"t": 3.55,
-"dur": 8.5,
+"id": "ia:HearandN1958",
+"title": "Hear and Now",
+"page": "https://archive.org/details/HearandN1958",
+"url": "https://archive.org/download/HearandN1958/HearandN1958.mp4",
+"license": "Public domain",
+"score": 0.3146,
+"t": 408.5,
+"dur": 4.65,
 "ok": true
 }
 ],
@@ -1198,14 +1196,16 @@
 ],
 "silence.5.2": [
 {
-"id": "ia:DontBeaS1947",
-"title": "Don't Be a Sucker",
-"page": "https://archive.org/details/DontBeaS1947",
-"url": "https://archive.org/download/DontBeaS1947/DontBeaS1947.mp4",
-"license": "Public domain",
-"score": 0.3097,
-"t": 558.5,
-"dur": 4.05,
+"id": "pb:107264",
+"title": "anxiety, stress, depression, sadness, alone, bills, money, financial, worried, serious, angry, stressed, headache, problem, concern, financial issues, man, documents, focus, dark atmosphere",
+"page": "https://pixabay.com/videos/id-107264/",
+"small": "https://cdn.pixabay.com/video/2022/02/09/107264-678173498_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/02/09/107264-678173498_large.mp4",
+"maker": "25347980 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3419,
+"t": 5.45,
+"dur": 7.8,
 "ok": true
 }
 ],
@@ -1860,16 +1860,14 @@
 ],
 "managers.1.1": [
 {
-"id": "pb:215751",
-"title": "man, office, business, work, late night, laptop, computer, tired, professional, desk, keyboard, typing, papers, lamp, concentration, paperwork, formal attire, office lighting, cup, focus",
-"page": "https://pixabay.com/videos/id-215751/",
-"small": "https://cdn.pixabay.com/video/2024/06/07/215751_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/06/07/215751_medium.mp4",
-"maker": "G3Remote on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.304,
-"t": 10.87,
-"dur": 18.6,
+"id": "ia:PlaneTal1965",
+"title": "Plane Talk",
+"page": "https://archive.org/details/PlaneTal1965",
+"url": "https://archive.org/download/PlaneTal1965/PlaneTal1965.mp4",
+"license": "Public domain",
+"score": 0.2902,
+"t": 504.95,
+"dur": 4.0,
 "ok": true
 }
 ],
@@ -2245,17 +2243,6 @@
 "score": 0.35,
 "t": 1.3,
 "dur": 10.0,
-"ok": true
-},
-{
-"id": "ia:Miracleo1956_2",
-"title": "Miracle of the Can (Part II)",
-"page": "https://archive.org/details/Miracleo1956_2",
-"url": "https://archive.org/download/Miracleo1956_2/Miracleo1956_2.mp4",
-"license": "Public domain",
-"score": 0.32,
-"t": 745.5,
-"dur": 13.05,
 "ok": true
 }
 ],
@@ -3112,16 +3099,14 @@
 ],
 "phone.4.1": [
 {
-"id": "pb:108459",
-"title": "hand, document, paper, report, chart, graph, growth, business, finance, financial, data, statistics, analysis, presentation, pointing, finger, bar-chart, line-chart, infographic, animation, profit, trend",
-"page": "https://pixabay.com/videos/id-108459/",
-"small": "https://cdn.pixabay.com/video/2022/02/21/108459-680697612_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/02/21/108459-680697612_medium.mp4",
-"maker": "BeezeeStock on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2411,
-"t": 1.3,
-"dur": 5.0,
+"id": "ia:Townandt1950",
+"title": "Town and the Telephone, The",
+"page": "https://archive.org/details/Townandt1950",
+"url": "https://archive.org/download/Townandt1950/Townandt1950.mp4",
+"license": "Public domain",
+"score": 0.321,
+"t": 957.5,
+"dur": 6.05,
 "ok": true
 }
 ],
@@ -3160,8 +3145,8 @@
 "url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
 "maker": "Vimeo-Free-Videos on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3138,
-"t": 1.44,
+"score": 0.3291,
+"t": 7.19,
 "dur": 17.3,
 "ok": true
 }
@@ -3267,16 +3252,14 @@
 ],
 "april.1.2": [
 {
-"id": "mk:16109",
-"title": "man in suit checks time and makes phone call 16109",
-"page": "https://mixkit.co/free-stock-video/man-in-suit-checks-time-and-makes-phone-call-16109/",
-"small": "https://assets.mixkit.co/videos/16109/16109-360.mp4",
-"url": "https://assets.mixkit.co/videos/16109/16109-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3444,
-"t": 3.25,
-"dur": 8.5,
+"id": "ia:OfficeEt1950",
+"title": "Office Etiquette",
+"page": "https://archive.org/details/OfficeEt1950",
+"url": "https://archive.org/download/OfficeEt1950/OfficeEt1950.mp4",
+"license": "Public domain",
+"score": 0.3142,
+"t": 566.5,
+"dur": 4.85,
 "ok": true
 }
 ],
@@ -3308,16 +3291,14 @@
 ],
 "april.4.1": [
 {
-"id": "mk:24344",
-"title": "focused businessman working late at night 24344",
-"page": "https://mixkit.co/free-stock-video/focused-businessman-working-late-at-night-24344/",
-"small": "https://assets.mixkit.co/videos/24344/24344-360.mp4",
-"url": "https://assets.mixkit.co/videos/24344/24344-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3437,
-"t": 8.56,
-"dur": 14.7,
+"id": "ia:factory",
+"title": "Factory, The",
+"page": "https://archive.org/details/factory",
+"url": "https://archive.org/download/factory/factory.mp4",
+"license": "Public domain",
+"score": 0.3317,
+"t": 701.5,
+"dur": 3.85,
 "ok": true
 }
 ],
@@ -3418,14 +3399,14 @@
 ],
 "hats.4.4": [
 {
-"id": "ia:basic_typing_1",
-"title": "Basic Typing, Part I: Methods (Part I)",
-"page": "https://archive.org/details/basic_typing_1",
-"url": "https://archive.org/download/basic_typing_1/basic_typing_1.mp4",
+"id": "ia:HearandN1958",
+"title": "Hear and Now",
+"page": "https://archive.org/details/HearandN1958",
+"url": "https://archive.org/download/HearandN1958/HearandN1958.mp4",
 "license": "Public domain",
-"score": 0.3077,
-"t": 318.5,
-"dur": 9.25,
+"score": 0.2855,
+"t": 877.95,
+"dur": 3.6,
 "ok": true
 }
 ],
@@ -3601,14 +3582,14 @@
 ],
 "night.4.2": [
 {
-"id": "ia:JoanAvoi1947",
-"title": "Joan Avoids a Cold",
-"page": "https://archive.org/details/JoanAvoi1947",
-"url": "https://archive.org/download/JoanAvoi1947/JoanAvoi1947.mp4",
+"id": "ia:AlaskasS1936_2",
+"title": "Alaska's Silver Millions (Part II)",
+"page": "https://archive.org/details/AlaskasS1936_2",
+"url": "https://archive.org/download/AlaskasS1936_2/AlaskasS1936_2.mp4",
 "license": "Public domain",
-"score": 0.2805,
-"t": 44.35,
-"dur": 3.2,
+"score": 0.2985,
+"t": 708.35,
+"dur": 3.6,
 "ok": true
 }
 ],
@@ -3672,29 +3653,27 @@
 ],
 "drive.2.1": [
 {
-"id": "ia:SpecialD1963",
-"title": "Special Delivery",
-"page": "https://archive.org/details/SpecialD1963",
-"url": "https://archive.org/download/SpecialD1963/SpecialD1963.mp4",
+"id": "ia:BusDrive1946",
+"title": "Bus Driver, The",
+"page": "https://archive.org/details/BusDrive1946",
+"url": "https://archive.org/download/BusDrive1946/BusDrive1946.mp4",
 "license": "Public domain",
-"score": 0.3503,
-"t": 753.55,
-"dur": 4.4,
+"score": 0.3093,
+"t": 93.5,
+"dur": 11.25,
 "ok": true
 }
 ],
 "drive.2.2": [
 {
-"id": "pb:133698",
-"title": "driver, car, driving, steering wheel, hand, dashboard, speedometer, road, vehicle, navigation, GPS, windshield, instrument panel, commute, motion, interior, close-up, safety, traffic, city road, passenger car",
-"page": "https://pixabay.com/videos/id-133698/",
-"small": "https://cdn.pixabay.com/video/2022/10/05/133698-757782420_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/10/05/133698-757782420_medium.mp4",
-"maker": "blackmarketmusic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3257,
-"t": 3.48,
-"dur": 13.9,
+"id": "ia:SpecialD1963",
+"title": "Special Delivery",
+"page": "https://archive.org/details/SpecialD1963",
+"url": "https://archive.org/download/SpecialD1963/SpecialD1963.mp4",
+"license": "Public domain",
+"score": 0.3066,
+"t": 753.55,
+"dur": 4.4,
 "ok": true
 }
 ],
@@ -3799,16 +3778,14 @@
 ],
 "liftoff.4.1": [
 {
-"id": "pb:135138",
-"title": "horror, ghostly, fear, eyes, woman, anxious, dark, tension, mystery, suspenseful, emotion, expression, haunting, shadow, intensity, thriller, scary, spooky, unnerving, eerie",
-"page": "https://pixabay.com/videos/id-135138/",
-"small": "https://cdn.pixabay.com/video/2022/10/16/135138-761273464_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/10/16/135138-761273464_medium.mp4",
-"maker": "10933357 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3134,
-"t": 8.85,
-"dur": 14.0,
+"id": "ia:new_girl_in_the_office_1",
+"title": "New Girl in the Office (Part I)",
+"page": "https://archive.org/details/new_girl_in_the_office_1",
+"url": "https://archive.org/download/new_girl_in_the_office_1/new_girl_in_the_office_1.mp4",
+"license": "Public domain",
+"score": 0.2963,
+"t": 835.5,
+"dur": 3.65,
 "ok": true
 }
 ],
@@ -4008,16 +3985,14 @@
 ],
 "hearing.6.1": [
 {
-"id": "pb:172",
-"title": "concert, festival, band, audience, stage, performance, light, dark, party, purple, lilac, happy, fun, activity, people, dancing, music, sound, dance, night",
-"page": "https://pixabay.com/videos/id-172/",
-"small": "https://cdn.pixabay.com/video/2015/08/09/172-135788286_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/09/172-135788286_large.mp4",
-"maker": "Republica on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3216,
-"t": 13.35,
-"dur": 17.3,
+"id": "ia:HearandN1958",
+"title": "Hear and Now",
+"page": "https://archive.org/details/HearandN1958",
+"url": "https://archive.org/download/HearandN1958/HearandN1958.mp4",
+"license": "Public domain",
+"score": 0.3146,
+"t": 408.5,
+"dur": 4.65,
 "ok": true
 }
 ],
@@ -4668,16 +4643,14 @@
 ],
 "winner.3.1": [
 {
-"id": "mk:42606",
-"title": "girl opening an envelope from a valentines day card 42606",
-"page": "https://mixkit.co/free-stock-video/girl-opening-an-envelope-from-a-valentines-day-card-42606/",
-"small": "https://assets.mixkit.co/videos/42606/42606-360.mp4",
-"url": "https://assets.mixkit.co/videos/42606/42606-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.368,
-"t": 2.62,
-"dur": 6.3,
+"id": "ia:basic_typing_2",
+"title": "Basic Typing, Part I: Methods (Part II)",
+"page": "https://archive.org/details/basic_typing_2",
+"url": "https://archive.org/download/basic_typing_2/basic_typing_2.mp4",
+"license": "Public domain",
+"score": 0.3408,
+"t": 598.75,
+"dur": 2.8,
 "ok": true
 }
 ],
@@ -4708,6 +4681,34 @@
 "score": 0.3393,
 "t": 5.86,
 "dur": 23.4,
+"ok": true
+}
+],
+"april.1.1": [
+{
+"id": "mk:30013",
+"title": "close up handshake between formal dressed men 30013",
+"page": "https://mixkit.co/free-stock-video/close-up-handshake-between-formal-dressed-men-30013/",
+"small": "https://assets.mixkit.co/videos/30013/30013-360.mp4",
+"url": "https://assets.mixkit.co/videos/30013/30013-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3272,
+"t": 0.58,
+"dur": 6.9,
+"ok": true
+}
+],
+"price.2.2": [
+{
+"id": "ia:OfficeEt1950",
+"title": "Office Etiquette",
+"page": "https://archive.org/details/OfficeEt1950",
+"url": "https://archive.org/download/OfficeEt1950/OfficeEt1950.mp4",
+"license": "Public domain",
+"score": 0.3316,
+"t": 221.95,
+"dur": 5.6,
 "ok": true
 }
 ]
@@ -5723,7 +5724,7 @@
 "engineer looking at charts",
 "men looking at graph paper"
 ],
-"tag": "pb:108459"
+"tag": "ia:Townandt1950@239"
 },
 "phone.4.2": {
 "h": "8563871b",
@@ -5869,15 +5870,6 @@
 ],
 "tag": "pb:859"
 },
-"call.5.4": {
-"h": "8cdaefcd",
-"k": "s",
-"a": [
-"four matches burning dark",
-"four burnt matches row"
-],
-"tag": "mk:3457"
-},
 "call.6.1": {
 "h": "8d234515",
 "k": "s",
@@ -5898,12 +5890,12 @@
 },
 "april.1.1": {
 "h": "5578500a",
-"k": "f",
+"k": "s",
 "a": [
-"25_years_of_progress_13_space_shuttle_matures@1015.7",
-".5"
+"man in suit dark office thinking",
+"man in suit by window night"
 ],
-"tag": "fm:25_years_of_progress_13_space_shuttle_matures@253"
+"tag": "mk:30013"
 },
 "april.1.2": {
 "h": "a84839bf",
@@ -5912,7 +5904,7 @@
 "man nodding phone call suit",
 "man in suit on phone standing"
 ],
-"tag": "mk:16109"
+"tag": "ia:OfficeEt1950@141"
 },
 "april.2.1": {
 "h": "b852ea0c",
@@ -5974,7 +5966,7 @@
 "worried men office night",
 "men silent around table night"
 ],
-"tag": "mk:24344"
+"tag": "ia:factory@175"
 },
 "april.4.2": {
 "h": "c84bc0af",
@@ -6053,7 +6045,7 @@
 "man alone standing in meeting",
 "man stands others sit"
 ],
-"tag": "pb:170068"
+"tag": "ia:HearandN1958@102"
 },
 "hats.4.1": {
 "h": "bf5b415a",
@@ -6089,7 +6081,7 @@
 "man alone among others looking at him",
 "silhouette man at table head down"
 ],
-"tag": "ia:basic_typing_1@79"
+"tag": "ia:HearandN1958@219"
 },
 "hats.5.1": {
 "h": "afc2c8be",
@@ -6121,15 +6113,6 @@
 "businessman hat on desk"
 ],
 "tag": "ia:PlaneTal1965@87"
-},
-"hats.7.1": {
-"h": "2a3c9c29",
-"k": "s",
-"a": [
-"scale balance tipping dark",
-"old scales balance"
-],
-"tag": "pb:188215"
 },
 "hats.7.2": {
 "h": "f24c74ef",
@@ -6292,15 +6275,6 @@
 ],
 "tag": "ia:JustImag1947@126"
 },
-"signature.8.2": {
-"h": "adea42f0",
-"k": "s",
-"a": [
-"ship in storm waves night",
-"boat rough sea"
-],
-"tag": "pb:200245"
-},
 "signature.8.3": {
 "h": "a4c63d9f",
 "k": "s",
@@ -6344,7 +6318,7 @@
 "infrared thermometer measuring",
 "digital thermometer reading cold"
 ],
-"tag": "ia:JoanAvoi1947@11"
+"tag": "ia:AlaskasS1936_2@177"
 },
 "night.5.1": {
 "h": "baffcc1d",
@@ -6434,7 +6408,7 @@
 "hands gripping steering wheel",
 "driver hands tight steering wheel"
 ],
-"tag": "ia:SpecialD1963@188"
+"tag": "ia:BusDrive1946@23"
 },
 "drive.2.2": {
 "h": "5d54c38a",
@@ -6443,7 +6417,7 @@
 "fist hitting car dashboard",
 "angry driver hits steering wheel"
 ],
-"tag": "pb:133698"
+"tag": "ia:SpecialD1963@188"
 },
 "drive.3.1": {
 "h": "95b17054",
@@ -6586,7 +6560,7 @@
 "old man whispering to woman dark",
 "woman listening worried dark"
 ],
-"tag": "pb:135138"
+"tag": "ia:new_girl_in_the_office_1@208"
 },
 "liftoff.4.2": {
 "h": "c768e566",
@@ -6686,7 +6660,7 @@
 "old man covering face with hands",
 "hands covering face dark"
 ],
-"tag": "ia:DontBeaS1947@139"
+"tag": "pb:107264"
 },
 "names.1.1": {
 "h": "aec8ec1a",
@@ -6777,15 +6751,6 @@
 ],
 "tag": "ia:BigTrain1955@331"
 },
-"hearing.2.1": {
-"h": "ed23fdb2",
-"k": "f",
-"a": [
-"return_to_space@409.75",
-".5"
-],
-"tag": "fm:return_to_space@102"
-},
 "hearing.2.2": {
 "h": "0f6596e3",
 "k": "s",
@@ -6864,7 +6829,7 @@
 "raised hand in audience dark",
 "man raising hand from back row"
 ],
-"tag": "pb:172"
+"tag": "ia:HearandN1958@102"
 },
 "hearing.6.2": {
 "h": "2a98ab43",
@@ -7213,12 +7178,12 @@
 },
 "price.2.2": {
 "h": "b254db3f",
-"k": "f",
+"k": "s",
 "a": [
-"return_to_space@409.75",
-".5"
+"congress hearing room papers",
+"politician podium microphone back"
 ],
-"tag": "fm:return_to_space@102"
+"tag": "ia:OfficeEt1950@55"
 },
 "price.2.3": {
 "h": "dc6ba80a",
@@ -7381,7 +7346,7 @@
 "man alone in empty office evening",
 "older man looking out window"
 ],
-"tag": "pb:215751"
+"tag": "ia:PlaneTal1965@126"
 },
 "managers.1.2": {
 "h": "3c1b519c",
@@ -7641,7 +7606,7 @@
 "opening envelope hands letter",
 "hands opening letter close up"
 ],
-"tag": "mk:42606"
+"tag": "ia:basic_typing_2@149"
 },
 "winner.3.2": {
 "h": "e6cde2b4",
@@ -8033,12 +7998,6 @@
 "key": "bob.5.1",
 "say": "Hundreds of letters come. Bob can't read them. So his daughter Kathy sits with him at the ",
 "why": "No picture fitted \"pile of old letters envelopes\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "winner.3.1",
-"say": "And then there's a letter from George Hardy. Remember him? The man from NASA, who was appa",
-"why": "No picture fitted \"opening envelope letter\", so the one before it stays on screen.",
 "how": 2
 },
 {
