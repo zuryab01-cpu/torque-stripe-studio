@@ -2455,14 +2455,14 @@
 ],
 "thirdcall.3.2": [
 {
-"id": "dv:1010657",
-"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
-"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 151.0,
-"dur": 161.0,
+"t": 491.0,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -2580,14 +2580,14 @@
 ],
 "committed.7.1": [
 {
-"id": "dv:1010657",
-"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
-"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 115.0,
-"dur": 161.0,
+"t": 456.0,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -3185,14 +3185,14 @@
 ],
 "underneath.6.2": [
 {
-"id": "dv:718610",
-"title": "Life on a Destroyer - Heavy Seas",
-"page": "https://www.dvidshub.net/video/718610/life-destroyer-heavy-seas",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/1910/DOD_107387655/DOD_107387655-1024x576-1769k.mp4",
-"maker": "U.S. Navy on DVIDS",
+"id": "dv:1010647",
+"title": "B-Roll: MV Roy Benavidez: The Engine Department",
+"page": "https://www.dvidshub.net/video/1010647/b-roll-mv-roy-benavidez-engine-department",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769755/DOD_111769755.mp4",
+"maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 22.2,
-"dur": 78.0,
+"t": 73.0,
+"dur": 347.0,
 "ok": true
 }
 ],
@@ -3603,16 +3603,25 @@
 ],
 "threemiles.8.1": [
 {
-"id": "pb:2284",
-"title": "headphone, wired, over-ear, audio, music, television, screen, close-up, black, technology, entertainment, sound, cable, earcup, electronics, playback, performer, video, foreground, still-life, home, music-video",
-"page": "https://pixabay.com/videos/id-2284/",
-"small": "https://cdn.pixabay.com/video/2016/02/29/2284-157183539_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/02/29/2284-157183539_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3741,
-"t": 4.33,
-"dur": 17.3,
+"id": "ia:fc-fc-95",
+"title": "[TELEPHONE AND TELEGRAPH COMMUNICATIONS]",
+"page": "https://archive.org/details/fc-fc-95",
+"url": "https://archive.org/download/fc-fc-95/fc-fc-95.ia.mp4",
+"license": "Public domain",
+"score": 0.2933,
+"t": 455.5,
+"dur": 16.05,
+"ok": true
+},
+{
+"id": "ia:JustImag1947",
+"title": "Just Imagine",
+"page": "https://archive.org/details/JustImag1947",
+"url": "https://archive.org/download/JustImag1947/JustImag1947.mp4",
+"license": "Public domain",
+"score": 0.3255,
+"t": 404.5,
+"dur": 9.85,
 "ok": true
 }
 ],
@@ -4175,6 +4184,17 @@
 "license": "Public domain (US government)",
 "t": 8.5,
 "dur": 98.0,
+"ok": true
+},
+{
+"id": "dv:1010650",
+"title": "B-Roll: MV Roy Benavidez: The Deck Department",
+"page": "https://www.dvidshub.net/video/1010650/b-roll-mv-roy-benavidez-deck-department",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769802/DOD_111769802.mp4",
+"maker": "U.S. Department of War on DVIDS",
+"license": "Public domain (US government)",
+"t": 61.0,
+"dur": 115.0,
 "ok": true
 }
 ],
@@ -4783,14 +4803,14 @@
 "ok": true
 },
 {
-"id": "dv:1010657",
-"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
-"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 137.0,
-"dur": 161.0,
+"t": 469.0,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -5012,14 +5032,14 @@
 ],
 "coffee.2.2": [
 {
-"id": "dv:1010657",
-"title": "B-Roll: MV Roy Benavidez: The Bridge at sunset",
-"page": "https://www.dvidshub.net/video/1010657/b-roll-mv-roy-benavidez-bridge-sunset",
-"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769840/DOD_111769840.mp4",
+"id": "dv:1010648",
+"title": "B-Roll: MV Roy Benavidez: The Bridge as sunset",
+"page": "https://www.dvidshub.net/video/1010648/b-roll-mv-roy-benavidez-bridge-sunset",
+"url": "https://d34w7g4gy10iej.cloudfront.net/video/2606/DOD_111769785/DOD_111769785.mp4",
 "maker": "U.S. Department of War on DVIDS",
 "license": "Public domain (US government)",
-"t": 38.0,
-"dur": 161.0,
+"t": 401.0,
+"dur": 527.0,
 "ok": true
 }
 ],
@@ -7730,7 +7750,7 @@
 "woman silhouette phone dark window",
 "woman on phone night silhouette"
 ],
-"tag": "dv:1010657@37"
+"tag": "dv:1010648@122"
 },
 "thirdcall.5.1": {
 "h": "38da563b",
@@ -7874,7 +7894,7 @@
 "ship corridor swaying dark",
 "person walking in ship corridor"
 ],
-"tag": "dv:1010657@28"
+"tag": "dv:1010648@114"
 },
 "committed.7.2": {
 "h": "50dc5304",
@@ -8305,7 +8325,7 @@
 "man legs bracing on deck",
 "boots on wet metal deck"
 ],
-"tag": "dv:1010657@9"
+"tag": "dv:1010648@100"
 },
 "coffee.3.1": {
 "h": "69ce189e",
@@ -8440,7 +8460,7 @@
 "man shaking head dark",
 "worried man face low light"
 ],
-"tag": "dv:718610@5"
+"tag": "dv:1010647@18"
 },
 "clock.1.1": {
 "h": "5501b9ff",
@@ -8875,7 +8895,7 @@
 "headphones on table dark",
 "man listening headphones serious"
 ],
-"tag": "pb:2284"
+"tag": "ia:fc-fc-95"
 },
 "threemiles.8.2": {
 "h": "b84987a2",
