@@ -1,0 +1,207 @@
+setup: ready
+[voice] every part is recorded already, nothing to pay
+[voice] 9 parts by Vincent, all there
+nothing new to save
+setup: ready
+voice: ready
+[plan] open-a6be40.mp3: 277s, 792 words, aligned True
+[plan] clock-2447c7.mp3: 278s, 783 words, aligned True
+[plan] watch-ad9c40.mp3: 223s, 608 words, aligned True
+[plan] bladder-35f3e4.mp3: 277s, 784 words, aligned True
+[plan] call-546428.mp3: 275s, 789 words, aligned True
+[plan] curtis-d0de14.mp3: 277s, 779 words, aligned True
+[voice] madeit-1c678f.mp3: silent from 209.12 to 210.52
+[plan] madeit-1c678f.mp3: 245s, 655 words, aligned True
+[plan] oil-b33e98.mp3: 269s, 757 words, aligned True
+[plan] after-80cc77.mp3: 96s, 254 words, aligned True
+[real] downloading gauge
+[real] downloading Deepwater_Horizon_Blowout_Animation
+[real] downloading fire1
+[real] downloading Deepwater_Horizon_oil_spill_-_May_24_2010
+[real] downloading fire2
+[real] downloading fire3
+[real] downloading medevac
+[real] downloading DeepwaterHorizonFire
+[real] downloading debris2
+[real] downloading sat1
+[real] downloading sat2
+[real] downloading burn1
+[real] downloading boats
+[real] downloading chamber
+[real] downloading tophat
+[real] downloading flare
+[real] downloading sat3
+[real] downloading burn2
+[real] downloading pelican
+[real] downloading egret
+[real] downloading beach
+[real] downloading gannet
+[real] downloading silence
+[real] downloading relief
+[film] 393 sources ready
+[photo] downloading the depth model
+[look] part002 done
+[look] part001 done
+[look] part000 done
+[look] part003 done
+[look] part006 done
+[look] part005 done
+[look] part004 done
+[look] part007 done
+[look] part010 done
+[look] part009 done
+[look] part008 done
+[look] part011 done
+[look] part014 done
+[look] part012 done
+[look] part015 done
+[look] part013 done
+[look] part018 done
+[look] part019 done
+[look] part016 done
+[look] part017 done
+[look] part022 done
+[look] part020 done
+[look] part023 done
+[look] part021 done
+[look] part026 done
+[look] part027 done
+[look] part024 done
+[look] part025 done
+[look] part030 done
+[look] part028 done
+[look] part031 done
+[look] part029 done
+[look] part034 done
+[look] part032 done
+[look] part035 done
+[look] part033 done
+[look] part037 done
+[look] part036 done
+[look] part038 done
+[look] part039 done
+[look] part040 done
+[look] part041 done
+[look] part043 done
+[look] part042 done
+[look] part044 done
+[look] part045 done
+[look] part047 done
+[look] part046 done
+[look] part049 done
+[look] part048 done
+[look] part050 done
+[look] part051 done
+[look] part052 done
+[look] part053 done
+[look] part054 done
+[look] part055 done
+[look] part056 done
+[look] part057 done
+[look] part058 done
+[look] part059 done
+[look] part061 done
+[look] part060 done
+[look] part063 done
+[look] part062 done
+[look] part064 done
+[look] part065 done
+[look] part066 done
+[look] part067 done
+[look] part069 done
+[look] part068 done
+[look] part071 done
+[look] part070 done
+[look] part073 done
+[look] part072 done
+[look] part077 done
+[look] part075 done
+[look] part074 done
+[look] part076 done
+[look] part081 done
+[look] part079 done
+[look] part080 done
+[look] part078 done
+[look] part083 done
+[look] part082 done
+[look] part085 done
+[look] part084 done
+[look] part087 done
+[look] part089 done
+[look] part086 done
+[look] part088 done
+[look] part091 done
+[look] part093 done
+[look] part090 done
+[look] part092 done
+[look] part097 done
+[look] part095 done
+[look] part094 done
+[look] part096 done
+[look] part099 done
+[look] part101 done
+[look] part098 done
+[look] part100 done
+[look] part103 done
+[look] part102 done
+[look] part105 done
+[look] part104 done
+[look] part107 done
+[look] part109 done
+[look] part106 done
+[look] part108 done
+[look] part111 done
+[look] part110 done
+[look] part113 done
+[look] part112 done
+[look] part115 done
+[look] part114 done
+[look] part117 done
+[look] part116 done
+[look] part121 done
+[look] part119 done
+[look] part118 done
+[look] part122 done
+[look] part120 done
+picture done
+[sound] {'lufs': -14.0, 'peak': -1.3, 'voice_over_music_db': np.float64(12.7), 'sounds': 492, 'different': 211, 'most_used': [('writing-highlighter', 12), ('props-page-turn', 8), ('move-spin', 8)], 'per_minute': 12.1}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/005-deepwater/thumbnail-1.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/005-deepwater/thumbnail-2.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/005-deepwater/thumbnail-3.jpg')]
+description: 3574 characters 
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+# He Was Sure Something Was Wrong. Then His Shift Ended.
+
+40:40 long, 583 pictures: 95 real, 449 stock or old film. 492 sounds.
+
+## Look at these spots
+
+1. **3:10** (`rig.4.3`): The picture shows a turkey, which does not match the person being discussed. No picture really showed "wild turkey walking field". The nearest one was used. Not sure that this picture fits "wild turkey walking field" (it shows: no matching picture).
+2. **12:11** (`test.6.3`): It shows construction workers on land instead of an offshore drilling rig. No picture really showed "visitors in hard hats group". The nearest one was used.
+3. **12:27** (`test.7.1`): One picture stays for 10 seconds. It shows a high-rise building under construction on land, unrelated to the rig.
+4. **14:51** (`bladder.4.2`): One picture stays for 11 seconds. No picture really showed "question mark". The nearest one was used. Not sure that this picture fits "question mark" (it shows: no matching question mark or email).
+5. **19:52** (`call.6.1`): This picture is almost black.
+6. **20:43** (`thirtysix.4.1`): This picture is almost black.
+7. **20:49** (`thirtysix.4.2`): This picture is almost black.
+8. **20:52** (`thirtysix.4.3`): This picture is almost black.
+9. **20:58** (`thirtysix.5.1`): This picture is almost black.
+10. **21:01** (`thirtysix.5.2`): This picture is almost black.
+11. **25:39** (`shut.5.1`): This picture is almost black.
+12. **27:01** (`stay.2.1`): This picture is almost black.
+13. **27:47** (`stay.6.2`): One picture stays for 11 seconds. No picture really showed "exit light smoke". The nearest one was used.
+14. **30:03** (`madeit.4.4`): This picture is almost black.
+15. **34:03** (`oil.2.4`): This picture is almost black.
+
+47 smaller doubts are in picks.json under "flags".
+
+- **Voice, from 29:08:** at 13s the voice jumps to another pitch: "Have you seen my guys?"; "(nothing)" was heard as "people in uniform everyone who walked off the line everyone who walked off the line everyone who walked off the line everyone who walked off the line everyone who walked off the line"; "randy ezell said it would be like seeing your children or your brothers or sisters perish in that manner" was heard as "(nothing)"
+
+## To change a picture
+
+Write a line in `content/episodes/005-deepwater/swap.txt` and save it. GitHub builds the film again.
+
+- `open.2.1: 3` takes picture 3 from the choice sheets
+- `open.2.1: old wooden door` searches for something else
+
+The choice sheets are on the branch `report-005-deepwater-choice`. The spots above are in spots.jpg.
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-0859c64c8ca629ee1192
+film: ready
