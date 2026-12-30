@@ -1,20 +1,18 @@
-# Deepwater Horizon film: where it stands (December 28, 2026)
+# Deepwater Horizon film: where it stands (December 30, 2026)
 
 Read `CLAUDE.md` in the main folder first. Change this file when you finish a step.
 
 ## Finished
-- **Research.** Every fact with its page or link is in `sources.md`.
-- **Script.** `film.txt`, about 6,170 words, about 45 minutes, 36 scenes, 509 pictures asked for. Checked line by line. Do not change spoken words without checking `sources.md`.
-- **Emotion.** 17 `[e: ...]` marks, only on the big moments, never sadness.
-- **Real photos.** 27 free photos in `media.json`, chosen by their official captions, not yet looked at. 22 are placed.
-- **Music, titles, description, chapters, thumbnail plan.** `music.json`, `about.json`, `thumbs.json`.
+- **The film.** 40:40, Vincent's voice, 583 pictures, in the newest private draft "005-deepwater" under Releases, with three thumbnails, `youtube.txt` and `captions.srt`. The owner watches it before anything goes to YouTube. The draft of December 29 is the first build, before 60 pictures were changed.
+- **Research and script.** Every fact with its page or link is in `sources.md`. Do not change spoken words without checking it.
+- **Voice.** Nine recordings, compared with the script. `voice-fix.txt` silences two words that are not in the script (part `madeit`, 209 s).
+- **Pictures.** Chosen by the autopilot, then every one looked at. 100 were chosen by hand and are in `picks.json`.
+- **Numbers on screen.** `own/gauge.mp4` is our own animation of the pressures in the reports. `own/gas-hiss.mp3` is our own sound.
+- **Sound.** -14 LUFS, no gap except two short silences on purpose (31:33 and the end).
 
-## Next, in this order
-1. Record the voice (Vincent). Check how Vidrine, Weise, Kuchta and Ezell sound in the first part.
-2. Choose the stock clips and sounds automatically: `picks.json` and `sounds.json` do not exist yet.
-3. Look at the real films in `find.txt` and put them in place of stock with `[f: KEY@SECOND]`. The best places: the safety board's animation (public domain, 11 minutes) in `well`, `cement`, `test`, `pipes`, `bridge`, `shut` and `report`; the Coast Guard's film of the fire in `open`, `boats`, `madeit` and `shore`; the survivor lifted by helicopter in `madeit`.
-4. Build, look at every picture with its words, fix, build again. Check the thumbnails against the real photos.
-5. Private draft under Releases. The owner watches it. Nothing goes to YouTube before that.
+## Not checked by a person
+- How the names sound: two listening programs heard Vidrine, Weise and Ezell right. Kuchta was not heard separately.
+- The whole film by ear.
 
 ## Be fair
 - Jason Anderson and the drill crew died and can't answer. The court did not accept that the wrong explanation began with him.
