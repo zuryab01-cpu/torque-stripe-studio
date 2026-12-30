@@ -1,0 +1,228 @@
+setup: ready
+[voice] every part is recorded already, nothing to pay
+[voice] 9 parts by Vincent, all there
+nothing new to save
+setup: ready
+voice: ready
+[voice] open-fb4c17.mp3: silent from 210.02 to 210.80
+[plan] open-fb4c17.mp3: 275s, 747 words, aligned True
+[plan] captain-22d3f3.mp3: 237s, 656 words, aligned True
+[plan] twostorms-833a1e.mp3: 258s, 737 words, aligned True
+[plan] riehm-68bc51.mp3: 262s, 766 words, aligned True
+[plan] thirdcall-92f4e6.mp3: 249s, 682 words, aligned True
+[voice] scuttle-3730e7.mp3: silent from 109.90 to 110.92
+[plan] scuttle-3730e7.mp3: 255s, 706 words, aligned True
+[voice] underneath-2e34b5.mp3: silent from 161.38 to 162.52
+[plan] underneath-2e34b5.mp3: 242s, 652 words, aligned True
+[plan] families-cb1139.mp3: 289s, 792 words, aligned True
+[plan] sentence-be9286.mp3: 198s, 547 words, aligned True
+[real] downloading GSFC_20171208_Archive_e001659
+[real] downloading smaine
+[real] downloading n4109743
+[real] downloading n1374644
+[real] downloading iss045e037250
+[real] downloading n1374648
+[real] downloading GSFC_20171208_Archive_e000597
+[real] downloading n1374650
+[real] downloading n4109730
+[real] downloading n4109736
+[real] downloading n6535692
+[real] downloading n6535689
+[real] downloading n1107984
+[real] downloading n6535690
+[real] downloading n4109760
+[real] downloading n6535695
+[real] downloading dv426494
+[real] downloading dv426667
+[real] downloading dv430048
+[real] downloading n2273990
+[real] downloading n2273939
+[real] downloading dv574615
+[real] downloading dv574164
+[real] downloading n3830987
+[real] downloading n3830824
+[film] 328 sources ready
+[photo] downloading the depth model
+[0;93m2026-12-30 22:19:04.817694652 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-30 22:19:25.550899862 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-30 22:20:00.881753395 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part002 done
+[look] part003 done
+[look] part000 done
+[look] part001 done
+[0;93m2026-12-30 22:20:53.107151895 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part006 done
+[look] part007 done
+[look] part005 done
+[look] part004 done
+[look] part010 done
+[look] part009 done
+[look] part011 done
+[look] part008 done
+[look] part014 done
+[look] part012 done
+[look] part015 done
+[look] part013 done
+[look] part016 done
+[look] part018 done
+[look] part019 done
+[look] part017 done
+[look] part020 done
+[look] part023 done
+[look] part022 done
+[look] part021 done
+[look] part024 done
+[look] part027 done
+[look] part026 done
+[look] part025 done
+[look] part028 done
+[look] part030 done
+[look] part031 done
+[look] part029 done
+[look] part032 done
+[look] part034 done
+[look] part035 done
+[look] part033 done
+[look] part036 done
+[look] part038 done
+[look] part039 done
+[look] part037 done
+[look] part042 done
+[look] part040 done
+[look] part043 done
+[look] part041 done
+[look] part046 done
+[look] part044 done
+[look] part047 done
+[look] part045 done
+[look] part048 done
+[look] part050 done
+[look] part051 done
+[look] part049 done
+[look] part054 done
+[look] part052 done
+[look] part053 done
+[look] part055 done
+[look] part056 done
+[look] part058 done
+[look] part059 done
+[look] part057 done
+[look] part060 done
+[look] part062 done
+[look] part063 done
+[look] part061 done
+[look] part064 done
+[look] part066 done
+[look] part065 done
+[look] part067 done
+[look] part068 done
+[look] part069 done
+[look] part070 done
+[look] part071 done
+[look] part072 done
+[look] part073 done
+[look] part074 done
+[look] part076 done
+[look] part075 done
+[look] part077 done
+[look] part078 done
+[look] part080 done
+[look] part079 done
+[look] part081 done
+[look] part082 done
+[look] part084 done
+[look] part083 done
+[look] part085 done
+[look] part088 done
+[look] part086 done
+[look] part087 done
+[look] part089 done
+[look] part092 done
+[look] part096 done
+[look] part090 done
+[look] part091 done
+[look] part093 done
+[look] part094 done
+[look] part100 done
+[look] part095 done
+[look] part097 done
+[look] part098 done
+[look] part104 done
+[look] part099 done
+[look] part101 done
+[look] part108 done
+[look] part102 done
+[look] part103 done
+[look] part105 done
+[look] part112 done
+[look] part106 done
+[look] part107 done
+[look] part109 done
+[look] part116 done
+[look] part110 done
+[look] part111 done
+[look] part113 done
+[look] part115 done
+[look] part120 done
+[look] part124 done
+[look] part114 done
+[look] part117 done
+[look] part119 done
+[look] part118 done
+[look] part121 done
+[look] part123 done
+[look] part122 done
+picture done
+[sound] {'lufs': -14.0, 'peak': 0.7, 'voice_over_music_db': np.float64(12.8), 'sounds': 575, 'different': 235, 'most_used': [('writing-highlighter', 13), ('props-page-turn', 10), ('writing-marker-draw', 10)], 'per_minute': 13.9}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/006-elfaro/thumbnail-1.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/006-elfaro/thumbnail-2.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/006-elfaro/thumbnail-3.jpg')]
+description: 4356 characters 
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+# They Called the Captain Three Times. The Ship Kept Going.
+
+41:27 long, 607 pictures: 141 real, 418 stock or old film. 575 sounds.
+
+## Look at these spots
+
+1. **0:16** (`open.2.1`): This picture is almost black. The image is almost black and nothing can be clearly seen.
+2. **3:28** (`ship.3.1`): The ship in the picture clearly bears the name 'ARK GERMANIA KOBENHAVN', which is not the El Faro.
+3. **10:16** (`twostorms.6.2`): It is a top-down traffic camera shot completely unrelated to the El Faro voyage.
+4. **11:27** (`noon.5.3`): The silhouette is a modern RoRo ferry labelled Stena Line, not the cargo ship El Faro.
+5. **15:27** (`riehm.9.1`): This picture is almost black.
+6. **16:00** (`riehm.11.3`): No picture really showed "hands on table anxious". The nearest one was used.
+7. **17:17** (`solution.1.2`): This picture is almost black.
+8. **17:31** (`solution.3.1`): This picture is almost black.
+9. **18:55** (`thirdcall.3.1`): the picture is almost completely black without any meaningful content.
+10. **24:15** (`scuttle.7.1`): The picture shows a bulk carrier, but the El Faro was a container ship.
+11. **29:58** (`clock.5.2`): This picture is almost black.
+12. **39:10** (`frank.2.2`): No picture really showed "sand falling from hand". The nearest one was used. Not sure that this picture fits "sand falling from hand" (it shows: none).
+13. **39:25** (`frank.4.1`): No picture really showed "signing law pen document". The nearest one was used. Not sure that this picture fits "signing law pen document" (it shows: none).
+14. **40:50** (`last.1.2`): This picture is almost black.
+15. **41:19** (`end`): The picture shows a completely different disaster, the Texas City Refinery, instead of the El Faro.
+
+13 smaller doubts are in picks.json under "flags".
+
+- **Voice, from 0:00:** at 114s the voice jumps to another pitch: "That's the officer who plans the route."; at 128s the voice jumps to another pitch: "Is that your lifeboat?"
+- **Voice, from 9:11:** at 149s the voice jumps to another pitch: "Wow! says the captain."; at 158s the voice jumps to another pitch: "I will be up the entire night, he says, for the most part."
+- **Voice, from 18:33:** at 61s the voice jumps to another pitch: "So they go in."; at 81s the voice jumps to another pitch: "I thought so too, she says."; "my god" was heard as "(nothing)"
+- **Voice, from 23:12:** at 94s the voice jumps to another pitch: "How are you, Captain? says Danielle."
+- **Voice, from 27:49:** at 96s the voice jumps to another pitch: "Can I please speak with somebody?"; at 104s the voice jumps to another pitch: "We've got no engine, he says."; at 107s the voice jumps to another pitch: "There's a lot of water in one hold."
+- **Voice, from 37:39:** at 77s the voice jumps to another pitch: "Green!"; at 98s the voice jumps to another pitch: "And in October of 2018, there was a law."
+
+- **Sound:** No free sound was close enough to: ship engine hum interior, container port crane clank, dot matrix printer, phone pick up, metal banging in wind, engine slowing down to silence, phone ringing home, tape hiss quiet. These moments have no effect of their own.
+
+## To change a picture
+
+Write a line in `content/episodes/006-elfaro/swap.txt` and save it. GitHub builds the film again.
+
+- `open.2.1: 3` takes picture 3 from the choice sheets
+- `open.2.1: old wooden door` searches for something else
+
+The choice sheets are on the branch `report-006-elfaro-choice`. The spots above are in spots.jpg.
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-785ddfcc878514a6c27e
+film: ready
