@@ -1,3 +1,3 @@
 # One line for each film: FOLDER film, or FOLDER pictures. Saving this file starts the lines in it.
-# Dec 30, 11:50: the final build of Deepwater, with 60 better pictures
-005-deepwater film
+# Dec 30: the first full build of El Faro, with the official Coast Guard and Navy films
+006-elfaro film
