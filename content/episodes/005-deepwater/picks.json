@@ -1,31 +1,5 @@
 {
 "shots": {
-"open.1.1": [
-{
-"id": "pb:343874",
-"title": "oil, drilling, petroleum, rig, offshore, industry, platform, nature, fuel, gas, energy, production, ocean, drill, equipment, pump, industrial, sea, technology, oilfield",
-"page": "https://pixabay.com/videos/id-343874/",
-"small": "https://cdn.pixabay.com/video/2026/04/01/343874_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/04/01/343874_large.mp4",
-"maker": "temsin_ on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3338,
-"t": 1.3,
-"dur": 5.9,
-"ok": true
-},
-{
-"id": "ia:American1956",
-"title": "American Engineer (Part I)",
-"page": "https://archive.org/details/American1956",
-"url": "https://archive.org/download/American1956/American1956.mp4",
-"license": "Public domain",
-"score": 0.3463,
-"t": 370.5,
-"dur": 53.05,
-"ok": true
-}
-],
 "open.4.1": [
 {
 "id": "mk:600",
@@ -51,21 +25,6 @@
 "score": 0.3356,
 "t": 1.3,
 "dur": 14.2,
-"ok": true
-}
-],
-"open.5.1": [
-{
-"id": "pb:7548",
-"title": "clock, analog clock, clock face, clock hand, roman numeral, time, timekeeping, hour hand, minute hand, second hand, wood, wooden wall, spotlight, shadow, blue, circular, vintage, interior, passage of time, clock time",
-"page": "https://pixabay.com/videos/id-7548/",
-"small": "https://cdn.pixabay.com/video/2017/01/27/7548-201442280_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/01/27/7548-201442280_large.mp4",
-"maker": "PIRO4D on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3456,
-"t": 0.93,
-"dur": 10.0,
 "ok": true
 }
 ],
@@ -389,33 +348,6 @@
 "ok": true
 }
 ],
-"clock.2.3": [
-{
-"id": "pb:303",
-"title": "architecture, skyscrapers, high-rises, buildings, city, lights, night, modern, windows, facade, 135792897",
-"page": "https://pixabay.com/videos/id-303/",
-"small": "https://cdn.pixabay.com/video/2015/08/11/303-135916314_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/11/303-135916314_medium.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3471,
-"t": 5.9,
-"dur": 7.6,
-"ok": true
-},
-{
-"id": "fm:American1956",
-"title": "American Engineer (Part I)",
-"page": "https://archive.org/details/American1956",
-"url": "https://archive.org/download/American1956/American1956.mp4",
-"maker": "Handy (Jam) Organization",
-"license": "Public domain",
-"score": 0.3549,
-"t": 222.5,
-"dur": 5.25,
-"ok": true
-}
-],
 "clock.2.4": [
 {
 "id": "mk:241",
@@ -534,33 +466,6 @@
 "ok": true
 }
 ],
-"helicopter.1.1": [
-{
-"id": "mk:1086",
-"title": "sunrise on the ocean 1086",
-"page": "https://mixkit.co/free-stock-video/sunrise-on-the-ocean-1086/",
-"small": "https://assets.mixkit.co/videos/1086/1086-360.mp4",
-"url": "https://assets.mixkit.co/videos/1086/1086-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2984,
-"t": 10.38,
-"dur": 16.3,
-"ok": true
-},
-{
-"id": "fm:American1956",
-"title": "American Engineer (Part I)",
-"page": "https://archive.org/details/American1956",
-"url": "https://archive.org/download/American1956/American1956.mp4",
-"maker": "Handy (Jam) Organization",
-"license": "Public domain",
-"score": 0.3615,
-"t": 363.5,
-"dur": 5.65,
-"ok": true
-}
-],
 "helicopter.1.2": [
 {
 "id": "pb:90",
@@ -576,36 +481,6 @@
 "ok": true
 }
 ],
-"helicopter.1.3": [
-{
-"id": "pb:227112",
-"title": "man, adult, smartphone, phone call, telephone, communication, conversation, talking, smiling, laptop, home, indoors, seated, casual clothing, white t-shirt, stubble, mobile phone, voice call, technology, relaxed, looking at phone",
-"page": "https://pixabay.com/videos/id-227112/",
-"small": "https://cdn.pixabay.com/video/2024/08/18/227112_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/08/18/227112_medium.mp4",
-"maker": "kurt_BID on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3908,
-"t": 15.51,
-"dur": 20.7,
-"ok": true
-}
-],
-"helicopter.2.1": [
-{
-"id": "pb:130780",
-"title": "ultrasound, pregnancy, fetus, baby, sonogram, prenatal, fetal-face, three-dimensional-ultrasound, fetal-movement, medical-imaging, obstetrics, womb, unborn-child, fetal-development, diagnostic-imaging, maternity, expectant-parent, pregnancy-scan, blue-tone, sepia-tone, medical-screen, imaging",
-"page": "https://pixabay.com/videos/id-130780/",
-"small": "https://cdn.pixabay.com/video/2022/09/10/130780-748347204_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/09/10/130780-748347204_medium.mp4",
-"maker": "Jesehab on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.343,
-"t": 50.36,
-"dur": 54.9,
-"ok": true
-}
-],
 "helicopter.5.1": [
 {
 "id": "pb:130137",
@@ -618,33 +493,6 @@
 "score": 0.3451,
 "t": 3.9,
 "dur": 10.2,
-"ok": true
-}
-],
-"northsea.1.1": [
-{
-"id": "pb:283533",
-"title": "wave, breaking, sea, ocean, water, coast, surf, tide, blue, foamy, nature, marine, power, aquatic, ripples, motion, dynamic, energy, surfing, seascape",
-"page": "https://pixabay.com/videos/id-283533/",
-"small": "https://cdn.pixabay.com/video/2025/06/03/283533_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4",
-"maker": "BlenderTimer on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3763,
-"t": 30.05,
-"dur": 40.1,
-"ok": true
-},
-{
-"id": "fm:American1956",
-"title": "American Engineer (Part I)",
-"page": "https://archive.org/details/American1956",
-"url": "https://archive.org/download/American1956/American1956.mp4",
-"maker": "Handy (Jam) Organization",
-"license": "Public domain",
-"score": 0.3555,
-"t": 157.5,
-"dur": 5.65,
 "ok": true
 }
 ],
@@ -837,21 +685,6 @@
 "ok": true
 }
 ],
-"watch.5.3": [
-{
-"id": "mk:42058",
-"title": "pair of little girls playing on christmas day 42058",
-"page": "https://mixkit.co/free-stock-video/pair-of-little-girls-playing-on-christmas-day-42058/",
-"small": "https://assets.mixkit.co/videos/42058/42058-360.mp4",
-"url": "https://assets.mixkit.co/videos/42058/42058-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3092,
-"t": 3.71,
-"dur": 10.6,
-"ok": true
-}
-],
 "test.2.1": [
 {
 "id": "pb:8812",
@@ -982,32 +815,6 @@
 "score": 0.3306,
 "t": 5.98,
 "dur": 12.0,
-"ok": true
-}
-],
-"why.1.1": [
-{
-"id": "pb:25429",
-"title": "clock, time, analog clock, clock face, clock hand, hour hand, minute hand, second hand, counterclockwise, reverse motion, time reversal, time lapse, glow, blue light, black background, fantasy, surreal, animation, numeral, passage of time",
-"page": "https://pixabay.com/videos/id-25429/",
-"small": "https://cdn.pixabay.com/video/2019/07/22/25429-349890107_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2019/07/22/25429-349890107_large.mp4",
-"maker": "Eartvideos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3542,
-"t": 14.76,
-"dur": 59.0,
-"ok": true
-},
-{
-"id": "ia:Miracleo1956_2",
-"title": "Miracle of the Can (Part II)",
-"page": "https://archive.org/details/Miracleo1956_2",
-"url": "https://archive.org/download/Miracleo1956_2/Miracleo1956_2.mp4",
-"license": "Public domain",
-"score": 0.3145,
-"t": 745.5,
-"dur": 13.05,
 "ok": true
 }
 ],
@@ -1185,21 +992,6 @@
 "ok": true
 }
 ],
-"call.3.1": [
-{
-"id": "pb:42408",
-"title": "mobile phone, man, chat, dating, partner search, smartphone, app, bed, internet, young, attractive, smile, glasses, digital communication, texting, browsing, social media, casual, joy, night",
-"page": "https://pixabay.com/videos/id-42408/",
-"small": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4",
-"maker": "SamuelFJohanns on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3298,
-"t": 19.99,
-"dur": 23.4,
-"ok": true
-}
-],
 "call.4.2": [
 {
 "id": "pb:172195",
@@ -1257,21 +1049,6 @@
 "score": 0.3208,
 "t": 6.27,
 "dur": 13.5,
-"ok": true
-}
-],
-"thirtysix.6.2": [
-{
-"id": "mk:4779",
-"title": "doctor walking down a hospital hallway 4779",
-"page": "https://mixkit.co/free-stock-video/doctor-walking-down-a-hospital-hallway-4779/",
-"small": "https://assets.mixkit.co/videos/4779/4779-360.mp4",
-"url": "https://assets.mixkit.co/videos/4779/4779-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2358,
-"t": 2.9,
-"dur": 7.0,
 "ok": true
 }
 ],
@@ -1375,21 +1152,6 @@
 "score": 0.3285,
 "t": 11.57,
 "dur": 15.4,
-"ok": true
-}
-],
-"curtis.5.2": [
-{
-"id": "pb:1105",
-"title": "feet, balance, walking, bridge, trunk, crossing, barefoot, nature, water, stream, outdoor, adventure, fun, river, action, natural, wilderness, exploration, logs, movement",
-"page": "https://pixabay.com/videos/id-1105/",
-"small": "https://cdn.pixabay.com/video/2015/10/19/1105-143052525_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/10/19/1105-143052525_large.mp4",
-"maker": "Vimeo-Free-Videos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.321,
-"t": 4.13,
-"dur": 41.9,
 "ok": true
 }
 ],
@@ -1723,21 +1485,6 @@
 "ok": true
 }
 ],
-"report.6.1": [
-{
-"id": "pb:257351",
-"title": "rotary telephone, vintage, telephone handset, hand, handling, rotary dial, landline, communication, retro, nostalgia, close-up, cinematic lighting, red light, blue light, dark background, coiled cord, analog, tabletop, receiver, dramatic",
-"page": "https://pixabay.com/videos/id-257351/",
-"small": "https://cdn.pixabay.com/video/2025/02/09/257351_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/02/09/257351_medium.mp4",
-"maker": "adriennicolasmettler on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3621,
-"t": 1.3,
-"dur": 10.7,
-"ok": true
-}
-],
 "fair.2.1": [
 {
 "id": "pb:3606",
@@ -1763,33 +1510,6 @@
 "score": 0.3944,
 "t": 5.35,
 "dur": 14.2,
-"ok": true
-}
-],
-"fair.4.1": [
-{
-"id": "pb:202753",
-"title": "man, walk, sunrise, path, silhouette, nature, landscape, solitude, peaceful, morning, early, sky, trees, relaxation, outdoors, calm, serene, backlight, rural, journey",
-"page": "https://pixabay.com/videos/id-202753/",
-"small": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_medium.mp4",
-"maker": "Matthias_Groeneveld on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2994,
-"t": 2.18,
-"dur": 26.1,
-"ok": true
-},
-{
-"id": "fm:Assignme1956",
-"title": "Assignment: Venezuela",
-"page": "https://archive.org/details/Assignme1956",
-"url": "https://archive.org/download/Assignme1956/Assignme1956.mp4",
-"maker": "Sound Masters, Inc.",
-"license": "Public domain",
-"score": 0.2838,
-"t": 1285.55,
-"dur": 6.8,
 "ok": true
 }
 ],
@@ -1911,32 +1631,6 @@
 "ok": true
 }
 ],
-"after.1.3": [
-{
-"id": "pb:131993",
-"title": "hand, writing, pen, ballpoint pen, paper, handwriting, study, education, school, homework, student, learning, document, note, desk, close-up, concentration, indoors, black, sheet, movement, shallow depth of field",
-"page": "https://pixabay.com/videos/id-131993/",
-"small": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_large.mp4",
-"maker": "Dx21 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3664,
-"t": 22.7,
-"dur": 23.5,
-"ok": true
-},
-{
-"id": "ia:OfficeEt1950",
-"title": "Office Etiquette",
-"page": "https://archive.org/details/OfficeEt1950",
-"url": "https://archive.org/download/OfficeEt1950/OfficeEt1950.mp4",
-"license": "Public domain",
-"score": 0.3522,
-"t": 137.95,
-"dur": 4.0,
-"ok": true
-}
-],
 "brothers.1.1": [
 {
 "id": "pb:202753",
@@ -2040,36 +1734,6 @@
 "ok": true
 }
 ],
-"open.4.2": [
-{
-"id": "pb:1112",
-"title": "talk, discussion, meeting, team, group, conference, people, chairs, sitting, chatting, talking, debating, argument, men, outdoor, notebook, writing, casual, conversation",
-"page": "https://pixabay.com/videos/id-1112/",
-"small": "https://cdn.pixabay.com/video/2015/10/19/1112-142930259_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/10/19/1112-142930259_medium.mp4",
-"maker": "DistillVideos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3014,
-"t": 1.3,
-"dur": 6.7,
-"ok": true
-}
-],
-"open.5.2": [
-{
-"id": "mk:1440",
-"title": "man puts on hard hat 1440",
-"page": "https://mixkit.co/free-stock-video/man-puts-on-hard-hat-1440/",
-"small": "https://assets.mixkit.co/videos/1440/1440-360.mp4",
-"url": "https://assets.mixkit.co/videos/1440/1440-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3218,
-"t": 3.06,
-"dur": 12.2,
-"ok": true
-}
-],
 "open.6.1": [
 {
 "id": "pb:203363",
@@ -2140,36 +1804,6 @@
 "score": 0.2942,
 "t": 5.48,
 "dur": 10.3,
-"ok": true
-}
-],
-"ezell.4.1": [
-{
-"id": "pb:265360",
-"title": "textile worker, textile factory, factory worker, textile industry, yarn, yarn spool, spinning machine, textile machinery, production, manufacturing, industrial work, quality inspection, machine maintenance, hairnet, protective clothing, blue uniform, air hose, tool, manual work, factory interior, textile production, machine inspection",
-"page": "https://pixabay.com/videos/id-265360/",
-"small": "https://cdn.pixabay.com/video/2025/03/17/265360_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/03/17/265360_medium.mp4",
-"maker": "EqualStock on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2873,
-"t": 7.29,
-"dur": 19.4,
-"ok": true
-}
-],
-"ezell.4.2": [
-{
-"id": "pb:11969",
-"title": "the lessons are over, teacher, folder, lecture, school board, guru, educator, class, form, school, academy, seminary, education, academic, school program, training, practical, board, a piece of chalk, knowledge, cognition, the science, textbook, management, to study, to help, book, studies, student, woman, white, table, college, adult, literature, homework, university, beautiful, people, information, young woman, young, concept, clever, exam, hand, wisdom, reading",
-"page": "https://pixabay.com/videos/id-11969/",
-"small": "https://cdn.pixabay.com/video/2017/09/13/11969-233836084_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/09/13/11969-233836084_large.mp4",
-"maker": "chayka1270 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3623,
-"t": 1.51,
-"dur": 18.1,
 "ok": true
 }
 ],
@@ -2972,36 +2606,6 @@
 "ok": true
 }
 ],
-"wheeler.2.1": [
-{
-"id": "pb:7549",
-"title": "clock, clockwork, time, display, dial, hands, analog, roman, numerals, wall, wood, background, shadows, light, circle, hour, minute, glass, reflection",
-"page": "https://pixabay.com/videos/id-7549/",
-"small": "https://cdn.pixabay.com/video/2017/01/27/7549-201442276_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/01/27/7549-201442276_large.mp4",
-"maker": "PIRO4D on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3574,
-"t": 7.02,
-"dur": 10.0,
-"ok": true
-}
-],
-"wheeler.3.1": [
-{
-"id": "pb:1112",
-"title": "talk, discussion, meeting, team, group, conference, people, chairs, sitting, chatting, talking, debating, argument, men, outdoor, notebook, writing, casual, conversation",
-"page": "https://pixabay.com/videos/id-1112/",
-"small": "https://cdn.pixabay.com/video/2015/10/19/1112-142930259_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/10/19/1112-142930259_medium.mp4",
-"maker": "DistillVideos on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2753,
-"t": 1.3,
-"dur": 6.7,
-"ok": true
-}
-],
 "wheeler.4.2": [
 {
 "id": "pb:9490",
@@ -3042,21 +2646,6 @@
 "score": 0.3375,
 "t": 16.7,
 "dur": 22.3,
-"ok": true
-}
-],
-"bladder.2.1": [
-{
-"id": "pb:122389",
-"title": "man, surprise, thinking, idea, expression, face, contemplation, gesture, reaction, shirt, emotion, concentration, wonder, realization, thoughtful, moment, focus, portrait, light, posing",
-"page": "https://pixabay.com/videos/id-122389/",
-"small": "https://cdn.pixabay.com/video/2022/06/28/122389-725067792_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/06/28/122389-725067792_medium.mp4",
-"maker": "u_n92ynpt32e on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2643,
-"t": 3.94,
-"dur": 15.8,
 "ok": true
 }
 ],
@@ -3165,21 +2754,6 @@
 "ok": true
 }
 ],
-"pipes.3.2": [
-{
-"id": "pb:73273",
-"title": "stopwatch, timer, countdown, time, clock, second, minute, dial, hand, rotating, analog, chronometer, timekeeping, red, green, background, animation, circular, sixty, measurement",
-"page": "https://pixabay.com/videos/id-73273/",
-"small": "https://cdn.pixabay.com/video/2021/05/06/73273-548173242_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2021/05/06/73273-548173242_large.mp4",
-"maker": "kwlee7296 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2932,
-"t": 5.01,
-"dur": 60.2,
-"ok": true
-}
-],
 "pipes.3.3": [
 {
 "id": "mk:3672",
@@ -3220,21 +2794,6 @@
 "score": 0.3396,
 "t": 47.51,
 "dur": 54.5,
-"ok": true
-}
-],
-"why.2.2": [
-{
-"id": "pb:124523",
-"title": "paper, sheet, page, corner, curl, peel, fold, page-turn, blank, white, cyan, background, minimalism, abstract, copy-space, template, animation, transition, beautiful wallpaper, stationery, graphic, wallpaper",
-"page": "https://pixabay.com/videos/id-124523/",
-"small": "https://cdn.pixabay.com/video/2022/07/18/124523-731575116_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/07/18/124523-731575116_large.mp4",
-"maker": "takumi_okamoto on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2796,
-"t": 1.3,
-"dur": 5.2,
 "ok": true
 }
 ],
@@ -3308,21 +2867,6 @@
 "score": 0.272,
 "t": 1.3,
 "dur": 14.2,
-"ok": true
-}
-],
-"why.7.1": [
-{
-"id": "pb:7548",
-"title": "clock, analog clock, clock face, clock hand, roman numeral, time, timekeeping, hour hand, minute hand, second hand, wood, wooden wall, spotlight, shadow, blue, circular, vintage, interior, passage of time, clock time",
-"page": "https://pixabay.com/videos/id-7548/",
-"small": "https://cdn.pixabay.com/video/2017/01/27/7548-201442280_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/01/27/7548-201442280_large.mp4",
-"maker": "PIRO4D on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3331,
-"t": 1.3,
-"dur": 10.0,
 "ok": true
 }
 ],
@@ -3485,34 +3029,6 @@
 "ok": true
 }
 ],
-"call.6.2": [
-{
-"id": "pb:138",
-"title": "book, pages, slideshow, browse, scroll, read, look, pictures, picture book, sitting, man, boy, jeans, casual",
-"page": "https://pixabay.com/videos/id-138/",
-"small": "https://cdn.pixabay.com/video/2015/08/08/138-135737086_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/08/138-135737086_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3271,
-"t": 9.55,
-"dur": 13.5,
-"ok": true
-},
-{
-"id": "pb:4878",
-"title": "book, paperback, reading, page-turning, page, hand, literature, education, study, text, printed-page, paper, close-up, reader, knowledge, learning, leisure, indoors, sweater, novel, turning-pages, book-reading",
-"page": "https://pixabay.com/videos/id-4878/",
-"small": "https://cdn.pixabay.com/video/2016/09/02/4878-181170845_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/09/02/4878-181170845_large.mp4",
-"maker": "klimkin on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3097,
-"t": 6.95,
-"dur": 10.7,
-"ok": true
-}
-],
 "call.6.3": [
 {
 "id": "pb:736",
@@ -3631,21 +3147,6 @@
 "ok": true
 }
 ],
-"ninetwenty.2.1": [
-{
-"id": "pb:42408",
-"title": "mobile phone, man, chat, dating, partner search, smartphone, app, bed, internet, young, attractive, smile, glasses, digital communication, texting, browsing, social media, casual, joy, night",
-"page": "https://pixabay.com/videos/id-42408/",
-"small": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/06/17/42408-431511624_large.mp4",
-"maker": "SamuelFJohanns on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2968,
-"t": 19.12,
-"dur": 23.4,
-"ok": true
-}
-],
 "ninetwenty.2.2": [
 {
 "id": "mk:28886",
@@ -3674,21 +3175,6 @@
 "ok": true
 }
 ],
-"bridge.2.1": [
-{
-"id": "mk:4141",
-"title": "tourist port in france at night 4141",
-"page": "https://mixkit.co/free-stock-video/tourist-port-in-france-at-night-4141/",
-"small": "https://assets.mixkit.co/videos/4141/4141-360.mp4",
-"url": "https://assets.mixkit.co/videos/4141/4141-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2764,
-"t": 2.52,
-"dur": 6.9,
-"ok": true
-}
-],
 "bridge.2.2": [
 {
 "id": "pb:16166",
@@ -3701,21 +3187,6 @@
 "score": 0.3427,
 "t": 3.4,
 "dur": 8.2,
-"ok": true
-}
-],
-"bridge.6.3": [
-{
-"id": "pb:153560",
-"title": "boat, sea, ocean, sky, moon, moonlight, moon magic, clouds, night, nightview, cloudscape",
-"page": "https://pixabay.com/videos/id-153560/",
-"small": "https://cdn.pixabay.com/video/2023/03/06/153560-805688683_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/03/06/153560-805688683_medium.mp4",
-"maker": "raihanrafi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3035,
-"t": 1.3,
-"dur": 6.6,
 "ok": true
 }
 ],
@@ -3734,34 +3205,6 @@
 "ok": true
 }
 ],
-"curtis.2.1": [
-{
-"id": "mk:31413",
-"title": "young man lying on his bed checking his smartphone 31413",
-"page": "https://mixkit.co/free-stock-video/young-man-lying-on-his-bed-checking-his-smartphone-31413/",
-"small": "https://assets.mixkit.co/videos/31413/31413-360.mp4",
-"url": "https://assets.mixkit.co/videos/31413/31413-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3682,
-"t": 6.87,
-"dur": 14.1,
-"ok": true
-},
-{
-"id": "mk:13168",
-"title": "a man lying on the bed scrolling on his phone 13168",
-"page": "https://mixkit.co/free-stock-video/a-man-lying-on-the-bed-scrolling-on-his-phone-13168/",
-"small": "https://assets.mixkit.co/videos/13168/13168-360.mp4",
-"url": "https://assets.mixkit.co/videos/13168/13168-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.35,
-"t": 7.92,
-"dur": 19.0,
-"ok": true
-}
-],
 "curtis.2.2": [
 {
 "id": "pb:303",
@@ -3774,21 +3217,6 @@
 "score": 0.3236,
 "t": 5.9,
 "dur": 7.6,
-"ok": true
-}
-],
-"curtis.3.1": [
-{
-"id": "mk:43839",
-"title": "face of a man in pain 43839",
-"page": "https://mixkit.co/free-stock-video/face-of-a-man-in-pain-43839/",
-"small": "https://assets.mixkit.co/videos/43839/43839-360.mp4",
-"url": "https://assets.mixkit.co/videos/43839/43839-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2804,
-"t": 20.18,
-"dur": 26.9,
 "ok": true
 }
 ],
@@ -3867,21 +3295,6 @@
 "ok": true
 }
 ],
-"dark.2.1": [
-{
-"id": "pb:138115",
-"title": "soldier, explosion, nuclear, war, army, destruction, military, combat, battlefield, smoke, fire, ruins, tension, weapon, urban, ash, radiation, dystopian, dark, danger",
-"page": "https://pixabay.com/videos/id-138115/",
-"small": "https://cdn.pixabay.com/video/2022/11/07/138115-768324070_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/11/07/138115-768324070_medium.mp4",
-"maker": "AiVreaSaStii on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2925,
-"t": 9.04,
-"dur": 16.8,
-"ok": true
-}
-],
 "dark.2.2": [
 {
 "id": "pb:121632",
@@ -3954,34 +3367,6 @@
 "score": 0.3728,
 "t": 24.02,
 "dur": 27.0,
-"ok": true
-}
-],
-"stay.4.1": [
-{
-"id": "pb:3627",
-"title": "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, street, busy, activity, fashion, sidewalk, shopping, outdoors, daylight, casual, stroll",
-"page": "https://pixabay.com/videos/id-3627/",
-"small": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3153,
-"t": 14.3,
-"dur": 16.2,
-"ok": true
-},
-{
-"id": "pb:3171",
-"title": "walking, sneakers, shoes, path, outdoors, lifestyle, jeans, summer, style, feet, person, step, trees, nature, ground, casual, movement, daylight, trail, exercise",
-"page": "https://pixabay.com/videos/id-3171/",
-"small": "https://cdn.pixabay.com/video/2016/05/12/3171-166338953_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/05/12/3171-166338953_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3139,
-"t": 2.9,
-"dur": 10.0,
 "ok": true
 }
 ],
@@ -4133,64 +3518,6 @@
 "ok": true
 }
 ],
-"madeit.2.2": [
-{
-"id": "pb:8282",
-"title": "eye, red-eye, eyelid, eye-irritation, allergy, inflammation, discomfort, man, face, close-up, portrait, blinking, tiredness, health, symptom, human, skin, outdoors, natural-light, sensitivity",
-"page": "https://pixabay.com/videos/id-8282/",
-"small": "https://cdn.pixabay.com/video/2017/03/10/8282-208046162_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/03/10/8282-208046162_large.mp4",
-"maker": "Lademenorca on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3212,
-"t": 1.3,
-"dur": 12.8,
-"ok": true
-}
-],
-"madeit.3.1": [
-{
-"id": "mk:4701",
-"title": "worried and sad man with his head down 4701",
-"page": "https://mixkit.co/free-stock-video/worried-and-sad-man-with-his-head-down-4701/",
-"small": "https://assets.mixkit.co/videos/4701/4701-360.mp4",
-"url": "https://assets.mixkit.co/videos/4701/4701-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3723,
-"t": 11.21,
-"dur": 16.9,
-"ok": true
-},
-{
-"id": "mk:8757",
-"title": "annoyed and frustrated man with his smartphone 8757",
-"page": "https://mixkit.co/free-stock-video/annoyed-and-frustrated-man-with-his-smartphone-8757/",
-"small": "https://assets.mixkit.co/videos/8757/8757-360.mp4",
-"url": "https://assets.mixkit.co/videos/8757/8757-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3395,
-"t": 4.69,
-"dur": 11.2,
-"ok": true
-}
-],
-"madeit.6.2": [
-{
-"id": "pb:34411",
-"title": "crowd, dancing, party, music, young, teenagers, street, public, people, city, dance, happy, joy, women, men, night, festivity, celebration, social, outdoors",
-"page": "https://pixabay.com/videos/id-34411/",
-"small": "https://cdn.pixabay.com/video/2020/03/27/34411-402333375_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/03/27/34411-402333375_large.mp4",
-"maker": "martinbravo79 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3112,
-"t": 7.6,
-"dur": 17.2,
-"ok": true
-}
-],
 "shore.1.2": [
 {
 "id": "pb:368170",
@@ -4218,49 +3545,6 @@
 "score": 0.3386,
 "t": 25.06,
 "dur": 44.4,
-"ok": true
-}
-],
-"phone.1.2": [
-{
-"id": "mk:51399",
-"title": "restless woman with insomnia trying to sleep 51399",
-"page": "https://mixkit.co/free-stock-video/restless-woman-with-insomnia-trying-to-sleep-51399/",
-"small": "https://assets.mixkit.co/videos/51399/51399-360.mp4",
-"url": "https://assets.mixkit.co/videos/51399/51399-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3742,
-"t": 10.34,
-"dur": 16.8,
-"ok": true
-},
-{
-"id": "mk:51387",
-"title": "woman trying to sleep in her bed 51387",
-"page": "https://mixkit.co/free-stock-video/woman-trying-to-sleep-in-her-bed-51387/",
-"small": "https://assets.mixkit.co/videos/51387/51387-360.mp4",
-"url": "https://assets.mixkit.co/videos/51387/51387-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3621,
-"t": 5.16,
-"dur": 12.4,
-"ok": true
-}
-],
-"phone.2.1": [
-{
-"id": "mk:43260",
-"title": "woman finishes working on her laptop 43260",
-"page": "https://mixkit.co/free-stock-video/woman-finishes-working-on-her-laptop-43260/",
-"small": "https://assets.mixkit.co/videos/43260/43260-360.mp4",
-"url": "https://assets.mixkit.co/videos/43260/43260-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3384,
-"t": 1.3,
-"dur": 11.6,
 "ok": true
 }
 ],
@@ -4466,62 +3750,6 @@
 "ok": true
 }
 ],
-"walls.2.1": [
-{
-"id": "mk:49934",
-"title": "woman working in home office answering the phone 49934",
-"page": "https://mixkit.co/free-stock-video/woman-working-in-home-office-answering-the-phone-49934/",
-"small": "https://assets.mixkit.co/videos/49934/49934-360.mp4",
-"url": "https://assets.mixkit.co/videos/49934/49934-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3459,
-"t": 6.17,
-"dur": 14.7,
-"ok": true
-},
-{
-"id": "mk:49920",
-"title": "face of a woman during a phone call 49920",
-"page": "https://mixkit.co/free-stock-video/face-of-a-woman-during-a-phone-call-49920/",
-"small": "https://assets.mixkit.co/videos/49920/49920-360.mp4",
-"url": "https://assets.mixkit.co/videos/49920/49920-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3357,
-"t": 11.17,
-"dur": 19.9,
-"ok": true
-}
-],
-"walls.2.2": [
-{
-"id": "mk:39790",
-"title": "worried and sad woman during a phone call 39790",
-"page": "https://mixkit.co/free-stock-video/worried-and-sad-woman-during-a-phone-call-39790/",
-"small": "https://assets.mixkit.co/videos/39790/39790-360.mp4",
-"url": "https://assets.mixkit.co/videos/39790/39790-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3414,
-"t": 1.3,
-"dur": 12.9,
-"ok": true
-},
-{
-"id": "mk:51396",
-"title": "face of a sleepy girl using her cell phone 51396",
-"page": "https://mixkit.co/free-stock-video/face-of-a-sleepy-girl-using-her-cell-phone-51396/",
-"small": "https://assets.mixkit.co/videos/51396/51396-360.mp4",
-"url": "https://assets.mixkit.co/videos/51396/51396-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3271,
-"t": 1.82,
-"dur": 14.7,
-"ok": true
-}
-],
 "walls.3.2": [
 {
 "id": "pb:258536",
@@ -4655,21 +3883,6 @@
 "ok": true
 }
 ],
-"fair.4.2": [
-{
-"id": "pb:132630",
-"title": "man, speaker, microphone, talk, chat, smartphone",
-"page": "https://pixabay.com/videos/id-132630/",
-"small": "https://cdn.pixabay.com/video/2022/09/26/132630-754551860_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/09/26/132630-754551860_large.mp4",
-"maker": "u_yuisz47ihu on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2394,
-"t": 26.28,
-"dur": 31.0,
-"ok": true
-}
-],
 "fair.5.2": [
 {
 "id": "pb:108946",
@@ -4758,36 +3971,6 @@
 "ok": true
 }
 ],
-"trial.4.2": [
-{
-"id": "pb:135150",
-"title": "massage, massage therapist, back massage, woman, man, spa, therapy, wellness, relaxation, health, bodywork, shoulder, back, massage table, towel, treatment room, face down, professional care, indoor, skin",
-"page": "https://pixabay.com/videos/id-135150/",
-"small": "https://cdn.pixabay.com/video/2022/10/16/135150-761273517_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/10/16/135150-761273517_medium.mp4",
-"maker": "blackmarketmusic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2235,
-"t": 2.05,
-"dur": 8.2,
-"ok": true
-}
-],
-"trial.5.1": [
-{
-"id": "pb:229069",
-"title": "elderly woman, senior, caregiver, nurse, wheelchair, support, compassion, care, comfort, hand, shoulder, touch, assistance, patient, healthcare, smile, trust, close-up, indoor, mobility",
-"page": "https://pixabay.com/videos/id-229069/",
-"small": "https://cdn.pixabay.com/video/2024/08/31/229069_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/08/31/229069_medium.mp4",
-"maker": "Amorn_mimi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2723,
-"t": 4.55,
-"dur": 18.2,
-"ok": true
-}
-],
 "trial.5.2": [
 {
 "id": "pb:4747",
@@ -4831,21 +4014,6 @@
 "ok": true
 }
 ],
-"after.4.1": [
-{
-"id": "pb:43844",
-"title": "memorial, monument, memorial wall, name, inscription, engraving, remembrance, war memorial, granite, stone, reflection, polished, Cyrillic, Russian language, history, tribute, solemn, heritage, architecture, close-up, tracking shot",
-"page": "https://pixabay.com/videos/id-43844/",
-"small": "https://cdn.pixabay.com/video/2020/07/04/43844-437611804_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/07/04/43844-437611804_large.mp4",
-"maker": "16977974 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3126,
-"t": 15.36,
-"dur": 17.5,
-"ok": true
-}
-],
 "brothers.1.2": [
 {
 "id": "pb:164381",
@@ -4858,21 +4026,6 @@
 "score": 0.3053,
 "t": 5.2,
 "dur": 16.0,
-"ok": true
-}
-],
-"brothers.2.1": [
-{
-"id": "pb:257351",
-"title": "rotary telephone, vintage, telephone handset, hand, handling, rotary dial, landline, communication, retro, nostalgia, close-up, cinematic lighting, red light, blue light, dark background, coiled cord, analog, tabletop, receiver, dramatic",
-"page": "https://pixabay.com/videos/id-257351/",
-"small": "https://cdn.pixabay.com/video/2025/02/09/257351_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/02/09/257351_medium.mp4",
-"maker": "adriennicolasmettler on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3279,
-"t": 6.52,
-"dur": 10.7,
 "ok": true
 }
 ],
@@ -5446,21 +4599,6 @@
 "ok": true
 }
 ],
-"madeit.1.1": [
-{
-"id": "pb:42669",
-"title": "sailing ship, wooden ship, sailboat, sail, sea, star, night, overhead view, wake, light trail, blue, water, voyage, fantasy, surrealism, celestial, reflection, nautical, movement, night sky, starry water",
-"page": "https://pixabay.com/videos/id-42669/",
-"small": "https://cdn.pixabay.com/video/2020/06/20/42669-432087048_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/06/20/42669-432087048_large.mp4",
-"maker": "ChristianBodhi on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2945,
-"t": 30.56,
-"dur": 33.3,
-"ok": true
-}
-],
 "shore.1.4": [
 {
 "id": "pb:87592",
@@ -5503,21 +4641,6 @@
 "score": 0.1888,
 "t": 3.44,
 "dur": 41.3,
-"ok": true
-}
-],
-"report.4.1": [
-{
-"id": "pb:198888",
-"title": "business, real estate, home purchase, agreement, contract, handshake, keys, transaction, legal, document, office, lawyer, selling, negotiation, deal, desk, gavel, signing, business attire, meeting",
-"page": "https://pixabay.com/videos/id-198888/",
-"small": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_medium.mp4",
-"maker": "Roque_dg on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2511,
-"t": 0.84,
-"dur": 10.1,
 "ok": true
 }
 ],
@@ -5731,21 +4854,6 @@
 "ok": true
 }
 ],
-"helicopter.2.3": [
-{
-"id": "mk:4738",
-"title": "old couple sitting on a bench in a park 4738",
-"page": "https://mixkit.co/free-stock-video/old-couple-sitting-on-a-bench-in-a-park-4738/",
-"small": "https://assets.mixkit.co/videos/4738/4738-360.mp4",
-"url": "https://assets.mixkit.co/videos/4738/4738-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3241,
-"t": 1.3,
-"dur": 6.9,
-"ok": true
-}
-],
 "helicopter.3.3": [
 {
 "id": "mk:4193",
@@ -5836,34 +4944,6 @@
 "ok": true
 }
 ],
-"wheeler.3.2": [
-{
-"id": "pb:3595",
-"title": "cup, coffee, steam, beverage, morning, aroma, hot, mug, drink, cappuccino, espresso, mocha, caffeine, brew, relaxation, cozy, breakfast, warmth, cafe, refreshing",
-"page": "https://pixabay.com/videos/id-3595/",
-"small": "https://cdn.pixabay.com/video/2016/06/27/3595-172488292_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/06/27/3595-172488292_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.376,
-"t": 18.31,
-"dur": 43.9,
-"ok": true
-},
-{
-"id": "pb:22451",
-"title": "coffee, cup, steam, moka, relaxation, morning, brew, hot, beverage, caffeine, kitchen, mug, cozy, aroma, italian, espresso, wooden, bear, design, sunlight",
-"page": "https://pixabay.com/videos/id-22451/",
-"small": "https://cdn.pixabay.com/video/2019/03/29/22451-328008631_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2019/03/29/22451-328008631_large.mp4",
-"maker": "Alanchevereau on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3249,
-"t": 24.31,
-"dur": 31.2,
-"ok": true
-}
-],
 "wheeler.4.1": [
 {
 "id": "pb:38909",
@@ -5939,21 +5019,6 @@
 "ok": true
 }
 ],
-"thirtysix.6.1": [
-{
-"id": "pb:370576",
-"title": "security, security guard, law enforcement, patrol, urban, city street, uniform, walkie talkie, surveillance, public safety, professional, foot patrol, duty, protection, street, equipment, safety, radio, urban environment, guard",
-"page": "https://pixabay.com/videos/id-370576/",
-"small": "https://cdn.pixabay.com/video/2026/08/14/370576_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/08/14/370576_medium.mp4",
-"maker": "doktorkleinmusic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2823,
-"t": 5.3,
-"dur": 24.0,
-"ok": true
-}
-],
 "ninetwenty.1.2": [
 {
 "id": "pb:38057",
@@ -6009,36 +5074,6 @@
 "score": 0.3159,
 "t": 3.26,
 "dur": 4.9,
-"ok": true
-}
-],
-"curtis.5.1": [
-{
-"id": "pb:3171",
-"title": "walking, sneakers, shoes, path, outdoors, lifestyle, jeans, summer, style, feet, person, step, trees, nature, ground, casual, movement, daylight, trail, exercise",
-"page": "https://pixabay.com/videos/id-3171/",
-"small": "https://cdn.pixabay.com/video/2016/05/12/3171-166338953_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/05/12/3171-166338953_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3626,
-"t": 4.15,
-"dur": 10.0,
-"ok": true
-}
-],
-"shut.3.4": [
-{
-"id": "pb:8872",
-"title": "firefighters, emergency, fire, safety, rescue, fireman, protection, equipment, firetruck, red, uniform, firefighting, water, alarm, hose, hero, flame, burn, ladder",
-"page": "https://pixabay.com/videos/id-8872/",
-"small": "https://cdn.pixabay.com/video/2017/04/28/8872-215589218_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/04/28/8872-215589218_large.mp4",
-"maker": "Filming on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3175,
-"t": 6.9,
-"dur": 8.1,
 "ok": true
 }
 ],
@@ -6100,36 +5135,6 @@
 "ok": true
 }
 ],
-"madeit.1.2": [
-{
-"id": "mk:3433",
-"title": "pedestrian street with people walking at night 3433",
-"page": "https://mixkit.co/free-stock-video/pedestrian-street-with-people-walking-at-night-3433/",
-"small": "https://assets.mixkit.co/videos/3433/3433-360.mp4",
-"url": "https://assets.mixkit.co/videos/3433/3433-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3645,
-"t": 5.13,
-"dur": 8.0,
-"ok": true
-}
-],
-"shore.1.5": [
-{
-"id": "pb:180043",
-"title": "beer, draft beer, pouring, beer tap, beverage, plastic cup, disposable cup, foam, carbonation, liquid, hand, serving, outdoor, festival, event, close-up, golden, refreshment, drink, summer",
-"page": "https://pixabay.com/videos/id-180043/",
-"small": "https://cdn.pixabay.com/video/2023/09/11/180043-863401680_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2023/09/11/180043-863401680_large.mp4",
-"maker": "choxyltd on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3022,
-"t": 12.82,
-"dur": 15.9,
-"ok": true
-}
-],
 "phone.1.1": [
 {
 "id": "pb:202987",
@@ -6155,36 +5160,6 @@
 "score": 0.2688,
 "t": 1.3,
 "dur": 9.4,
-"ok": true
-}
-],
-"walls.1.1": [
-{
-"id": "pb:1544",
-"title": "Jefferson Memorial, Washington, D.C., United States, memorial, neoclassical architecture, rotunda, dome, column, monument, reflection, water, reflecting pool, circular, island, sky, cloud, sunlight, daylight, lighting, 3D rendering, symmetry",
-"page": "https://pixabay.com/videos/id-1544/",
-"small": "https://cdn.pixabay.com/video/2015/12/04/1544-148219704_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/12/04/1544-148219704_medium.mp4",
-"maker": "Peggy_Marco on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3038,
-"t": 9.19,
-"dur": 22.1,
-"ok": true
-}
-],
-"walls.3.1": [
-{
-"id": "mk:31402",
-"title": "young woman wakes up quickly and restlessly in her bed 31402",
-"page": "https://mixkit.co/free-stock-video/young-woman-wakes-up-quickly-and-restlessly-in-her-bed-31402/",
-"small": "https://assets.mixkit.co/videos/31402/31402-360.mp4",
-"url": "https://assets.mixkit.co/videos/31402/31402-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3084,
-"t": 8.9,
-"dur": 11.1,
 "ok": true
 }
 ],
@@ -6410,21 +5385,6 @@
 "score": 0.3652,
 "t": 1.34,
 "dur": 16.1,
-"ok": true
-}
-],
-"wheeler.2.2": [
-{
-"id": "pb:46282",
-"title": "business, handshake, businesswoman, man, colleague, smile, suit, white, meeting, networking, partnership, agreement, greeting, professional, office, lobby, teamwork, negotiation, communication, collaboration, hello, corporate, success",
-"page": "https://pixabay.com/videos/id-46282/",
-"small": "https://cdn.pixabay.com/video/2020/08/03/46282-446732337_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/08/03/46282-446732337_large.mp4",
-"maker": "huchideng0769 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3018,
-"t": 0.57,
-"dur": 6.9,
 "ok": true
 }
 ],
@@ -6683,21 +5643,6 @@
 "ok": true
 }
 ],
-"eleven.5.2": [
-{
-"id": "mk:602",
-"title": "man in hard hat flying a drone 602",
-"page": "https://mixkit.co/free-stock-video/man-in-hard-hat-flying-a-drone-602/",
-"small": "https://assets.mixkit.co/videos/602/602-360.mp4",
-"url": "https://assets.mixkit.co/videos/602/602-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.2637,
-"t": 36.0,
-"dur": 48.0,
-"ok": true
-}
-],
 "eleven.5.3": [
 {
 "id": "pb:115458",
@@ -6907,11 +5852,674 @@
 "dur": 8.0,
 "ok": true
 }
+],
+"open.1.1": [
+{
+"id": "pb:343874",
+"title": "oil, drilling, petroleum, rig, offshore, industry, platform, nature, fuel, gas, energy, production, ocean, drill, equipment, pump, industrial, sea, technology, oilfield",
+"page": "https://pixabay.com/videos/id-343874/",
+"small": "https://cdn.pixabay.com/video/2026/04/01/343874_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/04/01/343874_large.mp4",
+"maker": "temsin_ on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3338,
+"t": 1.3,
+"dur": 5.9,
+"ok": true
+}
+],
+"open.5.1": [
+{
+"id": "mk:50278",
+"title": "view to the horizon at seaside during the sunset 50278",
+"page": "https://mixkit.co/free-stock-video/view-to-the-horizon-at-seaside-during-the-sunset-50278/",
+"small": "https://assets.mixkit.co/videos/50278/50278-360.mp4",
+"url": "https://assets.mixkit.co/videos/50278/50278-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3361,
+"t": 6.29,
+"dur": 8.4,
+"ok": true
+}
+],
+"open.5.2": [
+{
+"id": "pb:149609",
+"title": "man, walking, hiking, lonely, nature, green, daylight, landscape",
+"page": "https://pixabay.com/videos/id-149609/",
+"small": "https://cdn.pixabay.com/video/2023/02/06/149609-797189089_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/02/06/149609-797189089_large.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3358,
+"t": 1.26,
+"dur": 15.1,
+"ok": true
+}
+],
+"ezell.4.1": [
+{
+"id": "pb:3522",
+"title": "welding, welder, arc-welding, steel, metal, steel-beam, construction, metalwork, spark, electrode, welding-shield, glove, clamp, workshop, worker, industrial, repair, joining, smoke, close-up",
+"page": "https://pixabay.com/videos/id-3522/",
+"small": "https://cdn.pixabay.com/video/2016/06/22/3522-171841303_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2016/06/22/3522-171841303_medium.mp4",
+"maker": "Luiz-Jorge-Artista on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2941,
+"t": 14.68,
+"dur": 35.2,
+"ok": true
+}
+],
+"ezell.4.2": [
+{
+"id": "pb:46623",
+"title": "classroom, school, desk, disinfection, disinfectant, hygiene, sprayer, protective-suit, face-mask, healthcare-worker, medical, virus, pandemic, prevention, empty-room, cleaning, education, indoor, outbreak",
+"page": "https://pixabay.com/videos/id-46623/",
+"small": "https://cdn.pixabay.com/video/2020/08/07/46623-448480602_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/08/07/46623-448480602_large.mp4",
+"maker": "tomalauphi on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3229,
+"t": 7.2,
+"dur": 9.6,
+"ok": true
+}
+],
+"clock.2.3": [
+{
+"id": "pb:303",
+"title": "architecture, skyscrapers, high-rises, buildings, city, lights, night, modern, windows, facade, 135792897",
+"page": "https://pixabay.com/videos/id-303/",
+"small": "https://cdn.pixabay.com/video/2015/08/11/303-135916314_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/11/303-135916314_medium.mp4",
+"maker": "Vimeo-Free-Videos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3471,
+"t": 5.9,
+"dur": 7.6,
+"ok": true
+}
+],
+"helicopter.1.1": [
+{
+"id": "mk:1086",
+"title": "sunrise on the ocean 1086",
+"page": "https://mixkit.co/free-stock-video/sunrise-on-the-ocean-1086/",
+"small": "https://assets.mixkit.co/videos/1086/1086-360.mp4",
+"url": "https://assets.mixkit.co/videos/1086/1086-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.2984,
+"t": 10.38,
+"dur": 16.3,
+"ok": true
+}
+],
+"helicopter.1.3": [
+{
+"id": "pb:10822",
+"title": "keyboard, typing, writing, laptop, technology, computer, work, office, internet, hand, communication, workspace, working, business, pc, web, notebook, connection, desktop, fingers",
+"page": "https://pixabay.com/videos/id-10822/",
+"small": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+"maker": "Coverr-Free-Footage on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.371,
+"t": 5.55,
+"dur": 12.0,
+"ok": true
+}
+],
+"helicopter.2.1": [
+{
+"id": "pb:158201",
+"title": "green screen, chroma key, audio waveform, sound wave, audio, sound, equalizer, visualization, music, voice, recording, audio signal, digital, animation, motion graphic, loop, pink, green, isolated element, background, sound bar",
+"page": "https://pixabay.com/videos/id-158201/",
+"small": "https://cdn.pixabay.com/video/2023/04/10/158201-816265618_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/04/10/158201-816265618_large.mp4",
+"maker": "u_1fbjwkscmh on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3497,
+"t": 1.06,
+"dur": 9.7,
+"ok": true
+}
+],
+"northsea.1.1": [
+{
+"id": "pb:283533",
+"title": "wave, breaking, sea, ocean, water, coast, surf, tide, blue, foamy, nature, marine, power, aquatic, ripples, motion, dynamic, energy, surfing, seascape",
+"page": "https://pixabay.com/videos/id-283533/",
+"small": "https://cdn.pixabay.com/video/2025/06/03/283533_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4",
+"maker": "BlenderTimer on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3763,
+"t": 30.05,
+"dur": 40.1,
+"ok": true
+}
+],
+"wheeler.2.1": [
+{
+"id": "pb:264197",
+"title": "sea, ocean, sunset, water, sky, clouds, horizon, reflection, dusk, colors, serene, tranquil, wave, twilight, nature, peaceful, landscape, evening, calm, beauty",
+"page": "https://pixabay.com/videos/id-264197/",
+"small": "https://cdn.pixabay.com/video/2025/03/12/264197_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/03/12/264197_medium.mp4",
+"maker": "conghuynh8 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.34,
+"t": 3.78,
+"dur": 15.1,
+"ok": true
+}
+],
+"wheeler.2.2": [
+{
+"id": "pb:20454",
+"title": "walk, couple, romantic, sky, romance, lovers, retirement, lifestyle, happiness, stroll, silhouettes, peaceful, love, trust, people, friendship, ocean, sea, sunset, silhouette",
+"page": "https://pixabay.com/videos/id-20454/",
+"small": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_medium.mp4",
+"maker": "ChristianBodhi on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3555,
+"t": 20.67,
+"dur": 27.6,
+"ok": true
+}
+],
+"wheeler.3.2": [
+{
+"id": "pb:3595",
+"title": "cup, coffee, steam, beverage, morning, aroma, hot, mug, drink, cappuccino, espresso, mocha, caffeine, brew, relaxation, cozy, breakfast, warmth, cafe, refreshing",
+"page": "https://pixabay.com/videos/id-3595/",
+"small": "https://cdn.pixabay.com/video/2016/06/27/3595-172488292_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2016/06/27/3595-172488292_large.mp4",
+"maker": "Life-Of-Vids on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.376,
+"t": 18.31,
+"dur": 43.9,
+"ok": true
+}
+],
+"why.1.1": [
+{
+"id": "pb:25429",
+"title": "clock, time, analog clock, clock face, clock hand, hour hand, minute hand, second hand, counterclockwise, reverse motion, time reversal, time lapse, glow, blue light, black background, fantasy, surreal, animation, numeral, passage of time",
+"page": "https://pixabay.com/videos/id-25429/",
+"small": "https://cdn.pixabay.com/video/2019/07/22/25429-349890107_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/07/22/25429-349890107_large.mp4",
+"maker": "Eartvideos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3542,
+"t": 14.76,
+"dur": 59.0,
+"ok": true
+}
+],
+"call.3.1": [
+{
+"id": "mk:10454",
+"title": "young man having a call on a balcony 10454",
+"page": "https://mixkit.co/free-stock-video/young-man-having-a-call-on-a-balcony-10454/",
+"small": "https://assets.mixkit.co/videos/10454/10454-360.mp4",
+"url": "https://assets.mixkit.co/videos/10454/10454-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3292,
+"t": 1.3,
+"dur": 9.0,
+"ok": true
+}
+],
+"ninetwenty.2.1": [
+{
+"id": "pb:327701",
+"title": "telephone, vintage, retro, communication, technology, analog, handset, dial, wooden, table, interior, still-life, dark, moody, light, shadow, nostalgic, static, classic, atmosphere",
+"page": "https://pixabay.com/videos/id-327701/",
+"small": "https://cdn.pixabay.com/video/2026/01/14/327701_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/01/14/327701_large.mp4",
+"maker": "IgorKocka on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3751,
+"t": 6.32,
+"dur": 10.7,
+"ok": true
+}
+],
+"bridge.2.1": [
+{
+"id": "pb:305608",
+"title": "fisherman, nature, fishing, landscape, man, sea, water, sunset, ocean",
+"page": "https://pixabay.com/videos/id-305608/",
+"small": "https://cdn.pixabay.com/video/2025/09/21/305608_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/09/21/305608_medium.mp4",
+"maker": "TonyDias7 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2772,
+"t": 7.2,
+"dur": 17.3,
+"ok": true
+}
+],
+"bridge.6.3": [
+{
+"id": "pb:380829",
+"title": "cruise, ship, port, harbor, night, docked, maritime, ocean, sea, vessel, terminal, cranes, industrial, travel, tourism, transport, water, reflections, lights, twilight",
+"page": "https://pixabay.com/videos/id-380829/",
+"small": "https://cdn.pixabay.com/video/2026/10/05/380829_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/10/05/380829_medium.mp4",
+"maker": "doktorkleinmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3007,
+"t": 5.2,
+"dur": 13.4,
+"ok": true
+}
+],
+"curtis.2.1": [
+{
+"id": "pb:736",
+"title": "smartphone, mobile phone, cellphone, touchscreen, typing, texting, messaging, hand, finger, tapping, communication, technology, digital device, portable, close-up, person, sleeve, interaction, phone use, brown background",
+"page": "https://pixabay.com/videos/id-736/",
+"small": "https://cdn.pixabay.com/video/2015/09/09/736-138808023_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/09/09/736-138808023_large.mp4",
+"maker": "elchao on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3153,
+"t": 7.07,
+"dur": 14.4,
+"ok": true
+},
+{
+"id": "pb:204529",
+"title": "smartphone, cellphone, woman, texting, typing, message, communication, technology, hand, finger, ring, jewelry, red, close-up, zoom-out, indoors, table, necklace, mobile-phone, shallow-focus",
+"page": "https://pixabay.com/videos/id-204529/",
+"small": "https://cdn.pixabay.com/video/2024/03/17/204529-924780722_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/03/17/204529-924780722_medium.mp4",
+"maker": "conte_public on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2906,
+"t": 5.27,
+"dur": 12.7,
+"ok": true
+}
+],
+"curtis.3.1": [
+{
+"id": "pb:187666",
+"title": "man, silhouette, doorway, light, darkness, standing, backlight, threshold, passage, portal, spirituality, transcendence, freedom, afterlife, near-death experience, hope, mystery, transition, white, black",
+"page": "https://pixabay.com/videos/id-187666/",
+"small": "https://cdn.pixabay.com/video/2023/11/03/187666-881022074_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/11/03/187666-881022074_medium.mp4",
+"maker": "ChristianBodhi on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2854,
+"t": 18.0,
+"dur": 24.0,
+"ok": true
+}
+],
+"curtis.5.2": [
+{
+"id": "pb:84885",
+"title": "shoe, sneaker, shoelace, tying, footwear, white, sock, ankle, hand, close-up, exercise, fitness, preparation, running, sport, athletic, floor, kneeling, movement, lace-up",
+"page": "https://pixabay.com/videos/id-84885/",
+"small": "https://cdn.pixabay.com/video/2021/08/13/84885-588566515_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/08/13/84885-588566515_large.mp4",
+"maker": "21778395 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2921,
+"t": 1.53,
+"dur": 11.1,
+"ok": true
+}
+],
+"shut.3.4": [
+{
+"id": "pb:62672",
+"title": "warning beacon, rotating light, amber, flashing, warning, signal, emergency, safety, alert, alarm, lamp, light, rotation, close-up, industrial, equipment, dark background, illumination, electric, hazard",
+"page": "https://pixabay.com/videos/id-62672/",
+"small": "https://cdn.pixabay.com/video/2021/01/22/62672-504654781_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/01/22/62672-504654781_medium.mp4",
+"maker": "KlausHausmann on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3137,
+"t": 27.51,
+"dur": 30.0,
+"ok": true
+}
+],
+"dark.2.1": [
+{
+"id": "pb:119414",
+"title": "falling-particle, snowfall, snow, bokeh, particle, dark-background, black-and-white, monochrome, abstract, overlay, motion, floating, drifting, winter, weather, atmospheric, soft-focus, light-speck, dust-particle, texture",
+"page": "https://pixabay.com/videos/id-119414/",
+"small": "https://cdn.pixabay.com/video/2022/06/06/119414-717720210_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/06/06/119414-717720210_large.mp4",
+"maker": "OWNFILTERS on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3735,
+"t": 14.61,
+"dur": 25.0,
+"ok": true
+},
+{
+"id": "pb:120768",
+"title": "abstract, particle, wave, mesh, network, digital, animation, motion, flowing, energy, data, technology, science, beautiful wallpaper, background, texture, smoke, dust, light, monochrome, silver, black, gray, visualization, three-dimensional",
+"page": "https://pixabay.com/videos/id-120768/",
+"small": "https://cdn.pixabay.com/video/2022/06/19/120768-724673352_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/06/19/120768-724673352_medium.mp4",
+"maker": "tommyvideo on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.353,
+"t": 2.41,
+"dur": 29.0,
+"ok": true
+}
+],
+"stay.4.1": [
+{
+"id": "pb:125973",
+"title": "abandoned, ruin, building, interior, decay, dilapidated, damaged, roof, broken roof, wooden beam, corrugated metal, concrete wall, chair, vegetation, rubble, empty, derelict, old, architecture, daylight, desolation, neglect",
+"page": "https://pixabay.com/videos/id-125973/",
+"small": "https://cdn.pixabay.com/video/2022/07/29/125973-735666718_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/07/29/125973-735666718_large.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3056,
+"t": 1.3,
+"dur": 11.3,
+"ok": true
+},
+{
+"id": "pb:44513",
+"title": "abandoned building, ruin, rubble, debris, graffiti, brick wall, concrete, broken tile, plaster, doorway, overgrown vegetation, urban decay, neglect, demolition, interior, empty, litter, stone, daylight, derelict, broken wall",
+"page": "https://pixabay.com/videos/id-44513/",
+"small": "https://cdn.pixabay.com/video/2020/07/12/44513-439384457_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/07/12/44513-439384457_large.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3475,
+"t": 2.62,
+"dur": 15.6,
+"ok": true
+}
+],
+"madeit.1.1": [
+{
+"id": "pb:115816",
+"title": "anchor, bow, boat, sea, ocean, water, rope, chain, wave, vessel, maritime, nautical, seascape, onboard, close-up, motion, travel, adventure, dark-water, rough-water, deck",
+"page": "https://pixabay.com/videos/id-115816/",
+"small": "https://cdn.pixabay.com/video/2022/05/02/115816-705988588_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/05/02/115816-705988588_large.mp4",
+"maker": "imsogabriel_Studios on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3077,
+"t": 5.48,
+"dur": 20.2,
+"ok": true
+}
+],
+"madeit.3.1": [
+{
+"id": "mk:4701",
+"title": "worried and sad man with his head down 4701",
+"page": "https://mixkit.co/free-stock-video/worried-and-sad-man-with-his-head-down-4701/",
+"small": "https://assets.mixkit.co/videos/4701/4701-360.mp4",
+"url": "https://assets.mixkit.co/videos/4701/4701-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3723,
+"t": 11.21,
+"dur": 16.9,
+"ok": true
+}
+],
+"madeit.6.2": [
+{
+"id": "pb:344747",
+"title": "pray, prayer, praying, spirituality, faith, hope, reflection, meditation, contemplation, serenity, peace, devotion, calm, hands, concentration, focus, tranquility, introspection, belief, inner-peace",
+"page": "https://pixabay.com/videos/id-344747/",
+"small": "https://cdn.pixabay.com/video/2026/04/05/344747_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/04/05/344747_medium.mp4",
+"maker": "JESUS_is_our_only_HOPE on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2794,
+"t": 0.84,
+"dur": 10.0,
+"ok": true
+}
+],
+"shore.1.1": [
+{
+"id": "pb:380829",
+"title": "cruise, ship, port, harbor, night, docked, maritime, ocean, sea, vessel, terminal, cranes, industrial, travel, tourism, transport, water, reflections, lights, twilight",
+"page": "https://pixabay.com/videos/id-380829/",
+"small": "https://cdn.pixabay.com/video/2026/10/05/380829_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/10/05/380829_medium.mp4",
+"maker": "doktorkleinmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3192,
+"t": 9.12,
+"dur": 13.4,
+"ok": true
+}
+],
+"shore.1.5": [
+{
+"id": "pb:76395",
+"title": "laboratory, pipette, microplate, liquid-handling, automation, sample, chemistry, research, science, medical-laboratory, analysis, biotechnology, experiment, laboratory-equipment, precision, robotic, instrument, diagnostic-test, liquid, blue",
+"page": "https://pixabay.com/videos/id-76395/",
+"small": "https://cdn.pixabay.com/video/2021/06/03/76395-559159183_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/06/03/76395-559159183_medium.mp4",
+"maker": "lumosajans on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3543,
+"t": 9.62,
+"dur": 12.6,
+"ok": true
+}
+],
+"walls.1.1": [
+{
+"id": "pb:32",
+"title": "Austin, Texas, United States, city, night, state capitol, capitol building, downtown, bridge, lake, traffic, car, light trail, city skyline, neon sign, street, nightlife, pedestrian, urban, illumination",
+"page": "https://pixabay.com/videos/id-32/",
+"small": "https://cdn.pixabay.com/video/2015/08/08/32-135714191_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/08/08/32-135714191_medium.mp4",
+"maker": "DistillVideos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2929,
+"t": 1.3,
+"dur": 25.7,
+"ok": true
+}
+],
+"walls.2.1": [
+{
+"id": "mk:928",
+"title": "silhouette of woman smoking 928",
+"page": "https://mixkit.co/free-stock-video/silhouette-of-woman-smoking-928/",
+"small": "https://assets.mixkit.co/videos/928/928-360.mp4",
+"url": "https://assets.mixkit.co/videos/928/928-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3552,
+"t": 7.78,
+"dur": 18.7,
+"ok": true
+},
+{
+"id": "mk:924",
+"title": "silhouette of woman opening a window 924",
+"page": "https://mixkit.co/free-stock-video/silhouette-of-woman-opening-a-window-924/",
+"small": "https://assets.mixkit.co/videos/924/924-360.mp4",
+"url": "https://assets.mixkit.co/videos/924/924-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3972,
+"t": 22.77,
+"dur": 31.4,
+"ok": true
+}
+],
+"walls.3.1": [
+{
+"id": "mk:4183",
+"title": "view deck over a city at night 4183",
+"page": "https://mixkit.co/free-stock-video/view-deck-over-a-city-at-night-4183/",
+"small": "https://assets.mixkit.co/videos/4183/4183-360.mp4",
+"url": "https://assets.mixkit.co/videos/4183/4183-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.2389,
+"t": 1.3,
+"dur": 6.8,
+"ok": true
+}
+],
+"report.4.1": [
+{
+"id": "pb:131993",
+"title": "hand, writing, pen, ballpoint pen, paper, handwriting, study, education, school, homework, student, learning, document, note, desk, close-up, concentration, indoors, black, sheet, movement, shallow depth of field",
+"page": "https://pixabay.com/videos/id-131993/",
+"small": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_large.mp4",
+"maker": "Dx21 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3728,
+"t": 13.3,
+"dur": 23.5,
+"ok": true
+},
+{
+"id": "pb:87050",
+"title": "dip pen, pen nib, ink, handwriting, writing, paper, calligraphy, letter, hand, close-up, vintage, document, script, stationery, black ink, penmanship, correspondence, writer, warm light, writing instrument",
+"page": "https://pixabay.com/videos/id-87050/",
+"small": "https://cdn.pixabay.com/video/2021/08/31/87050-601076258_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2021/08/31/87050-601076258_medium.mp4",
+"maker": "mootlak on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3454,
+"t": 1.51,
+"dur": 18.2,
+"ok": true
+}
+],
+"report.6.1": [
+{
+"id": "mk:234",
+"title": "hand dialing a phone 234",
+"page": "https://mixkit.co/free-stock-video/hand-dialing-a-phone-234/",
+"small": "https://assets.mixkit.co/videos/234/234-360.mp4",
+"url": "https://assets.mixkit.co/videos/234/234-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.374,
+"t": 1.3,
+"dur": 10.2,
+"ok": true
+}
+],
+"fair.4.1": [
+{
+"id": "pb:202753",
+"title": "man, walk, sunrise, path, silhouette, nature, landscape, solitude, peaceful, morning, early, sky, trees, relaxation, outdoors, calm, serene, backlight, rural, journey",
+"page": "https://pixabay.com/videos/id-202753/",
+"small": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_medium.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2994,
+"t": 2.18,
+"dur": 26.1,
+"ok": true
+}
+],
+"trial.4.2": [
+{
+"id": "pb:142506",
+"title": "hospital, hospital bed, examination bed, clinic, medical room, healthcare, patient care, treatment, examination, sterile, empty, medical equipment, wall-mounted equipment, mattress, bed sheet, interior, white, clean, diagnostic, clinical",
+"page": "https://pixabay.com/videos/id-142506/",
+"small": "https://cdn.pixabay.com/video/2022/12/11/142506-780232147_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/12/11/142506-780232147_medium.mp4",
+"maker": "blackmarketmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.298,
+"t": 1.3,
+"dur": 7.2,
+"ok": true
+}
+],
+"trial.5.1": [
+{
+"id": "pb:128393",
+"title": "microphone, condenser microphone, audio recording, sound recording, recording studio, podcast, broadcasting, voice, speech, music production, audio equipment, shock mount, studio microphone, headphones, close-up, technology, professional, selective focus, dark background, red light",
+"page": "https://pixabay.com/videos/id-128393/",
+"small": "https://cdn.pixabay.com/video/2022/08/19/128393-741176964_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/08/19/128393-741176964_medium.mp4",
+"maker": "blackmarketmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3245,
+"t": 1.3,
+"dur": 5.9,
+"ok": true
+},
+{
+"id": "pb:155393",
+"title": "microphone, headphones, audio, sound-wave, music, studio, recording, podcast, broadcast, stage, performance, bokeh, light, blur, sound, technology, equipment, close-up, dark, concert",
+"page": "https://pixabay.com/videos/id-155393/",
+"small": "https://cdn.pixabay.com/video/2023/03/20/155393-809999388_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/03/20/155393-809999388_large.mp4",
+"maker": "Joe_hackney on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2766,
+"t": 33.4,
+"dur": 80.2,
+"ok": true
+}
+],
+"after.1.3": [
+{
+"id": "pb:131993",
+"title": "hand, writing, pen, ballpoint pen, paper, handwriting, study, education, school, homework, student, learning, document, note, desk, close-up, concentration, indoors, black, sheet, movement, shallow depth of field",
+"page": "https://pixabay.com/videos/id-131993/",
+"small": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_large.mp4",
+"maker": "Dx21 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3664,
+"t": 22.7,
+"dur": 23.5,
+"ok": true
+}
+],
+"after.4.1": [
+{
+"id": "pb:228024",
+"title": "candle, flame, votive-candle, candle-holder, church, prayer, faith, religion, Orthodox, Christianity, worship, devotion, spirituality, sacred, flicker, burning, slow-motion, darkness, orange, illumination",
+"page": "https://pixabay.com/videos/id-228024/",
+"small": "https://cdn.pixabay.com/video/2024/08/23/228024_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/08/23/228024_large.mp4",
+"maker": "Nikitinin on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3297,
+"t": 1.29,
+"dur": 15.5,
+"ok": true
+}
 ]
 },
 "auto": {
 "open.1.1": {
-"h": "72770f9f",
+"h": "c95a0f77",
 "k": "s",
 "a": [
 "oil rig at sea dusk aerial",
@@ -6929,13 +6537,12 @@
 "tag": "mk:600"
 },
 "open.5.1": {
-"h": "cb6c7173",
+"h": "30a0b689",
 "k": "s",
 "a": [
-"wall clock six o'clock",
-"clock on wall industrial"
+"sunset over sea timelapse | evening sun going down sea"
 ],
-"tag": "pb:7548"
+"tag": "mk:50278"
 },
 "open.6.3": {
 "h": "41e8fa29",
@@ -7100,7 +6707,7 @@
 "tag": "pb:9085"
 },
 "clock.2.3": {
-"h": "5f9b4593",
+"h": "d8227ec5",
 "k": "s",
 "a": [
 "oil company office tower",
@@ -7172,7 +6779,7 @@
 "tag": "pb:48473"
 },
 "helicopter.1.1": {
-"h": "84cd68ee",
+"h": "a64f08d8",
 "k": "s",
 "a": [
 "sunrise over ocean oil platform",
@@ -7190,22 +6797,20 @@
 "tag": "pb:90"
 },
 "helicopter.1.3": {
-"h": "32dfd9ad",
+"h": "28380330",
 "k": "s",
 "a": [
-"thumbs up hand office",
-"man smiling at phone"
+"typing email laptop close up | hands typing keyboard"
 ],
-"tag": "pb:227112"
+"tag": "pb:10822"
 },
 "helicopter.2.1": {
-"h": "7b345ff4",
+"h": "d4ad546c",
 "k": "s",
 "a": [
-"ultrasound scan machine",
-"technician testing with instruments"
+"sound waves oscilloscope | audio waveform screen"
 ],
-"tag": "pb:130780"
+"tag": "pb:158201"
 },
 "helicopter.5.1": {
 "h": "0da57e6d",
@@ -7217,7 +6822,7 @@
 "tag": "pb:130137"
 },
 "northsea.1.1": {
-"h": "97c6533d",
+"h": "1a32914a",
 "k": "s",
 "a": [
 "rough north sea waves",
@@ -7316,13 +6921,9 @@
 "tag": "mk:1443"
 },
 "watch.5.3": {
-"h": "8893a536",
-"k": "s",
-"a": [
-"little girls playing sunlight",
-"two small sisters playing"
-],
-"tag": "mk:42058"
+"h": "544b4f5a",
+"k": "gone",
+"a": []
 },
 "test.2.1": {
 "h": "4efd6bf2",
@@ -7397,7 +6998,7 @@
 "tag": "pb:200439"
 },
 "why.1.1": {
-"h": "5f91025a",
+"h": "8168e92f",
 "k": "s",
 "a": [
 "clock hands moving evening",
@@ -7487,13 +7088,12 @@
 "tag": "pb:1038"
 },
 "call.3.1": {
-"h": "70550b90",
+"h": "0dd91c1e",
 "k": "s",
 "a": [
-"man frowning phone",
-"engineer stops writing"
+"man phone silhouette window night | man talking phone back view"
 ],
-"tag": "pb:42408"
+"tag": "mk:10454"
 },
 "call.4.2": {
 "h": "3655638e",
@@ -7532,13 +7132,9 @@
 "tag": "pb:85428"
 },
 "thirtysix.6.2": {
-"h": "68206012",
-"k": "s",
-"a": [
-"worker walking down stairs industrial night",
-"young worker walking away smiling"
-],
-"tag": "mk:4779"
+"h": "ce126201",
+"k": "gone",
+"a": []
 },
 "ninetwenty.5.3": {
 "h": "9fae7cd9",
@@ -7595,13 +7191,12 @@
 "tag": "pb:4434"
 },
 "curtis.5.2": {
-"h": "31f407b8",
+"h": "6121577d",
 "k": "s",
 "a": [
-"bare feet floor dark",
-"feet running floor"
+"tying boot laces | putting on shoes"
 ],
-"tag": "pb:1105"
+"tag": "pb:84885"
 },
 "shut.2.1": {
 "h": "25e4b347",
@@ -7802,13 +7397,12 @@
 "tag": "pb:5393"
 },
 "report.6.1": {
-"h": "a1b6b713",
+"h": "45fe7cc3",
 "k": "s",
 "a": [
-"telephone on desk dark",
-"old phone in shadow"
+"office phone close up | telephone keypad"
 ],
-"tag": "pb:257351"
+"tag": "mk:234"
 },
 "fair.2.1": {
 "h": "74d5f10f",
@@ -7820,7 +7414,7 @@
 "tag": "pb:3606"
 },
 "fair.4.1": {
-"h": "f74fd9bf",
+"h": "200e7536",
 "k": "s",
 "a": [
 "older man silhouette porch",
@@ -7892,7 +7486,7 @@
 "tag": "mk:42937"
 },
 "after.1.3": {
-"h": "1d49f070",
+"h": "c3df3eef",
 "k": "s",
 "a": [
 "pen writing form",
@@ -7964,22 +7558,21 @@
 "tag": "pb:43629"
 },
 "open.4.2": {
-"h": "f78e506d",
-"k": "s",
+"h": "db39d4cc",
+"k": "f",
 "a": [
-"men discussing at control panel",
-"engineers talking pointing at screen"
+"Deepwater_Horizon_Blowout_Animation@236.7",
+".5"
 ],
-"tag": "pb:1112"
+"tag": "fm:Deepwater_Horizon_Blowout_Animation@59"
 },
 "open.5.2": {
-"h": "cc728927",
+"h": "930a9fd2",
 "k": "s",
 "a": [
-"tired worker taking off hard hat",
-"worker removes gloves end of shift"
+"man walking away silhouette | worker walking away from camera"
 ],
-"tag": "mk:1440"
+"tag": "pb:149609"
 },
 "open.6.1": {
 "h": "cf65e6fa",
@@ -8028,22 +7621,21 @@
 "tag": "pb:129249"
 },
 "ezell.4.1": {
-"h": "bad78104",
+"h": "a5322e4c",
 "k": "s",
 "a": [
 "worker checking pipes with flashlight",
 "oil worker checking equipment"
 ],
-"tag": "pb:265360"
+"tag": "pb:3522"
 },
 "ezell.4.2": {
-"h": "b6b1d568",
+"h": "532bf253",
 "k": "s",
 "a": [
-"teacher in front of classroom adults",
-"training class instructor workers"
+"empty classroom | classroom chairs empty"
 ],
-"tag": "pb:11969"
+"tag": "pb:46623"
 },
 "rig.1.4": {
 "h": "55c5889d",
@@ -8442,14 +8034,9 @@
 "tag": "pb:39"
 },
 "watch.4.1": {
-"h": "9cbf9d52",
-"k": "p",
-"a": [
-"Deepwater_Horizon_offshore_drilling_unit_on_fire_2010",
-"in",
-".5 .45"
-],
-"tag": "ph:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010"
+"h": "de076893",
+"k": "gone",
+"a": []
 },
 "watch.4.2": {
 "h": "51d3cbe4",
@@ -8542,13 +8129,12 @@
 "tag": "pb:159674"
 },
 "wheeler.2.1": {
-"h": "e26e9f30",
+"h": "f1fd17dd",
 "k": "s",
 "a": [
-"clock six pm",
-"wall clock evening"
+"dusk over the sea | evening sky sea"
 ],
-"tag": "pb:7549"
+"tag": "pb:264197"
 },
 "wheeler.2.3": {
 "h": "09f09463",
@@ -8560,13 +8146,9 @@
 "tag": "pb:254"
 },
 "wheeler.3.1": {
-"h": "c1ebddac",
-"k": "s",
-"a": [
-"two men talking on platform dusk",
-"workers talking at sunset"
-],
-"tag": "pb:1112"
+"h": "5ac13057",
+"k": "gone",
+"a": []
 },
 "wheeler.4.2": {
 "h": "a2d27d87",
@@ -8587,13 +8169,13 @@
 "tag": "pb:4761"
 },
 "bladder.2.1": {
-"h": "b796f2e3",
-"k": "s",
+"h": "9968eb51",
+"k": "f",
 "a": [
-"man explaining with hands",
-"worker explaining gesture"
+"Deepwater_Horizon_Blowout_Animation@318.7",
+".5"
 ],
-"tag": "pb:122389"
+"tag": "fm:Deepwater_Horizon_Blowout_Animation@79"
 },
 "bladder.2.3": {
 "h": "43005d14",
@@ -8677,13 +8259,9 @@
 "tag": "pb:212024"
 },
 "pipes.3.2": {
-"h": "27696b97",
-"k": "s",
-"a": [
-"stopwatch counting",
-"stopwatch hand"
-],
-"tag": "pb:73273"
+"h": "950ce707",
+"k": "gone",
+"a": []
 },
 "pipes.3.3": {
 "h": "2de22d18",
@@ -8731,13 +8309,9 @@
 "tag": "pb:85343"
 },
 "why.2.2": {
-"h": "756667c6",
-"k": "s",
-"a": [
-"empty page notebook",
-"blank paper desk"
-],
-"tag": "pb:124523"
+"h": "f49c1da1",
+"k": "gone",
+"a": []
 },
 "why.2.3": {
 "h": "692266f1",
@@ -8794,13 +8368,9 @@
 "tag": "pb:198901"
 },
 "why.7.1": {
-"h": "54fc7562",
-"k": "s",
-"a": [
-"wall clock eight o'clock",
-"clock at eight evening"
-],
-"tag": "pb:7548"
+"h": "36721f5e",
+"k": "gone",
+"a": []
 },
 "praise.1.1": {
 "h": "329ef927",
@@ -8893,13 +8463,13 @@
 "tag": "pb:397864"
 },
 "call.6.2": {
-"h": "81849f43",
-"k": "s",
+"h": "aab1cbbc",
+"k": "f",
 "a": [
-"man looking at notes confused",
-"person flipping notes"
+"Deepwater_Horizon_Blowout_Animation@142.7",
+".5"
 ],
-"tag": "pb:138"
+"tag": "fm:Deepwater_Horizon_Blowout_Animation@35"
 },
 "call.6.3": {
 "h": "7d051e16",
@@ -8965,13 +8535,12 @@
 "tag": "pb:11288"
 },
 "ninetwenty.2.1": {
-"h": "4d72a4eb",
+"h": "c8dd3e05",
 "k": "s",
 "a": [
-"phone receiver dark close",
-"man on phone in dim cabin"
+"telephone handset close up | desk phone dark"
 ],
-"tag": "pb:42408"
+"tag": "pb:327701"
 },
 "ninetwenty.2.2": {
 "h": "0946ca45",
@@ -8983,13 +8552,12 @@
 "tag": "mk:28886"
 },
 "bridge.2.1": {
-"h": "b8ba06c5",
+"h": "4f6dad67",
 "k": "s",
 "a": [
-"small fishing boat night",
-"fishing boat lights at night"
+"fishing rod night sea | fishing line water dusk"
 ],
-"tag": "mk:4141"
+"tag": "pb:305608"
 },
 "bridge.2.2": {
 "h": "dd1fd39a",
@@ -9019,13 +8587,12 @@
 "tag": "pb:71122"
 },
 "bridge.6.3": {
-"h": "05a74e83",
+"h": "f66ac843",
 "k": "s",
 "a": [
-"supply ship night lights",
-"work boat night sea"
+"ship lights night sea | cargo ship at night"
 ],
-"tag": "pb:153560"
+"tag": "pb:380829"
 },
 "bridge.6.4": {
 "h": "e2442bda",
@@ -9046,13 +8613,12 @@
 "tag": "pb:202987"
 },
 "curtis.2.1": {
-"h": "184ef99e",
+"h": "8ccdac58",
 "k": "s",
 "a": [
-"man sits up in bed phone",
-"startled man on phone dark"
+"phone ringing on table dark | smartphone lying on table night"
 ],
-"tag": "mk:31413"
+"tag": "pb:736"
 },
 "curtis.2.2": {
 "h": "2a7685fb",
@@ -9064,13 +8630,13 @@
 "tag": "pb:303"
 },
 "curtis.3.1": {
-"h": "fa1b915d",
+"h": "f71d2268",
 "k": "s",
 "a": [
 "horrified older man face shadow",
 "man in shock dark"
 ],
-"tag": "mk:43839"
+"tag": "pb:187666"
 },
 "curtis.4.1": {
 "h": "d23f422d",
@@ -9136,13 +8702,12 @@
 "tag": "pb:258061"
 },
 "dark.2.1": {
-"h": "2e2042c5",
+"h": "4b3250c3",
 "k": "s",
 "a": [
-"dust smoke dark ruins",
-"debris dark smoke room"
+"dust falling dark | dust particles black"
 ],
-"tag": "pb:138115"
+"tag": "pb:119414"
 },
 "dark.2.2": {
 "h": "9da1e6b3",
@@ -9217,13 +8782,12 @@
 "tag": "mk:948"
 },
 "stay.4.1": {
-"h": "d308d502",
+"h": "ccb1418e",
 "k": "s",
 "a": [
-"rubble shoes debris",
-"dust debris boots"
+"concrete rubble debris | broken concrete ruins"
 ],
-"tag": "pb:3627"
+"tag": "pb:125973"
 },
 "stay.5.1": {
 "h": "fa754379",
@@ -9325,13 +8889,12 @@
 "tag": "pb:71122"
 },
 "madeit.1.1": {
-"h": "12803e64",
+"h": "2f207c1b",
 "k": "s",
 "a": [
-"ship deck at night people blankets",
-"survivors wrapped in blankets"
+"ship deck railing sea night | boat on dark sea"
 ],
-"tag": "pb:42669"
+"tag": "pb:115816"
 },
 "madeit.1.3": {
 "h": "790744d8",
@@ -9343,16 +8906,12 @@
 "tag": "pb:9085"
 },
 "madeit.2.2": {
-"h": "13a94c3c",
-"k": "s",
-"a": [
-"eyes in pain close",
-"man on stretcher face shadow"
-],
-"tag": "pb:8282"
+"h": "5ac5a5dc",
+"k": "gone",
+"a": []
 },
 "madeit.3.1": {
-"h": "6806a518",
+"h": "7e1411a6",
 "k": "s",
 "a": [
 "young man looking down sad",
@@ -9361,13 +8920,12 @@
 "tag": "mk:4701"
 },
 "madeit.6.2": {
-"h": "63768da4",
+"h": "cfd9b907",
 "k": "s",
 "a": [
-"hands together prayer circle",
-"men praying heads down"
+"hands praying dark | praying hands"
 ],
-"tag": "pb:34411"
+"tag": "pb:344747"
 },
 "shore.1.2": {
 "h": "119422a1",
@@ -9397,22 +8955,18 @@
 "tag": "pb:87592"
 },
 "phone.1.2": {
-"h": "f50021d8",
-"k": "s",
-"a": [
-"woman on phone dark bedroom",
-"woman sitting on bed phone"
-],
-"tag": "mk:51399"
+"h": "0c13bb6a",
+"k": "gone",
+"a": []
 },
 "phone.2.1": {
-"h": "f7c70568",
-"k": "s",
+"h": "19c9fb7e",
+"k": "f",
 "a": [
-"woman holding phone waiting window",
-"waiting by phone sunrise"
+"nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw@45.7",
+".5"
 ],
-"tag": "mk:43260"
+"tag": "fm:nasa-looks-back-at-gulf-oil-spill-sZRvMCewbVw@11"
 },
 "phone.2.2": {
 "h": "d869aca5",
@@ -9523,22 +9077,17 @@
 "tag": "pb:130229"
 },
 "walls.2.1": {
-"h": "994dcc43",
+"h": "c6013023",
 "k": "s",
 "a": [
-"woman on phone at home worried",
-"woman listening on phone kitchen"
+"woman silhouette window | woman standing window back view"
 ],
-"tag": "mk:49934"
+"tag": "mk:928"
 },
 "walls.2.2": {
-"h": "23dca977",
-"k": "s",
-"a": [
-"woman worried phone evening",
-"worried woman window"
-],
-"tag": "mk:39790"
+"h": "9f646d6d",
+"k": "gone",
+"a": []
 },
 "walls.3.2": {
 "h": "9099db76",
@@ -9559,13 +9108,12 @@
 "tag": "pb:17257"
 },
 "report.4.1": {
-"h": "8602d19e",
+"h": "d2b703d8",
 "k": "s",
 "a": [
-"executive signing papers",
-"man in suit signature"
+"signing document pen close up | signature contract"
 ],
-"tag": "pb:198888"
+"tag": "pb:131993"
 },
 "report.6.2": {
 "h": "8364bb03",
@@ -9640,13 +9188,9 @@
 "tag": "pb:113115"
 },
 "fair.4.2": {
-"h": "6a182bac",
-"k": "s",
-"a": [
-"phone at ear close dark",
-"old man on phone"
-],
-"tag": "pb:132630"
+"h": "b50a054e",
+"k": "gone",
+"a": []
 },
 "fair.5.2": {
 "h": "bf411001",
@@ -9703,22 +9247,20 @@
 "tag": "pb:67034"
 },
 "trial.4.2": {
-"h": "76195815",
+"h": "9b253a28",
 "k": "s",
 "a": [
-"old man coughing window",
-"elderly man seated back"
+"empty hospital bed | hospital room dark"
 ],
-"tag": "pb:135150"
+"tag": "pb:142506"
 },
 "trial.5.1": {
-"h": "40fdec92",
+"h": "8f57c074",
 "k": "s",
 "a": [
-"old man hands folded trembling",
-"elderly hands close up"
+"microphone close up dark | courtroom microphone"
 ],
-"tag": "pb:229069"
+"tag": "pb:128393"
 },
 "trial.5.2": {
 "h": "81bf307d",
@@ -9739,13 +9281,12 @@
 "tag": "pb:84006"
 },
 "after.4.1": {
-"h": "45a1dd30",
+"h": "3508547b",
 "k": "s",
 "a": [
-"names carved in stone",
-"memorial stone names"
+"candles burning dark | many candles church"
 ],
-"tag": "pb:43844"
+"tag": "pb:228024"
 },
 "brothers.1.2": {
 "h": "4a5a6b06",
@@ -9757,13 +9298,9 @@
 "tag": "pb:164381"
 },
 "brothers.2.1": {
-"h": "0f6740d8",
-"k": "s",
-"a": [
-"telephone silent on table",
-"old phone on table light"
-],
-"tag": "pb:257351"
+"h": "0c82bacb",
+"k": "gone",
+"a": []
 },
 "brothers.2.2": {
 "h": "6622a721",
@@ -9973,13 +9510,9 @@
 "tag": "pb:13477"
 },
 "helicopter.2.3": {
-"h": "b58e46ff",
-"k": "s",
-"a": [
-"men sitting on bench waiting",
-"workers taking a break"
-],
-"tag": "mk:4738"
+"h": "9113ba77",
+"k": "gone",
+"a": []
 },
 "helicopter.3.1": {
 "h": "034e438c",
@@ -10090,16 +9623,15 @@
 "tag": "mk:401"
 },
 "wheeler.2.2": {
-"h": "eb8820ca",
+"h": "f8437fc7",
 "k": "s",
 "a": [
-"workers handshake gloves",
-"factory workers walking"
+"two workers silhouette sunset | construction workers silhouettes"
 ],
-"tag": "pb:46282"
+"tag": "pb:20454"
 },
 "wheeler.3.2": {
-"h": "6ec6d01c",
+"h": "ee6bebc6",
 "k": "s",
 "a": [
 "hot coffee mug steam dark",
@@ -10261,13 +9793,13 @@
 "tag": "mk:39701"
 },
 "thirtysix.6.1": {
-"h": "d2684fc8",
-"k": "s",
+"h": "126f8b26",
+"k": "f",
 "a": [
-"walkie talkie",
-"two way radio hand"
+"Deepwater_Horizon_Blowout_Animation@164.15",
+".5"
 ],
-"tag": "pb:370576"
+"tag": "fm:Deepwater_Horizon_Blowout_Animation@40"
 },
 "thirtysix.6.3": {
 "h": "f75552cd",
@@ -10369,13 +9901,9 @@
 "tag": "pb:109654"
 },
 "curtis.5.1": {
-"h": "8a586779",
-"k": "s",
-"a": [
-"work boots walking",
-"leather boots close up"
-],
-"tag": "pb:3171"
+"h": "3d30ac35",
+"k": "gone",
+"a": []
 },
 "curtis.5.3": {
 "h": "cd1083f4",
@@ -10387,13 +9915,13 @@
 "tag": "pb:3171"
 },
 "shut.3.4": {
-"h": "78ec7bbe",
+"h": "800f29ca",
 "k": "s",
 "a": [
 "red alarm light",
 "warning light rotating"
 ],
-"tag": "pb:8872"
+"tag": "pb:62672"
 },
 "shut.4.1": {
 "h": "0143a50e",
@@ -10441,22 +9969,17 @@
 "tag": "pb:220505"
 },
 "madeit.1.2": {
-"h": "e5423e56",
-"k": "s",
-"a": [
-"blurred people night",
-"silhouettes of people night"
-],
-"tag": "mk:3433"
+"h": "503de592",
+"k": "gone",
+"a": []
 },
 "shore.1.5": {
-"h": "c93caa3e",
+"h": "1e0dd217",
 "k": "s",
 "a": [
-"plastic cup in hand",
-"laboratory sample cup"
+"laboratory sample container | test tubes laboratory"
 ],
-"tag": "pb:180043"
+"tag": "pb:76395"
 },
 "phone.1.1": {
 "h": "f5164f02",
@@ -10468,13 +9991,9 @@
 "tag": "pb:202987"
 },
 "eleven.5.2": {
-"h": "22cbd104",
-"k": "s",
-"a": [
-"hard hat",
-"safety helmet construction"
-],
-"tag": "mk:602"
+"h": "2c3a1453",
+"k": "gone",
+"a": []
 },
 "eleven.5.3": {
 "h": "aac442cf",
@@ -10486,13 +10005,12 @@
 "tag": "pb:115458"
 },
 "walls.1.1": {
-"h": "28a50db1",
+"h": "ed89cc7a",
 "k": "s",
 "a": [
-"Washington DC Capitol dome",
-"Capitol Hill Washington"
+"US Capitol building | Washington Capitol"
 ],
-"tag": "pb:1544"
+"tag": "pb:32"
 },
 "walls.1.2": {
 "h": "775c9df6",
@@ -10504,13 +10022,12 @@
 "tag": "pb:34050"
 },
 "walls.3.1": {
-"h": "785c575b",
+"h": "aa0aaf97",
 "k": "s",
 "a": [
-"child sleeping in bed",
-"sleeping child night"
+"house window light night | home at night lights"
 ],
-"tag": "mk:31402"
+"tag": "mk:4183"
 },
 "oil.5.3": {
 "h": "7583ffce",
@@ -10592,6 +10109,24 @@
 "searching through papers"
 ],
 "tag": "pb:5393"
+},
+"boats.4.2": {
+"h": "41bfe41d",
+"k": "f",
+"a": [
+"Deepwater_Horizon_Blowout_Animation@647.15",
+".5"
+],
+"tag": "fm:Deepwater_Horizon_Blowout_Animation@161"
+},
+"shore.1.1": {
+"h": "d20969e1",
+"k": "s",
+"a": [
+"dark harbor water lights night",
+"port cranes night water"
+],
+"tag": "pb:380829"
 }
 },
 "flags": [
@@ -10674,18 +10209,6 @@
 "how": 3
 },
 {
-"key": "wheeler.2.1",
-"say": "But his night man is here. Jason Anderson.",
-"why": "No picture really showed \"clock six pm\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "wheeler.3.1",
-"say": "That leaves Randy Ezell. And he offers to stay. But there's a meeting with the visitors at",
-"why": "No picture really showed \"two men talking on platform dusk\". The nearest one was used.",
-"how": 3
-},
-{
 "key": "pipes.1.2",
 "say": "He says: do it again. On the other pipe.",
 "why": "No picture really showed \"man pointing finger at screen\". The nearest one was used.",
@@ -10758,18 +10281,6 @@
 "how": 2
 },
 {
-"key": "madeit.6.2",
-"say": "And everybody joined in.",
-"why": "No picture really showed \"hands together prayer circle\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "fair.4.2",
-"say": "And then he heard the right answer, and he didn't take it.",
-"why": "No picture really showed \"phone at ear close dark\". The nearest one was used.",
-"how": 3
-},
-{
 "key": "brothers.3.3",
 "say": "And he didn't let go of him.",
 "why": "No picture really showed \"two hands holding tight\". The nearest one was used.",
@@ -10830,15 +10341,111 @@
 "how": 2
 },
 {
-"key": "walls.1.1",
-"say": "Ten weeks later, a young woman sits down in front of a microphone in Washington. Her name ",
-"why": "No picture really showed \"Washington DC Capitol dome\". The nearest one was used.",
+"key": "helicopter.2.3",
+"say": "And three men are already on the rig to do exactly that. It takes about ten hours. It cost",
+"why": "No picture fitted \"technician tool case | tools in metal box\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "watch.4.1",
+"say": "And that same day, a helicopter brings four important visitors.",
+"why": "No picture fitted \"helicopter flying over sea | helicopter over ocean\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "watch.5.3",
+"say": "Kiss the girls for me, he tells his wife. I love you. And I'll see y'all tomorrow.",
+"why": "No picture fitted \"little girls running field sunset | children running silhouette sunset\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "wheeler.3.1",
+"say": "That leaves Randy Ezell. And he offers to stay. But there's a meeting with the visitors at",
+"why": "No picture fitted \"two men talking silhouette | two people talking silhouette\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "pipes.3.2",
+"say": "Five minutes.",
+"why": "No picture fitted \"stopwatch close up | hand holding stopwatch\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "why.2.2",
+"say": "There was no rule from the government that said how to do this test, or what counts as a p",
+"why": "No picture fitted \"blank paper notebook | empty notebook page\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "why.7.1",
+"say": "And at about eight o'clock, they say it. Successful.",
+"why": "No picture fitted \"clock ticking dark close up | old clock dark\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "call.3.1",
+"say": "And the engineer tells him... you can't have that.",
+"why": "No picture really showed \"man phone silhouette window night | man talking phone back view\". The nearest one was used.",
 "how": 3
 },
 {
-"key": "walls.1.1",
-"say": "Ten weeks later, a young woman sits down in front of a microphone in Washington. Her name ",
-"why": "Not sure that this picture fits \"Washington DC Capitol dome\" (it shows: white dome building architecture).",
+"key": "call.3.1",
+"say": "And the engineer tells him... you can't have that.",
+"why": "Not sure that this picture fits \"man phone silhouette window night | man talking phone back view\" (it shows: ).",
+"how": 2
+},
+{
+"key": "thirtysix.6.2",
+"say": "Adam Weise puts down his paperwork.",
+"why": "No picture fitted \"metal stairs walking down | feet walking down metal stairs\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "curtis.5.1",
+"say": "Steve, I'll be right there. He pulls on his clothes.",
+"why": "No picture fitted \"dark corridor walking pov | running down hallway\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "madeit.1.2",
+"say": "Have you seen my guys?",
+"why": "No picture fitted \"silhouettes of people in fog | crowd silhouettes night\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "madeit.2.2",
+"say": "But he sees Caleb, and he gets one question out. Hollywood... who made it?",
+"why": "The clips for \"hospital corridor lights | ambulance light night\" were too short or too dark, so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "phone.1.2",
+"say": "A woman from the company says there's been an accident. Is Wyatt okay? She doesn't know.",
+"why": "No picture fitted \"phone on nightstand night | bedroom window night lamp\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "eleven.5.2",
+"say": "Shane Roshto. He was twenty-two. Inside his hard hat, he'd written two dates.",
+"why": "No picture fitted \"hard hat on table | yellow helmet construction close up\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "walls.2.2",
+"say": "She'd ask him: what's wrong? And he always said the same thing. I can't talk about it now.",
+"why": "The clips for \"rain on window night | rain drops window dark\" were too short or too dark, so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "fair.4.2",
+"say": "And then he heard the right answer, and he didn't take it.",
+"why": "No picture fitted \"old telephone hand | hand picks up telephone\", so the one before it stays on screen.",
+"how": 2
+},
+{
+"key": "brothers.2.1",
+"say": "And you know what? He did. It was Steve who dialed.",
+"why": "No picture fitted \"telephone receiver hanging | phone off the hook\", so the one before it stays on screen.",
 "how": 2
 }
 ]
