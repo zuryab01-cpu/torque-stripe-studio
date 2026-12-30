@@ -1,0 +1,892 @@
+setup: ready
+[voice] 9 parts by Vincent, all there
+[hear] open-fb4c17.mp3: 275s, 747 words, 163 a minute, every word found: True, longest pauses: [(1.7, 'crowd / she', 100), (1.4, 'it / on', 210), (0.8, 'water / and', 80), (0.6, 'down / the', 53)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [],
+  "names": [
+    {
+      "name": "El Faro",
+      "how_it_sounds": "el fah-ro"
+    },
+    {
+      "name": "Danielle Randolph",
+      "how_it_sounds": "danyel randolf"
+    },
+    {
+      "name": "Maine Maritime Academy",
+      "how_it_sounds": "mayn mar-i-taym a-kad-uh-mee"
+    },
+    {
+      "name": "Jacksonville",
+      "how_it_sounds": "jak-suhn-vil"
+    },
+    {
+      "name": "San Juan",
+      "how_it_sounds": "san whan"
+    },
+    {
+      "name": "Puerto Rico",
+      "how_it_sounds": "pwer-to ree-ko"
+    },
+    {
+      "name": "Dylan Meklin",
+      "how_it_sounds": "dil-uhn mek-lin"
+    },
+    {
+      "name": "Keith Griffin",
+      "how_it_sounds": "keeth grif-in"
+    },
+    {
+      "name": "LaShawn Rivera",
+      "how_it_sounds": "luh-shawn ri-ver-uh"
+    },
+    {
+      "name": "Larry Davis",
+      "how_it_sounds": "lar-ee day-vis"
+    },
+    {
+      "name": "Frank Hamm",
+      "how_it_sounds": "frangk ham"
+    },
+    {
+      "name": "Rochelle",
+      "how_it_sounds": "ro-shel"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator's performance is deeply engaging, maintaining a steady, suspenseful pace that fits the tone of the maritime disaster.",
+  "usable": true
+}
+[hear] captain-22d3f3.mp3: 237s, 656 words, 166 a minute, every word found: True, longest pauses: [(0.9, 'mistake / not', 173), (0.7, 'bright / he', 190), (0.7, 'hurricane / half', 213), (0.7, 'fine / we', 222)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite [
+  {
+    "missing_or_changed_words": [
+      {
+        "time": "00:00",
+        "script": "And there's the captain.",
+        "heard": "And there's the captain,"
+      },
+      {
+        "time": "00:04",
+        "script": "He was fifty-three.",
+        "heard": "He was fifty-three."
+      },
+      {
+        "time": "00:05",
+        "script": "He lived in Maine too.",
+        "heard": "He lived in Maine too."
+      },
+      {
+        "time": "00:07",
+        "script": "An old friend called him a very squared-away sailor.",
+        "heard": "An old friend called him a very squared-away sailor."
+      },
+      {
+        "time": "00:10",
+        "script": "Very meticulous with details.",
+        "heard": "Very meticulous with details."
+      },
+      {
+        "time": "00:13",
+        "script": "He had worked in Alaska, where the sea is hard.",
+        "heard": "He had worked in Alaska, where the sea is hard."
+      },
+      {
+        "time": "00:16",
+        "script": "He had been through a storm on the Atlantic that he still talked about.",
+        "heard": "He had been through a storm on the Atlantic that he still talked about."
+      },
+      {
+        "time": "00:20",
+        "script": "And once, his wife said, he had left a company, because it wanted him to do something that wasn't safe.",
+        "heard": "And once, his wife said, he had left a company, because it wanted him to do something that wasn't safe."
+      },
+      {
+        "time": "00:26",
+        "script": "Everything he did, she said, was by the book.",
+        "heard": "Everything he did, she said, was by the book."
+      },
+      {
+        "time": "00:30",
+        "script": "So hold on to that.",
+        "heard": "So hold on to that."
+      },
+      {
+        "time": "00:31",
+        "script": "In the year before, his company had given him the best marks you can get.",
+        "heard": "In the year before, his company had given him the best marks you can get."
+      },
+      {
+        "time": "00:36",
+        "script": "But something was wrong.",
+        "heard": "But something was wrong."
+      },
+      {
+        "time": "00:38",
+        "script": "When the company picked captains for its two new ships, it talked about him, and it did not pick him.",
+        "heard": "When the company picked captains for its two new ships, it talked about him, and it did not pick him."
+      },
+      {
+        "time": "00:44",
+        "script": "And here's the strange part.",
+        "heard": "And here's the strange part."
+      },
+      {
+        "time": "00:46",
+        "script": "Investigators never found out if anybody had told him.",
+        "heard": "Investigators never found out if anybody had told him."
+      },
+      {
+        "time": "00:50",
+        "script": "Five days before this trip, he wrote to someone in his family that he had no idea if he was even going on the new ships.",
+        "heard": "Five days before this trip, he wrote to someone in his family that he had no idea if he was even going on the new ships."
+      },
+      {
+        "time": "00:57",
+        "script": "So this is a man who may be fighting for his job.",
+        "heard": "So this is a man who may be fighting for his job."
+      },
+      {
+        "time": "01:01",
+        "script": "Or maybe he isn't thinking about it at all.",
+        "heard": "Or maybe he isn't thinking about it at all."
+      },
+      {
+        "time": "01:04",
+        "script": "We can't look inside his head, and I won't pretend that we can.",
+        "heard": "We can't look inside his head, and I won't pretend that we can."
+      },
+      {
+        "time": "01:08",
+        "script": "But we can watch what he does.",
+        "heard": "But we can watch what he does."
+      },
+      {
+        "time": "01:10",
+        "script": "The night before they sail, a storm in the Atlantic gets a name. Joaquin.",
+        "heard": "The night before they sail, a storm in the Atlantic gets a name. Joaquin."
+      },
+      {
+        "time": "01:15",
+        "script": "And from the first hour, Joaquin does not behave.",
+        "heard": "And from the first hour, Joaquin does not behave."
+      },
+      {
+        "time": "01:19",
+        "script": "Storms in that part of the ocean usually turn north, sooner or later, and go away.",
+        "heard": "Storms in that part of the ocean usually turn north, sooner or later, and go away."
+      },
+      {
+        "time": "01:25",
+        "script": "So that's what the computers say. It will turn.",
+        "heard": "So that's what the computers say. It will turn."
+      },
+      {
+        "time": "01:28",
+        "script": "But Joaquin goes the other way. South and west. Down, toward the islands.",
+        "heard": "But Joaquin goes the other way. South and west. Down, toward the islands."
+      },
+      {
+        "time": "01:34",
+        "script": "The forecasts were wrong about this storm, badly wrong, for days.",
+        "heard": "The forecasts were wrong about this storm, badly wrong, for days."
+      },
+      {
+        "time": "01:39",
+        "script": "That was not the captain's fault.",
+        "heard": "That was not the captain's fault."
+      },
+      {
+        "time": "01:41",
+        "script": "Now, look at the map.",
+        "heard": "Now, look at the map."
+      },
+      {
+        "time": "01:43",
+        "script": "There are two ways to get to San Juan.",
+        "heard": "There are two ways to get to San Juan."
+      },
+      {
+        "time": "01:46",
+        "script": "The straight way goes down the outside of the Bahamas, on the open ocean.",
+        "heard": "The straight way goes down the outside of the Bahamas, on the open ocean."
+      },
+      {
+        "time": "01:50",
+        "script": "Or you can go behind the islands, down along Florida, and then along the coast of Cuba.",
+        "heard": "Or you can go behind the islands, down along Florida, and then along the coast of Cuba."
+      },
+      {
+        "time": "01:57",
+        "script": "It's called the Old Bahama Channel.",
+        "heard": "It's called the Old Bahama Channel."
+      },
+      {
+        "time": "01:59",
+        "script": "There, the islands stand between you and the storm.",
+        "heard": "There, the islands stand between you and the storm."
+      },
+      {
+        "time": "02:03",
+        "script": "But it's longer. A hundred and sixty miles longer.",
+        "heard": "But it's longer. A hundred and sixty miles longer."
+      },
+      {
+        "time": "02:07",
+        "script": "That's many hours, and a lot of fuel, and you come in late.",
+        "heard": "That's many hours, and a lot of fuel, and you come in late."
+      },
+      {
+        "time": "02:12",
+        "script": "And just one month before, there was another storm.",
+        "heard": "And just one month before, there was another storm."
+      },
+      {
+        "time": "02:15",
+        "script": "Captain Davidson took the long way. He did exactly the careful thing.",
+        "heard": "Captain Davidson took the long way. He did exactly the careful thing."
+      },
+      {
+        "time": "02:20",
+        "script": "This time, an officer who is at home sends him a message.",
+        "heard": "This time, an officer who is at home sends him a message."
+      },
+      {
+        "time": "02:24",
+        "script": "Did you see the storm? What's your plan?",
+        "heard": "Did you see the storm? What's your plan?"
+      },
+      {
+        "time": "02:26",
+        "script": "And he answers that he will take the normal, direct route.",
+        "heard": "And he answers that he will take the normal, direct route."
+      },
+      {
+        "time": "02:30",
+        "script": "Seven minutes past eight, El Faro leaves the dock.",
+        "heard": "Seven minutes past eight, El Faro leaves the dock."
+      },
+      {
+        "time": "02:33",
+        "script": "A harbor pilot takes her out to sea, and the captain tells him the plan.",
+        "heard": "A harbor pilot takes her out to sea, and the captain tells him the plan."
+      },
+      {
+        "time": "02:38",
+        "script": "We're just going to go out, and shoot under it.",
+        "heard": "We're just going to go out, and shoot under it."
+      },
+      {
+        "time": "02:41",
+        "script": "And to be fair, that night it was a reasonable idea.",
+        "heard": "And to be fair, that night it was a reasonable idea."
+      },
+      {
+        "time": "02:45",
+        "script": "The investigators said so themselves.",
+        "heard": "The investigators said so themselves."
+      },
+      {
+        "time": "02:47",
+        "script": "The storm was still small, and it was still far away.",
+        "heard": "The storm was still small, and it was still far away."
+      },
+      {
+        "time": "02:51",
+        "script": "Going out was not the mistake. Not turning around was.",
+        "heard": "Going out was not the mistake. Not turning around was."
+      },
+      {
+        "time": "02:56",
+        "script": "The next morning, the sun comes up over the sea, and it is red.",
+        "heard": "The next morning, the sun comes up over the sea, and it is red."
+      },
+      {
+        "time": "03:01",
+        "script": "The captain looks out of the window.",
+        "heard": "The captain looks out of the window."
+      },
+      {
+        "time": "03:03",
+        "script": "Look at that red sky over there, he says.",
+        "heard": "Look at that red sky over there, he says."
+      },
+      {
+        "time": "03:06",
+        "script": "Red in the morning, sailors take warning. That is bright.",
+        "heard": "Red in the morning, sailors take warning. That is bright."
+      },
+      {
+        "time": "03:11",
+        "script": "He and the chief mate have already looked at the storm.",
+        "heard": "He and the chief mate have already looked at the storm."
+      },
+      {
+        "time": "03:14",
+        "script": "They have moved the course a little to the south, to give it more room.",
+        "heard": "They have moved the course a little to the south, to give it more room."
+      },
+      {
+        "time": "03:18",
+        "script": "It's a good little diversion, he says.",
+        "heard": "It's a good little diversion, he says."
+      },
+      {
+        "time": "03:21",
+        "script": "The other option, the long way around, seems too much.",
+        "heard": "The other option, the long way around, seems too much."
+      },
+      {
+        "time": "03:25",
+        "script": "You can't run from every single weather pattern, he says.",
+        "heard": "You can't run from every single weather pattern, he says."
+      },
+      {
+        "time": "03:29",
+        "script": "And while they're talking, Joaquin becomes a hurricane.",
+        "heard": "And while they're talking, Joaquin becomes a hurricane."
+      },
+      {
+        "time": "03:33",
+        "script": "Half past eight. A sailor comes on watch, and the captain tells him not to worry.",
+        "heard": "Half past eight. A sailor comes on watch, and the captain tells him not to worry."
+      },
+      {
+        "time": "03:39",
+        "script": "We'll be sixty miles south of the eye. It should be fine.",
+        "heard": "We'll be sixty miles south of the eye. It should be fine."
+      },
+      {
+        "time": "03:42",
+        "script": "We are gonna be fine, he says. Not should be. We are gonna be fine.",
+        "heard": "We are gonna be fine, he says. Not should be. We are gonna be fine."
+      },
+      {
+        "time": "03:49",
+        "script": "And later, to the third mate: maybe the storm will stall. Just a little bit. Just enough for us to duck underneath.",
+        "heard": "And later, to the third mate: maybe the storm will stall. Just a little bit. Just enough for us to duck underneath."
+      }
+    ],
+    "names": [
+      {
+        "name": "Michael Davidson",
+        "how_it_sounds": "Michael Davidson"
+      },
+      {
+        "name": "Maine",
+        "how_it_sounds": "Maine"
+      },
+      {
+        "name": "Alaska",
+        "how_it_sounds": "Alaska"
+      },
+      {
+        "name": "Atlantic",
+        "how_it_sounds": "Atlantic"
+      },
+      {
+        "name": "Joaquin",
+        "how_it_sounds": "Joaquin"
+      },
+      {
+        "name": "San Juan",
+        "how_it_sounds": "San Juan"
+      },
+      {
+        "name": "Bahamas",
+        "how_it_sounds": "Bahamas"
+      },
+      {
+        "name": "Florida",
+        "how_it_sounds": "Florida"
+      },
+      {
+        "name": "Cuba",
+        "how_it_sounds": "Cuba"
+      },
+      {
+        "name": "Old Bahama Channel",
+        "how_it_sounds": "Old Bahama Channel"
+      },
+      {
+        "name": "El Faro",
+        "how_it_sounds": "El Faro"
+      }
+    ],
+    "glitches": [],
+    "acting": "The narrator delivers a compelling and steady performance that effectively captures the gravity of the story.",
+    "usable": true
+  }
+]
+[hear] twostorms-833a1e.mp3: 258s, 737 words, 171 a minute, every word found: True, longest pauses: [(0.9, 'it / up', 21), (0.9, 'behind / and', 74), (0.6, 'be / in', 203), (0.6, 'too / then', 221)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:01:25",
+      "script": "Oh,",
+      "heard": "[omitted]"
+    },
+    {
+      "time": "00:03:06",
+      "script": "Yay.",
+      "heard": "Yay."
+    }
+  ],
+  "names": [
+    {
+      "name": "Danielle",
+      "how_it_sounds": "dan-ee-el"
+    },
+    {
+      "name": "El Yunque",
+      "how_it_sounds": "el yoon-kay"
+    },
+    {
+      "name": "El Faro",
+      "how_it_sounds": "el far-oh"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the story with an engaging and steady pace, capturing the tension and atmosphere effectively.",
+  "usable": true
+}
+[hear] riehm-68bc51.mp3: 262s, 766 words, 175 a minute, every word found: True, longest pauses: [(1.3, 'us / and', 203), (0.8, "here / it's", 242), (0.8, 'i / may', 219), (0.8, 'south / of', 108)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:08",
+      "script": "And he can't stop looking at that storm.",
+      "heard": "And he can't stop looking at that storm."
+    },
+    {
+      "time": "00:19",
+      "script": "And then, right away, he does something that I think you'll recognize.",
+      "heard": "And then right away, he does something that I think you'll recognize."
+    },
+    {
+      "time": "00:23",
+      "script": "He makes himself small.",
+      "heard": "He makes himself small."
+    },
+    {
+      "time": "00:53",
+      "script": "I have a feeling like something bad is going to happen.",
+      "heard": "I have a feeling like something bad is going to happen."
+    },
+    {
+      "time": "01:21",
+      "script": "If you have a chance.",
+      "heard": "If you have a chance."
+    },
+    {
+      "time": "01:40",
+      "script": "At four in the morning, we'll be twenty-two miles from the center.",
+      "heard": "At 4:00 in the morning, we'll be 22 miles from the center."
+    },
+    {
+      "time": "01:45",
+      "script": "At two, he says, we could head south.",
+      "heard": "At 2:00, he says, we could head south."
+    },
+    {
+      "time": "02:04",
+      "script": "being twenty miles away from hundred knot winds.",
+      "heard": "being 20 miles away from 100 knot winds."
+    },
+    {
+      "time": "02:32",
+      "script": "If you have a minute.",
+      "heard": "If you have a minute."
+    },
+    {
+      "time": "02:40",
+      "script": "planes crashed because the man in the second seat saw the danger, and only hinted at it.",
+      "heard": "planes crashed because the man in the second seat saw the danger, and only hinted at it."
+    },
+    {
+      "time": "02:54",
+      "script": "two years before.",
+      "heard": "two years before."
+    },
+    {
+      "time": "03:15",
+      "script": "We would have been better off staying on our old line.",
+      "heard": "We would have been better off staying on our old line."
+    },
+    {
+      "time": "03:37",
+      "script": "twenty to one.",
+      "heard": "20 to 1."
+    },
+    {
+      "time": "03:42",
+      "script": "At two o'clock,",
+      "heard": "At 2:00,"
+    }
+  ],
+  "names": [
+    {
+      "name": "Jeremie Riehm",
+      "how_it_sounds": "Jeremie Riehm"
+    },
+    {
+      "name": "El Faro",
+      "how_it_sounds": "El Faro"
+    },
+    {
+      "name": "Danielle",
+      "how_it_sounds": "Danielle"
+    },
+    {
+      "name": "Old Bahama Channel",
+      "how_it_sounds": "Old Bahama Channel"
+    },
+    {
+      "name": "San Juan",
+      "how_it_sounds": "San Juan"
+    }
+  ],
+  "glitches": [
+    {
+      "time": "03:24",
+      "what": "noises"
+    }
+  ],
+  "acting": "The narrator delivers a compelling, dramatic, and emotionally resonant performance that captures the tension of the maritime disaster.",
+  "usable": true
+}
+[hear] thirdcall-92f4e6.mp3: 249s, 682 words, 164 a minute, every word found: True, longest pauses: [(0.7, 'dark / and', 51), (0.7, 'it / captain', 55), (0.7, 'morning / the', 48), (0.6, 'everyone / nine', 155)]
+[hear] gemini-3.5-flash-lite 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporar
+[hear] gemini-3.1-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:00:00",
+      "script": "At a quarter past one, they're listening to the news on the radio. And the man on the radio says that Hurricane Joaquin is now a Category Three. Oh my God.",
+      "heard": "At a quarter past one, they're listening to the news on the radio. And the man on the radio says that Hurricane Joaquin is now a Category Three. Oh my God."
+    },
+    {
+      "time": "00:00:12",
+      "script": "The ship starts to roll. A big one. She looks at the time. And now we are back where we started. She picks up the phone.",
+      "heard": "The ship starts to roll. A big one. She looks at the time. And now we are back where we started. She picks up the phone."
+    },
+    {
+      "time": "00:00:20",
+      "script": "It isn't looking good right now, she says. She wants to turn, straight south. And then... okay. Okay. Thank you.",
+      "heard": "It isn't looking good right now, she says. She wants to turn, straight south. And then... okay. Okay. Thank you."
+    },
+    {
+      "time": "00:00:28",
+      "script": "He said to run it.",
+      "heard": "He said to run it."
+    },
+    {
+      "time": "00:00:30",
+      "script": "She makes a joke, a loud one, and she laughs. And then she does her job. At one twenty-four, she tells the sailor to turn the wheel. Nice and slow. Not to the south. To the east. That gets us into the storm, she says, at four o'clock in the morning.",
+      "heard": "She makes a joke, a loud one, and she laughs. And then she does her job. At one twenty-four, she tells the sailor to turn the wheel. Nice and slow. Not to the south. To the east. That gets us into the storm, she says, at four o'clock in the morning."
+    },
+    {
+      "time": "00:00:48",
+      "script": "The gap between the islands goes by in the dark. And nobody will ever get back to it.",
+      "heard": "The gap between the islands goes by in the dark. Then nobody will ever get back to it."
+    },
+    {
+      "time": "00:00:55",
+      "script": "Captain was sound asleep, she says a little later. It took a few rings for him to answer.",
+      "heard": "Captain was sound asleep, she says a little later. It took a few rings for him to answer."
+    },
+    {
+      "time": "00:01:01",
+      "script": "So they go in.",
+      "heard": "So they go in."
+    },
+    {
+      "time": "00:01:02",
+      "script": "We don't have any life jackets up here on the bridge, do we? she asks. She jokes that this would be a good day to find out if your survival suit fits. Nobody ever takes the drills seriously, she says.",
+      "heard": "We don't have any life jackets up here on the bridge, do we? she asks. She jokes that this would be a good day to find out if your survival suit fits. Nobody ever takes the drills seriously, she says."
+    },
+    {
+      "time": "00:01:15",
+      "script": "A big wave comes. And another one. She thinks the captain will come now. I thought so too, she says. I'm surprised. Pretty much committed now.",
+      "heard": "A big wave comes. And another one. She thinks the captain will come now. I thought so too, she says. I'm surprised. Pretty much committed now."
+    },
+    {
+      "time": "00:01:23",
+      "script": "And I want you to hear this, too. Because she isn't crying. She isn't giving up. She's talking to the ship, like you talk to an old horse. She's righting herself, she says. She's doing good. I'm impressed. Knock on wood.",
+      "heard": "I'm surprised. Pretty much committed now. And I want you to hear this, too. Because she isn't crying. She isn't giving up. She's talking to the ship, like you talk to an old horse. She's righting herself, she says. She's doing good. I'm impressed. Knock on wood."
+    },
+    {
+      "time": "00:01:42",
+      "script": "The wind gets louder. Hello, Joaquin.",
+      "heard": "The wind gets louder. Hello, Joaquin."
+    },
+    {
+      "time": "00:01:45",
+      "script": "She looks at the radar. It's just getting bigger, she says. Our path is going right through it.",
+      "heard": "She looks at the radar. It's just getting bigger, she says. Our path is going right through it."
+    },
+    {
+      "time": "00:01:52",
+      "script": "A quarter to four, the chief mate comes up. Her watch is over. She gives him the ship, and says what sailors say. Have a good watch.",
+      "heard": "A quarter to four, the chief mate comes up. Her watch is over. She gives him the ship, and says what sailors say. Have a good watch."
+    },
+    {
+      "time": "00:02:01",
+      "script": "But she doesn't go to sleep. She sits down, and she writes.",
+      "heard": "But she doesn't go to sleep. She sits down, and she writes."
+    },
+    {
+      "time": "00:02:05",
+      "script": "To a friend, she says that she tried to change the course, to avoid it.",
+      "heard": "To a friend, she says that she tried to change the course, to avoid it."
+    },
+    {
+      "time": "00:02:10",
+      "script": "And then, at seven minutes to four, she writes to her mother. Not sure if you have been following the weather at all, but there is a hurricane out here, and we are heading straight into it. Category Three, last we checked. Winds are super bad, and seas are not great.",
+      "heard": "And then, at seven minutes to four, she writes to her mother. Not sure if you have been following the weather at all, but there is a hurricane out here, and we are heading straight into it. Category Three, last we checked. Winds are super bad, and seas are not great."
+    },
+    {
+      "time": "00:02:27",
+      "script": "And then three words. Her mother says that she had never, ever ended a message like that. Love to everyone.",
+      "heard": "And then three words. Her mother says that she had never, ever ended a message like that. Love to everyone."
+    },
+    {
+      "time": "00:02:35",
+      "script": "Nine minutes past four. The captain is back.",
+      "heard": "Nine minutes past four. The captain is back."
+    },
+    {
+      "time": "00:02:39",
+      "script": "There's nothing bad about this ride, he says. He has slept, he says, like a baby. This is every day in Alaska. A typical winter day in Alaska.",
+      "heard": "There's nothing bad about this ride, he says. He has slept, he says, like a baby. This is every day in Alaska. A typical winter day in Alaska."
+    },
+    {
+      "time": "00:02:50",
+      "script": "And he means it. He has seen waves like this, and he has always come home. That can happen to anybody. You do something dangerous, and nothing happens. So you do it again. And again. And one day, it doesn't feel dangerous anymore. It just feels like experience.",
+      "heard": "And he means it. He has seen waves like this, and he has always come home. That can happen to anybody. You do something dangerous, and nothing happens. So you do it again. And again. And one day, it doesn't feel dangerous anymore. It just feels like experience."
+    },
+    {
+      "time": "00:03:08",
+      "script": "But El Faro is leaning now. To the right, and she stays there. The chief engineer calls. He doesn't like what the leaning does to the oil in his engine.",
+      "heard": "But El Faro is leaning now. To the right, and she stays there. The chief engineer calls. He doesn't like what the leaning does to the oil in his engine."
+    },
+    {
+      "time": "00:03:18",
+      "script": "And now, finally, the captain opens the weather picture that came in at eleven o'clock last night. It was old when it arrived. Now it's almost twelve hours old. And almost in the same minute, the ugly little machine prints the fresh one.",
+      "heard": "And now, finally, the captain opens the weather picture that came in at eleven o'clock last night. It was old when it arrived. Now it's almost twelve hours old. And almost in the same minute, the ugly little machine prints the fresh one."
+    },
+    {
+      "time": "00:03:34",
+      "script": "He holds one next to the other. And they don't match. We're getting conflicting reports, he says, as to where the center of the storm is.",
+      "heard": "He holds one next to the other. And they don't match. We're getting conflicting reports, he says, as to where the center of the storm is."
+    },
+    {
+      "time": "00:03:43",
+      "script": "There were never two storms. There was one. And one old picture of it.",
+      "heard": "There were never two storms. There was one. And one old picture of it."
+    },
+    {
+      "time": "00:03:49",
+      "script": "Outside, there is nothing. Black water and black sky. Our biggest enemy here right now, says the captain, is we can't see.",
+      "heard": "Outside, there is nothing. Black water and black sky. Our biggest enemy here right now, says the captain, is we can't see."
+    },
+    {
+      "time": "00:03:58",
+      "script": "Frank Hamm is at the wheel. He has been standing there since four. Just relax, the captain tells him. Everything's going to be just fine. It's only going to get better from here.",
+      "heard": "Frank Hamm is at the wheel. He has been standing there since four. Just relax, the captain tells him. Everything's going to be just fine. It's only going to get better from here."
+    }
+  ],
+  "names": [
+    {
+      "name": "Joaquin",
+      "how_it_sounds": "wah-KEEN"
+    },
+    {
+      "name": "El Faro",
+      "how_it_sounds": "el-FAR-oh"
+    },
+    {
+      "name": "Frank Hamm",
+      "how_it_sounds": "frank-HAM"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a compelling and emotionally resonant performance that effectively captures the gravity and tension of the story.",
+  "usable": true
+}
+[hear] scuttle-3730e7.mp3: 255s, 706 words, 166 a minute, every word found: True, longest pauses: [(1.8, 'scut / and', 110), (1.0, 'captain / ten', 134), (0.7, 'try / is', 199), (0.7, 'back / and', 144)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:46",
+      "script": "Nobody knows why, or since when.",
+      "heard": "Nobody knows why or since when."
+    },
+    {
+      "time": "01:46",
+      "script": "Only, it comes out as: the shuttle has been scut.",
+      "heard": "Only, it comes out as the shuttle has been scut."
+    },
+    {
+      "time": "02:29",
+      "script": "I think we just lost the plant. The engine.",
+      "heard": "I think we just lost the plant. The engine."
+    }
+  ],
+  "names": [
+    {
+      "name": "Danielle",
+      "how_it_sounds": "dan-yell"
+    },
+    {
+      "name": "Frank Hamm",
+      "how_it_sounds": "frank ham"
+    },
+    {
+      "name": "El Faro",
+      "how_it_sounds": "el far-oh"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers the harrowing story with a steady, empathetic voice that captures both the tension and the quiet humanity of the moments.",
+  "usable": true
+}
+[hear] underneath-2e34b5.mp3: 242s, 652 words, 162 a minute, every word found: True, longest pauses: [(1.0, 'up / and', 122), (1.0, 'life / jackets', 163), (1.0, "frank / i'm", 230), (0.8, 'it / ring', 143)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "01:21",
+      "script": "She wants a phone number. It's her job.",
+      "heard": "She wants a phone number, It's her job."
+    },
+    {
+      "time": "02:28",
+      "script": "He wants everybody in their survival suits.",
+      "heard": "He wants everybody in their survival suits,"
+    },
+    {
+      "time": "02:51",
+      "script": "Yep, says the captain. Bring mine up too,",
+      "heard": "Yep, says the captain. Bring mine up too,"
+    },
+    {
+      "time": "02:55",
+      "script": "and bring one for Frank. And Danielle goes down the stairs.",
+      "heard": "and bring one for Frank. And Danielle goes down the stairs."
+    }
+  ],
+  "names": [
+    {
+      "name": "Danielle",
+      "how_it_sounds": "Danielle"
+    },
+    {
+      "name": "Frank",
+      "how_it_sounds": "Frank"
+    },
+    {
+      "name": "Frank Hamm",
+      "how_it_sounds": "Frank Hamm"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narrator delivers a dramatic and engaging performance, effectively building tension and conveying the urgency of the situation.",
+  "usable": true
+}
+[hear] families-cb1139.mp3: 289s, 792 words, 164 a minute, every word found: True, longest pauses: [(0.8, 'failed / and', 88), (0.8, 'away / and', 72), (0.8, 'waving / so', 75), (0.8, 'away / the', 131)]
+[hear] gemini-3.5-flash-lite {
+  "missing_or_changed_words": [
+    {
+      "time": "00:08",
+      "script": "Frank writes to her every day, when he's at sea.",
+      "heard": "Frank writes to her every day when he's at sea."
+    },
+    {
+      "time": "00:46",
+      "script": "It's one of the open ones.",
+      "heard": "It's one of the open ones."
+    },
+    {
+      "time": "01:05",
+      "script": "And at about the same time,",
+      "heard": "And at about the same time,"
+    },
+    {
+      "time": "01:13",
+      "script": "And they think that the person in it is waving.",
+      "heard": "And they think that the person in it is waving."
+    },
+    {
+      "time": "01:21",
+      "script": "And they go to find the living.",
+      "heard": "And they go to find the living."
+    },
+    {
+      "time": "01:29",
+      "script": "And the first one is gone, too.",
+      "heard": "And the first one is gone, too."
+    },
+    {
+      "time": "02:04",
+      "script": "More than fifteen thousand feet down.",
+      "heard": "More than 15,000 feet down."
+    },
+    {
+      "time": "02:30",
+      "script": "They go over the sea floor,",
+      "heard": "They go over the sea floor,"
+    },
+    {
+      "time": "02:57",
+      "script": "It takes them more than eleven hundred hours to write it all down.",
+      "heard": "It takes them more than 1,100 hours to write it all down."
+    },
+    {
+      "time": "03:51",
+      "script": "The investigators asked nine other shipping companies.",
+      "heard": "The investigators asked nine other shipping companies."
+    },
+    {
+      "time": "03:59",
+      "script": "It was broken.",
+      "heard": "It was broken."
+    },
+    {
+      "time": "04:00",
+      "script": "There was the hatch.",
+      "heard": "There was the hatch."
+    },
+    {
+      "time": "04:05",
+      "script": "There was that pipe, with too little protection.",
+      "heard": "There was that pipe, with too little protection."
+    }
+  ],
+  "names": [
+    {
+      "name": "Rochelle Hamm",
+      "how_it_sounds": "Rochelle Hamm"
+    },
+    {
+      "name": "Frank",
+      "how_it_sounds": "Frank"
+    },
+    {
+      "name": "El Faro",
+      "how_it_sounds": "El Faro"
+    },
+    {
+      "name": "Daniel",
+      "how_it_sounds": "Daniel"
+    },
+    {
+      "name": "Jeremie",
+      "how_it_sounds": "Jeremie"
+    }
+  ],
+  "glitches": [],
+  "acting": "The narration was delivered with appropriate gravity and emotional resonance, matching the somber tone of the story.",
+  "usable": true
+}
+[hear] sentence-be9286.mp3: 198s, 547 words, 166 a minute, every word found: True, longest pauses: [(1.1, 'home / winds', 192), (0.8, 'four / she', 188), (0.8, 'name / so', 118), (0.7, 'names / she', 171)]
+[hear] gemini-3.5-flash-lite {"missing_or_changed_words": [{"time": "00:20", "script": "sorry to wake you.", "heard": "sorry to wake you,"}, {"time": "00:22", "script": "if you have a chance.", "heard": "if you have a chance,"}, {"time": "00:24", "script": "it isn't looking good.", "heard": "it isn't looking good,"}, {"time": "00:39", "script": "that you're the captain of an airplane,", "heard": "that you're the captain of an airplane"}, {"time": "00:44", "script": "you're resting.", "heard": "you're resting"}, {"time": "00:53", "script": "or tone they used?", "heard": "or tone they used."}, {"time": "00:59", "script": "why didn't they speak louder?", "heard": "why didn't they speak louder,"}, {"time": "01:05", "script": "maybe I'm just being a Chicken Little,", "heard": "maybe I'm just being a chicken little,"}, {"time": "01:14", "script": "and between the seaweed,", "heard": "and between the seaweed"}, {"time": "01:23", "script": "She didn't wash it.", "heard": "She didn't wash it."}, {"time": "01:26", "script": "and she keeps it next to her bed.", "heard": "and she keeps it next to her bed,"}, {"time": "01:43", "script": "It's called the Hamm Alert.", "heard": "It's called the Hamm Alert."}, {"time": "01:53", "script": "and inspect the ships.", "heard": "and inspect the ships."}, {"time": "01:57", "script": "without giving a name.", "heard": "without giving a name."}, {"time": "02:04", "script": "Some old ships still have open lifeboats.", "heard": "Some old ships still have open lifeboats."}, {"time": "02:08", "script": "they still weren't banned.", "heard": "they still weren't banned."}, {"time": "02:18", "script": "say goodbye to Danielle.", "heard": "say goodbye to Danielle."}, {"time": "02:29", "script": "she got up to speak.", "heard": "she got up to speak."}, {"time": "02:35", "script": "in her friends' sail.", "heard": "in her friends' sail."}, {"time": "02:46", "script": "and they salute.", "heard": "and they salute."}, {"time": "02:53", "script": "She did her job that night.", "heard": "She did her job that night."}, {"time": "03:00", "script": "she still came back.", "heard": "she still came back."}, {"time": "03:02", "script": "She made the coffee,", "heard": "She made the coffee"}, {"time": "03:03", "script": "and she pushed the button.", "heard": "and she pushed the button."}, {"time": "03:08", "script": "She sat down for a moment,", "heard": "She sat down for a moment"}, {"time": "03:10", "script": "and she thought about the people at home.", "heard": "and she thought about the people at home."}, {"time": "03:13", "script": "Winds are super bad,", "heard": "Winds are super bad,"}, {"time": "03:15", "script": "she wrote.", "heard": "she wrote."}, {"time": "03:16", "script": "Love to everyone.", "heard": "Love to everyone."}], "names": [{"name": "Frank", "how_it_sounds": "Frank"}, {"name": "Rochelle", "how_it_sounds": "Rochelle"}, {"name": "Hamm", "how_it_sounds": "Hamm"}, {"name": "El Faro", "how_it_sounds": "El Faro"}, {"name": "Danielle", "how_it_sounds": "Danielle"}], "glitches": [], "acting": "The narrator delivers the poignant story with a solemn, heartfelt, and steady tone, capturing both the tragedy and the resilience within it.", "usable": true}
