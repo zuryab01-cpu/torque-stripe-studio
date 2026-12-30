@@ -1,3 +1,2 @@
-["hear", "pitch"]
+["look", "window riehm-68bc51 200-208", "window scuttle-3730e7 107-114", "window open-fb4c17 97-104", "window open-fb4c17 207-214"]
 006-elfaro
-# word check of the nine Vincent parts, Dec 30, 23.25
