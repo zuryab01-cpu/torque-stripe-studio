@@ -1,0 +1,22 @@
+[ WARN:0@0.345] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+second look 6 / 49
+second look 12 / 49
+second look 18 / 49
+second look 24 / 49
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+second look 30 / 49
+second look 36 / 49
+second look 42 / 49
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+second look 48 / 49
+second look 49 / 49
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/auto.py:304: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  from PIL import Image; z = list(Image.open(c["file"]).convert("L").resize((9, 8)).getdata()); look[c["file"]] = "".join("1" if z[r * 9 + k] > z[r * 9 + k + 1] else "0" for r in range(8) for k in range(8))
+CHOSEN: {'stock': 39, 'real film': 6, 'left out': 16} | second look on 49 of 61
+saved
