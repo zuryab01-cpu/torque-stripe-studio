@@ -1,79 +1,11 @@
 [
- {
-  "file": "open-fb4c17.mp3",
-  "scenes": [
-   "open",
-   "danielle",
-   "ship",
-   "crew"
-  ]
- },
- {
-  "file": "captain-22d3f3.mp3",
-  "scenes": [
-   "captain",
-   "storm",
-   "redsky"
-  ]
- },
- {
-  "file": "twostorms-833a1e.mp3",
-  "scenes": [
-   "twostorms",
-   "noon",
-   "handover"
-  ]
- },
- {
-  "file": "riehm-68bc51.mp3",
-  "scenes": [
-   "riehm",
-   "polite",
-   "solution"
-  ]
- },
- {
-  "file": "thirdcall-92f4e6.mp3",
-  "scenes": [
-   "thirdcall",
-   "committed",
-   "email",
-   "alaska"
-  ]
- },
- {
-  "file": "scuttle-3730e7.mp3",
-  "scenes": [
-   "scuttle",
-   "please",
-   "plant",
-   "coffee"
-  ]
- },
- {
-  "file": "underneath-2e34b5.mp3",
-  "scenes": [
-   "underneath",
-   "clock",
-   "abandon",
-   "notleaving"
-  ]
- },
- {
-  "file": "families-cb1139.mp3",
-  "scenes": [
-   "families",
-   "threemiles",
-   "why"
-  ]
- },
- {
-  "file": "sentence-be9286.mp3",
-  "scenes": [
-   "sentence",
-   "frank",
-   "lighthouse",
-   "last"
-  ]
- }
+ {"file": "open-fb4c17.mp3", "scenes": ["open", "danielle", "ship", "crew"]},
+ {"file": "captain-22d3f3.mp3", "scenes": ["captain", "storm", "redsky"]},
+ {"file": "twostorms-833a1e.mp3", "scenes": ["twostorms", "noon", "handover"]},
+ {"file": "riehm-68bc51.mp3", "scenes": ["riehm", "polite", "solution"]},
+ {"file": "thirdcall-92f4e6.mp3", "scenes": ["thirdcall", "committed", "email", "alaska"]},
+ {"file": "scuttle-3730e7.mp3", "scenes": ["scuttle", "please", "plant", "coffee"]},
+ {"file": "underneath-2e34b5.mp3", "scenes": ["underneath", "clock", "abandon", "notleaving"]},
+ {"file": "families-cb1139.mp3", "scenes": ["families", "threemiles", "why"]},
+ {"file": "sentence-be9286.mp3", "scenes": ["sentence", "frank", "lighthouse", "last"]}
 ]
