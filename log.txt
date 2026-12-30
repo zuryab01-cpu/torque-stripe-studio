@@ -1,0 +1,340 @@
+setup: ready
+[voice] every part is recorded already, nothing to pay
+[voice] 16 parts by Vincent, all there
+nothing new to save
+setup: ready
+voice: ready
+[plan] open-8f8cfc.mp3: 162s, 460 words, aligned True
+[plan] history-744908.mp3: 110s, 285 words, aligned True
+[plan] cold-b79c7a.mp3: 158s, 417 words, aligned True
+[plan] christa-efc6aa.mp3: 97s, 263 words, aligned True
+[plan] crew-8ee82f.mp3: 120s, 317 words, aligned True
+[plan] schedule-4916f8.mp3: 125s, 332 words, aligned True
+[plan] call-209204.mp3: 153s, 428 words, aligned True
+[plan] hats-6fb47f.mp3: 172s, 472 words, aligned True
+[plan] night-9ebf0d.mp3: 133s, 384 words, aligned True
+[plan] watching-d6e8a4.mp3: 153s, 391 words, aligned True
+[plan] silence-91d526.mp3: 148s, 375 words, aligned True
+[plan] hearing-c3caa1.mp3: 93s, 268 words, aligned True
+[plan] icewater-cc2b2b.mp3: 159s, 460 words, aligned True
+[plan] price-0d9937.mp3: 153s, 451 words, aligned True
+[plan] bob-62dec2.mp3: 154s, 422 words, aligned True
+[plan] kept-1ff691.mp3: 142s, 403 words, aligned True
+[real] downloading[real] downloading 25_years_of_progress_13_space_shuttle_matures[real] downloading rr112
+ return_to_space
+
+[real] downloading 51L
+[real] downloading rts
+[real] downloading 51-L_challenger_investigation
+[real] downloading S86-30460
+[real] downloading S85-40670
+[real] downloading S85-44253
+[real] downloading 51l-s-157
+[real] downloading 86pc0081
+[real] downloading 51F-S-157
+[real] downloading 51g-s-100
+[real] downloading 8895910
+[real] downloading S85-46207
+[real] downloading 7997301
+[real] downloading ARC-1980-AC80-0107-2
+[real] downloading 2010-3642
+[real] downloading KSC-00pp0813
+[real] downloading KSC00pp0818
+[real] downloading KSC00pp0817
+[real] downloading KSC-00pp0812
+[real] downloading 7884995
+[real] downloading S81-39551
+[real] downloading S81-30953
+[real] downloading 8225524
+[real] downloading s85-26185
+[real] downloading S85-26933
+[real] downloading 51c-06-025
+[real] downloading 2010-3768
+[real] downloading 2010-3641
+[real] downloading S86-28749
+[real] downloading 8903737
+[real] downloading s85-40820
+[real] downloading S85-41239
+[real] downloading cb
+[real] downloading S85-37164
+[real] downloading S85-39943
+[real] downloading S86-25196
+[real] downloading S85-39978
+[real] downloading S85-40030
+[real] downloading S85-40669
+[real] downloading S85-46693
+[real] downloading S86-25191
+[real] downloading S86-25293
+[real] downloading S86-25294
+[real] downloading S85-42473
+[real] downloading S86-25183
+[real] downloading S85-41443
+[real] downloading S84-39408
+[real] downloading 41c-3002
+[real] downloading 41c-07-250
+[real] downloading S85-40174
+[real] downloading S85-40175
+[real] downloading S85-40176
+[real] downloading S85-40171
+[real] downloading 41d-13-025
+[real] downloading S86-25964
+[real] downloading 51c-08-017
+[real] downloading S85-36539
+[real] downloading S84-27211
+[real] downloading S85-25624
+[real] downloading S85-26106
+[real] downloading S85-28161
+[real] downloading S85-46208
+[real] downloading S86-25199
+[real] downloading KSC-07pd3457
+[real] downloading ksc-88pc-1176b
+[real] downloading STS114-S-024
+[real] downloading S88-42098
+[real] downloading Christa-McAuliffe_B-Roll-Resource-Reel_mp4
+[real] downloading rr89
+[real] downloading rr146
+[real] downloading rr90
+[real] downloading v1p57
+[real] downloading S86-28751
+[real] downloading 51L-10147
+[real] downloading rr97
+[real] downloading rr97b
+[real] downloading rr113
+[real] downloading s26-s-102b
+[real] downloading 51l-s-029
+[real] downloading rr112b
+[real] downloading S85-46694
+[real] downloading STS51-L_Memorial_Service
+[real] downloading ksc-88pc-1176
+[real] downloading 51L-S-002
+[real] downloading 51l-10096
+[real] downloading 51l-s-155
+[real] downloading 51l-s-156
+[real] downloading rr26
+[real] downloading KSC-04pd2132
+[real] downloading STS-51L_riadiace_stredisko
+[real] downloading S86-38989
+[real] downloading S85-42474
+[real] downloading S86-26436
+[real] downloading mem
+[real] downloading 41d-012-020
+[real] downloading S86-30363
+[real] downloading rr67
+[real] downloading iss050e033912
+[real] downloading rr34
+[real] downloading S86-30363b
+[real] downloading S85-46260
+[real] downloading S86-28750
+[real] downloading 51L-10166
+[real] downloading S86-28889
+[real] downloading rr90b
+[real] downloading KSC00pp0811
+[real] downloading ct
+[real] downloading 51f-s-038
+[real] downloading 51l-s-154
+[real] downloading 2010-3771
+[real] downloading s26-s-030
+[real] downloading s26-s-026
+[real] downloading EC88-0197-1
+[real] downloading s26-s-050
+[real] downloading S88-34564
+[real] downloading KSC-2011-1210
+[real] downloading s118e10126
+[real] downloading KSC-07pd1967
+[real] downloading s118e09271
+[real] downloading lost
+[real] downloading jsc2007e03715
+[real] downloading 2014-1271
+[real] downloading rr157
+[real] downloading rr157b
+[real] downloading S86-30503
+[real] downloading S83-25132
+[real] downloading 51F-S-157b
+[real] downloading 83pc0147
+[film] 331 sources ready
+[photo] downloading the depth model
+[0;93m2026-12-30 16:48:05.839607381 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-30 16:48:05.875929283 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-30 16:48:43.792483719 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part000 done
+[look] part001 done
+[look] part003 done
+[look] part002 done
+[0;93m2026-12-30 16:49:47.884435018 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part004 done
+[look] part005 done
+[look] part007 done
+[look] part006 done
+[look] part009 done
+[look] part008 done
+[look] part011 done
+[look] part010 done
+[look] part012 done
+[look] part013 done
+[look] part015 done
+[look] part014 done
+[look] part017 done
+[look] part016 done
+[look] part019 done
+[look] part018 done
+[look] part020 done
+[look] part021 done
+[look] part022 done
+[look] part023 done
+[look] part024 done
+[look] part025 done
+[look] part027 done
+[look] part026 done
+[look] part029 done
+[look] part031 done
+[look] part028 done
+[look] part030 done
+[look] part033 done
+[look] part035 done
+[look] part032 done
+[look] part034 done
+[look] part037 done
+[look] part039 done
+[look] part036 done
+[look] part038 done
+[look] part041 done
+[look] part040 done
+[look] part043 done
+[look] part042 done
+[look] part045 done
+[look] part044 done
+[look] part047 done
+[look] part049 done
+[look] part046 done
+[look] part048 done
+[look] part051 done
+[look] part053 done
+[look] part050 done
+[look] part052 done
+[look] part055 done
+[look] part057 done
+[look] part054 done
+[look] part056 done
+[look] part059 done
+[look] part061 done
+[look] part058 done
+[look] part060 done
+[look] part063 done
+[look] part065 done
+[look] part062 done
+[look] part064 done
+[look] part067 done
+[look] part069 done
+[look] part066 done
+[look] part071 done
+[look] part068 done
+[look] part073 done
+[look] part070 done
+[look] part072 done
+[look] part075 done
+[look] part077 done
+[look] part074 done
+[look] part076 done
+[look] part079 done
+[look] part078 done
+[look] part081 done
+[look] part080 done
+[look] part083 done
+[look] part082 done
+[look] part085 done
+[look] part084 done
+[look] part087 done
+[look] part089 done
+[look] part086 done
+[look] part091 done
+[look] part088 done
+[look] part093 done
+[look] part090 done
+[look] part092 done
+[look] part095 done
+[look] part097 done
+[look] part094 done
+[look] part096 done
+[look] part099 done
+[look] part101 done
+[look] part098 done
+[look] part100 done
+[look] part103 done
+[look] part105 done
+[look] part102 done
+[look] part107 done
+[look] part104 done
+[look] part106 done
+[look] part109 done
+[look] part111 done
+[look] part108 done
+[look] part110 done
+[look] part113 done
+[look] part115 done
+[look] part112 done
+[look] part114 done
+[look] part117 done
+[look] part116 done
+[look] part119 done
+[look] part121 done
+[look] part118 done
+[look] part120 done
+[look] part123 done
+[look] part122 done
+[look] part124 done
+picture done
+[sound] missing: ['car interior night drive', 'crowd murmur low', 'crowd murmur outdoor', 'ducks flying wings', 'fist hitting dashboard', 'gas stove igniting', 'page turning', 'phone hang up', 'room tone silence']
+[sound] {'lufs': -14.0, 'peak': -1.2, 'voice_over_music_db': np.float64(12.7), 'sounds': 635, 'different': 246, 'most_used': [('shimmer-long-soft', 13), ('tone-ding-low', 11), ('sting-airy-long', 10)], 'per_minute': 15.2}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/010-challenger/thumbnail-1.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/010-challenger/thumbnail-2.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/010-challenger/thumbnail-3.jpg')]
+description: 4256 characters 
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+# He Refused to Sign. NASA Launched Challenger Anyway.
+
+41:38 long, 645 pictures: 286 real, 326 stock or old film. 635 sounds.
+
+## Look at these spots
+
+1. **2:59** (`mcdonald.9.1`): No picture really showed "rubber band stretched and released". The nearest one was used.
+2. **3:16** (`history.1.3`): No picture really showed "metal plates bending machine test". The nearest one was used.
+3. **3:35** (`history.3.1`): No picture really showed "stamping document old office". The nearest one was used.
+4. **4:18** (`history.6.1`): The image shows a hand holding a flashlight, which has nothing to do with shuttle boosters.
+5. **5:45** (`cold.3.3`): No picture really showed "pile of black coal close up". The nearest one was used.
+6. **7:45** (`warnings.5.2`): The picture shows ducks by the water, which has no connection to someone writing help.
+7. **9:58** (`crew.3.1`): The text says 'michael smith the pilot', but the photo is actually of astronaut Dick Scobee, not Michael Smith.
+8. **17:41** (`hats.5.4`): A stock actor in a vintage 1920s bowler hat is used to illustrate a modern 1980s NASA telephone conversation.
+9. **22:22** (`watching.1.2`): Modern stock actors are used to portray 1986 people celebrating.
+10. **26:54** (`names.3.1`): The stock actor clearly does not look like Dick Scobee.
+11. **26:55** (`names.3.2`): The stock actor clearly does not look like Michael Smith.
+12. **31:35** (`icewater.7.3`): The woman speaking is named as Sally Ride, but this is a different person.
+13. **36:38** (`bob.3.4`): One picture stays for 10 seconds. No picture really showed "old man praying hands". The nearest one was used.
+14. **39:15** (`kept.3.2`): The image shows the International Space Station, which was not built yet in 1986.
+15. **39:21** (`kept.3.3`): The image shows the International Space Station, which is anachronistic for 1986.
+
+48 smaller doubts are in picks.json under "flags".
+
+- **Voice, from 9:38:** at 34s the voice jumps to another pitch: "This was his first trip to space."; at 77s the voice jumps to another pitch: "He says, but I'd like to check out these books."
+- **Voice, from 13:58:** at 122s the voice jumps to another pitch: "My God, Thiokol! When do you want me to launch? Next April?"
+- **Voice, from 22:18:** at 73s the voice jumps to another pitch: "Oh God, we made it, we made it."
+- **Voice, from 30:11:** at 79s the voice jumps to another pitch: "It was Sally Ride!"
+- **Voice, from 38:45:** at 83s the voice jumps to another pitch: "December 17th, 1982. That's more than three years before tha"
+
+- **Sound:** No free sound was close enough to: gas stove igniting, room tone silence, phone hang up, car interior night drive, fist hitting dashboard, crowd murmur low, crowd murmur outdoor, ducks flying wings, page turning. These moments have no effect of their own.
+
+## To change a picture
+
+Write a line in `content/episodes/010-challenger/swap.txt` and save it. GitHub builds the film again.
+
+- `open.2.1: 3` takes picture 3 from the choice sheets
+- `open.2.1: old wooden door` searches for something else
+
+The choice sheets are on the branch `report-010-challenger-choice`. The spots above are in spots.jpg.
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-de5555cace55f00c2a45
+film: ready
