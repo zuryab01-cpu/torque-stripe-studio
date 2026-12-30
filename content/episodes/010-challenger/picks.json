@@ -2106,14 +2106,14 @@
 ],
 "winner.3.2": [
 {
-"id": "ia:WritingB1950",
-"title": "Writing Better Social Letters",
-"page": "https://archive.org/details/WritingB1950",
-"url": "https://archive.org/download/WritingB1950/WritingB1950.mp4",
+"id": "ia:Manageme1958",
+"title": "Management of Mass Casualties, Part X: Management of Psychological Casualties",
+"page": "https://archive.org/details/Manageme1958",
+"url": "https://archive.org/download/Manageme1958/Manageme1958.mp4",
 "license": "Public domain",
-"score": 0.3569,
-"t": 171.5,
-"dur": 7.85,
+"score": 0.3179,
+"t": 490.15,
+"dur": 2.4,
 "ok": true
 }
 ],
@@ -4686,14 +4686,14 @@
 ],
 "april.1.1": [
 {
-"id": "mk:30013",
-"title": "close up handshake between formal dressed men 30013",
-"page": "https://mixkit.co/free-stock-video/close-up-handshake-between-formal-dressed-men-30013/",
-"small": "https://assets.mixkit.co/videos/30013/30013-360.mp4",
-"url": "https://assets.mixkit.co/videos/30013/30013-720.mp4",
+"id": "mk:30004",
+"title": "hands in a handshake with a person in a suit 30004",
+"page": "https://mixkit.co/free-stock-video/hands-in-a-handshake-with-a-person-in-a-suit-30004/",
+"small": "https://assets.mixkit.co/videos/30004/30004-360.mp4",
+"url": "https://assets.mixkit.co/videos/30004/30004-720.mp4",
 "maker": "Mixkit",
 "license": "Mixkit Free License",
-"score": 0.3272,
+"score": 0.3203,
 "t": 0.58,
 "dur": 6.9,
 "ok": true
@@ -5895,7 +5895,7 @@
 "man in suit dark office thinking",
 "man in suit by window night"
 ],
-"tag": "mk:30013"
+"tag": "mk:30004"
 },
 "april.1.2": {
 "h": "a84839bf",
@@ -7615,7 +7615,7 @@
 "old man reading letter light",
 "handwritten letter close up"
 ],
-"tag": "ia:WritingB1950@42"
+"tag": "ia:Manageme1958@122"
 },
 "winner.3.3": {
 "h": "9f524f69",
