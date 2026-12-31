@@ -1,0 +1,3 @@
+[{"bg":{"p":"after1","fx":0.5,"fy":0.55,"z":1.05},"words":[{"t":"23 faces.","x":36,"y":392,"sz":130},{"t":"Then 15 more","x":36,"y":540,"sz":130,"box":"red"}]},
+{"bg":{"p":"t-tower","fx":0.5,"fy":0.5,"z":1.0},"words":[{"t":"The gauge said","x":36,"y":392,"sz":118},{"t":"8 feet","x":36,"y":528,"sz":160,"box":"red"}]},
+{"bg":{"p":"t-blast","fx":0.5,"fy":0.5,"z":1.0},"words":[{"t":"They wrote it down","x":36,"y":400,"sz":108},{"t":"8 days before","x":36,"y":536,"sz":130,"box":"yellow"}]}]
