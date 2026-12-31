@@ -1,7 +1,12 @@
-# pictures from the two official investigations and from the first camera inside the reactor
-page | https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf | 1, 228-235
-page | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 1-8, 23, 124
-sheet | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 1-214
-page | https://www.osti.gov/servlets/purl/5395798 | 1, 3, 115
-sheet | https://www.osti.gov/servlets/purl/5395798 | 1-196
-sheet | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 1-172
+# free films, and pages of the official reports, for Three Mile Island (see studio/pages.py)
+film | np | https://archive.org/download/the-new-power/the-new-power-edit.ia.mp4 | U.S. Atomic Energy Commission film, 1965 | The New Power: Story of the National Reactor Testing Station | Film of a US government agency
+film | navy | https://archive.org/download/gov.dod.dimoc.25027/gov.dod.dimoc.25027.mpeg | U.S. Navy film, 1967 | The Nuclear Navy | Public domain
+film | ap1 | https://archive.org/download/AtomicPo1958/AtomicPo1958.mp4 | Archive film, 1958, Prelinger Archives | Atomic Power at Shippingport, part 1 | Public domain
+film | ap2 | https://archive.org/download/AtomicPo1958_2/AtomicPo1958_2.mp4 | Archive film, 1958, Prelinger Archives | Atomic Power at Shippingport, part 2 | Public domain
+crop | letter | https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf | 228 | .03 .03 .93 .98 | President's Commission, staff report, 1979 | The letter of Edward Frederick, May 3, 1978
+crop | kellymemo | https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf | 229 | .12 .04 .97 .90 | President's Commission, staff report, 1979 | The memo of Joseph Kelly, November 1, 1977
+crop | dunnmemo | https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf | 231 | .12 .05 .98 .97 | President's Commission, staff report, 1979 | The memo of Bert Dunn, February 9, 1978
+crop | kcover | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 1 | .03 .04 .97 .96 | President's Commission report, October 1979 | Cover of the Kemeny report
+crop | K11 | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 23 | .05 .02 .98 .98 | President's Commission report, October 1979 | Page 11, eventually inevitable
+crop | epitaph | https://www.osti.gov/servlets/purl/5395798 | 115 | .10 .47 .92 .81 | Rogovin report, January 1980 | The words of the letter as an epitaph
+page | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 2, 118, 119, 136-148
