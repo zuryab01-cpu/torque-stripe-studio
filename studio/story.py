@@ -35,9 +35,14 @@ def lay(D, S):
             l["marks"] = keep
 
 
+def script(path):
+    """film.txt, and film-2.txt right after it when there is one (a long script in two files, cut between two scenes)."""
+    f = Path(path); g = f.with_name(f.stem + "-2.txt"); return f.read_text() + ("\n" + g.read_text() if g.exists() else "")
+
+
 def read(path, raw=False):
     """raw: the script as it was written, without the automatic choices"""
-    head, *blocks = re.split(r"^== ?", Path(path).read_text(), flags=re.M); meta = {k.strip(): v.strip() for k, v in re.findall(r"^(\w+): (.*)$", re.sub(r"^#.*$", "", head, flags=re.M), re.M)}; S = []
+    head, *blocks = re.split(r"^== ?", script(path), flags=re.M); meta = {k.strip(): v.strip() for k, v in re.findall(r"^(\w+): (.*)$", re.sub(r"^#.*$", "", head, flags=re.M), re.M)}; S = []
     for b in blocks:
         first, _, body = b.partition("\n"); o = [q.strip() for q in first.split("|")]; s = {"id": o[0], **{q.split(" ", 1)[0]: q.split(" ", 1)[1] for q in o[1:]}, "lines": []}
         for ln in filter(None, (q.strip() for q in body.split("\n"))):
