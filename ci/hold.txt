@@ -1,4 +1,3 @@
 # Films that must not be built yet, one folder name in each line. Their pictures and sounds are still chosen. Take a line out, then start the film with ci/auto.txt.
-007-texas-city
 008-three-mile-island
 009-apollo-1
