@@ -9,4 +9,8 @@ crop | dunnmemo | https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf |
 crop | kcover | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 1 | .03 .04 .97 .96 | President's Commission report, October 1979 | Cover of the Kemeny report
 crop | K11 | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 23 | .05 .02 .98 .98 | President's Commission report, October 1979 | Page 11, eventually inevitable
 crop | epitaph | https://www.osti.gov/servlets/purl/5395798 | 115 | .10 .47 .92 .81 | Rogovin report, January 1980 | The words of the letter as an epitaph
-page | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 2, 118, 119, 136-148
+crop | ql0 | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 138 | .095 .20 .835 .905 turn | GPU Nuclear and U.S. Department of Energy, 1982 | Figure 3-19, the camera is lowered into the reactor, 1982
+crop | ql1 | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 147 | .135 .182 .872 .892 turn | GPU Nuclear and U.S. Department of Energy, 1982 | Figure 3-28, a view inside the reactor, 1982
+crop | ql2 | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 146 | .105 .176 .845 .88 turn | GPU Nuclear and U.S. Department of Energy, 1982 | Figure 3-27, looking up at the upper grid, 1982
+crop | ql3 | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 141 | .105 .207 .834 .908 turn | GPU Nuclear and U.S. Department of Energy, 1982 | Figure 3-22, the rubble five feet below the top of the core, 1982
+crop | ql4 | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 139 | .117 .213 .857 .921 turn | GPU Nuclear and U.S. Department of Energy, 1982 | Figure 3-20, a spring lying in the debris bed, 1982

@@ -4,14 +4,14 @@ page | URL | 34, 57-60                      these pages, big enough to read
 image | URL | 34, 57-60                     the photos inside these pages, as they are in the file
 crop | KEY | URL | PAGE | X0 Y0 X1 Y1 | credit | what it shows      a part of a page (0 to 1), kept as real/KEY.jpg and written into media.json
 crop | KEY | URL | PAGE | image 2 | credit | what it shows          the second photo inside that page
-  ("pad" after the numbers puts a drawing on a white 16:9 sheet, so that nothing is cut off)
+  ("turn" after the numbers turns a sideways picture upright and softens an old photocopy; "pad" puts a drawing on a white 16:9 sheet, so that nothing is cut off)
 still | KEY | URL | SECOND | X0 Y0 X1 Y1 | credit | what it shows   one picture out of a free film, for cards and thumbnails
 film | KEY | URL | credit | title | licence     a free film for [f: KEY@SECOND], written into media.json
 Pages are counted from 1, as a PDF reader counts them."""
 import io, json, re, subprocess, sys
 from pathlib import Path
 import fitz, requests
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36"}; D = {}
 
 
@@ -49,6 +49,7 @@ if __name__ == "__main__":
                 if a[0] == "still": pass
                 elif box.startswith("image"): im = photos(d, p)[int(box.split()[1]) - 1]
                 else: r = p.rect; b = [float(z) for z in box.split()[:4]]; c = fitz.Rect(r.x0 + b[0] * r.width, r.y0 + b[1] * r.height, r.x0 + b[2] * r.width, r.y0 + b[3] * r.height); im = draw(p, min(400, int(2200 / (c.width / 72))), c)
+                if box.endswith("turn"): im = im.transpose(Image.ROTATE_270); im = im.filter(ImageFilter.GaussianBlur(im.width / 650))
                 if box.endswith("pad"): w, h = im.size; W = max(w, round(h * 16 / 9)); H = max(h, round(W * 9 / 16)); q = Image.new("RGB", (round(W * 1.06), round(H * 1.06)), "#fff"); q.paste(im, ((q.width - w) // 2, (q.height - h) // 2)); im = q
                 if im.width < 1920: k = 1920 / im.width; im = im.resize((1920, round(im.height * k)), Image.LANCZOS)
                 (E / "real").mkdir(exist_ok=True); im.save(E / "real" / f"{key}.jpg", quality=86); M[key] = dict(url=f"https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/{E.as_posix()}/real/{key}.jpg", local=f"{E.as_posix()}/real/{key}.jpg", credit=credit, title=title, page=f"{u}#page={pg}" if a[0] == "crop" else u, licence="Printed in a US government report" if a[0] == "crop" else "Film of a US government agency"); im.thumbnail((900, 900)); im.save(O / f"crop-{key}.jpg", quality=80); new += 1; print("kept", key, flush=True); continue
