@@ -354,5 +354,45 @@
 "title": "The words of the letter as an epitaph",
 "page": "https://www.osti.gov/servlets/purl/5395798#page=115",
 "licence": "Printed in a US government report"
+},
+"ql0": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/ql0.jpg",
+"local": "content/episodes/008-three-mile-island/real/ql0.jpg",
+"credit": "GPU Nuclear and U.S. Department of Energy, 1982",
+"title": "Figure 3-19, the camera is lowered into the reactor, 1982",
+"page": "https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf#page=138",
+"licence": "Printed in a US government report"
+},
+"ql1": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/ql1.jpg",
+"local": "content/episodes/008-three-mile-island/real/ql1.jpg",
+"credit": "GPU Nuclear and U.S. Department of Energy, 1982",
+"title": "Figure 3-28, a view inside the reactor, 1982",
+"page": "https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf#page=147",
+"licence": "Printed in a US government report"
+},
+"ql2": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/ql2.jpg",
+"local": "content/episodes/008-three-mile-island/real/ql2.jpg",
+"credit": "GPU Nuclear and U.S. Department of Energy, 1982",
+"title": "Figure 3-27, looking up at the upper grid, 1982",
+"page": "https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf#page=146",
+"licence": "Printed in a US government report"
+},
+"ql3": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/ql3.jpg",
+"local": "content/episodes/008-three-mile-island/real/ql3.jpg",
+"credit": "GPU Nuclear and U.S. Department of Energy, 1982",
+"title": "Figure 3-22, the rubble five feet below the top of the core, 1982",
+"page": "https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf#page=141",
+"licence": "Printed in a US government report"
+},
+"ql4": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/ql4.jpg",
+"local": "content/episodes/008-three-mile-island/real/ql4.jpg",
+"credit": "GPU Nuclear and U.S. Department of Energy, 1982",
+"title": "Figure 3-20, a spring lying in the debris bed, 1982",
+"page": "https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf#page=139",
+"licence": "Printed in a US government report"
 }
 }
