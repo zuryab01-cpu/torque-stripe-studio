@@ -1,0 +1,10 @@
+2008-06-02-csb-safety-video-anatomy-of-a-disaster: https://archive.org/download/2008-06-02-csb-safety-video-anatomy-of-a-disaster/%5B2008-06-02%5D%20CSB%20Safety%20Video%EF%BC%9A%20Anatomy%20of%20a%20Disaster.mp4: 640,480  3333.127000  one picture every 6 s
+2015-03-22-bp-texas-city-10-year-anniversary-safety-message: https://archive.org/download/2015-03-22-bp-texas-city-10-year-anniversary-safety-message/%5B2015-03-22%5D%20BP%20Texas%20City%2010%20Year%20Anniversary%20Safety%20Message.mp4: 854,480  244.594000  one picture every 3 s
+0381_Texas_City_Texas_Explosion_12_49_51_18: https://archive.org/download/0381_Texas_City_Texas_Explosion_12_49_51_18/0381_Texas_City_Texas_Explosion_12_49_51_18_3mb.mp4: 640,480  280.492336  one picture every 3 s
+gov.csb.2005.explosion: https://archive.org/download/gov.csb.2005.explosion/gov.csb.2005.explosion.mpeg:  720,480, 375.936000  one picture every 3 s
+TwentyFo1950_2: https://archive.org/download/TwentyFo1950_2/TwentyFo1950_2.mp4: 640,480  861.393867  one picture every 6 s
+TwentyFo1950: https://archive.org/download/TwentyFo1950/TwentyFo1950.mp4: 640,480  861.393867  one picture every 6 s
+0320_Inside_Story_of_Modern_Gasoline_The_21_01_00_00: https://archive.org/download/0320_Inside_Story_of_Modern_Gasoline_The_21_01_00_00/0320_Inside_Story_of_Modern_Gasoline_The_21_01_00_00.mp4: 640,480  1361.061061  one picture every 8 s
+updated-bp-texas-city-animation-on-the-15th-anniversary-of-the-explosion: https://archive.org/download/updated-bp-texas-city-animation-on-the-15th-anniversary-of-the-explosion/Updated%20BP%20Texas%20City%20Animation%20on%20the%2015th%20Anniversary%20of%20the%20Explosion.webm: 1920,1080  664.508000  one picture every 3 s
+[opus @ 0x5603614b5a00] Error parsing Opus packet header.
+peek: ready
