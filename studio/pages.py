@@ -1,0 +1,59 @@
+"""Pictures from official reports (PDF). python -m studio.pages EPISODE_DIR OUT_DIR reads pages.txt in the film's folder:
+sheet | URL | 1-172                         all these pages, small, on sheets
+page | URL | 34, 57-60                      these pages, big enough to read
+image | URL | 34, 57-60                     the photos inside these pages, as they are in the file
+crop | KEY | URL | PAGE | X0 Y0 X1 Y1 | credit | what it shows      a part of a page (0 to 1), kept as real/KEY.jpg and written into media.json
+crop | KEY | URL | PAGE | image 2 | credit | what it shows          the second photo inside that page
+Pages are counted from 1, as a PDF reader counts them."""
+import io, json, re, sys
+from pathlib import Path
+import fitz, requests
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36"}; D = {}
+
+
+def doc(u):
+    if u not in D: r = requests.get(u, headers=UA, timeout=300); r.raise_for_status(); D[u] = fitz.open(stream=r.content, filetype="pdf"); print(u, len(D[u]), "pages", flush=True)
+    return D[u]
+
+
+def nums(s): return [n for q in s.split(",") for a, _, b in [q.strip().partition("-")] for n in range(int(a), int(b or a) + 1)]
+
+
+def draw(p, dpi, clip=None): x = p.get_pixmap(dpi=dpi, clip=clip, alpha=False); return Image.frombytes("RGB", (x.width, x.height), x.samples)
+
+
+def photos(d, p):
+    out = []
+    for q in p.get_images():
+        try: x = fitz.Pixmap(d, q[0]); x = fitz.Pixmap(fitz.csRGB, x) if x.n - x.alpha != 3 else x; x = fitz.Pixmap(x, 0) if x.alpha else x
+        except Exception as e: print("photo", str(e)[:60]); continue
+        if x.width > 250 and x.height > 150: out.append(Image.frombytes("RGB", (x.width, x.height), x.samples))
+    return out
+
+
+if __name__ == "__main__":
+    E, O = Path(sys.argv[1]), Path(sys.argv[2]); O.mkdir(exist_ok=True); F = ImageFont.load_default(18); f = E / "media.json"; M = json.loads(f.read_text()) if f.exists() else {}; n = 0; new = 0
+    for ln in (E / "pages.txt").read_text().splitlines():
+        a = [q.strip() for q in ln.split("|")]
+        if len(a) < 3 or ln.startswith("#"): continue
+        try:
+            if a[0] == "crop":
+                _, key, u, pg, box, credit, title = a[:7]; d = doc(u); p = d[int(pg) - 1]
+                if box.startswith("image"): im = photos(d, p)[int(box.split()[1]) - 1]
+                else: r = p.rect; b = [float(z) for z in box.split()]; c = fitz.Rect(r.x0 + b[0] * r.width, r.y0 + b[1] * r.height, r.x0 + b[2] * r.width, r.y0 + b[3] * r.height); im = draw(p, min(400, int(2200 / (c.width / 72))), c)
+                if im.width < 1920: k = 1920 / im.width; im = im.resize((1920, round(im.height * k)), Image.LANCZOS)
+                (E / "real").mkdir(exist_ok=True); im.save(E / "real" / f"{key}.jpg", quality=86); M[key] = dict(url=f"https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/{E.as_posix()}/real/{key}.jpg", local=f"{E.as_posix()}/real/{key}.jpg", credit=credit, title=title, page=f"{u}#page={pg}", licence="Printed in a US government report"); im.thumbnail((900, 900)); im.save(O / f"crop-{key}.jpg", quality=80); new += 1; print("kept", key, flush=True); continue
+            n += 1; d = doc(a[1]); L = [q for q in nums(a[2]) if q <= len(d)]
+            if a[0] == "page":
+                for q in L: draw(d[q - 1], 95).save(O / f"doc{n}-p{q:03}.jpg", quality=72)
+            elif a[0] == "image":
+                for q in L:
+                    for i, im in enumerate(photos(d, d[q - 1])): im.thumbnail((1000, 1000)); im.save(O / f"doc{n}-p{q:03}-image{i + 1}.jpg", quality=78)
+            elif a[0] == "sheet":
+                for s in range(0, len(L), 40):
+                    I = Image.new("RGB", (10 * 190, 4 * 250), "#555"); w = ImageDraw.Draw(I)
+                    for j, q in enumerate(L[s:s + 40]): im = draw(d[q - 1], 30); im.thumbnail((184, 244)); I.paste(im, (j % 10 * 190, j // 10 * 250)); w.rectangle((j % 10 * 190, j // 10 * 250, j % 10 * 190 + 40, j // 10 * 250 + 22), fill="#000"); w.text((j % 10 * 190 + 3, j // 10 * 250 + 1), str(q), fill="#fd0", font=F)
+                    I.save(O / f"doc{n}-sheet{s // 40 + 1}.jpg", quality=72)
+        except Exception as e: print("PROBLEM:", ln[:90], "->", str(e)[:200], flush=True)
+    if new: f.write_text(json.dumps(M, indent=0, ensure_ascii=False) + "\n")

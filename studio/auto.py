@@ -63,7 +63,7 @@ def gate(ep):
     if not meta.get("voice"): bad.append("The line \"voice: Vincent\" is missing (\"voice: free\" only for a test).")
     for i in ("title", "end"): bad += [] if i in ids else [f"The scene \"== {i}\" is missing."]
     bad += [f"The scene \"{s['id']}\" needs \"| dur 6\"." for s in S if s["id"] in ("title", "end") and "dur" not in s] + [f"The scene name \"{i}\" is used twice." for i in {i for i in ids if ids.count(i) > 1}]
-    mu = {**json.loads(Path("content/music.json").read_text()), **J("music.json")}; bad += [f"The music \"{s['music']}\" in scene \"{s['id']}\" is not in content/music.json." for s in S if s.get("music") and s["music"] not in mu and s["music"] != "composed dread"]
+    mu = {**json.loads(Path("content/music.json").read_text()), **J("music.json")}; bad += [f"The music \"{s['music']}\" in scene \"{s['id']}\" is not in content/music.json." for s in S if s.get("music") and s["music"] not in mu and s["music"] not in ("composed dread", "none")]
     M = J("media.json"); bad += [f"The picture \"{k}\" is not in media.json." for k in sorted({i for s in S for l in s["lines"] for m in l["marks"] if m["k"] in ("p", "f", "cards") for i in ([m["a"][0].split("@")[0]] if m["k"] != "cards" else m["a"][0].split())} - set(M))]
     left = re.findall(r"\[(?!~)[^\]]*$|\{[^}]*\}|TODO|\?\?\?", "\n".join(q for q in f.read_text().splitlines() if not q.startswith("#")), re.M); bad += [f"Something unfinished is still in the script: {left[0][:60]}"] if left else []
     n = sum(len(l["text"].split()) for s in S for l in s["lines"]); print(f"{ep.name}: {n} words, about {n / 135:.0f} minutes, {len(story.shots(S))} pictures")

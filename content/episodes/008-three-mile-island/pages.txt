@@ -1,0 +1,7 @@
+# pictures from the two official investigations and from the first camera inside the reactor
+page | https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf | 1, 228-235
+page | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 1-8, 23, 124
+sheet | https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf | 1-214
+page | https://www.osti.gov/servlets/purl/5395798 | 1, 3, 115
+sheet | https://www.osti.gov/servlets/purl/5395798 | 1-196
+sheet | https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf | 1-172
