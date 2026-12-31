@@ -1,0 +1,1486 @@
+FirstPri1957: https://archive.org/download/FirstPri1957/FirstPri1957.mp4: 640,480  54.254200  one picture every 2 s
+AtomicPo1958_2: https://archive.org/download/AtomicPo1958_2/AtomicPo1958_2.mp4: 640,480  854.987467  one picture every 5 s
+AtomicPo1958: https://archive.org/download/AtomicPo1958/AtomicPo1958.mp4: 640,480  885.184300  one picture every 5 s
+the-new-power: https://archive.org/download/the-new-power/the-new-power-edit.ia.mp4: 644,480  2706.347000  one picture every 10 s
+306-6773: https://archive.org/download/306-6773/306-6773.mp4: 1920,1080  855.000000  one picture every 6 s
+gov.dod.dimoc.25027: https://archive.org/download/gov.dod.dimoc.25027/gov.dod.dimoc.25027.mpeg: 720,480,  1706.738367  one picture every 8 s
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 34 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 9
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 25
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 23 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 22
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 25 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 1
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 3
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 8
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 10
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 11
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 12
+[mpeg2video @ 0x560d42e344c0] skip with previntra
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 14
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 15 15
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 5 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 21
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 23
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 31 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 26 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 14 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 21
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 17 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 6
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 26 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 10 12
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 15
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 23 8
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 28
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 36 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 3
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 4
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 10 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 18 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 28 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 7
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 23 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 41 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 22
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 19 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 4
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 8 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 11
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 8 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 37 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 25 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 3
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 17 8
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 23 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 11
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 26 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 36 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 16
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 8
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 18 20
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 11 9
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 24 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 10
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 10 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 2
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 28
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 15 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 5
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 28 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 42 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 18 1
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 19 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 6
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 11 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 11 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 27
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 39 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 7 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 8
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 5 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 3
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 13 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 29
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 9
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 5 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 11
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 25 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 21
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 22
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 7 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 7 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 3
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 12
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 42 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 21 25
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 5 15
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 5
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 15 6
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 7
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 10
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 16
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 8 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 20
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 26 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 20 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 20 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 34 8
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 6 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 18
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 11 25
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 24 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 10 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 14
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 24 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 7 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 10 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 22
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 24 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 16 7
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 2 21
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 15
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 35 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 17
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 19 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 32 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 3
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 4 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 9
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 5 11
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 24
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 26
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 8 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 28
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 28 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 20
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 23 21
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 14 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 25
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 13
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 5 14
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 14 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 19 29
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 18 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 21 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 18 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 4
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 12
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 5 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 8 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 26
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 4 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 10 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 15
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 16
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 17
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 2
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 9 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 25 28
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 10 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 21
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 24 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 10 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 22
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] skipped MB in I-frame at 1 27
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in I-frame at 0 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 18 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 9 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 18
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 25
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 13 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 3
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 4
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 27
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 26 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 10
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 0
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 9 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 6 19
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 25
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 28
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 5 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 26 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 32 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 3
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 12
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 16
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 25 4
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 44 17
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 26 8
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 11
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 7
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 25
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 4 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 14
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 4 5
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 11
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 5 17
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 23
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 26
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 10 8
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 3
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 8 4
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 16
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 11
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 24
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 7
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 2 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 34 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 8
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 24 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 39 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 31 10
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 28 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 4
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 39 29
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 5
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 23 0
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 30 18
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 31 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 7
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 39 8
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 26
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 11 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 13
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 19 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 15
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 39 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 20 29
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 15 20
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 16
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 2
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 4 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 30 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 10
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 11
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 13 4
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 16 22
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 23 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 14 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 24
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 11 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 22
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 12 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 29
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 8
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 3 9
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 14 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 8 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 22 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 34 17
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 39 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 14 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 18
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 26
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 27
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 12 13
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 2
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 23 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 5
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 10
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 6
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 9
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 10
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 26
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 9 27
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 22 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 15
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 7 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 23 17
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 5 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 29 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 21
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 20 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 18
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 22
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 16
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 8
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 5 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 26 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 27 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 31 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 11
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 6
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 2 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 25
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 21 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 9
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 27
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 3
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 23
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 2 15
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 10 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 26 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 28
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 0
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 25 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 21
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 4 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 6
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 4 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 19 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 37 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 3
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 25
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 26
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 35 28
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 26
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 28
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 18
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 7
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 3 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 11 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 27 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 15 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 9
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 42 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 13
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 14
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 15
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 17
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 3
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 4
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 10
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 29 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 38 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 7
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 22 21
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 27
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 32 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 9
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 9
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 11
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 21 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 18
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 25 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 41 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 44 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 12 5
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 25 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 7
+[mpeg2video @ 0x560d42e344c0] skip with previntra
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 10
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 29
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 23
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 0 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 1
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 0 3
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 3 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 16
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in B-frame at 6 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 5
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 24 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 26 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 16 26
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 29 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 14 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 8 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 22
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 6
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 0
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 5 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 20
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 9 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 24
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 22
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 16 27
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 14
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 0 4
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 5
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 4 29
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 23 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 17
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 34 22
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 0
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 9 24
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 18
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 16 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 23
+[mpeg2video @ 0x560d42e344c0] skip with previntra
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 7
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 3
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 8
+[mpeg2video @ 0x560d42e344c0] skip with previntra
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 10
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 11
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 4
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 5 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 26
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 29
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 9
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 12
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 11
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 25 13
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 16
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 17
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 7 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 0 4
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 9
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 22
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 23 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 26
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 14 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 15
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 5 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 25 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 11
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 19 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 13
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 19
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 21
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 19 26
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 8 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 2
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 27 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 31 23
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 9
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 24 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 28 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 5
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 21 17
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 2
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 24
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 26
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 9
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 22 18
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 27 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 8 17
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 17 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 22
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 7 23
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 24
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 4 25
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 9 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 8
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 18 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 10
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 21
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 2 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 17 15
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 2 16
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 27 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 4
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 5
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+    Last message repeated 2 times
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 27
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+    Last message repeated 1 times
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 24 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 0
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 7 2
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 5 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 5
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 12 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 13
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 36 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 18 26
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 25 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 10
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 27 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 34 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 37 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 18
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 7 19
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 6 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 13 12
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 5 7
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 9
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 13
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 1
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 7 2
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 4
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 24
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 25
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 5 26
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 4 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 17
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 27 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 14 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 10 9
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 1 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 30 13
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 11 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 24 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 3
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 10 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 10
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 27 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 17
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 13 26
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 28
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 6
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 24
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 2 25
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 4 26
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 7
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 6 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 9
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 10
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 3
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 12 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 6 21
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 12
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 29
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 5
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 4 15
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 3 23
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 13 16
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 17
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 0
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 24 6
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 12
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 19
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 13
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 14
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 6 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 11 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 15
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 10 7
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 1
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 18 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 2 17
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 3 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 24 9
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 4
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 4 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 26
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 8 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 16 12
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 13 13
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 18
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 1
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 7 24
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 2
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 20 25
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 15 6
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 26 20
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 21
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 26
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 0 15
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 16
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 17
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 13 9
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 23
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 3
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 9 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 5
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 30 29
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 4 12
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 7
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 24
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 25
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 6 27
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 3 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 9 14
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 18
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 19
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 9 8
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 9
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 11 10
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 2 11
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 40 20
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 21
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 15 2
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 15
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 22
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 6 23
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 16
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 7 17
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 3
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 5
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ignoring SEQ_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] ignoring seq ext after 100
+[mpeg2video @ 0x560d42e344c0] ignoring GOP_START_CODE after 100
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 6
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 15 18
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 20
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 6 21
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 16 22
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 12 24
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 13 25
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 3 8
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 2 26
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 3 27
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 8 28
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 7 29
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 43 12
+[mpeg2video @ 0x560d42e344c0] invalid cbp -1 at 9 0
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 37 13
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 26 14
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 4 15
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 4 16
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 0 17
+[mpeg2video @ 0x560d42e344c0] slice mismatch
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 10
+[mpeg2video @ 0x560d42e344c0] invalid cbp 0 at 1 24
+[mpeg2video @ 0x560d42e344c0] Invalid mb type in P-frame at 1 1
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 1 2
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 1 3
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 4
+[mpeg2video @ 0x560d42e344c0] 00 motion_type at 5 5
+[mpeg2video @ 0x560d42e344c0] mb incr damaged
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+[mpeg2video @ 0x560d42e344c0] ac-tex damaged at 5 1
+[mpeg2video @ 0x560d42e344c0] Warning MVs not available
+peek: ready
