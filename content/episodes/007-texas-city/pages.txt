@@ -1,5 +1,2 @@
-# the last pictures from the report and the films (see studio/pages.py). The earlier lines are done, their pictures are in real/.
-still | t67 | https://archive.org/download/updated-bp-texas-city-animation-on-the-15th-anniversary-of-the-explosion/Updated%20BP%20Texas%20City%20Animation%20on%20the%2015th%20Anniversary%20of%20the%20Explosion.webm | 353.4 | 0 0 1 1 | U.S. Chemical Safety Board animation, 2020 | The tower at sixty-seven feet
-crop | savings | https://www.csb.gov/assets/1/20/CSBFinalReportBP.pdf?13841 | 116 | .085 .083 .905 .15 pad | U.S. Chemical Safety Board report, 2007 | Page 116, bank the savings
-see | csb | 801-806, 1188-1194, 1214-1220, 1800-1808, 2030-2036, 2334-2339, 714-718/.5
-see | an20 | 353.2-353.6/.1, 396-399, 524-526/.5
+# the last picture from the film (see studio/pages.py). The earlier lines are done, their pictures are in real/.
+still | t67 | https://archive.org/download/updated-bp-texas-city-animation-on-the-15th-anniversary-of-the-explosion/Updated%20BP%20Texas%20City%20Animation%20on%20the%2015th%20Anniversary%20of%20the%20Explosion.webm | 353.33 | 0 0 1 1 | U.S. Chemical Safety Board animation, 2020 | The tower at sixty-seven feet
