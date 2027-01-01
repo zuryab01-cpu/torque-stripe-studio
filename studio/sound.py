@@ -135,7 +135,7 @@ def mix(plan, work, lib, foley, music, real=None):
             out_f.write(mq + bed[p:q] * bd + fx[p:q] * .95 + v2 + rl[p:q, None] * .9); z = np.repeat(on[p // hop:q // hop + 1] > .5, hop)[:q - p]; sv += float((vo[p:q][:len(z)][z].astype(np.float64) ** 2).sum()); sm += float((mq[:len(z)][z].astype(np.float64) ** 2).sum()) / 2; sn += int(z.sum())
     i0, _ = lufs(raw); gain = -14 - i0; out = work / "mix.wav"
     for _ in range(3):
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.74:attack=2:release=70:level=false", "-ar", str(SR), "-c:a", "pcm_s24le", str(out)], check=True); i1, pk = lufs(out)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", f"volume={gain:.2f}dB,aresample=192000,alimiter=limit=0.72:attack=2:release=70:level=false", "-ar", str(SR), "-c:a", "pcm_s24le", str(out)], check=True); i1, pk = lufs(out)
         if abs(i1 + 14) < .3: break
         gain += -14 - i1
     (work / "sounds.json").write_text(json.dumps(log, indent=0)); vr = np.sqrt(sv / max(1, sn)); mr = np.sqrt(sm / max(1, sn)) + 1e-9; from collections import Counter; c = Counter(q[2] for q in log); R = dict(lufs=i1, peak=pk, voice_over_music_db=round(20 * np.log10(vr / mr), 1), sounds=len(log), different=len(c), most_used=c.most_common(3), per_minute=round(len(log) / plan["dur"] * 60, 1)); print("[sound]", R); return R
