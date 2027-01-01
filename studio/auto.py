@@ -364,6 +364,10 @@ def choose(ep, F, O):
         sheets[q["key"]] = L
     for i in range(0, len(left), 8): board(left[i:i + 8], O / f"left-{i // 8 + 1:02}.jpg", 8)  # what still has no picture, with more to choose from: write "KEY: NUMBER" in swap.txt
     H = rd(ep / "sounds.json") or {"foley": {}, "pool": {}}; d = next(iter(F.glob("**/sounds.json")), None); N = rd(d) if d else {}; cl = lambda z: {k: z[k] for k in ("id", "title", "url", "maker", "license")}; quiet = []
+    if not N and not H["pool"]:  # the sound search did not come back: the sounds of earlier films are better than silence
+        for f in sorted(ep.parent.glob("*/sounds.json")):
+            z = rd(f); H["pool"].update(z.get("pool", {})); H["foley"].update({k: v for k, v in z.get("foley", {}).items() if k in {m["a"][0] for s in S for l in s["lines"] for m in l["marks"] if m["k"] == "x"}})
+        flags.append(dict(key="sound", say="", why="The sound search did not come back, so sounds of earlier films were used.", how=1))
     for k, L in N.get("foley", {}).items():
         ask = set(re.findall(r"[a-z]{3,}", k.lower())); own = lambda z: len(ask & set(re.findall(r"[a-z]{3,}", z["title"].lower()))) > 0; loud = lambda z: bool(re.search(r"explo|gun|scream|blast|spell|laser|game", z["title"].lower()) and not re.search(r"explo|gun|scream|blast", k.lower())); L = sorted(L, key=lambda z: -(z["score"] + .1 * own(z) - .25 * loud(z)))
         if L and L[0]["score"] >= (.3 if own(L[0]) else .45) and not loud(L[0]): H["foley"][k] = cl(L[0])
@@ -422,8 +426,8 @@ def check(ep, O):
     if not V and meta.get("voice", "").lower() != "free": voice.append("**Voice:** the recordings were not compared with the script.")
     G = {}
     for f in flags + old: g = G.setdefault(f["key"], dict(key=f["key"], why=[], how=0)); g["why"] += [f["why"]] if f["why"] not in g["why"] else []; g["how"] = max(g["how"], f["how"])
-    snd = G.pop("sound", None); near = lambda k: by.get(k) or next((by[z] for z in reversed([z["key"] for z in SH if z["key"].rsplit(".", 1)[0] == k.rsplit(".", 1)[0]]) if z in by), None); L = sorted((g for g in G.values() if g["key"] not in X and told.get(g["key"]) != " ".join(g["why"])), key=lambda g: -g["how"]); L = recheck.second(ep, P, [g for g in L if near(g["key"])], near, film) if "recheck" in K else [g for g in L if near(g["key"])]; top = L[:12]; top.sort(key=lambda g: near(g["key"])["start"]); cf = O / "choices.json"; C = json.loads(cf.read_text()) if cf.exists() else {}
-    if top: recheck.sheet([(g, near(g["key"]), ims[SH.index(near(g["key"]))], say(near(g["key"]))) for g in top], C, json.loads((ep / "media.json").read_text()), O / "spots.jpg", mm)
+    snd = G.pop("sound", None); RAW = story.shots(story.read(ep / "film.txt", raw=True)[1]); ORD = [q["key"] for q in RAW]; own = {q["key"]: q["say"] for q in RAW}; near = lambda k: by.get(k) or next((by[z] for z in reversed(ORD[:ORD.index(k)] if k in ORD else []) if z in by), None); L = sorted((g for g in G.values() if g["key"] not in X and told.get(g["key"]) != " ".join(g["why"])), key=lambda g: -g["how"]); L = recheck.second(ep, P, [g for g in L if near(g["key"])], near, film) if "recheck" in K else [g for g in L if near(g["key"])]; top = L[:12]; top.sort(key=lambda g: near(g["key"])["start"]); cf = O / "choices.json"; C = json.loads(cf.read_text()) if cf.exists() else {}
+    if top: recheck.sheet([(g, near(g["key"]), ims[SH.index(near(g["key"]))], own.get(g["key"]) or say(near(g["key"]))) for g in top], C, json.loads((ep / "media.json").read_text()), O / "spots.jpg", mm)
     if "recheck" in K: K["told"] = {**told, **{g["key"]: " ".join(g["why"]) for g in top}}; (ep / "picks.json").write_text(json.dumps(K, indent=0, ensure_ascii=False) + "\n")
     real = sum(q["k"] in ("p", "f", "cards") for q in SH); stock = sum(q["k"] in ("s", "old") for q in SH); snds = json.loads((wk / "sounds.json").read_text()) if (wk / "sounds.json").exists() else []; test = meta.get("voice", "").lower() == "free"
     R = [f"# {meta.get('title', ep.name)}", "", ("**TEST with the free voice. Not for publishing.**\n" if test else "") + f"{mm(P['dur'])} long, {len(SH)} pictures: {real} real, {stock} stock or old film. {len(snds)} sounds.", ""]

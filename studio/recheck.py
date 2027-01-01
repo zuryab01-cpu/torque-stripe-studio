@@ -9,7 +9,7 @@ from pathlib import Path
 from . import auto, story
 from .config import CACHE, ROOT
 GOOD, POOR = 6, 3  # 6 and more stays, 3 and less goes, what lies between is doubtful
-NEVER = {"hate", "tv", "modern", "person", "jump", "screen", "dark"}  # these go even when the subject is right
+NEVER = {"hate", "tv", "modern", "person", "jump", "screen", "words", "dark"}  # these go even when the subject is right
 MOST = int(os.getenv("GEMINI_MOST") or 280)  # requests in one run; the free day has about 500
 TIRED = 75  # the exit code for "today's free requests are used up, go on tomorrow"
 
@@ -18,12 +18,13 @@ For every picture first say what is really there. Only then compare it with the 
 SAID is what the narrator says while this picture is on the screen. BEFORE and AFTER only help you to understand. WANTED is what the editor asked for. TIME is when this part of the story happens, when it is known. NAMED is a real person in these words. CAPTION is what the archive says about a real picture, and it is true.
 "match", 0 to 10: 9 or 10 shows exactly the thing, 7 or 8 clearly belongs to it, 5 or 6 only has the right mood, 3 or 4 makes a viewer wonder why he sees this, 0 to 2 shows something else or the opposite. A symbol that every viewer understands at once is 7. Be honest: a different machine, building, job, place or number of people than the words say is 4 or less.
 "problems", a list with any of these words, or empty:
-"modern": something that did not exist or did not look like that in TIME: cars, clothes, phones, flat screens, computers, an e-cigarette, a face mask. Only when you can name the thing, and then write its name into "modern_thing". A real old film is never modern.
+"modern": something that did not exist or did not look like that in TIME: cars, clothes, phones, flat screens, computers, an e-cigarette, a face mask. Only when you can name the thing, and then write its name into "modern_thing". A real old film is never modern. When the narrator speaks to the viewer about his own life today ("your phone", "imagine you are driving"), modern things are right.
 "hate": a swastika, Nazi or other hate symbols, or people in Nazi uniform
 "tv": a TV station's logo, a news ticker, a news presenter, a reporter with a microphone, a burned-in subtitle or caption of a broadcaster
 "person": the clear face of an unknown person who looks as if he were the one in NAMED, and CAPTION does not prove it
 "jump": the three moments are different scenes, not one camera shot
 "screen": a cartoon, a 3D animation, a green screen, a logo, a watermark, or big text that has nothing to do with the words
+"words": words that a viewer can read and that belong to another story: a letter to somebody else, a list for a party, the title of another film, a date or a name that is wrong here
 "happy": a cheerful advertising mood in a serious moment
 "dark": so dark or blurred that a viewer cannot tell what it is
 "better": three or four plain English words for a stock video search that would show SAID better. Things a camera can see, no names, no years.
@@ -117,8 +118,8 @@ def look(topic, L, M, kind="look", per=8):
             if q["c"].get("_jump") and "jump" not in q["problems"]: q["problems"].append("jump")  # measured, not guessed
             elif "jump" in q["problems"] and q["c"]["id"][:3] != "ph:" and not q["c"].get("_jump"): q["problems"].remove("jump")
             real = q["c"]["id"][:3] in ("ph:", "fm:"); old = q["c"]["id"][:3] == "ia:"
-            if "modern" in q["problems"] and (old or not (q["time"] and int(q["time"]) < 1996) or not re.search(NEW, f"{a.get('modern_thing')} {q['sees']}", re.I)):
-                q["problems"].remove("modern"); q["match"] = q["match"] if old or real or not q["time"] or int(q["time"]) > 1995 else min(q["match"], 5)  # nothing was named that surely did not exist then
+            if "modern" in q["problems"] and (old or re.search(r"\b(you|your|you're|today)\b", q["say"], re.I) or not (q["time"] and int(q["time"]) < 1996) or not re.search(NEW, f"{a.get('modern_thing')} {q['sees']}", re.I)):
+                q["problems"].remove("modern"); q["match"] = q["match"] if old or real or re.search(r"\b(you|your|today)\b", q["say"], re.I) or not q["time"] or int(q["time"]) > 1995 else min(q["match"], 5)  # nothing was named that surely did not exist then
             if "screen" in q["problems"] and real: q["problems"].remove("screen")  # the drawings in an official film belong to the story
             if "person" in q["problems"] and (not q["names"] or any(auto.shows(n, q["cap"]) for n in q["names"])): q["problems"].remove("person")
         print(f"looked at {min(i + per, len(L))} of {len(L)}", flush=True); time.sleep(4)
@@ -276,7 +277,9 @@ def film(ep, O):
             ugly = NEVER & set(q["problems"]) or "missing" in q["problems"] or q["match"] <= 2; prev = [z for z in L if z["n"] < q["n"] and z["key"] not in empty][-2:]; long = sum(z["sec"] for z in prev[-1:]) + q["sec"] > 9 or not prev
             if bad(q) and ugly and prev: P["auto"][k] = dict(h=P["auto"][k]["h"], k="gone", a=[]); P["shots"].pop(k, None); empty.add(k); say["left_out"] += 1; SEEN["gone:" + k] = [0, ""]; D[k] = dict(why=f"Nothing fitted here, so the picture before it stays ({why(q)})", how=2 if not long else 3) if long else D.pop(k, None) or D.get(k) or dict(why="Nothing fitted, so the picture before it stays.", how=1)
             else: D[k] = dict(why=why(q), how=3 if bad(q) else 2); SEEN[q["sig"]] = [q["match"], q["sees"]]
-        else: SEEN["gone:" + k] = [0, ""]
+        else:
+            SEEN["gone:" + k] = [0, ""]; prev = [z for z in L if z["n"] < q["n"]][-1:]; long = prev and prev[0]["sec"] > 8; D[k] = dict(why="Nothing fitted here, so the picture before it stays" + (f" for {prev[0]['sec']:.0f} seconds." if long else "."), how=2 if long else 1)
+    P["flags"] = [f for f in P["flags"] if f["key"] not in {q["key"] for q in gone}]  # those places were handled just now
     for k in [k for k, v in D.items() if v is None]: D.pop(k)
     live = {q["sig"] for q in L}; say["doubtful"] = sum(v["how"] > 1 for v in D.values()); say["requests"] = count[0]; P["recheck"] = {**say, "swaps_all": P.get("recheck", {}).get("swaps_all", 0) + say["swapped"], "filled_all": P.get("recheck", {}).get("filled_all", 0) + say["filled"]}
     (O / "choices.json").write_text(json.dumps({k: [{a: b for a, b in c.items() if a[0] != "_"} for c in L] for k, L in C.items()})); dump(ep, P, M)

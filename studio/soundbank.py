@@ -22,7 +22,7 @@ def bank(O):
 
 
 def find(B, names, keep=3, look=9):
-    import torch; from transformers import ClapModel, ClapProcessor; m = ClapModel.from_pretrained("laion/clap-htsat-unfused").eval(); pr = ClapProcessor.from_pretrained("laion/clap-htsat-unfused"); W = lambda s: {re.sub(r"(ing|es|s)$", "", w) for w in re.findall(r"[a-z]+", s.lower())}
+    import torch; from transformers import ClapModel, ClapProcessor; m = scout.patient(lambda: ClapModel.from_pretrained("laion/clap-htsat-unfused")).eval(); pr = scout.patient(lambda: ClapProcessor.from_pretrained("laion/clap-htsat-unfused")); W = lambda s: {re.sub(r"(ing|es|s)$", "", w) for w in re.findall(r"[a-z]+", s.lower())}
     def vec(T):
         with torch.no_grad(): v = m.get_text_features(**pr(text=T, return_tensors="pt", padding=True)); return (v / v.norm(dim=-1, keepdim=True)).numpy()
     tv = np.concatenate([vec([f"the sound of {b['title']}" for b in B[i:i + 64]]) for i in range(0, len(B), 64)]); av = {}; out = {}

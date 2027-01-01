@@ -50,6 +50,8 @@ jobs:
       - if: matrix.what == 'old'
         uses: actions/cache@v4
         with: { path: .cache/oldfilms, key: "oldfilms-${{ github.run_id }}", restore-keys: "oldfilms-" }
+      - uses: actions/cache@v4  # the small models that look and listen, so that they are not fetched for every film
+        with: { path: ~/.cache/huggingface, key: "models-${{ matrix.what == 'sounds' && 'ear' || 'eye' }}-1" }
       - run: bash ci/auto-find.sh ${{ matrix.what }}
       - uses: actions/upload-artifact@v4
         with: { name: "found-000-short-${{ matrix.what }}", path: found, retention-days: 1 }
@@ -98,7 +100,11 @@ jobs:
       - name: Film
         id: film
         if: steps.voice.outputs.wait != 'yes'
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", AUTO: "1" }
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          AUTO: "1"
         run: |
           set +e; bash ci/make.sh 2>&1 | tee -a out/log.txt; c=${PIPESTATUS[0]}
           [ "$c" = 75 ] && { bash ci/tomorrow.sh wait 2>&1 | tee -a out/log.txt; exit "${PIPESTATUS[0]}"; }
