@@ -1,0 +1,139 @@
+TITLE
+He Refused to Sign. NASA Launched Challenger Anyway.
+
+OTHER TITLES TO TEST
+They Begged NASA Not to Launch Challenger. Then the Phone Went Quiet.
+The Night Before Challenger: 34 People Knew. The Crew Didn't.
+
+DESCRIPTION (copy everything from here down to TAGS)
+On the night of January 27, 1986, the engineers who built the rockets of the Space Shuttle Challenger told NASA not to launch. It was too cold for a ring of rubber. A few hours later, their own managers had changed the answer, and NASA wanted a signature. Allan McDonald, the man in charge of those rockets, refused to give it. Challenger was launched the next morning.
+
+This is the story of that night, and of three men: Allan McDonald, who refused to sign, Roger Boisjoly, who held up the photos, and Bob Ebeling, who wrote "HELP!" and blamed himself for thirty years. It is told from the report and hearings of the Presidential Commission, from NASA's own records, and from what these men said themselves. The managers who said yes, and their reasons, are in it too.
+
+In memory of Dick Scobee, Michael Smith, Judith Resnik, Ellison Onizuka, Ronald McNair, Gregory Jarvis and Christa McAuliffe.
+
+Pictures marked "Reconstruction" are stock clips, not the real people. Some real photos show other shuttle flights or later rockets of the same kind; each one carries its own date.
+
+0:00 The signature
+1:18 A ring of rubber
+3:06 Unacceptable
+5:04 Jet black
+6:34 HELP!
+7:54 The teacher
+9:38 The other six
+11:43 Nothing but delays
+12:59 Eighteen degrees
+13:58 Thirty-four people on the phone
+15:38 Next April?
+16:43 Take off your engineering hat
+18:04 I won't sign that
+19:51 Ice
+20:51 The apple
+22:18 Party hats
+23:19 11:38
+24:03 What nobody saw
+25:36 Obviously a major malfunction
+27:23 The search
+28:29 A little louder
+30:11 The secret behind the ice water
+31:39 Did any of you know?
+33:07 What it cost them
+34:34 Seventy-three seconds again
+35:15 The men who said yes
+35:57 You picked a loser
+37:34 The phone rings
+38:45 The ball
+39:40 Page 157
+
+SOURCES
+Report of the Presidential Commission on the Space Shuttle Challenger Accident, June 6, 1986: https://www.nasa.gov/history/rogersrep/genindex.htm
+NASA, Joseph Kerwin's letter on the crew, July 28, 1986: https://www.nasa.gov/missions/space-shuttle/sts-51l/challenger-crew-report
+NASA, the crew of STS-51L: https://www.nasa.gov/history/the-crew-of-the-space-shuttle-challenger-sts-51l-mission/
+NPR, Howard Berkes, January 25, 2026: https://www.kpbs.org/news/science-technology/2026/01/25/40-years-after-challenger-lingering-guilt-and-lessons-learned
+NPR, Allan McDonald, March 7, 2021: https://www.kpbs.org/news/2021/03/07/remembering-allan-mcdonald-he-refused-to-approve
+NPR, Roger Boisjoly, February 6, 2012: https://www.nhpr.org/national/2012-02-06/remembering-roger-boisjoly-he-tried-to-stop-shuttle-challenger-launch
+NPR, the letters to Bob Ebeling, February 25, 2016: https://www.mprnews.org/story/2016/02/25/npr-your-letters-helped-challenger-shuttle-engineer-shed-30-years-of-guilt
+NPR, Bob Ebeling, March 22, 2016: https://www.wgbh.org/news/2016-03-22/challenger-engineer-who-warned-of-shuttle-disaster-dies
+Popular Mechanics, oral history of Challenger: https://autos.yahoo.com/oral-history-space-shuttle-challenger-173852376.html
+Valley News / Concord Monitor, January 27, 2026: https://vnews.com/2026/01/27/challenger-shuttle-disaster-1986/
+NPR StoryCorps, Ronald McNair, January 27, 2011: https://www.kpbs.org/news/national/2011/01/27/astronauts-brother-recalls-a-man-who-dreamed-big
+collectSPACE, the soccer ball, February 6, 2017: https://www.collectspace.com/news/news-020617b-challenger-soccer-ball-space-station.html
+All sources, line by line: https://github.com/zuryab01-cpu/torque-stripe-studio/blob/main/content/episodes/010-challenger/sources.md
+
+MUSIC
+"The Empty Moons of Jupiter" by DivKid, YouTube Audio Library
+"Faultlines", "Elegy", "Lament Of The Ancients" by Asher Fulero, YouTube Audio Library
+"A Hand In The Dark", "Moorland", "Wide Boys" by Underbelly & Ty Mayer, YouTube Audio Library
+"Missing Persons" by Jeremy Blake, YouTube Audio Library
+"PELAGIC", "EBB", "AETHER", "Red Shift", "CAVERNS" by Density & Time, YouTube Audio Library
+"Night Falls", "From Here on In", "I'm Giving Up" by Everet Almond, YouTube Audio Library
+"Distrust The System" by The Soundlings, YouTube Audio Library
+"Natural Light" by Chris Haugen, YouTube Audio Library
+"No.8 Requiem" by Esther Abrami, YouTube Audio Library
+"When the Ash Settles" by The Westerlies, YouTube Audio Library
+
+REAL FILM AND PHOTOS (public domain): NASA, Commission report, NASA investigation
+
+ARCHIVE FILM: public domain, from archive.org
+
+OTHER FOOTAGE AND SOUND EFFECTS: Mixkit (mixkit.co), Pixabay (pixabay.com), sfx-kit by Wyzowl
+
+TAGS
+Challenger, Space Shuttle Challenger, Challenger disaster, Allan McDonald, Roger Boisjoly, Bob Ebeling, Christa McAuliffe, O-ring, Morton Thiokol, NASA, Rogers Commission, Richard Feynman, Sally Ride, January 28 1986, STS-51L, solid rocket booster, engineering ethics, whistleblower, space documentary, true story, documentary, Page 157
+
+BEFORE YOU PUBLISH
+- Watch the film once from start to finish.
+- Choose one of the three thumbnails.
+- Upload captions.srt under Subtitles, English.
+- Under Altered content, answer for the narration and the stock scenes the way YouTube asks.
+- This story is about real deaths. Keep the comments kind.
+
+LIST OF THE REAL PICTURES (for your records, not for YouTube)
+25_years_of_progress_13_space_shuttle_matures, return_to_space, rr112, 51L, rts, 51-L_challenger_investigation, S86-30460, S85-40670, S85-44253, 51l-s-157, 86pc0081, 51F-S-157, 51g-s-100, 8895910, S85-46207, 7997301, ARC-1980-AC80-0107-2, 2010-3642, KSC-00pp0813, KSC00pp0818, KSC00pp0817, KSC-00pp0812, 7884995, S81-39551, S81-30953, 8225524, s85-26185, S85-26933, 51c-06-025, 2010-3768, 2010-3641, S86-28749, 8903737, s85-40820, S85-41239, cb, S85-37164, S85-39943, S86-25196, S85-39978, S85-40030, S85-40669, S85-46693, S86-25191, S86-25293, S86-25294, S85-42473, S86-25183, S85-41443, S84-39408, 41c-3002, 41c-07-250, S85-40174, S85-40175, S85-40176, S85-40171, 41d-13-025, S86-25964, 51c-08-017, S85-36539, S84-27211, S85-25624, S85-26106, S85-28161, S85-46208, S86-25199, KSC-07pd3457, ksc-88pc-1176b, STS114-S-024, S88-42098, Christa-McAuliffe_B-Roll-Resource-Reel_mp4, rr89, rr146, rr90, v1p57, S86-28751, 51L-10147, rr97, rr97b, rr113, s26-s-102b, 51l-s-029, rr112b, S85-46694, STS51-L_Memorial_Service, ksc-88pc-1176, 51L-S-002, 51l-10096, 51l-s-155, 51l-s-156, rr26, KSC-04pd2132, STS-51L_riadiace_stredisko, S86-38989, S85-42474, S86-26436, mem, 41d-012-020, S86-30363, rr67, iss050e033912, rr34, S86-30363b, S85-46260, S86-28750, 51L-10166, S86-28889, rr90b, KSC00pp0811, ct, 51f-s-038, 51l-s-154, 2010-3771, s26-s-030, s26-s-026, EC88-0197-1, s26-s-050, S88-34564, KSC-2011-1210, s118e10126, KSC-07pd1967, s118e09271, lost, jsc2007e03715, 2014-1271, rr157, rr157b, S86-30503, S83-25132, 51F-S-157b, 83pc0147
+
+ARCHIVE FILMS USED (for your records, not for YouTube)
+What About School Spirit?: https://archive.org/details/WhatAbou1958
+Office Etiquette: https://archive.org/details/OfficeEt1950
+Basic Typing, Part I: Methods (Part II): https://archive.org/details/basic_typing_2
+American Engineer (Part I): https://archive.org/details/American1956
+Miracle of the Can (Part II): https://archive.org/details/Miracleo1956_2
+[TELEPHONE AND TELEGRAPH COMMUNICATIONS]: https://archive.org/details/fc-fc-95
+This Is My Railroad (Part I): https://archive.org/details/ThisIsMy1940
+Miracle of the Can (Part I): https://archive.org/details/Miracleo1956
+Bus Driver, The: https://archive.org/details/BusDrive1946
+Alaska's Silver Millions (Part II): https://archive.org/details/AlaskasS1936_2
+Basic Typing, Part I: Methods (Part I): https://archive.org/details/basic_typing_1
+Town and the Telephone, The: https://archive.org/details/Townandt1950
+Joan Avoids a Cold: https://archive.org/details/JoanAvoi1947
+Hear and Now: https://archive.org/details/HearandN1958
+SOME OF UNCLE SAM"S WORKSHOPS [U.S. POST OFFICE DEPARTMENT AND BUREAU OF PRINTING AND ENGRAVING]: https://archive.org/details/fc-fc-472
+American Engineer (Part III): https://archive.org/details/American1956_3
+Factory, The: https://archive.org/details/factory
+Writing Better Social Letters: https://archive.org/details/WritingB1950
+Atom Bomb [Joe Bonica's Movie of the Month]: https://archive.org/details/AtomBomb1946
+Mrs. R. Dahlinger and Son John / Havana, Cuba, Harbor, and Panama Canal / Mrs. R. Dahlinger and Children / One Man Airplane / Sulky Driving: https://archive.org/details/fc-fc-1474a-e
+Big Trains Rolling: https://archive.org/details/BigTrain1955
+Number Please (Telephone Switchboard) / Lumbering: https://archive.org/details/fc-fc-1010a-b
+Oil Industry / Sacramento, California / Yosemite Valley, California / Telephone and Telegraph Communications: https://archive.org/details/fc-fc-94
+Special Delivery: https://archive.org/details/SpecialD1963
+School Rules: How They Help Us: https://archive.org/details/SchoolRules
+Communism: https://archive.org/details/Communis1952
+Radio and Television: https://archive.org/details/Radioand1940
+Plane Talk: https://archive.org/details/PlaneTal1965
+Century 21 Calling: https://archive.org/details/Century21964
+New Girl in the Office (Part I): https://archive.org/details/new_girl_in_the_office_1
+American Engineer (Part IV): https://archive.org/details/American1956_4
+Just Imagine: https://archive.org/details/JustImag1947
+American Engineer (Part II): https://archive.org/details/American1956_2
+New Girl in the Office (Part II): https://archive.org/details/new_girl_in_the_office_2
+Bright Young Newcomer, The: https://archive.org/details/BrightYo1958
+Once Upon a Honeymoon: https://archive.org/details/OnceUpon1956
+I Want to Be a Secretary: https://archive.org/details/IWanttoB1941
+Don't Be a Sucker: https://archive.org/details/DontBeaS1947
+Let's Be Good Citizens at School: https://archive.org/details/LetsBeGo1953
+How Quiet Helps at School: https://archive.org/details/HowQuiet1953
+Management of Mass Casualties, Part X: Management of Psychological Casualties: https://archive.org/details/Manageme1958
+Open Door: The Story of Foreman Jim Baxter and His Family, The (Part I): https://archive.org/details/OpenDoor1945
+Open Door: The Story of Foreman Jim Baxter and His Family, The (Part II): https://archive.org/details/OpenDoor1945_2
+Voice of Victory (Part I): https://archive.org/details/VoiceofV1944
+Alaska's Silver Millions (Part I): https://archive.org/details/AlaskasS1936

@@ -1,0 +1,193 @@
+setup: ready
+[voice] 16 parts by Vincent, all there
+voice: ready
+music files: 24
+the finished film is draft 504299422
+2026-12-30T17:40:52Z
+973119878 captions.srt 64899
+973119870 film.mp4 1220067239
+973120411 thumbnail-1.jpg 260924
+973120415 thumbnail-2.jpg 278122
+973120414 thumbnail-3.jpg 309688
+[plan] open-8f8cfc.mp3: 162s, 460 words, aligned True
+[plan] history-744908.mp3: 110s, 285 words, aligned True
+[plan] cold-b79c7a.mp3: 158s, 417 words, aligned True
+[plan] christa-efc6aa.mp3: 97s, 263 words, aligned True
+[plan] crew-8ee82f.mp3: 120s, 317 words, aligned True
+[plan] schedule-4916f8.mp3: 125s, 332 words, aligned True
+[plan] call-209204.mp3: 153s, 428 words, aligned True
+[plan] hats-6fb47f.mp3: 172s, 472 words, aligned True
+[plan] night-9ebf0d.mp3: 133s, 384 words, aligned True
+[plan] watching-d6e8a4.mp3: 153s, 391 words, aligned True
+[plan] silence-91d526.mp3: 148s, 375 words, aligned True
+[plan] hearing-c3caa1.mp3: 93s, 268 words, aligned True
+[plan] icewater-cc2b2b.mp3: 159s, 460 words, aligned True
+[plan] price-0d9937.mp3: 153s, 451 words, aligned True
+[plan] bob-62dec2.mp3: 154s, 422 words, aligned True
+[plan] kept-1ff691.mp3: 142s, 403 words, aligned True
+[real] downloading[real] downloading return_to_space [real] downloading 
+rr112
+25_years_of_progress_13_space_shuttle_matures
+[real] downloading 51L
+[real] downloading rts
+[real] downloading 51-L_challenger_investigation
+[real] downloading S86-30460
+[real] downloading S85-40670
+[real] downloading S85-44253
+[real] downloading 51l-s-157
+[real] downloading 86pc0081
+[real] downloading 51F-S-157
+[real] downloading 51g-s-100
+[real] downloading 8895910
+[real] downloading S85-46207
+[real] downloading 7997301
+[real] downloading ARC-1980-AC80-0107-2
+[real] downloading 2010-3642
+[real] downloading KSC-00pp0813
+[real] downloading KSC00pp0818
+[real] downloading KSC00pp0817
+[real] downloading KSC-00pp0812
+[real] downloading 7884995
+[real] downloading S81-39551
+[real] downloading S81-30953
+[real] downloading 8225524
+[real] downloading s85-26185
+[real] downloading S85-26933
+[real] downloading 51c-06-025
+[real] downloading 2010-3768
+[real] downloading 2010-3641
+[real] downloading S86-28749
+[real] downloading 8903737
+[real] downloading s85-40820
+[real] downloading S85-41239
+[real] downloading cb
+[real] downloading S85-37164
+[real] downloading S85-39943
+[real] downloading S86-25196
+[real] downloading S85-39978
+[real] downloading S85-40030
+[real] downloading S85-40669
+[real] downloading S85-46693
+[real] downloading S86-25191
+[real] downloading S86-25293
+[real] downloading S86-25294
+[real] downloading S85-42473
+[real] downloading S86-25183
+[real] downloading S85-41443
+[real] downloading S84-39408
+[real] downloading 41c-3002
+[real] downloading 41c-07-250
+[real] downloading S85-40174
+[real] downloading S85-40175
+[real] downloading S85-40176
+[real] downloading S85-40171
+[real] downloading 41d-13-025
+[real] downloading S86-25964
+[real] downloading 51c-08-017
+[real] downloading S85-36539
+[real] downloading S84-27211
+[real] downloading S85-25624
+[real] downloading S85-26106
+[real] downloading S85-28161
+[real] downloading S85-46208
+[real] downloading S86-25199
+[real] downloading KSC-07pd3457
+[real] downloading ksc-88pc-1176b
+[real] downloading STS114-S-024
+[real] downloading S88-42098
+[real] downloading Christa-McAuliffe_B-Roll-Resource-Reel_mp4
+[real] downloading rr89
+[real] downloading rr146
+[real] downloading rr90
+[real] downloading v1p57
+[real] downloading S86-28751
+[real] downloading 51L-10147
+[real] downloading rr97
+[real] downloading rr97b
+[real] downloading rr113
+[real] downloading s26-s-102b
+[real] downloading 51l-s-029
+[real] downloading rr112b
+[real] downloading S85-46694
+[real] downloading STS51-L_Memorial_Service
+[real] downloading ksc-88pc-1176
+[real] downloading 51L-S-002
+[real] downloading 51l-10096
+[real] downloading 51l-s-155
+[real] downloading 51l-s-156
+[real] downloading rr26
+[real] downloading KSC-04pd2132
+[real] downloading STS-51L_riadiace_stredisko
+[real] downloading S86-38989
+[real] downloading S85-42474
+[real] downloading S86-26436
+[real] downloading mem
+[real] downloading 41d-012-020
+[real] downloading S86-30363
+[real] downloading rr67
+[real] downloading iss050e033912
+[real] downloading rr34
+[real] downloading S86-30363b
+[real] downloading S85-46260
+[real] downloading S86-28750
+[real] downloading 51L-10166
+[real] downloading S86-28889
+[real] downloading rr90b
+[real] downloading KSC00pp0811
+[real] downloading ct
+[real] downloading 51f-s-038
+[real] downloading 51l-s-154
+[real] downloading 2010-3771
+[real] downloading s26-s-030
+[real] downloading s26-s-026
+[real] downloading EC88-0197-1
+[real] downloading s26-s-050
+[real] downloading S88-34564
+[real] downloading KSC-2011-1210
+[real] downloading s118e10126
+[real] downloading KSC-07pd1967
+[real] downloading s118e09271
+[real] downloading lost
+[real] downloading jsc2007e03715
+[real] downloading 2014-1271
+[real] downloading rr157
+[real] downloading rr157b
+[real] downloading S86-30503
+[real] downloading S83-25132
+[real] downloading 51F-S-157b
+[real] downloading 83pc0147
+[film] 331 sources ready
+[sound] missing: ['car interior night drive', 'crowd murmur low', 'crowd murmur outdoor', 'ducks flying wings', 'fist hitting dashboard', 'gas stove igniting', 'page turning', 'phone hang up', 'room tone silence']
+[sound] {'lufs': -14.0, 'peak': -2.7, 'voice_over_music_db': np.float64(12.8), 'sounds': 635, 'different': 246, 'most_used': [('shimmer-long-soft', 13), ('tone-ding-low', 11), ('sting-airy-long', 10)], 'per_minute': 15.2}
+old film 2498.53 s, new sound 2498.55 s
+    208 s  shift    0.0 ms  same 0.96
+    416 s  shift    0.0 ms  same 0.96
+    625 s  shift    0.0 ms  same 0.96
+    833 s  shift    0.0 ms  same 0.95
+   1041 s  shift    0.0 ms  same 0.86
+   1249 s  shift    0.0 ms  same 0.85
+   1457 s  shift    0.0 ms  same 0.93
+   1666 s  shift    0.0 ms  same 0.90
+   1874 s  shift    0.0 ms  same 0.93
+   2082 s  shift    0.0 ms  same 0.92
+   2290 s  shift    0.0 ms  same 0.89
+description: 4469 characters 
+    I:         -14.0 LUFS
+    LRA:         3.0 LU
+    Peak:        0.0 dBFS
+h264,1920,1080,2498.533333
+aac,2498.517000
+MUSIC
+"The Empty Moons of Jupiter" by DivKid, YouTube Audio Library
+"Faultlines", "Elegy", "Lament Of The Ancients" by Asher Fulero, YouTube Audio Library
+"A Hand In The Dark", "Moorland", "Wide Boys" by Underbelly & Ty Mayer, YouTube Audio Library
+"Missing Persons" by Jeremy Blake, YouTube Audio Library
+"PELAGIC", "EBB", "AETHER", "Red Shift", "CAVERNS" by Density & Time, YouTube Audio Library
+"Night Falls", "From Here on In", "I'm Giving Up" by Everet Almond, YouTube Audio Library
+"Distrust The System" by The Soundlings, YouTube Audio Library
+"Natural Light" by Chris Haugen, YouTube Audio Library
+"No.8 Requiem" by Esther Abrami, YouTube Audio Library
+"When the Ash Settles" by The Westerlies, YouTube Audio Library
+
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-b2d823d8441225291093
+remix: ready
