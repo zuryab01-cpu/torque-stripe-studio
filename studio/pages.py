@@ -6,13 +6,24 @@ crop | KEY | URL | PAGE | X0 Y0 X1 Y1 | credit | what it shows      a part of a 
 crop | KEY | URL | PAGE | image 2 | credit | what it shows          the second photo inside that page
   ("turn" after the numbers turns a sideways picture upright and softens an old photocopy; "pad" puts a drawing on a white 16:9 sheet, so that nothing is cut off)
 still | KEY | URL | SECOND | X0 Y0 X1 Y1 | credit | what it shows   one picture out of a free film, for cards and thumbnails
+keep | KEY | URL [URL2]     a free photo that media.json already has: this copy of it is saved in real/ (for sites that refuse too many downloads)
 film | KEY | URL | credit | title | licence     a free film for [f: KEY@SECOND], written into media.json
 Pages are counted from 1, as a PDF reader counts them."""
-import io, json, re, subprocess, sys
+import io, json, re, subprocess, sys, time
 from pathlib import Path
 import fitz, requests
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36"}; D = {}
+
+
+def patient(L):
+    """The first of these addresses that answers. When a site says "too many requests", wait as long as it asks (twice), then try the next one."""
+    for u in L:
+        for i in range(3):
+            q = requests.get(u, timeout=120, headers={"User-Agent": "torque-stripe-studio/1.0 (documentary research)"})
+            if q.ok: time.sleep(3); return q.content
+            w = q.headers.get("retry-after") or ""; print("wait", q.status_code, w, u[-60:], flush=True); time.sleep(min(300, int(w) if w.isdigit() else 30) + 3)
+    raise SystemExit(f"no copy of {L[0]}")
 
 
 def doc(u):
@@ -41,6 +52,8 @@ if __name__ == "__main__":
         a = [q.strip() for q in ln.split("|")]
         if len(a) < 3 or ln.startswith("#"): continue
         try:
+            if a[0] == "keep":
+                im = Image.open(io.BytesIO(patient(a[2].split()))).convert("RGB"); im.thumbnail((2560, 2560)); real = E / "real"; real.mkdir(exist_ok=True); im.save(real / f"{a[1]}.jpg", quality=90); q = f"{E.as_posix().lstrip('./')}/real/{a[1]}.jpg"; M[a[1]].update(local=q, url=f"https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/{q}"); new += 1; print("kept", a[1], im.size, flush=True); continue
             if a[0] == "film": M[a[1]] = dict(url=a[2], credit=a[3], title=a[4], licence=a[5], page="/".join(a[2].split("/")[:5]).replace("/download/", "/details/")); new += 1; continue
             if a[0] == "still":
                 _, key, u, sec, box, credit, title = a[:7]; b = [float(z) for z in box.split()]; t = O / "still.png"; t.unlink(missing_ok=True); subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-y", "-ss", sec, "-i", u, "-frames:v", "1", str(t)], check=True, timeout=900); im = Image.open(t).convert("RGB"); w, h = im.size; im = im.crop((int(b[0] * w), int(b[1] * h), int(b[2] * w), int(b[3] * h))); t.unlink(); pg = sec
