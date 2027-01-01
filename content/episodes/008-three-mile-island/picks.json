@@ -6072,30 +6072,6 @@
 "ok": true
 }
 ],
-"dashboard.5.5": [
-{
-"id": "ia:BrightYo1958",
-"title": "Bright Young Newcomer, The",
-"page": "https://archive.org/details/BrightYo1958",
-"url": "https://archive.org/download/BrightYo1958/BrightYo1958.mp4",
-"license": "Public domain",
-"score": 0.3303,
-"t": 144.5,
-"dur": 9.65,
-"ok": true
-},
-{
-"id": "ia:OfficeEt1950",
-"title": "Office Etiquette",
-"page": "https://archive.org/details/OfficeEt1950",
-"url": "https://archive.org/download/OfficeEt1950/OfficeEt1950.mp4",
-"license": "Public domain",
-"score": 0.3511,
-"t": 658.5,
-"dur": 8.25,
-"ok": true
-}
-],
 "dashboard.7.2": [
 {
 "id": "ia:Miracleo1956_2",
@@ -6188,19 +6164,6 @@
 "score": 0.3041,
 "t": 458.75,
 "dur": 5.0,
-"ok": true
-}
-],
-"dunn.1.5": [
-{
-"id": "ia:DontBeaS1947",
-"title": "Don't Be a Sucker",
-"page": "https://archive.org/details/DontBeaS1947",
-"url": "https://archive.org/download/DontBeaS1947/DontBeaS1947.mp4",
-"license": "Public domain",
-"score": 0.3265,
-"t": 675.15,
-"dur": 4.4,
 "ok": true
 }
 ],
@@ -6456,19 +6419,6 @@
 "ok": true
 }
 ],
-"night.2.3": [
-{
-"id": "ia:BrightYo1958",
-"title": "Bright Young Newcomer, The",
-"page": "https://archive.org/details/BrightYo1958",
-"url": "https://archive.org/download/BrightYo1958/BrightYo1958.mp4",
-"license": "Public domain",
-"score": 0.2961,
-"t": 143.5,
-"dur": 10.65,
-"ok": true
-}
-],
 "night.2.4": [
 {
 "id": "ia:WhatAbou1958",
@@ -6683,34 +6633,6 @@
 "ok": true
 }
 ],
-"mehler.3.5": [
-{
-"id": "pb:272667",
-"title": "sadness, stress, frustration, work, computer, office, white-sweater, glasses, thoughtful, tired, hands, watch, boredom, solitude, concentration, desk, indoors, thinking, focus, overwhelmed",
-"page": "https://pixabay.com/videos/id-272667/",
-"small": "https://cdn.pixabay.com/video/2025/04/17/272667_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/04/17/272667_large.mp4",
-"maker": "DespiertaYa on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3247,
-"t": 12.85,
-"dur": 17.1,
-"ok": true
-},
-{
-"id": "pb:345078",
-"title": "man, tired, rubbing eyes, exhausted, computer, work, night, concentration, focus, eyestrain, programmer, developer, stress, monitor, insomnia, fatigue, professional, desk, office, nighttime",
-"page": "https://pixabay.com/videos/id-345078/",
-"small": "https://cdn.pixabay.com/video/2026/04/07/345078_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2026/04/07/345078_medium.mp4",
-"maker": "doktorkleinmusic on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2997,
-"t": 3.3,
-"dur": 10.0,
-"ok": true
-}
-],
 "mehler.4.1": [
 {
 "id": "ia:JustImag1947",
@@ -6721,34 +6643,6 @@
 "score": 0.3555,
 "t": 508.5,
 "dur": 4.65,
-"ok": true
-}
-],
-"mehler.4.2": [
-{
-"id": "mk:44745",
-"title": "man on a phone call in the office 44745",
-"page": "https://mixkit.co/free-stock-video/man-on-a-phone-call-in-the-office-44745/",
-"small": "https://assets.mixkit.co/videos/44745/44745-360.mp4",
-"url": "https://assets.mixkit.co/videos/44745/44745-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3366,
-"t": 1.3,
-"dur": 9.7,
-"ok": true
-},
-{
-"id": "mk:38354",
-"title": "man talking on the phone while working on the computer 38354",
-"page": "https://mixkit.co/free-stock-video/man-talking-on-the-phone-while-working-on-the-computer-38354/",
-"small": "https://assets.mixkit.co/videos/38354/38354-360.mp4",
-"url": "https://assets.mixkit.co/videos/38354/38354-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3243,
-"t": 7.94,
-"dur": 14.5,
 "ok": true
 }
 ],
@@ -6777,66 +6671,6 @@
 "score": 0.2898,
 "t": 1.3,
 "dur": 5.0,
-"ok": true
-}
-],
-"core.3.2": [
-{
-"id": "mk:719",
-"title": "man running on trail in the park 719",
-"page": "https://mixkit.co/free-stock-video/man-running-on-trail-in-the-park-719/",
-"small": "https://assets.mixkit.co/videos/719/719-360.mp4",
-"url": "https://assets.mixkit.co/videos/719/719-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.289,
-"t": 8.25,
-"dur": 13.3,
-"ok": true
-}
-],
-"core.4.1": [
-{
-"id": "pb:26793",
-"title": "man, night, riverbank, river, light, silhouette, dark, alone, male, person, young, mystical, people, blue, bridge, reflection, urban, city, moody, outdoors",
-"page": "https://pixabay.com/videos/id-26793/",
-"small": "https://cdn.pixabay.com/video/2019/09/12/26793-361092020_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2019/09/12/26793-361092020_large.mp4",
-"maker": "SamuelFJohanns on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3088,
-"t": 1.3,
-"dur": 6.4,
-"ok": true
-}
-],
-"core.7.2": [
-{
-"id": "pb:47159",
-"title": "coronavirus, mask, quarantine, pandemic, health, infection, covid-19, virus, woman, isolation, sick, covid, hygiene, protection, illness, portrait, sad, stress, sleep, night",
-"page": "https://pixabay.com/videos/id-47159/",
-"small": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/08/14/47159-450995591_medium.mp4",
-"maker": "Engin_Akyurt on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2664,
-"t": 12.95,
-"dur": 22.2,
-"ok": true
-}
-],
-"town.2.1": [
-{
-"id": "pb:136554",
-"title": "cars, street, traffic, city, entertainment",
-"page": "https://pixabay.com/videos/id-136554/",
-"small": "https://cdn.pixabay.com/video/2022/10/26/136554-764417387_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/10/26/136554-764417387_medium.mp4",
-"maker": "UreñaFilms on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2765,
-"t": 3.14,
-"dur": 12.6,
 "ok": true
 }
 ],
@@ -6989,30 +6823,6 @@
 "ok": true
 }
 ],
-"friday.8.2": [
-{
-"id": "ia:WhatAbou1958",
-"title": "What About School Spirit?",
-"page": "https://archive.org/details/WhatAbou1958",
-"url": "https://archive.org/download/WhatAbou1958/WhatAbou1958.mp4",
-"license": "Public domain",
-"score": 0.3184,
-"t": 306.5,
-"dur": 15.85,
-"ok": true
-},
-{
-"id": "ia:WhatAbou1958",
-"title": "What About School Spirit?",
-"page": "https://archive.org/details/WhatAbou1958",
-"url": "https://archive.org/download/WhatAbou1958/WhatAbou1958.mp4",
-"license": "Public domain",
-"score": 0.3147,
-"t": 384.5,
-"dur": 17.05,
-"ok": true
-}
-],
 "friday.10.1": [
 {
 "id": "pb:66602",
@@ -7066,21 +6876,6 @@
 "score": 0.303,
 "t": 345.75,
 "dur": 4.2,
-"ok": true
-}
-],
-"blame.1.3": [
-{
-"id": "pb:50176",
-"title": "photographer, camera, lens, focus, equipment, photoshoot, portrait, concentration, manual, adjustment, technology, outdoors, professional, blurred, background, hands, grip, strap, shooting, capture",
-"page": "https://pixabay.com/videos/id-50176/",
-"small": "https://cdn.pixabay.com/video/2020/09/17/50176-460241673_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2020/09/17/50176-460241673_large.mp4",
-"maker": "roldavidespin on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2963,
-"t": 4.19,
-"dur": 10.1,
 "ok": true
 }
 ],
@@ -7331,6 +7126,333 @@
 "dur": 11.6,
 "ok": true
 }
+],
+"open.6.2": [
+{
+"id": "pb:8256",
+"title": "pencil, hand, writing, paper, creativity, office, education, notes, school, author, study, idea, homework, letter, pen, table, stationery, workspace, focus, task",
+"page": "https://pixabay.com/videos/id-8256/",
+"small": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4",
+"maker": "Coverr-Free-Footage on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3311,
+"t": 3.68,
+"dur": 14.7,
+"ok": true
+}
+],
+"dashboard.1.7": [
+{
+"id": "pb:8576",
+"title": "cassette, tape, recorder, audio, play, vintage, retro, device, technology, buttons, music, sound, equipment, nostalgia, classic, push, eject, pause, stop, analog",
+"page": "https://pixabay.com/videos/id-8576/",
+"small": "https://cdn.pixabay.com/video/2017/04/04/8576-211573992_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/04/04/8576-211573992_large.mp4",
+"maker": "FlanellKamerasFilm on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2747,
+"t": 60.65,
+"dur": 66.2,
+"ok": true
+}
+],
+"dashboard.5.5": [
+{
+"id": "ia:OfficeEt1950",
+"title": "Office Etiquette",
+"page": "https://archive.org/details/OfficeEt1950",
+"url": "https://archive.org/download/OfficeEt1950/OfficeEt1950.mp4",
+"license": "Public domain",
+"score": 0.3511,
+"t": 658.5,
+"dur": 8.25,
+"ok": true
+}
+],
+"dashboard.7.3": [
+{
+"id": "ia:Miracleo1956",
+"title": "Miracle of the Can (Part I)",
+"page": "https://archive.org/details/Miracleo1956",
+"url": "https://archive.org/download/Miracleo1956/Miracleo1956.mp4",
+"license": "Public domain",
+"score": 0.3308,
+"t": 1148.5,
+"dur": 6.85,
+"ok": true
+}
+],
+"dunn.1.5": [
+{
+"id": "ia:HearandN1958",
+"title": "Hear and Now",
+"page": "https://archive.org/details/HearandN1958",
+"url": "https://archive.org/download/HearandN1958/HearandN1958.mp4",
+"license": "Public domain",
+"score": 0.3289,
+"t": 408.5,
+"dur": 4.65,
+"ok": true
+}
+],
+"light.5.4": [
+{
+"id": "pb:43629",
+"title": "valve, pipeline, handwheel, pipe, oil, gas, industry, industrial-plant, energy, steel, metal, engineering, machinery, infrastructure, flow-control, oil-refinery, outdoor, close-up, static-shot, gray, pump",
+"page": "https://pixabay.com/videos/id-43629/",
+"small": "https://cdn.pixabay.com/video/2020/07/02/43629-436237628_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/07/02/43629-436237628_large.mp4",
+"maker": "GreenCardShow on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3156,
+"t": 6.09,
+"dur": 10.4,
+"ok": true
+}
+],
+"inspector.4.1": [
+{
+"id": "pb:251337",
+"title": "mystery, mysterious, hallway, door, corridor, creepy, horror, dark, scary, fear, spooky, shadow, eerie, paranormal, ghost, isolation, unknown, secret, ai generated",
+"page": "https://pixabay.com/videos/id-251337/",
+"small": "https://cdn.pixabay.com/video/2025/01/07/251337_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2025/01/07/251337_medium.mp4",
+"maker": "Echoes_of_myth on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3647,
+"t": 1.75,
+"dur": 5.6,
+"ok": true
+}
+],
+"night.2.3": [
+{
+"id": "pb:8252",
+"title": "discussion, desk, people, office, team, meeting, business, businessman, brainstorming, group, table, workplace, worker, corporate, creative, discussing, communication, teamwork, talking, collaboration",
+"page": "https://pixabay.com/videos/id-8252/",
+"small": "https://cdn.pixabay.com/video/2017/03/08/8252-207598592_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/03/08/8252-207598592_large.mp4",
+"maker": "Coverr-Free-Footage on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2631,
+"t": 7.7,
+"dur": 18.5,
+"ok": true
+}
+],
+"four.4.1": [
+{
+"id": "ia:American1956_3",
+"title": "American Engineer (Part III)",
+"page": "https://archive.org/details/American1956_3",
+"url": "https://archive.org/download/American1956_3/American1956_3.mp4",
+"license": "Public domain",
+"score": 0.3453,
+"t": 163.5,
+"dur": 4.25,
+"ok": true
+}
+],
+"mehler.1.4": [
+{
+"id": "ia:AlaskasS1936_2",
+"title": "Alaska's Silver Millions (Part II)",
+"page": "https://archive.org/details/AlaskasS1936_2",
+"url": "https://archive.org/download/AlaskasS1936_2/AlaskasS1936_2.mp4",
+"license": "Public domain",
+"score": 0.303,
+"t": 708.35,
+"dur": 3.6,
+"ok": true
+}
+],
+"mehler.3.5": [
+{
+"id": "pb:345078",
+"title": "man, tired, rubbing eyes, exhausted, computer, work, night, concentration, focus, eyestrain, programmer, developer, stress, monitor, insomnia, fatigue, professional, desk, office, nighttime",
+"page": "https://pixabay.com/videos/id-345078/",
+"small": "https://cdn.pixabay.com/video/2026/04/07/345078_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2026/04/07/345078_medium.mp4",
+"maker": "doktorkleinmusic on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2997,
+"t": 3.3,
+"dur": 10.0,
+"ok": true
+}
+],
+"mehler.4.2": [
+{
+"id": "mk:233",
+"title": "a woman having a telephone call in her office 233",
+"page": "https://mixkit.co/free-stock-video/a-woman-having-a-telephone-call-in-her-office-233/",
+"small": "https://assets.mixkit.co/videos/233/233-360.mp4",
+"url": "https://assets.mixkit.co/videos/233/233-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3239,
+"t": 1.24,
+"dur": 14.8,
+"ok": true
+}
+],
+"core.2.2": [
+{
+"id": "pb:219140",
+"title": "windshield, crack, cracked-glass, rain, raindrop, water-drop, car, automobile, car-window, glass, wet, damage, close-up, blurred-background, storm, overcast, automotive, vehicle, safety, gloomy",
+"page": "https://pixabay.com/videos/id-219140/",
+"small": "https://cdn.pixabay.com/video/2024/07/02/219140_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/07/02/219140_medium.mp4",
+"maker": "DELUSMOS on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.296,
+"t": 1.07,
+"dur": 12.8,
+"ok": true
+}
+],
+"core.4.1": [
+{
+"id": "pb:119507",
+"title": "telephone, rotary-telephone, vintage, landline, handset, rotary-dial, coiled-cord, white, analog, communication, retro, close-up, still-life, receiver, dialing, telephone-number, black-background, antique, corded-phone, household-object",
+"page": "https://pixabay.com/videos/id-119507/",
+"small": "https://cdn.pixabay.com/video/2022/06/07/119507-718118118_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/06/07/119507-718118118_large.mp4",
+"maker": "MabelAmber on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.329,
+"t": 15.51,
+"dur": 16.9,
+"ok": true
+}
+],
+"core.5.2": [
+{
+"id": "pb:8872",
+"title": "firefighters, emergency, fire, safety, rescue, fireman, protection, equipment, firetruck, red, uniform, firefighting, water, alarm, hose, hero, flame, burn, ladder",
+"page": "https://pixabay.com/videos/id-8872/",
+"small": "https://cdn.pixabay.com/video/2017/04/28/8872-215589218_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/04/28/8872-215589218_large.mp4",
+"maker": "Filming on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2613,
+"t": 6.66,
+"dur": 8.1,
+"ok": true
+}
+],
+"town.2.1": [
+{
+"id": "ia:BigTrain1955",
+"title": "Big Trains Rolling",
+"page": "https://archive.org/details/BigTrain1955",
+"url": "https://archive.org/download/BigTrain1955/BigTrain1955.mp4",
+"license": "Public domain",
+"score": 0.34,
+"t": 442.5,
+"dur": 22.45,
+"ok": true
+}
+],
+"lynchburg.5.3": [
+{
+"id": "pb:127967",
+"title": "flame, fire, burning, heat, orange, black background, isolated, flicker, dancing flame, combustion, blaze, firelight, energy, danger, abstract, close-up, motion, warmth, flame overlay, fire effect",
+"page": "https://pixabay.com/videos/id-127967/",
+"small": "https://cdn.pixabay.com/video/2022/08/15/127967-739777056_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/08/15/127967-739777056_large.mp4",
+"maker": "u_q72e381w5k on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3251,
+"t": 16.05,
+"dur": 27.5,
+"ok": true
+}
+],
+"friday.3.2": [
+{
+"id": "ia:SchoolRules",
+"title": "School Rules: How They Help Us",
+"page": "https://archive.org/details/SchoolRules",
+"url": "https://archive.org/download/SchoolRules/SchoolRules.mp4",
+"license": "Public domain",
+"score": 0.3097,
+"t": 189.5,
+"dur": 7.05,
+"ok": true
+}
+],
+"friday.8.2": [
+{
+"id": "mk:2961",
+"title": "person talking to the microphone 2961",
+"page": "https://mixkit.co/free-stock-video/person-talking-to-the-microphone-2961/",
+"small": "https://assets.mixkit.co/videos/2961/2961-360.mp4",
+"url": "https://assets.mixkit.co/videos/2961/2961-720.mp4",
+"maker": "Mixkit",
+"license": "Mixkit Free License",
+"score": 0.3133,
+"t": 1.47,
+"dur": 11.4,
+"ok": true
+}
+],
+"blame.1.3": [
+{
+"id": "pb:27594",
+"title": "lens, reflection, optics, glare, light, round, aperture, close-up, optical, photography, camera, glass, technology, focus, circles, bright, illumination, sharp, metal, circular",
+"page": "https://pixabay.com/videos/id-27594/",
+"small": "https://cdn.pixabay.com/video/2019/10/07/27594-365460614_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/10/07/27594-365460614_medium.mp4",
+"maker": "Danil_Shostak on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.2885,
+"t": 11.62,
+"dur": 12.7,
+"ok": true
+}
+],
+"camera.6.2": [
+{
+"id": "ia:ThisIsMy1940",
+"title": "This Is My Railroad (Part I)",
+"page": "https://archive.org/details/ThisIsMy1940",
+"url": "https://archive.org/download/ThisIsMy1940/ThisIsMy1940.mp4",
+"license": "Public domain",
+"score": 0.3247,
+"t": 84.55,
+"dur": 2.4,
+"ok": true
+}
+],
+"health.4.4": [
+{
+"id": "ia:BeefRing1960",
+"title": "Beef Rings the Bell (Part I)",
+"page": "https://archive.org/details/BeefRing1960",
+"url": "https://archive.org/download/BeefRing1960/BeefRing1960.mp4",
+"license": "Public domain",
+"score": 0.3139,
+"t": 752.5,
+"dur": 10.85,
+"ok": true
+}
+],
+"last.7.1": [
+{
+"id": "pb:1191",
+"title": "conference room, boardroom, interior, business, table, chair, projector, projection screen, bottle, water, cup, presentation, meeting, seminar, training, empty, modern, dark, lighting, ceiling light, workplace",
+"page": "https://pixabay.com/videos/id-1191/",
+"small": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_large.mp4",
+"maker": "Vimeo-Free-Videos on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.35,
+"t": 7.19,
+"dur": 17.3,
+"ok": true
+}
 ]
 },
 "auto": {
@@ -7453,9 +7575,13 @@
 "tag": "pb:8256"
 },
 "open.6.2": {
-"h": "46569ce4",
-"k": "gone",
-"a": []
+"h": "dbc56e95",
+"k": "s",
+"a": [
+"folded letter in envelope dark",
+"handwriting ink paper close up blurred"
+],
+"tag": "pb:8256"
 },
 "open.6.3": {
 "h": "dd39df50",
@@ -7832,9 +7958,13 @@
 "a": []
 },
 "dashboard.1.7": {
-"h": "3f0ef23b",
-"k": "gone",
-"a": []
+"h": "32c72df8",
+"k": "s",
+"a": [
+"finger pressing old button panel",
+"old push button close up"
+],
+"tag": "pb:8576"
 },
 "dashboard.2.1": {
 "h": "acf9be97",
@@ -7937,13 +8067,13 @@
 "tag": "ia:OfficeEt1950@31"
 },
 "dashboard.5.5": {
-"h": "ed6c84a9",
+"h": "135d0cdf",
 "k": "old",
 "a": [
 "man typing at desk office",
 "man dictating letter office desk"
 ],
-"tag": "ia:BrightYo1958@36"
+"tag": "ia:OfficeEt1950@164"
 },
 "dashboard.6.1": {
 "h": "c1774969",
@@ -8005,9 +8135,13 @@
 "tag": "ia:Miracleo1956_2@36"
 },
 "dashboard.7.3": {
-"h": "b87ad267",
-"k": "gone",
-"a": []
+"h": "fa9456c2",
+"k": "s",
+"a": [
+"stack of old letters tied",
+"pile of old envelopes"
+],
+"tag": "ia:Miracleo1956@287"
 },
 "dashboard.7.4": {
 "h": "127c11d4",
@@ -8223,13 +8357,13 @@
 "tag": "ia:OpenDoor1945_2@114"
 },
 "dunn.1.5": {
-"h": "5daca5ff",
+"h": "774cd80f",
 "k": "old",
 "a": [
 "men seated listening meeting room",
 "audience of men in suits conference"
 ],
-"tag": "ia:DontBeaS1947@168"
+"tag": "ia:HearandN1958@102"
 },
 "dunn.2.1": {
 "h": "8e3f3918",
@@ -8506,9 +8640,13 @@
 "a": []
 },
 "light.5.4": {
-"h": "a88e8f34",
-"k": "gone",
-"a": []
+"h": "12c8b996",
+"k": "s",
+"a": [
+"big valve wheel pipe industrial",
+"hand turning valve wheel"
+],
+"tag": "pb:43629"
 },
 "light.5.5": {
 "h": "0fbae879",
@@ -8839,9 +8977,13 @@
 "a": []
 },
 "inspector.4.1": {
-"h": "7a664496",
-"k": "gone",
-"a": []
+"h": "27083717",
+"k": "s",
+"a": [
+"closed office door dark hallway",
+"door closing slowly dark"
+],
+"tag": "pb:251337"
 },
 "inspector.4.2": {
 "h": "34d80224",
@@ -8966,13 +9108,13 @@
 "tag": "pb:390572"
 },
 "night.2.3": {
-"h": "dd38803c",
+"h": "ede85289",
 "k": "old",
 "a": [
 "businessman talking at desk",
 "company president office desk"
 ],
-"tag": "ia:BrightYo1958@35"
+"tag": "pb:8252"
 },
 "night.2.4": {
 "h": "784259b0",
@@ -9132,9 +9274,13 @@
 "a": []
 },
 "four.4.1": {
-"h": "d80c5e85",
-"k": "gone",
-"a": []
+"h": "16692868",
+"k": "s",
+"a": [
+"control panel lights turning on",
+"rows of warning lights red flashing"
+],
+"tag": "ia:American1956_3@40"
 },
 "four.4.2": {
 "h": "871c4a07",
@@ -9671,9 +9817,13 @@
 "tag": "ia:PlaneTal1965@110"
 },
 "mehler.1.4": {
-"h": "815bf6ce",
-"k": "gone",
-"a": []
+"h": "a60753f6",
+"k": "s",
+"a": [
+"thermometer rising red close up",
+"temperature gauge needle hot"
+],
+"tag": "ia:AlaskasS1936_2@177"
 },
 "mehler.2.1": {
 "h": "6565e5d0",
@@ -9713,13 +9863,13 @@
 "a": []
 },
 "mehler.3.5": {
-"h": "7239f577",
+"h": "ce35c201",
 "k": "old",
 "a": [
 "tired man rubbing eyes desk",
 "men waiting around table smoking"
 ],
-"tag": "pb:272667"
+"tag": "pb:345078"
 },
 "mehler.4.1": {
 "h": "59842144",
@@ -9731,13 +9881,13 @@
 "tag": "ia:JustImag1947@127"
 },
 "mehler.4.2": {
-"h": "4a1cd5b0",
+"h": "3e908d4c",
 "k": "old",
 "a": [
 "man talking on telephone office",
 "engineer on telephone desk"
 ],
-"tag": "mk:44745"
+"tag": "mk:233"
 },
 "mehler.4.3": {
 "h": "9649536f",
@@ -9831,9 +9981,13 @@
 "tag": "pb:710"
 },
 "core.2.2": {
-"h": "3fabe33a",
-"k": "gone",
-"a": []
+"h": "1edb2d59",
+"k": "s",
+"a": [
+"glass cracking slow motion",
+"metal tube cracking heat"
+],
+"tag": "pb:219140"
 },
 "core.2.3": {
 "h": "ff33a961",
@@ -9854,13 +10008,9 @@
 "tag": "ia:basic_typing_2@121"
 },
 "core.3.2": {
-"h": "beea6842",
-"k": "old",
-"a": [
-"man running down corridor",
-"worker running"
-],
-"tag": "mk:719"
+"h": "63d7c295",
+"k": "gone",
+"a": []
 },
 "core.3.3": {
 "h": "90c9cf2e",
@@ -9881,13 +10031,13 @@
 "tag": "ia:Miracleo1956_2@99"
 },
 "core.4.1": {
-"h": "9bd092b6",
+"h": "1fd74f43",
 "k": "s",
 "a": [
 "telephone receiver off hook dark",
 "man on phone silhouette night"
 ],
-"tag": "pb:26793"
+"tag": "pb:119507"
 },
 "core.5.1": {
 "h": "db335566",
@@ -9895,9 +10045,13 @@
 "a": []
 },
 "core.5.2": {
-"h": "f27f84e8",
-"k": "gone",
-"a": []
+"h": "3e4a6314",
+"k": "s",
+"a": [
+"emergency siren loudspeaker pole",
+"siren horn on pole"
+],
+"tag": "pb:8872"
 },
 "core.5.3": {
 "h": "2f69840d",
@@ -9932,13 +10086,9 @@
 "a": []
 },
 "core.7.2": {
-"h": "f2bef7e2",
-"k": "old",
-"a": [
-"man talking in gas mask",
-"soldiers gas masks close up"
-],
-"tag": "pb:47159"
+"h": "9a72988d",
+"k": "gone",
+"a": []
 },
 "core.7.3": {
 "h": "651b5f1e",
@@ -10009,13 +10159,13 @@
 "tag": "pb:3595"
 },
 "town.2.1": {
-"h": "48cc6376",
+"h": "c72218db",
 "k": "old",
 "a": [
 "traffic reporter car radio",
 "cars traffic city street 1970s"
 ],
-"tag": "pb:136554"
+"tag": "ia:BigTrain1955@110"
 },
 "town.2.2": {
 "h": "44ff4e2a",
@@ -10286,9 +10436,13 @@
 "tag": "pb:144014"
 },
 "lynchburg.5.3": {
-"h": "d4ebe8e8",
-"k": "gone",
-"a": []
+"h": "f5e09d83",
+"k": "s",
+"a": [
+"gas flame flash dark slow motion",
+"flash of fire black background"
+],
+"tag": "pb:127967"
 },
 "lynchburg.5.4": {
 "h": "0b8b5c8e",
@@ -10396,9 +10550,13 @@
 "tag": "ia:Townandt1950@26"
 },
 "friday.3.2": {
-"h": "09799470",
-"k": "gone",
-"a": []
+"h": "0428bce5",
+"k": "old",
+"a": [
+"people walking small town street",
+"small town main street people"
+],
+"tag": "ia:SchoolRules@47"
 },
 "friday.3.3": {
 "h": "c85cee50",
@@ -10528,13 +10686,13 @@
 "tag": "ia:HearandN1958@101"
 },
 "friday.8.2": {
-"h": "1d68b627",
+"h": "40d8d78a",
 "k": "old",
 "a": [
 "man speaking into microphones",
 "press conference man podium"
 ],
-"tag": "ia:WhatAbou1958@76"
+"tag": "mk:2961"
 },
 "friday.9.2": {
 "h": "e6c98b9e",
@@ -10786,13 +10944,13 @@
 "tag": "pb:34535"
 },
 "blame.1.3": {
-"h": "e03a04cb",
+"h": "ec78ffad",
 "k": "old",
 "a": [
 "reporters cameras press conference",
 "news photographers flash cameras"
 ],
-"tag": "pb:50176"
+"tag": "pb:27594"
 },
 "blame.1.4": {
 "h": "00b487ce",
@@ -11139,9 +11297,13 @@
 "tag": "ia:fc-fc-1010a-b@90"
 },
 "camera.6.2": {
-"h": "e814686e",
-"k": "gone",
-"a": []
+"h": "0076c5ee",
+"k": "old",
+"a": [
+"thick steel plate mill",
+"steel plate rolling mill glowing"
+],
+"tag": "ia:ThisIsMy1940@21"
 },
 "camera.7.2": {
 "h": "cf1a2f18",
@@ -11243,9 +11405,13 @@
 "tag": "ia:ThisIsMy1940@139"
 },
 "health.4.4": {
-"h": "9fdf4549",
-"k": "gone",
-"a": []
+"h": "0b903a72",
+"k": "old",
+"a": [
+"two scientists discussing laboratory",
+"scientists arguing papers"
+],
+"tag": "ia:BeefRing1960@188"
 },
 "health.5.1": {
 "h": "472d92a3",
@@ -11608,9 +11774,13 @@
 "tag": "pb:26771"
 },
 "last.7.1": {
-"h": "1e0c343e",
-"k": "gone",
-"a": []
+"h": "aa285f70",
+"k": "s",
+"a": [
+"empty meeting table chairs dark",
+"two empty chairs table window"
+],
+"tag": "pb:1191"
 },
 "april.4.4": {
 "h": "91f95b77",
@@ -12124,39 +12294,9 @@
 "how": 2
 },
 {
-"key": "open.6.2",
-"say": "By hand.",
-"why": "The clips for \"folded letter in envelope dark\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "dashboard.1.7",
-"say": "it's always the same sound.",
-"why": "The clips for \"finger pressing old button panel\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "dashboard.6.1",
 "say": "Ed didn't write again. He was waiting to see what they'd do.",
 "why": "No picture fitted \"letter tray papers on office desk\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "dashboard.7.3",
-"say": "It's about warnings that got a polite answer.",
-"why": "No picture fitted \"stack of old letters tied\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "light.5.4",
-"say": "Fine. And that second valve? It wasn't on the list either.",
-"why": "No picture fitted \"big valve wheel pipe industrial\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "inspector.4.1",
-"say": "He was told that he was going beyond his job.",
-"why": "No picture fitted \"closed office door dark hallway\", so the one before it stays on screen.",
 "how": 2
 },
 {
@@ -12172,12 +12312,6 @@
 "how": 2
 },
 {
-"key": "four.4.1",
-"say": "And then the wall lights up.",
-"why": "The clips for \"control panel lights turning on\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "four.4.2",
 "say": "A hundred alarms, in a few minutes.",
 "why": "No picture really showed \"alarm light flashing red room\". The nearest one was used.",
@@ -12190,45 +12324,15 @@
 "how": 2
 },
 {
-"key": "mehler.1.4",
-"say": "And one of them is thirty degrees hotter than the others.",
-"why": "No picture fitted \"thermometer rising red close up\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "core.2.2",
-"say": "They crack.",
-"why": "No picture fitted \"glass cracking slow motion\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "core.5.2",
-"say": "At seven twenty-four, a general emergency.",
-"why": "No picture fitted \"emergency siren loudspeaker pole\", so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "core.7.1",
 "say": "In the control room, they put on masks.",
 "why": "No picture fitted \"men putting on gas masks\", so the one before it stays on screen.",
 "how": 2
 },
 {
-"key": "lynchburg.5.3",
-"say": "It's the hydrogen. It has burned, in one flash, inside the big concrete building.",
-"why": "The clips for \"gas flame flash dark slow motion\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
-},
-{
 "key": "lynchburg.5.4",
 "say": "The building holds.",
 "why": "No picture fitted \"thick concrete dome building\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "friday.3.2",
-"say": "how bad it could be on the ground, for the people.",
-"why": "No picture fitted \"people walking small town street\", so the one before it stays on screen.",
 "how": 2
 },
 {
@@ -12256,22 +12360,10 @@
 "how": 2
 },
 {
-"key": "camera.6.2",
-"say": "More than eight inches of steel. It held.",
-"why": "No picture fitted \"thick steel plate mill\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "health.4.4",
-"say": "The first team didn't agree.",
-"why": "No picture fitted \"two scientists discussing laboratory\", so the one before it stays on screen.",
-"how": 2
-},
-{
-"key": "last.7.1",
-"say": "He was only asking for a meeting.",
-"why": "The clips for \"empty meeting table chairs dark\" were too short or too dark, so the one before it stays on screen.",
-"how": 2
+"key": "sound",
+"say": "",
+"why": "No free sound was close enough to: steam hiss, kettle boiling, pressure cooker hiss, page turning, many alarms ringing, dot matrix printer, metal ratchet turning, breathing through mask, distant heavy thud, car engines starting street, printing press, calm room tone. These moments have no effect of their own.",
+"how": 1
 },
 {
 "key": "sound",
