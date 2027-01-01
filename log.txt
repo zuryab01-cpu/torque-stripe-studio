@@ -1,0 +1,2 @@
+CHOSEN: {'stock': 12, 'old film': 11, 'left out': 2} | second look on 0 of 25
+saved
