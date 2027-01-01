@@ -1,10 +1,5 @@
-# pictures from the final report of the U.S. Chemical Safety Board, and stills from its films (see studio/pages.py)
-film | an20 | https://archive.org/download/updated-bp-texas-city-animation-on-the-15th-anniversary-of-the-explosion/Updated%20BP%20Texas%20City%20Animation%20on%20the%2015th%20Anniversary%20of%20the%20Explosion.webm | U.S. Chemical Safety Board animation, 2020 | Updated BP Texas City Animation on the 15th Anniversary of the Explosion | Public domain
-film | csb | https://archive.org/download/2008-06-02-csb-safety-video-anatomy-of-a-disaster/%5B2008-06-02%5D%20CSB%20Safety%20Video%EF%BC%9A%20Anatomy%20of%20a%20Disaster.mp4 | U.S. Chemical Safety Board film, 2008 | Anatomy of a Disaster: Explosion at BP Texas City Refinery | Film of a US government agency
-film | an05 | https://archive.org/download/gov.csb.2005.explosion/gov.csb.2005.explosion.mpeg | U.S. Chemical Safety Board, 2005 | BP Texas City explosion, animation and photos | Public domain
-film | tx47 | https://archive.org/download/0381_Texas_City_Texas_Explosion_12_49_51_18/0381_Texas_City_Texas_Explosion_12_49_51_18_3mb.mp4 | Newsreel, April 1947, Prelinger Archives | Texas Blast! (Texas City, 1947) | Public domain
-film | oil50 | https://archive.org/download/TwentyFo1950/TwentyFo1950.mp4 | Archive film, 1950, Prelinger Archives | 24 Hours of Progress | Public domain
-film | gas50 | https://archive.org/download/0320_Inside_Story_of_Modern_Gasoline_The_21_01_00_00/0320_Inside_Story_of_Modern_Gasoline_The_21_01_00_00.mp4 | Archive film, Prelinger Archives | The Inside Story of Modern Gasoline | Public domain
-crop | savings | https://www.csb.gov/assets/1/20/CSBFinalReportBP.pdf?13841 | 116 | .085 .083 .905 .295 pad | U.S. Chemical Safety Board report, 2007 | Page 116, bank the savings
-see | csb | 262-270/2, 274-300/2, 400-412, 435-447, 525-533, 576-586, 626-636, 650-658, 703-722, 786-800, 890-908, 940-958, 1036-1042, 1170-1188, 1206-1214, 1220-1232, 1700-1716, 1770-1800, 2012-2030, 2040-2052/2, 2205-2214, 2294-2304, 2318-2334, 2366-2378, 2620-2634, 2700-2716/2, 2740-2754, 2540-2554/2, 3048-3060/2
-see | an20 | 66-96/3, 130-150/2, 156-184/2, 236-250, 262-292/3, 338-362, 378-396, 400-412, 414-424, 432-440, 448-466, 470-486, 490-500, 512-532/2, 536-572, 574-640/3
+# the last pictures from the report and the films (see studio/pages.py). The earlier lines are done, their pictures are in real/.
+still | t67 | https://archive.org/download/updated-bp-texas-city-animation-on-the-15th-anniversary-of-the-explosion/Updated%20BP%20Texas%20City%20Animation%20on%20the%2015th%20Anniversary%20of%20the%20Explosion.webm | 353.4 | 0 0 1 1 | U.S. Chemical Safety Board animation, 2020 | The tower at sixty-seven feet
+crop | savings | https://www.csb.gov/assets/1/20/CSBFinalReportBP.pdf?13841 | 116 | .085 .083 .905 .15 pad | U.S. Chemical Safety Board report, 2007 | Page 116, bank the savings
+see | csb | 801-806, 1188-1194, 1214-1220, 1800-1808, 2030-2036, 2334-2339, 714-718/.5
+see | an20 | 353.2-353.6/.1, 396-399, 524-526/.5
