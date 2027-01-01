@@ -134,7 +134,7 @@ if __name__ == "__main__":
     if cmd == "voice" or (cmd == "all" and (not (ep / "voice" / "takes.json").exists() or any(not (ep / "voice" / q["file"]).exists() for q in json.loads((ep / "voice" / "takes.json").read_text())))): from . import voice; voice.takes(ep)
     if cmd == "voice": sys.exit()
     if cmd in ("plan", "all"): P = timeline(ep, work, json.loads((ep / "picks.json").read_text())); T.write_text(json.dumps(P)); (ep / "cut.txt").write_text(cutlist(P))
-    P = json.loads(T.read_text()) if T.exists() else uncut(ep); S = sources(P, ep) if cmd != "plan" else {}
+    P = json.loads(T.read_text()) if T.exists() else uncut(ep); S = sources(P, ep) if cmd != "plan" and (cmd != "sound" or any(q.get("sound") for q in P["shots"])) else {}
     if cmd in ("picture", "all"): from . import photo; photo.model(); look.film(P, S, work, work / "picture.mp4", crf=int(os.getenv("CRF", 21)), span=[float(v) for v in os.environ["SPAN"].split(",")] if os.getenv("SPAN") else None); review(P, work / "picture.mp4", work / "check"); print("picture done")
     if cmd in ("sound", "all"): soundtrack(P, ep, work, S)
     if cmd in ("join", "all"): join(work / "picture.mp4", work, work / "film.mp4"); print("film done")
