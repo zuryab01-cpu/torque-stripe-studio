@@ -22,6 +22,16 @@ def read(p, sec=None):
     raw = subprocess.run(["ffmpeg", "-v", "error"] + (["-t", str(sec)] if sec else []) + ["-i", str(p), "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True).stdout; return np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
 
 
+def longer(x, n, sec=4.0):
+    """A piece of music that is long enough: its faded end is left out and it starts again softly, with both ends laid over each other."""
+    if len(x) >= n: return x[:n].copy()
+    k = len(x) // SR; r = np.array([np.sqrt((x[i * SR:(i + 1) * SR] ** 2).mean()) + 1e-9 for i in range(k)]); f = int(sec * SR)
+    if k > 20: good = np.where(r > np.median(r) * .45)[0]; x = x[max(0, good[0] - 1) * SR:(good[-1] + 1) * SR]
+    w = np.linspace(0, 1, f)[:, None]; y = x.copy()
+    while len(y) < n: y = np.concatenate([y[:-f], y[-f:] * np.sqrt(1 - w) + x[:f] * np.sqrt(w), x[f:]])
+    return y[:n].copy()
+
+
 def level(x, db):
     m = np.abs(x).max(1); n = 2400; k = len(m) // n
     e = np.sqrt((x[:k * n].reshape(k, n, 2) ** 2).mean((1, 2))).max() if k else np.sqrt((x ** 2).mean()) + 1e-6; return x * (10 ** (db / 20) / (e + 1e-7))
@@ -110,8 +120,7 @@ def mix(plan, work, lib, foley, music, real=None):
     for m, a, b in seg:
         if not m or m not in music: continue
         q = music[m]; x = read(q["file"])[int(q.get("at", 0) * SR):]; n = int((b - a + 1.8) * SR)
-        while len(x) < n: x = np.concatenate([x, x])
-        x = x[:n].copy(); e = np.sqrt((x ** 2).mean()) + 1e-6; x *= 10 ** ((-21 + q.get("gain", 0)) / 20) / e; i, o = int(q.get("in", .9) * SR), int(1.8 * SR); x[:i] *= np.linspace(0, 1, i)[:, None] ** .7; x[-o:] *= np.linspace(1, 0, o)[:, None]; add(mu, a - .5, x)
+        x = longer(x, n); e = np.sqrt((x ** 2).mean()) + 1e-6; x *= 10 ** ((-21 + q.get("gain", 0)) / 20) / e; i, o = int(q.get("in", .9) * SR), int(1.8 * SR); x[:i] *= np.linspace(0, 1, i)[:, None] ** .7; x[-o:] *= np.linspace(1, 0, o)[:, None]; add(mu, a - .5, x)
     hop = 480; e = np.sqrt(np.add.reduceat(vo ** 2, np.arange(0, N, hop)) / hop); on = (e > .012).astype(float); g = np.zeros(len(on)); v = 0
     for i, q in enumerate(on): v += (q - v) * (.3 if q > v else .018); g[i] = v
     duck = 10 ** (-(9.5 * g) / 20); hush = np.ones(len(on)); T = np.arange(len(on)) * hop / SR

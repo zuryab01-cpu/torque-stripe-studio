@@ -1,146 +1,26 @@
 {
-"mystery": {
-"title": "Decisions",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Decisions.mp3",
-"credit": "\"Decisions\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"investigation": {
-"title": "Interloper",
-"at": 45,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3",
-"credit": "\"Interloper\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"pressure": {
-"title": "Crypto",
-"at": 10,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
-"credit": "\"Crypto\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"pressure2": {
-"title": "Echoes of Time v2",
-"at": 45,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Echoes%20of%20Time%20v2.mp3",
-"credit": "\"Echoes of Time v2\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"cold": {
-"title": "Deep Noise",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20Noise.mp3",
-"credit": "\"Deep Noise\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"elegy": {
-"title": "Monomyth \u2013 The Spaces Between",
-"at": 60,
-"url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/07/sb_monomyth_6_thespacesbetween.mp3",
-"credit": "'Monomyth \u2013 The Spaces Between' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
-},
-"investigation2": {
-"title": "Echoes",
-"at": 60,
-"url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/05/Echoes.mp3",
-"credit": "'Echoes' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
-},
-"sorrow": {
-"title": "Monomyth \u2013 The Restoration",
-"at": 40,
-"url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/07/sb_monomyth_12_therestoration.mp3",
-"credit": "'Monomyth \u2013 The Restoration' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
-},
-"hope": {
-"title": "This Too Shall Pass",
-"at": 118,
-"url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/01/sb_thistooshallpass.mp3",
-"credit": "'This Too Shall Pass' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
-},
-"last": {
-"title": "Unraveling",
-"at": 100,
-"url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3",
-"credit": "'Unraveling' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
-},
-"mystery2": {
-"title": "Comfortable Mystery",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery.mp3",
-"credit": "\"Comfortable Mystery\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"wonder": {
-"title": "Floating Cities",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3",
-"credit": "\"Floating Cities\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"wonder2": {
-"title": "Clean Soul",
-"at": 30,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3",
-"credit": "\"Clean Soul\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"clock": {
-"title": "The Complex",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Complex.mp3",
-"credit": "\"The Complex\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"tender": {
-"title": "Heartbreaking",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3",
-"credit": "\"Heartbreaking\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"dark": {
-"title": "Lightless Dawn",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3",
-"credit": "\"Lightless Dawn\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"pulse": {
-"title": "Static Motion",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Static%20Motion.mp3",
-"credit": "\"Static Motion\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"pulse2": {
-"title": "Static Motion",
-"at": 100,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Static%20Motion.mp3",
-"credit": "\"Static Motion\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"anguish": {
-"title": "Anguish",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anguish.mp3",
-"credit": "\"Anguish\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"darktimes": {
-"title": "Dark Times",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
-"credit": "\"Dark Times\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"perspectives": {
-"title": "Perspectives",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Perspectives.mp3",
-"credit": "\"Perspectives\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"docks": {
-"title": "Night on the Docks - Piano",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Piano.mp3",
-"credit": "\"Night on the Docks - Piano\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"heavyheart": {
-"title": "Heavy Heart",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heavy%20Heart.mp3",
-"credit": "\"Heavy Heart\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-},
-"longnote": {
-"title": "Long Note One",
-"at": 0,
-"url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3",
-"credit": "\"Long Note One\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
-}
+ "mystery": {"title": "The Empty Moons of Jupiter", "artist": "DivKid", "file": "empty-moons.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"The Empty Moons of Jupiter\" by DivKid, YouTube Audio Library"},
+ "investigation": {"title": "Faultlines", "artist": "Asher Fulero", "file": "faultlines.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Faultlines\" by Asher Fulero, YouTube Audio Library"},
+ "investigation2": {"title": "A Hand In The Dark", "artist": "Underbelly & Ty Mayer", "file": "hand-in-the-dark.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"A Hand In The Dark\" by Underbelly & Ty Mayer, YouTube Audio Library"},
+ "mystery2": {"title": "CAVERNS", "artist": "Density & Time", "file": "caverns.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"CAVERNS\" by Density & Time, YouTube Audio Library"},
+ "pressure": {"title": "Distrust The System", "artist": "The Soundlings", "file": "distrust-the-system.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Distrust The System\" by The Soundlings, YouTube Audio Library"},
+ "pressure2": {"title": "Missing Persons", "artist": "Jeremy Blake", "file": "missing-persons.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Missing Persons\" by Jeremy Blake, YouTube Audio Library"},
+ "pulse": {"title": "Night Falls", "artist": "Everet Almond", "file": "night-falls.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Night Falls\" by Everet Almond, YouTube Audio Library"},
+ "pulse2": {"title": "Wide Boys", "artist": "Underbelly & Ty Mayer", "file": "wide-boys.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Wide Boys\" by Underbelly & Ty Mayer, YouTube Audio Library"},
+ "clock": {"title": "Moorland", "artist": "Underbelly & Ty Mayer", "file": "moorland.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Moorland\" by Underbelly & Ty Mayer, YouTube Audio Library"},
+ "cold": {"title": "EBB", "artist": "Density & Time", "file": "ebb-1.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"EBB\" by Density & Time, YouTube Audio Library"},
+ "darktimes": {"title": "EBB", "artist": "Density & Time", "file": "ebb-2.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"EBB\" by Density & Time, YouTube Audio Library"},
+ "dark": {"title": "AETHER", "artist": "Density & Time", "file": "aether-1.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"AETHER\" by Density & Time, YouTube Audio Library"},
+ "longnote": {"title": "AETHER", "artist": "Density & Time", "file": "aether-2.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"AETHER\" by Density & Time, YouTube Audio Library"},
+ "anguish": {"title": "Lament Of The Ancients", "artist": "Asher Fulero", "file": "lament.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Lament Of The Ancients\" by Asher Fulero, YouTube Audio Library"},
+ "sorrow": {"title": "Hopeless", "artist": "Jimena Contreras", "file": "hopeless.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Hopeless\" by Jimena Contreras, YouTube Audio Library"},
+ "elegy": {"title": "Elegy", "artist": "Asher Fulero", "file": "elegy.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Elegy\" by Asher Fulero, YouTube Audio Library"},
+ "heavyheart": {"title": "I'm Giving Up", "artist": "Everet Almond", "file": "giving-up.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"I'm Giving Up\" by Everet Almond, YouTube Audio Library"},
+ "tender": {"title": "Natural Light", "artist": "Chris Haugen", "file": "natural-light.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Natural Light\" by Chris Haugen, YouTube Audio Library"},
+ "docks": {"title": "Red Shift", "artist": "Density & Time", "file": "red-shift.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"Red Shift\" by Density & Time, YouTube Audio Library"},
+ "wonder": {"title": "PELAGIC", "artist": "Density & Time", "file": "pelagic-1.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"PELAGIC\" by Density & Time, YouTube Audio Library"},
+ "wonder2": {"title": "PELAGIC", "artist": "Density & Time", "file": "pelagic-2.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"PELAGIC\" by Density & Time, YouTube Audio Library"},
+ "perspectives": {"title": "No.8 Requiem", "artist": "Esther Abrami", "file": "requiem.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"No.8 Requiem\" by Esther Abrami, YouTube Audio Library"},
+ "hope": {"title": "From Here on In", "artist": "Everet Almond", "file": "from-here-on-in.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"From Here on In\" by Everet Almond, YouTube Audio Library"},
+ "last": {"title": "When the Ash Settles", "artist": "The Westerlies", "file": "ash-settles.ogg", "at": 0, "from": "YouTube Audio Library", "credit": "\"When the Ash Settles\" by The Westerlies, YouTube Audio Library"}
 }

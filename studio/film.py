@@ -109,7 +109,7 @@ def recorded(P, ep_dir, S):
 
 def soundtrack(P, ep_dir, work, S):
     """Voice, places, effects, real recordings and music. sounds.json and music.json say which files."""
-    from . import sound, music; import soundfile as sf; D = Path(ep_dir); F = json.loads((D / "sounds.json").read_text()) if (D / "sounds.json").exists() else {"foley": {}, "pool": {}}; M = json.loads((D / "music.json").read_text()); A = CACHE / "sfx"; kit = {q["id"]: q["file"] for q in json.loads((sound.KIT / "sounds.json").read_text())["sounds"]}; pool = {}
+    from . import sound, music; import soundfile as sf; D = Path(ep_dir); F = json.loads((D / "sounds.json").read_text()) if (D / "sounds.json").exists() else {"foley": {}, "pool": {}}; Z = D / "music.json"; M = {**json.loads((ROOT / "content" / "music.json").read_text()), **(json.loads(Z.read_text()) if Z.exists() else {})}; M = {k: v for k, v in M.items() if k in {s.get("music") for s in P["scenes"]}}; A = CACHE / "sfx"; kit = {q["id"]: q["file"] for q in json.loads((sound.KIT / "sounds.json").read_text())["sounds"]}; pool = {}
     file = lambda q: get(q["url"], A / f"a_{q['id']}.mp3", least=1500) if not (A / f"a_{q['id']}.mp3").exists() else A / f"a_{q['id']}.mp3"
     def sync(f): x = sound.trim(sound.read(f, 11)); e = np.convolve(np.abs(x).max(1)[::48], np.ones(20) / 20, "same"); return round(float(e.argmax()) / 1000, 3) if len(e) else 0
     for k, L in F["pool"].items():
@@ -118,7 +118,7 @@ def soundtrack(P, ep_dir, work, S):
     for k, v in (json.loads(pack.read_text()) if pack.exists() else {}).items():
         if (CACHE / "pack" / v["file"]).exists(): pool[k] = dict(file=CACHE / "pack" / v["file"], sync=v["sync"])
     foley = {k: (sound.KIT / kit[z["kit"]] if z.get("kit") else file(z), z.get("lp")) for k, z in F["foley"].items()}; mu = {}
-    for k, v in M.items(): f = CACHE / "music" / (v.get("file") or f"m_{k}.ogg"); mu[k] = dict(v, file=f, at=v.get("at", 0) if v.get("file") else 0) if f.exists() else dict(v, file=get(v["url"], CACHE / "music" / (k + Path(v["url"]).suffix)))
+    for k, v in M.items(): f = CACHE / "music" / (v.get("file") or f"m_{k}.ogg"); mu[k] = dict(v, file=f, at=v.get("at", 0) if v.get("file") else 0) if f.exists() else dict(v, file=get(v["url"], CACHE / "music" / (k + Path(v["url"]).suffix))) if v.get("url") else sys.exit(f"STOPPED: the music file {f.name} is not in the private draft release \"music\".")
     t = next(q for q in P["scenes"] if q["id"] == "title"); x = music.compose(dict(dur=t["end"] + 3, scenes=[dict(start=.5, dur=t["start"], mood="dread", words=[]), dict(start=t["start"] + .5, dur=t["end"] - t["start"] + .6, mood="title", words=[])]), work); sf.write(work / "opening.wav", x, SR); mu["composed dread"] = dict(file=work / "opening.wav", at=0, gain=1)
     miss = sorted({e["a"][0] for e in P["sounds"]} - set(foley)); print("[sound] missing:", miss) if miss else None
     return sound.mix(P, work, sound.Library(pool), foley, mu, recorded(P, ep_dir, S))

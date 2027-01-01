@@ -17,7 +17,7 @@ def credits(L):
 
 
 def text(ep, P):
-    M = json.loads((ep / "media.json").read_text()); MU = json.loads((ep / "music.json").read_text()); PK = json.loads((ep / "picks.json").read_text())["shots"]; A = json.loads((ep / "about.json").read_text()); t = lambda s: f"{int(s // 60)}:{int(s % 60):02}"; real, old, stock = {}, {}, {}
+    M = json.loads((ep / "media.json").read_text()); MU = {**json.loads((ROOT / "content" / "music.json").read_text()), **(json.loads((ep / "music.json").read_text()) if (ep / "music.json").exists() else {})}; PK = json.loads((ep / "picks.json").read_text())["shots"]; A = json.loads((ep / "about.json").read_text()); t = lambda s: f"{int(s // 60)}:{int(s % 60):02}"; real, old, stock = {}, {}, {}
     for q in P["shots"]:
         for i in ([q["a"][0]] if q["k"] == "p" else [q["a"][0].split("@")[0]] if q["k"] == "f" else q["a"][0].split() if q["k"] == "cards" else []): real[i] = M[i]
         c = q.get("clip")
