@@ -100,7 +100,7 @@ And my mom didn't answer, she said. And that's not like my mom. [~.4][s: phone r
 
 == report | feel tense | music pulse
 [t: March 20, 2007 / Texas City][f: csb@105.5 | .5]In March of two thousand seven, two years on, the safety board came back to Texas City, [f: csb@117.6 | .42]and read out what it had found. [d: Organizational and safety deficiencies at all levels of the BP Corporation. || U.S. Chemical Safety Board, March 20, 2007 || at all levels]It was caused by deficiencies at all levels of the company. [~.5]At all levels. [~.6]
-[s: microphone stand dark hall | microphone on empty stage][x: microphone feedback soft]And that night, Eva Rowe walked up to a microphone. [~.3]At first, she said, [s: audience listening hall | people sitting community meeting]I did not understand, and I was just sad. [~.4][s: woman reading papers night | hands turning document pages]As I found out more, I got mad. [~.7]
+[s: microphone on podium conference | row of microphones press conference][x: microphone feedback soft]And that night, Eva Rowe walked up to a microphone. [~.3]At first, she said, [s: audience listening hall | people sitting community meeting]I did not understand, and I was just sad. [~.4][s: woman reading papers night | hands turning document pages]As I found out more, I got mad. [~.7]
 [s: us capitol building | capitol dome washington]Two days later, she was in Washington, in front of Congress. [s: congress hearing room | microphones long table hearing]She asked them to change the law. [s: family holding hands walking | family walking beach silhouette]So that no other family would have to feel this. [~.9]
 
 == paid | feel anger | music anguish
@@ -117,7 +117,7 @@ And my mom didn't answer, she said. And that's not like my mom. [~.4][s: phone r
 
 == ground | feel grief | music docks
 [t: Texas City, Texas][f: csb@2547.5 | .5]The unit is gone now. They took it apart, and hauled it away. [s: signing contract business | keys handed over]BP sold the whole refinery. [s: empty lot dry grass | bare dirt ground wind]For years, there was just a bare spot on the ground. [~.5]
-[s: white tents outdoor event | large white tent outside][x: tent canvas wind]Then, in the fall of two thousand fourteen, a man who used to work in that unit looked over. [s: chain link fence industrial | looking through fence]And there was something on it. [~.5]Tents. Lunch tents, for the workers. [s: white trailers parked | storage container yard]And trailers for their tools. [~.6]
+[f: csb@2752.3 | .5][x: tent canvas wind]Then, in the fall of two thousand fourteen, a man who used to work in that unit looked over. [s: chain link fence industrial | looking through fence]And there was something on it. [~.5]Tents. Lunch tents, for the workers. [s: white trailers parked | storage container yard]And trailers for their tools. [~.6]
 [s: man standing looking fence back view | worker back view looking away]His name is Brian Ambrose, and he was shocked. [s: safety helmet factory worker walking | modern refinery day]Now, the new owner says safety comes first. Even Brian says the plant's a lot better than it was. [~.3][s: long distance industrial road | empty road factory]But the tents used to be farther away. [s: worker talking hard hat back | two workers talking outside]And a union safety man said why they'd moved. [~.3][s: workers walking long road | clock factory wall]Farther away slowed down the work. [~.6]
 [black]It was convenient. [~1.2]
 
