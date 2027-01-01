@@ -2,44 +2,42 @@
 "shots": {
 "open.1.1": [
 {
-"id": "pb:118838",
-"title": "HUD, interface, technology, digital, data, control-panel, dashboard, radar, gauge, telemetry, tracking, scanning, futuristic, science-fiction, animation, red, number, monitor, signal, abstract, graphic, circle",
-"page": "https://pixabay.com/videos/id-118838/",
-"small": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/05/31/118838-716230813_large.mp4",
-"maker": "olenchic on Pixabay",
+"id": "pb:48045",
+"title": "vintage stereo, audio equipment, stereo system, analog audio, music, sound, red light, illuminated display, control panel, horizontal grille, close-up, shallow focus, bokeh, warm lighting, dark, retro, home audio, nostalgia, amplifier, speaker",
+"page": "https://pixabay.com/videos/id-48045/",
+"small": "https://cdn.pixabay.com/video/2020/08/24/48045-452601023_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2020/08/24/48045-452601023_medium.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2851,
-"t": 7.52,
-"dur": 30.1,
+"score": 0.2722,
+"t": 1.98,
+"dur": 23.8,
 "ok": true
 }
 ],
 "open.2.3": [
 {
-"id": "mk:2244",
-"title": "worker operating an industrial lathe 2244",
-"page": "https://mixkit.co/free-stock-video/worker-operating-an-industrial-lathe-2244/",
-"small": "https://assets.mixkit.co/videos/2244/2244-360.mp4",
-"url": "https://assets.mixkit.co/videos/2244/2244-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3859,
-"t": 1.19,
-"dur": 10.0,
+"id": "ia:SpecialD1963",
+"title": "Special Delivery",
+"page": "https://archive.org/details/SpecialD1963",
+"url": "https://archive.org/download/SpecialD1963/SpecialD1963.mp4",
+"license": "Public domain",
+"score": 0.3355,
+"t": 745.5,
+"dur": 4.45,
 "ok": true
 }
 ],
 "open.2.4": [
 {
-"id": "ia:American1956_3",
-"title": "American Engineer (Part III)",
-"page": "https://archive.org/details/American1956_3",
-"url": "https://archive.org/download/American1956_3/American1956_3.mp4",
+"id": "ia:American1956",
+"title": "American Engineer (Part I)",
+"page": "https://archive.org/details/American1956",
+"url": "https://archive.org/download/American1956/American1956.mp4",
 "license": "Public domain",
-"score": 0.3171,
-"t": 283.5,
-"dur": 10.85,
+"score": 0.3064,
+"t": 520.5,
+"dur": 11.85,
 "ok": true
 }
 ],
@@ -60,46 +58,29 @@
 ],
 "open.3.2": [
 {
-"id": "pb:267",
-"title": "pot, cooking, steam, steaming, hot, food, kettle, kitchen, heat, warm, boiling, vapor, culinary, cookware, steam rising, moisture, domestic, preparation, black pot, household",
-"page": "https://pixabay.com/videos/id-267/",
-"small": "https://cdn.pixabay.com/video/2015/08/10/267-135875613_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/08/10/267-135875613_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3499,
-"t": 23.23,
-"dur": 25.3,
+"id": "ia:Miracleo1956_2",
+"title": "Miracle of the Can (Part II)",
+"page": "https://archive.org/details/Miracleo1956_2",
+"url": "https://archive.org/download/Miracleo1956_2/Miracleo1956_2.mp4",
+"license": "Public domain",
+"score": 0.3486,
+"t": 631.5,
+"dur": 7.85,
 "ok": true
 }
 ],
 "open.3.3": [
 {
-"id": "pb:200439",
-"title": "water, pipe, water-stream, leak, flow, drip, rust, metal-pipe, plumbing, drainage, close-up, outdoor, nature, clear-water, trickle, liquid, discharge, shallow-focus, water-supply, blurred-background",
-"page": "https://pixabay.com/videos/id-200439/",
-"small": "https://cdn.pixabay.com/video/2024/02/13/200439-912684352_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/02/13/200439-912684352_medium.mp4",
-"maker": "TRAPHITHO on Pixabay",
+"id": "pb:190323",
+"title": "water, spout, pipe, stream, flow, beautiful wallpaper, pouring, liquid, outdoor, nature, close-up, metal, drainage, rainwater, stone, bokeh, rustic, freshwater, tranquility, motion, background, pipe outlet",
+"page": "https://pixabay.com/videos/id-190323/",
+"small": "https://cdn.pixabay.com/video/2023/11/23/190323-887815655_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2023/11/23/190323-887815655_medium.mp4",
+"maker": "MountainDweller on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.2935,
-"t": 24.85,
-"dur": 30.1,
-"ok": true
-}
-],
-"open.3.4": [
-{
-"id": "pb:4344",
-"title": "water, sink, drain, washbasin, bathroom, flow, swirl, vortex, draining, splash, liquid, plumbing, ceramic, stainless-steel, close-up, rotation, current, household, cleanliness, overhead, beige",
-"page": "https://pixabay.com/videos/id-4344/",
-"small": "https://cdn.pixabay.com/video/2016/08/10/4344-178324620_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/08/10/4344-178324620_large.mp4",
-"maker": "2427999 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3559,
-"t": 24.32,
-"dur": 41.7,
+"score": 0.3717,
+"t": 3.0,
+"dur": 12.0,
 "ok": true
 }
 ],
@@ -118,14 +99,14 @@
 ],
 "open.4.4": [
 {
-"id": "ia:Townandt1950",
-"title": "Town and the Telephone, The",
-"page": "https://archive.org/details/Townandt1950",
-"url": "https://archive.org/download/Townandt1950/Townandt1950.mp4",
+"id": "ia:VoiceofV1944",
+"title": "Voice of Victory (Part I)",
+"page": "https://archive.org/details/VoiceofV1944",
+"url": "https://archive.org/download/VoiceofV1944/VoiceofV1944.mp4",
 "license": "Public domain",
-"score": 0.3543,
-"t": 243.5,
-"dur": 4.65,
+"score": 0.3353,
+"t": 832.5,
+"dur": 10.05,
 "ok": true
 }
 ],
@@ -172,19 +153,6 @@
 "t": 1.51,
 "dur": 18.2,
 "ok": true
-},
-{
-"id": "pb:131993",
-"title": "hand, writing, pen, ballpoint pen, paper, handwriting, study, education, school, homework, student, learning, document, note, desk, close-up, concentration, indoors, black, sheet, movement, shallow depth of field",
-"page": "https://pixabay.com/videos/id-131993/",
-"small": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_large.mp4",
-"maker": "Dx21 on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3852,
-"t": 13.3,
-"dur": 23.5,
-"ok": true
 }
 ],
 "open.6.2": [
@@ -194,52 +162,48 @@
 "page": "https://archive.org/details/WritingB1950",
 "url": "https://archive.org/download/WritingB1950/WritingB1950.mp4",
 "license": "Public domain",
-"score": 0.3693,
-"t": 334.5,
-"dur": 7.05,
+"score": 0.3569,
+"t": 171.5,
+"dur": 7.85,
 "ok": true
 }
 ],
 "open.6.3": [
 {
-"id": "ia:WritingB1950",
-"title": "Writing Better Social Letters",
-"page": "https://archive.org/details/WritingB1950",
-"url": "https://archive.org/download/WritingB1950/WritingB1950.mp4",
+"id": "ia:fc-fc-95",
+"title": "[TELEPHONE AND TELEGRAPH COMMUNICATIONS]",
+"page": "https://archive.org/details/fc-fc-95",
+"url": "https://archive.org/download/fc-fc-95/fc-fc-95.ia.mp4",
 "license": "Public domain",
-"score": 0.3472,
-"t": 407.5,
-"dur": 28.85,
+"score": 0.3417,
+"t": 617.5,
+"dur": 6.65,
 "ok": true
 }
 ],
 "letter.1.1": [
 {
-"id": "pb:13477",
-"title": "check, bank check, bank, payment, bill, debt, finance, money, pen, document, paper, account, invoice, transaction, expense, budget, banking, close-up, desk, writing",
-"page": "https://pixabay.com/videos/id-13477/",
-"small": "https://cdn.pixabay.com/video/2017/12/19/13477-248644896_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/12/19/13477-248644896_large.mp4",
-"maker": "andrepazleal on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3406,
-"t": 5.84,
-"dur": 7.7,
+"id": "ia:AlaskasS1936_2",
+"title": "Alaska's Silver Millions (Part II)",
+"page": "https://archive.org/details/AlaskasS1936_2",
+"url": "https://archive.org/download/AlaskasS1936_2/AlaskasS1936_2.mp4",
+"license": "Public domain",
+"score": 0.299,
+"t": 990.75,
+"dur": 6.6,
 "ok": true
 }
 ],
 "letter.2.2": [
 {
-"id": "pb:1334",
-"title": "typewriter, vintage, typing, writing, paper, carriage, platen, roller, mechanical, machine, close-up, macro, retro, office, manuscript, document, printing, text, movement, analog, sliding",
-"page": "https://pixabay.com/videos/id-1334/",
-"small": "https://cdn.pixabay.com/video/2015/11/12/1334-145564293_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2015/11/12/1334-145564293_large.mp4",
-"maker": "LisaRedfern on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3258,
-"t": 5.86,
-"dur": 23.4,
+"id": "ia:PlaneTal1965",
+"title": "Plane Talk",
+"page": "https://archive.org/details/PlaneTal1965",
+"url": "https://archive.org/download/PlaneTal1965/PlaneTal1965.mp4",
+"license": "Public domain",
+"score": 0.3542,
+"t": 614.5,
+"dur": 4.85,
 "ok": true
 }
 ],
@@ -250,26 +214,13 @@
 "page": "https://archive.org/details/WhatMake1950",
 "url": "https://archive.org/download/WhatMake1950/WhatMake1950.mp4",
 "license": "Public domain",
-"score": 0.3645,
-"t": 92.5,
-"dur": 4.05,
+"score": 0.3639,
+"t": 577.5,
+"dur": 5.85,
 "ok": true
 }
 ],
 "letter.3.1": [
-{
-"id": "pb:6409",
-"title": "restaurant, couple, bokeh, blur, background, talking, relaxed, cafe, bar, meeting, people, relaxation, lifestyle, cafeteria, indoor, conversation, booth, casual, socializing, dining",
-"page": "https://pixabay.com/videos/id-6409/",
-"small": "https://cdn.pixabay.com/video/2016/11/15/6409-191717380_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/11/15/6409-191717380_large.mp4",
-"maker": "Life-Of-Vids on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.274,
-"t": 16.15,
-"dur": 20.0,
-"ok": true
-},
 {
 "id": "ia:new_girl_in_the_office_2",
 "title": "New Girl in the Office (Part II)",
@@ -290,7 +241,7 @@
 "url": "https://archive.org/download/fc-fc-95/fc-fc-95.ia.mp4",
 "license": "Public domain",
 "score": 0.2949,
-"t": 90.75,
+"t": 86.91,
 "dur": 2.6,
 "ok": true
 }
@@ -305,19 +256,6 @@
 "score": 0.3025,
 "t": 598.75,
 "dur": 2.8,
-"ok": true
-},
-{
-"id": "pb:8246",
-"title": "keyboard, typing, computer, office, work, business, workplace, writing, internet, hands, workspace, technology, productivity, professional, typing_hands, desk, black_and_white, monochrome, closeup, focus",
-"page": "https://pixabay.com/videos/id-8246/",
-"small": "https://cdn.pixabay.com/video/2017/03/08/8246-207598553_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/03/08/8246-207598553_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.34,
-"t": 2.5,
-"dur": 16.0,
 "ok": true
 }
 ],
@@ -376,17 +314,6 @@
 "score": 0.322,
 "t": 4.81,
 "dur": 10.4,
-"ok": true
-},
-{
-"id": "ia:fc-fc-1010a-b",
-"title": "Number Please (Telephone Switchboard) / Lumbering",
-"page": "https://archive.org/details/fc-fc-1010a-b",
-"url": "https://archive.org/download/fc-fc-1010a-b/fc-fc-1010a-b.mp4",
-"license": "Public domain",
-"score": 0.3476,
-"t": 356.5,
-"dur": 4.25,
 "ok": true
 }
 ],
@@ -463,16 +390,14 @@
 ],
 "light.3.6": [
 {
-"id": "pb:4747",
-"title": "computer, keyboard, typing, hand, finger, ring, gold, close-up, office, technology, work, business, communication, data-entry, text, input, device, white, key-press, desktop, professional, gold ring",
-"page": "https://pixabay.com/videos/id-4747/",
-"small": "https://cdn.pixabay.com/video/2016/08/22/4747-179738710_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2016/08/22/4747-179738710_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.359,
-"t": 9.57,
-"dur": 16.4,
+"id": "ia:basic_typing_2",
+"title": "Basic Typing, Part I: Methods (Part II)",
+"page": "https://archive.org/details/basic_typing_2",
+"url": "https://archive.org/download/basic_typing_2/basic_typing_2.mp4",
+"license": "Public domain",
+"score": 0.3335,
+"t": 98.5,
+"dur": 7.05,
 "ok": true
 }
 ],
@@ -501,36 +426,6 @@
 "score": 0.3437,
 "t": 7.51,
 "dur": 18.0,
-"ok": true
-}
-],
-"light.5.2": [
-{
-"id": "pb:8256",
-"title": "pencil, hand, writing, paper, creativity, office, education, notes, school, author, study, idea, homework, letter, pen, table, stationery, workspace, focus, task",
-"page": "https://pixabay.com/videos/id-8256/",
-"small": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4",
-"maker": "Coverr-Free-Footage on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2931,
-"t": 8.5,
-"dur": 14.7,
-"ok": true
-}
-],
-"light.5.5": [
-{
-"id": "pb:308208",
-"title": "mirror, symmetrical, infinite, tunnel, futuristic, abstract, light, patterns, reflection, glow, blue, purple, geometric, perspective, depth, architecture, interior, technology, space, clean",
-"page": "https://pixabay.com/videos/id-308208/",
-"small": "https://cdn.pixabay.com/video/2025/10/06/308208_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/10/06/308208_medium.mp4",
-"maker": "IgorKocka on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2835,
-"t": 1.3,
-"dur": 6.8,
 "ok": true
 }
 ],
@@ -579,16 +474,16 @@
 ],
 "light.6.5": [
 {
-"id": "pb:197976",
-"title": "calendar, month, red, countdown, diary, schedule, business, event, background, date, planner, organization, appointment, deadline, red-background, time-management, days, scheduling, office, marking",
-"page": "https://pixabay.com/videos/id-197976/",
-"small": "https://cdn.pixabay.com/video/2024/01/24/197976-906217215_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2024/01/24/197976-906217215_large.mp4",
-"maker": "EnchantedStudios on Pixabay",
+"id": "pb:9085",
+"title": "calendar, planner, appointment, reminder, date, hand, writing, handwriting, pen, marker, schedule, notebook, page, paper, spiral-bound, organization, planning, close-up, stationery, Save the date",
+"page": "https://pixabay.com/videos/id-9085/",
+"small": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_large.mp4",
+"maker": "padrinan on Pixabay",
 "license": "Pixabay Content License",
-"score": 0.3316,
-"t": 1.0,
-"dur": 9.0,
+"score": 0.3509,
+"t": 1.27,
+"dur": 15.0,
 "ok": true
 }
 ],
@@ -606,6 +501,181 @@
 "dur": 17.8,
 "ok": true
 }
+],
+"open.2.2": [
+{
+"id": "ia:Century21964",
+"title": "Century 21 Calling",
+"page": "https://archive.org/details/Century21964",
+"url": "https://archive.org/download/Century21964/Century21964.mp4",
+"license": "Public domain",
+"score": 0.3535,
+"t": 511.5,
+"dur": 10.05,
+"ok": true
+}
+],
+"open.4.2": [
+{
+"id": "ia:Radioand1940",
+"title": "Radio and Television",
+"page": "https://archive.org/details/Radioand1940",
+"url": "https://archive.org/download/Radioand1940/Radioand1940.mp4",
+"license": "Public domain",
+"score": 0.3128,
+"t": 125.95,
+"dur": 4.2,
+"ok": true
+}
+],
+"open.6.4": [
+{
+"id": "ia:new_girl_in_the_office_1",
+"title": "New Girl in the Office (Part I)",
+"page": "https://archive.org/details/new_girl_in_the_office_1",
+"url": "https://archive.org/download/new_girl_in_the_office_1/new_girl_in_the_office_1.mp4",
+"license": "Public domain",
+"score": 0.3258,
+"t": 52.75,
+"dur": 2.2,
+"ok": true
+}
+],
+"open.7.1": [
+{
+"id": "pb:20837",
+"title": "hallway, dark, corridor, dim, mystery, scary, path, hall, old, walls, building, decay, broken, lights, flickering, abandoned, eerie, shadowy, gloomy, claustrophobic",
+"page": "https://pixabay.com/videos/id-20837/",
+"small": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_large.mp4",
+"maker": "harambewashere2016 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.346,
+"t": 5.2,
+"dur": 6.9,
+"ok": true
+}
+],
+"letter.3.3": [
+{
+"id": "ia:factory",
+"title": "Factory, The",
+"page": "https://archive.org/details/factory",
+"url": "https://archive.org/download/factory/factory.mp4",
+"license": "Public domain",
+"score": 0.3374,
+"t": 120.55,
+"dur": 8.8,
+"ok": true
+}
+],
+"letter.5.2": [
+{
+"id": "ia:fc-fc-95",
+"title": "[TELEPHONE AND TELEGRAPH COMMUNICATIONS]",
+"page": "https://archive.org/details/fc-fc-95",
+"url": "https://archive.org/download/fc-fc-95/fc-fc-95.ia.mp4",
+"license": "Public domain",
+"score": 0.3467,
+"t": 449.75,
+"dur": 4.0,
+"ok": true
+}
+],
+"light.1.5": [
+{
+"id": "pb:212001",
+"title": "gear, cogwheel, machine, machinery, mechanism, industrial, metal, iron, bronze, antique, vintage, gear-train, wheel, engine, mechanical, close-up, rotation, factory, equipment, cinematic-lighting",
+"page": "https://pixabay.com/videos/id-212001/",
+"small": "https://cdn.pixabay.com/video/2024/05/14/212001_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/05/14/212001_medium.mp4",
+"maker": "TungArt7 on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3452,
+"t": 8.22,
+"dur": 11.2,
+"ok": true
+}
+],
+"light.3.1": [
+{
+"id": "ia:American1956_3",
+"title": "American Engineer (Part III)",
+"page": "https://archive.org/details/American1956_3",
+"url": "https://archive.org/download/American1956_3/American1956_3.mp4",
+"license": "Public domain",
+"score": 0.3351,
+"t": 283.5,
+"dur": 10.85,
+"ok": true
+}
+],
+"light.3.4": [
+{
+"id": "ia:VoiceofV1944",
+"title": "Voice of Victory (Part I)",
+"page": "https://archive.org/details/VoiceofV1944",
+"url": "https://archive.org/download/VoiceofV1944/VoiceofV1944.mp4",
+"license": "Public domain",
+"score": 0.3204,
+"t": 459.5,
+"dur": 6.85,
+"ok": true
+}
+],
+"light.3.5": [
+{
+"id": "ia:American1956_2",
+"title": "American Engineer (Part II)",
+"page": "https://archive.org/details/American1956_2",
+"url": "https://archive.org/download/American1956_2/American1956_2.mp4",
+"license": "Public domain",
+"score": 0.3168,
+"t": 114.5,
+"dur": 30.05,
+"ok": true
+}
+],
+"light.5.3": [
+{
+"id": "ia:American1956_3",
+"title": "American Engineer (Part III)",
+"page": "https://archive.org/details/American1956_3",
+"url": "https://archive.org/download/American1956_3/American1956_3.mp4",
+"license": "Public domain",
+"score": 0.3444,
+"t": 109.5,
+"dur": 16.45,
+"ok": true
+}
+],
+"light.5.4": [
+{
+"id": "pb:217092",
+"title": "padlock, love-lock, chain, railing, fence, metal, rust, romance, love, commitment, hand, ribbon, orange-ribbon, close-up, camera-pan, colorful, travel, tourism, coast, Netherlands, Zandvoort, tradition",
+"page": "https://pixabay.com/videos/id-217092/",
+"small": "https://cdn.pixabay.com/video/2024/06/17/217092_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/06/17/217092_medium.mp4",
+"maker": "Matthias_Groeneveld on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.408,
+"t": 19.84,
+"dur": 26.5,
+"ok": true
+}
+],
+"light.6.2": [
+{
+"id": "ia:Radioand1940",
+"title": "Radio and Television",
+"page": "https://archive.org/details/Radioand1940",
+"url": "https://archive.org/download/Radioand1940/Radioand1940.mp4",
+"license": "Public domain",
+"score": 0.3147,
+"t": 119.55,
+"dur": 4.6,
+"ok": true
+}
 ]
 },
 "auto": {
@@ -616,12 +686,16 @@
 "red indicator light on control panel close up dark",
 "red warning light close up dark"
 ],
-"tag": "pb:118838"
+"tag": "pb:48045"
 },
 "open.2.2": {
 "h": "764dcb34",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"wall of lights industrial control panel",
+"control panel buttons and lights dark room"
+],
+"tag": "ia:Century21964@127"
 },
 "open.2.3": {
 "h": "550127b2",
@@ -630,7 +704,7 @@
 "finger pressing button on control panel",
 "hand turning switch on control panel"
 ],
-"tag": "mk:2244"
+"tag": "ia:SpecialD1963@186"
 },
 "open.2.4": {
 "h": "aac36e91",
@@ -639,7 +713,7 @@
 "red led light switches off dark",
 "red light fading in darkness"
 ],
-"tag": "ia:American1956_3@70"
+"tag": "ia:American1956@130"
 },
 "open.2.5": {
 "h": "100ca37d",
@@ -657,7 +731,7 @@
 "steam escaping from pipe valve",
 "steam leaking from industrial pipe"
 ],
-"tag": "pb:267"
+"tag": "ia:Miracleo1956_2@157"
 },
 "open.3.3": {
 "h": "ee1d9a81",
@@ -666,21 +740,21 @@
 "water rushing out of pipe dark",
 "water pouring from pipe at night"
 ],
-"tag": "pb:200439"
+"tag": "pb:190323"
 },
 "open.3.4": {
 "h": "e03cabc1",
-"k": "s",
-"a": [
-"water swirling down drain dark",
-"dark water draining"
-],
-"tag": "pb:4344"
+"k": "gone",
+"a": []
 },
 "open.4.2": {
 "h": "258679fe",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"alarm light flashing on control panel",
+"red alarm light flashing"
+],
+"tag": "ia:Radioand1940@31"
 },
 "open.4.3": {
 "h": "39594fbb",
@@ -698,7 +772,7 @@
 "man's hands on control desk in the dark",
 "worried man holding head silhouette"
 ],
-"tag": "ia:Townandt1950@60"
+"tag": "ia:VoiceofV1944@208"
 },
 "open.5.1": {
 "h": "364aa108",
@@ -734,7 +808,7 @@
 "ink pen handwriting old letter",
 "handwritten letter close up"
 ],
-"tag": "ia:WritingB1950@83"
+"tag": "ia:WritingB1950@42"
 },
 "open.6.3": {
 "h": "dd39df50",
@@ -743,17 +817,25 @@
 "folded letter on table dark",
 "sheet of paper on dark desk"
 ],
-"tag": "ia:WritingB1950@101"
+"tag": "ia:fc-fc-95@154"
 },
 "open.6.4": {
 "h": "882dc681",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"two empty chairs at table dark",
+"two coffee cups table night"
+],
+"tag": "ia:new_girl_in_the_office_1@13"
 },
 "open.7.1": {
 "h": "10d8fc53",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"rotating red alarm light",
+"alarm light flashing in dark corridor"
+],
+"tag": "pb:20837"
 },
 "letter.1.1": {
 "h": "9a51c6fb",
@@ -762,7 +844,7 @@
 "blank paper and pen on wooden desk",
 "hand writing letter on paper lamp"
 ],
-"tag": "pb:13477"
+"tag": "ia:AlaskasS1936_2@247"
 },
 "letter.2.2": {
 "h": "d3e7cafd",
@@ -771,7 +853,7 @@
 "printing press paper sheets",
 "pages printing machine"
 ],
-"tag": "pb:1334"
+"tag": "ia:PlaneTal1965@153"
 },
 "letter.2.3": {
 "h": "24446ef8",
@@ -780,7 +862,7 @@
 "hand writing numbered list",
 "writing list with pen close up"
 ],
-"tag": "ia:WhatMake1950@23"
+"tag": "ia:WhatMake1950@144"
 },
 "letter.3.1": {
 "h": "21928c7f",
@@ -789,7 +871,7 @@
 "men talking at table with coffee silhouette",
 "coworkers in break room talking"
 ],
-"tag": "pb:6409"
+"tag": "ia:new_girl_in_the_office_2@23"
 },
 "letter.3.2": {
 "h": "56359e4d",
@@ -798,12 +880,16 @@
 "two chairs empty meeting room",
 "empty table two chairs"
 ],
-"tag": "ia:fc-fc-95@22"
+"tag": "ia:fc-fc-95@21"
 },
 "letter.3.3": {
 "h": "a18a19cd",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"pen stops on paper pause",
+"hand holding pen thinking"
+],
+"tag": "ia:factory@30"
 },
 "letter.5.1": {
 "h": "c828b1a0",
@@ -816,8 +902,12 @@
 },
 "letter.5.2": {
 "h": "80c9ffaa",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"sparks electric dark",
+"steam leaking pipes dark"
+],
+"tag": "ia:fc-fc-95@112"
 },
 "letter.5.3": {
 "h": "dcd210c9",
@@ -858,8 +948,12 @@
 },
 "light.1.5": {
 "h": "2c8ea407",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"closing valve wheel industrial",
+"gloved hand closing valve"
+],
+"tag": "pb:212001"
 },
 "light.1.7": {
 "h": "0e31e4c0",
@@ -881,8 +975,12 @@
 },
 "light.3.1": {
 "h": "5a1dff0b",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"small red light in the dark close up",
+"red led light dark macro"
+],
+"tag": "ia:American1956_3@70"
 },
 "light.3.2": {
 "h": "b87b6d45",
@@ -904,13 +1002,21 @@
 },
 "light.3.4": {
 "h": "16239232",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"electrical wires close up",
+"electric cable close up"
+],
+"tag": "ia:VoiceofV1944@114"
 },
 "light.3.5": {
 "h": "2c7a2806",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"electricity spark wire",
+"electric cable current"
+],
+"tag": "ia:American1956_2@28"
 },
 "light.3.6": {
 "h": "2f8db8db",
@@ -919,7 +1025,7 @@
 "finger pressing switch",
 "hand flipping switch"
 ],
-"tag": "pb:4747"
+"tag": "ia:basic_typing_2@24"
 },
 "light.4.1": {
 "h": "6ae9b1cc",
@@ -951,31 +1057,31 @@
 },
 "light.5.2": {
 "h": "87b6b9d2",
-"k": "s",
-"a": [
-"checklist paper pen",
-"checking list with pen"
-],
-"tag": "pb:8256"
+"k": "gone",
+"a": []
 },
 "light.5.3": {
 "h": "ada7ba72",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"two pipes with valves",
+"double valve industrial"
+],
+"tag": "ia:American1956_3@27"
 },
 "light.5.4": {
 "h": "363d0472",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"two padlocks on gate",
+"two locks on door"
+],
+"tag": "pb:217092"
 },
 "light.5.5": {
 "h": "6d3498a6",
-"k": "s",
-"a": [
-"mirror reflection infinite",
-"two mirrors facing"
-],
-"tag": "pb:308208"
+"k": "gone",
+"a": []
 },
 "light.6.1": {
 "h": "9c8f1c6c",
@@ -988,8 +1094,12 @@
 },
 "light.6.2": {
 "h": "2f912598",
-"k": "gone",
-"a": []
+"k": "s",
+"a": [
+"map with pins",
+"pins on map"
+],
+"tag": "ia:Radioand1940@29"
 },
 "light.6.3": {
 "h": "d52c45d1",
@@ -1016,7 +1126,7 @@
 "calendar date close up",
 "circled date calendar"
 ],
-"tag": "pb:197976"
+"tag": "pb:9085"
 },
 "light.6.6": {
 "h": "9a640904",
@@ -1102,18 +1212,6 @@
 "how": 2
 },
 {
-"key": "light.3.6",
-"say": "It told you what the valve had been told to do. Not what it did.",
-"why": "No picture really showed \"finger pressing switch\". The nearest one was used.",
-"how": 3
-},
-{
-"key": "light.3.6",
-"say": "It told you what the valve had been told to do. Not what it did.",
-"why": "Not sure that this picture fits \"finger pressing switch\" (it shows: none).",
-"how": 2
-},
-{
 "key": "light.4.1",
 "say": "It's like texting your kid, lock the front door.",
 "why": "No picture fitted \"person texting on phone close up night\", so the one before it stays on screen.",
@@ -1124,12 +1222,6 @@
 "say": "And your phone says, delivered.",
 "why": "No picture fitted \"phone screen message sent\", so the one before it stays on screen.",
 "how": 2
-},
-{
-"key": "light.4.3",
-"say": "That doesn't mean that the door is locked.",
-"why": "No picture really showed \"front door open at night\". The nearest one was used.",
-"how": 3
 },
 {
 "key": "light.5.3",
@@ -1149,5 +1241,309 @@
 "why": "No picture fitted \"map with pins\", so the one before it stays on screen.",
 "how": 2
 }
+],
+"seen": {
+"0d0a09be": [
+10.0,
+"Historical aerial photograph of the Three Mile Island nuclear power plant with cooling tow"
+],
+"7da8ce3c": [
+7.0,
+"Silhouettes of people standing in a dark industrial hall with dramatic shafts of light."
+],
+"985c2cad": [
+8.0,
+"An NRC inspector in a hard hat inspects control room meters."
+],
+"d371b9cd": [
+7.0,
+"A close-up of a hand writing with a pen on paper."
+],
+"d0a46980": [
+7.0,
+"A close-up of a hand writing with a pencil on paper."
+],
+"c40f50dd": [
+7.0,
+"A macro shot of a fountain pen nib writing on paper."
+],
+"c5b92576": [
+10.0,
+"Typed document showing technical text about alarms and valves."
+],
+"04d1f85f": [
+7.0,
+"A hand pressing down on papers on a dark table."
+],
+"764e1c8c": [
+7.0,
+"An iceberg floating in dark water."
+],
+"0b557b04": [
+7.0,
+"A hand writing on paper near a book."
+],
+"3115d61a": [
+8.0,
+"A typed official document or report page."
+],
+"3a100c9f": [
+10.0,
+"Aerial view of Three Mile Island nuclear plant."
+],
+"846102f5": [
+8.0,
+"A large industrial valve wheel on a pipe."
+],
+"9554d282": [
+10.0,
+"An NRC inspector looking at control room panels."
+],
+"59892679": [
+7.0,
+"A silhouette of a man standing against a bright background."
+],
+"7d0a6123": [
+8.0,
+"Hands wiring an electrical control panel with tools."
+],
+"bbf1f459": [
+6.0,
+"A person in a dark jacket holding a flashlight."
+],
+"3bdbeac5": [
+7.0,
+"A close-up of a glowing round light bulb."
+],
+"36b0358d": [
+7.0,
+"A hand turning pages of a book."
+],
+"1b646915": [
+9.0,
+"Domino tiles falling down in a row."
+],
+"20694bf5": [
+9.0,
+"Industrial power plant with cooling towers and smoke."
+],
+"719c15ba": [
+7.0,
+"A hand dialing a rotary wall telephone."
+],
+"508f0fee": [
+8.0,
+"Close up of a clock face with moving hands."
+],
+"48b06435": [
+7.0,
+"A close-up of a lit orange and white indicator component on a dark surface."
+],
+"e06d8caf": [
+8.0,
+"Close up of electronic components or relay racks."
+],
+"be62aff4": [
+7.0,
+"A hand flipping a switch on an industrial panel"
+],
+"e939086e": [
+6.0,
+"A person looking at a piece of equipment with a red glow."
+],
+"48809143": [
+8.0,
+"Liquid swirling inside an industrial pipe through a glass port."
+],
+"e1e8d653": [
+7.0,
+"Water pouring out of a pipe outdoors"
+],
+"gone:open.3.4": [
+0,
+""
+],
+"465dc5b4": [
+8.0,
+"Black and white archive footage of people operating a control panel."
+],
+"473d800d": [
+4.0,
+"A panning shot across industrial vertical metal panels or racks."
+],
+"24acb524": [
+8.0,
+"Archival footage showing hands working on electronic equipment console."
+],
+"16f3112c": [
+8.0,
+"Person holding a handwritten letter close up."
+],
+"37f3792d": [
+8.0,
+"A teleprinter machine printing text on paper roll."
+],
+"55b7641f": [
+7.0,
+"Black and white shot placing two disposable cups on a table."
+],
+"0dfc1beb": [
+5.0,
+"A long, dimly lit indoor corridor with doors."
+],
+"0ce1dca3": [
+7.0,
+"Historical archive footage showing a hand writing on old paper."
+],
+"eab585bb": [
+8.0,
+"A teletype machine printing text on continuous paper."
+],
+"29a31062": [
+7.0,
+"A hand pointing at a handwritten numbered list on paper."
+],
+"a837bc3d": [
+6.0,
+"A man and a woman talking in an old room."
+],
+"827a65a2": [
+4.0,
+"People sitting in a dark dining hall."
+],
+"4bca4bc6": [
+8.0,
+"A person drawing lines on paper with a pen."
+],
+"01400e09": [
+8.0,
+"Industrial pipes and valves in a dark plant."
+],
+"gone:light.1.1": [
+0,
+""
+],
+"gone:light.1.4": [
+0,
+""
+],
+"9f91db7b": [
+4.0,
+"This picture shows industrial clockwork gears rotating."
+],
+"b5a01d2c": [
+4.0,
+"This picture shows mechanical parts under red lighting."
+],
+"082bbe20": [
+6.0,
+"This picture shows an electrical power transmission tower."
+],
+"1d3b3ae3": [
+8.0,
+"A color archive shot of large electrical transmission towers."
+],
+"9237c872": [
+4.0,
+"Hands typing on an old mechanical typewriter keyboard."
+],
+"gone:light.4.1": [
+0,
+""
+],
+"gone:light.4.2": [
+0,
+""
+],
+"6338a099": [
+5.0,
+"A door handle and the text 'The Open Door'."
+],
+"gone:light.5.2": [
+0,
+""
+],
+"f7a85ff3": [
+4.0,
+"An industrial machine with metal rods and gears in a factory."
+],
+"113e2760": [
+7.0,
+"A row of various padlocks attached to a metal fence."
+],
+"gone:light.5.5": [
+0,
+""
+],
+"d934f82c": [
+8.0,
+"A black and white archival projection of a USA map on a wall."
+],
+"a5fa0d29": [
+5.0,
+"Close up of a modern spiral-bound planner page."
 ]
+},
+"doubts": {
+"open.3.4": {
+"why": "Nothing fitted, so the picture before it stays.",
+"how": 1
+},
+"open.4.3": {
+"why": "It shows: A panning shot across industrial vertical metal panels or racks..",
+"how": 2
+},
+"open.7.1": {
+"why": "It shows: A long, dimly lit indoor corridor with doors..",
+"how": 2
+},
+"letter.3.2": {
+"why": "It shows: People sitting in a dark dining hall..",
+"how": 2
+},
+"light.1.5": {
+"why": "It shows: This picture shows industrial clockwork gears rotating..",
+"how": 2
+},
+"light.3.1": {
+"why": "It shows: This picture shows mechanical parts under red lighting..",
+"how": 2
+},
+"light.3.6": {
+"why": "It shows: Hands typing on an old mechanical typewriter keyboard..",
+"how": 2
+},
+"light.4.3": {
+"why": "It shows: A door handle and the text 'The Open Door'..",
+"how": 2
+},
+"light.5.2": {
+"why": "Nothing fitted here, so the picture before it stays (It shows: A hand writing with a pencil on a paper.. Problem: jump.)",
+"how": 3
+},
+"light.5.3": {
+"why": "It shows: An industrial machine with metal rods and gears in a factory..",
+"how": 2
+},
+"light.5.5": {
+"why": "Nothing fitted, so the picture before it stays.",
+"how": 1
+},
+"light.6.5": {
+"why": "It shows: Close up of a modern spiral-bound planner page..",
+"how": 2
+}
+},
+"recheck": {
+"seen": 46,
+"good": 23,
+"swapped": 15,
+"filled": 13,
+"left_out": 3,
+"doubtful": 10,
+"unseen": 0,
+"requests": 20,
+"swaps_all": 15,
+"filled_all": 13
+}
 }
