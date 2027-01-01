@@ -1,0 +1,57 @@
+setup: ready
+[voice] 9 parts by Vincent, all there
+voice: ready
+music files: 24
+the finished film is draft 504643905
+2026-12-30T23:25:59Z
+974672253 captions.srt 64727
+974672255 film.mp4 1429179099
+974672665 thumbnail-1.jpg 188485
+974672684 thumbnail-2.jpg 187710
+974672732 thumbnail-3.jpg 166431
+[voice] open-fb4c17.mp3: silent from 210.02 to 210.80
+[plan] open-fb4c17.mp3: 275s, 747 words, aligned True
+[plan] captain-22d3f3.mp3: 237s, 656 words, aligned True
+[plan] twostorms-833a1e.mp3: 258s, 737 words, aligned True
+[plan] riehm-68bc51.mp3: 262s, 766 words, aligned True
+[plan] thirdcall-92f4e6.mp3: 249s, 682 words, aligned True
+[voice] scuttle-3730e7.mp3: silent from 109.90 to 110.92
+[plan] scuttle-3730e7.mp3: 255s, 706 words, aligned True
+[voice] underneath-2e34b5.mp3: silent from 161.38 to 162.52
+[plan] underneath-2e34b5.mp3: 242s, 652 words, aligned True
+[plan] families-cb1139.mp3: 289s, 792 words, aligned True
+[plan] sentence-be9286.mp3: 198s, 547 words, aligned True
+[sound] {'lufs': -14.0, 'peak': -2.7, 'voice_over_music_db': np.float64(12.8), 'sounds': 575, 'different': 235, 'most_used': [('writing-highlighter', 13), ('props-page-turn', 10), ('writing-marker-draw', 10)], 'per_minute': 13.9}
+old film 2487.17 s, new sound 2487.19 s
+    207 s  shift    0.0 ms  same 0.88
+    415 s  shift    0.0 ms  same 0.98
+    622 s  shift    0.0 ms  same 0.93
+    829 s  shift    0.0 ms  same 0.90
+   1036 s  shift    0.0 ms  same 0.97
+   1244 s  shift    0.0 ms  same 0.96
+   1451 s  shift    0.0 ms  same 0.94
+   1658 s  shift    0.0 ms  same 0.86
+   1865 s  shift    0.0 ms  same 0.88
+   2073 s  shift    0.0 ms  same 0.93
+   2280 s  shift    0.0 ms  same 0.94
+description: 4638 characters 
+    I:         -14.0 LUFS
+    LRA:         3.1 LU
+    Peak:        0.1 dBFS
+h264,1920,1080,2487.166667
+aac,2487.146000
+MUSIC
+"PELAGIC", "Red Shift", "AETHER", "CAVERNS", "EBB" by Density & Time, YouTube Audio Library
+"Natural Light" by Chris Haugen, YouTube Audio Library
+"The Empty Moons of Jupiter" by DivKid, YouTube Audio Library
+"Faultlines", "Lament Of The Ancients", "Elegy" by Asher Fulero, YouTube Audio Library
+"Distrust The System" by The Soundlings, YouTube Audio Library
+"A Hand In The Dark", "Moorland", "Wide Boys" by Underbelly & Ty Mayer, YouTube Audio Library
+"Missing Persons" by Jeremy Blake, YouTube Audio Library
+"Night Falls", "I'm Giving Up", "From Here on In" by Everet Almond, YouTube Audio Library
+"Hopeless" by Jimena Contreras, YouTube Audio Library
+"No.8 Requiem" by Esther Abrami, YouTube Audio Library
+"When the Ash Settles" by The Westerlies, YouTube Audio Library
+
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-d1a405c0dfede8b149ee
+remix: ready
