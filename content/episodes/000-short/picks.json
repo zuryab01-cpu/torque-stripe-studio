@@ -358,21 +358,6 @@
 "ok": true
 }
 ],
-"light.3.2": [
-{
-"id": "mk:31375",
-"title": "silent thief peeking inside a house 31375",
-"page": "https://mixkit.co/free-stock-video/silent-thief-peeking-inside-a-house-31375/",
-"small": "https://assets.mixkit.co/videos/31375/31375-360.mp4",
-"url": "https://assets.mixkit.co/videos/31375/31375-720.mp4",
-"maker": "Mixkit",
-"license": "Mixkit Free License",
-"score": 0.3402,
-"t": 6.25,
-"dur": 11.5,
-"ok": true
-}
-],
 "light.3.3": [
 {
 "id": "pb:102",
@@ -398,19 +383,6 @@
 "score": 0.3335,
 "t": 98.5,
 "dur": 7.05,
-"ok": true
-}
-],
-"light.4.3": [
-{
-"id": "ia:OpenDoor1945",
-"title": "Open Door: The Story of Foreman Jim Baxter and His Family, The (Part I)",
-"page": "https://archive.org/details/OpenDoor1945",
-"url": "https://archive.org/download/OpenDoor1945/OpenDoor1945.mp4",
-"license": "Public domain",
-"score": 0.3534,
-"t": 8.95,
-"dur": 7.4,
 "ok": true
 }
 ],
@@ -469,21 +441,6 @@
 "score": 0.3723,
 "t": 499.75,
 "dur": 3.8,
-"ok": true
-}
-],
-"light.6.5": [
-{
-"id": "pb:9085",
-"title": "calendar, planner, appointment, reminder, date, hand, writing, handwriting, pen, marker, schedule, notebook, page, paper, spiral-bound, organization, planning, close-up, stationery, Save the date",
-"page": "https://pixabay.com/videos/id-9085/",
-"small": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_large.mp4",
-"maker": "padrinan on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.3509,
-"t": 1.27,
-"dur": 15.0,
 "ok": true
 }
 ],
@@ -674,6 +631,51 @@
 "score": 0.3147,
 "t": 119.55,
 "dur": 4.6,
+"ok": true
+}
+],
+"light.4.3": [
+{
+"id": "pb:125777",
+"title": "key, lock, door, hand, unlocking, turning, entrance, access, home, security, keychain, close-up, metal, gray, opening, entry, cylinder lock, keyhole, interior, house",
+"page": "https://pixabay.com/videos/id-125777/",
+"small": "https://cdn.pixabay.com/video/2022/07/27/125777-735656057_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2022/07/27/125777-735656057_medium.mp4",
+"maker": "Kmeel_com on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3134,
+"t": 2.22,
+"dur": 5.1,
+"ok": true
+}
+],
+"light.5.2": [
+{
+"id": "pb:13477",
+"title": "check, bank check, bank, payment, bill, debt, finance, money, pen, document, paper, account, invoice, transaction, expense, budget, banking, close-up, desk, writing",
+"page": "https://pixabay.com/videos/id-13477/",
+"small": "https://cdn.pixabay.com/video/2017/12/19/13477-248644896_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2017/12/19/13477-248644896_large.mp4",
+"maker": "andrepazleal on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3327,
+"t": 2.7,
+"dur": 7.7,
+"ok": true
+}
+],
+"light.6.5": [
+{
+"id": "pb:197976",
+"title": "calendar, month, red, countdown, diary, schedule, business, event, background, date, planner, organization, appointment, deadline, red-background, time-management, days, scheduling, office, marking",
+"page": "https://pixabay.com/videos/id-197976/",
+"small": "https://cdn.pixabay.com/video/2024/01/24/197976-906217215_tiny.mp4",
+"url": "https://cdn.pixabay.com/video/2024/01/24/197976-906217215_large.mp4",
+"maker": "EnchantedStudios on Pixabay",
+"license": "Pixabay Content License",
+"score": 0.3316,
+"t": 1.0,
+"dur": 9.0,
 "ok": true
 }
 ]
@@ -983,13 +985,9 @@
 "tag": "ia:American1956_3@70"
 },
 "light.3.2": {
-"h": "b87b6d45",
-"k": "s",
-"a": [
-"looking through window with flashlight",
-"flashlight beam on machinery"
-],
-"tag": "mk:31375"
+"h": "7fa7ec02",
+"k": "gone",
+"a": []
 },
 "light.3.3": {
 "h": "48e0f17c",
@@ -1038,13 +1036,12 @@
 "a": []
 },
 "light.4.3": {
-"h": "6fbde5d1",
+"h": "af8b6fda",
 "k": "s",
 "a": [
-"front door open at night",
-"open door dark house"
+"hand turning key in door lock"
 ],
-"tag": "ia:OpenDoor1945@2"
+"tag": "pb:125777"
 },
 "light.5.1": {
 "h": "7e040601",
@@ -1056,9 +1053,13 @@
 "tag": "pb:84005"
 },
 "light.5.2": {
-"h": "87b6b9d2",
-"k": "gone",
-"a": []
+"h": "040a55fe",
+"k": "s",
+"a": [
+"checklist paper pen",
+"checking list with pen"
+],
+"tag": "pb:13477"
 },
 "light.5.3": {
 "h": "ada7ba72",
@@ -1120,13 +1121,13 @@
 "tag": "ia:Century21964@124"
 },
 "light.6.5": {
-"h": "7d7f577e",
+"h": "da07e07b",
 "k": "s",
 "a": [
 "calendar date close up",
 "circled date calendar"
 ],
-"tag": "pb:9085"
+"tag": "pb:197976"
 },
 "light.6.6": {
 "h": "9a640904",
@@ -1240,6 +1241,12 @@
 "say": "By the spring of seventy-nine, valves like that had stuck open nine times,",
 "why": "No picture fitted \"map with pins\", so the one before it stays on screen.",
 "how": 2
+},
+{
+"key": "sound",
+"say": "",
+"why": "No free sound was close enough to: steam hiss, page turning. These moments have no effect of their own.",
+"how": 1
 }
 ],
 "seen": {},
