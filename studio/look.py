@@ -255,7 +255,7 @@ class Text:
 
 def titlecard(o, t, a, d):
     k = "ttl" + a[0]
-    if k not in _g: _g[k] = (sprite([(a[0], font("PlayfairDisplay-Italic", 210, 600), (250, 238, 214), 2)], 140), sprite([(a[1].upper(), font("Jost", 34, 500), (214, 178, 120), 13)], 60), sprite([(CHANNEL.upper() + " PRESENTS", font("Jost", 26, 400), (190, 186, 178), 11)], 50))
+    if k not in _g: n = int(210 * min(1, 1560 / font("PlayfairDisplay-Italic", 210, 600).getlength(a[0]))); _g[k] = (sprite([(a[0], font("PlayfairDisplay-Italic", n, 600), (250, 238, 214), 2)], 140), sprite([(a[1].upper(), font("Jost", 34, 500), (214, 178, 120), 13)], 60), sprite([(CHANNEL.upper() + " PRESENTS", font("Jost", 26, 400), (190, 186, 178), 11)], 50))
     A, B, C = _g[k]; e = ease((t - .75) / .9); out = min(1, max(0, (d - t) / .5)); z = 1.06 - .05 * ease(t / d); put(o, C, (W - C[0].shape[1]) / 2, 300, ease((t - .3) / .8) * out)
     h, w = A[0].shape[:2]; put(o, A, (W - w * z) / 2, H / 2 - h * z / 2 - 10, e * out, blur=(1 - e) * 30, scale=z); x = int(W / 2 - 330 * ease((t - 1.5) / .9)); cv2.line(o, (x, 690), (W - x, 690), (92, 150, 214), 2, cv2.LINE_AA) if t > 1.5 and out > .5 else None; put(o, B, (W - B[0].shape[1]) / 2, 690, ease((t - 1.9) / .8) * out); return o
 
