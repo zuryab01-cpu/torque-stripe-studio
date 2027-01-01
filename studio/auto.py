@@ -64,6 +64,7 @@ def gate(ep):
     for i in ("title", "end"): bad += [] if i in ids else [f"The scene \"== {i}\" is missing."]
     bad += [f"The scene \"{s['id']}\" needs \"| dur 6\"." for s in S if s["id"] in ("title", "end") and "dur" not in s] + [f"The scene name \"{i}\" is used twice." for i in {i for i in ids if ids.count(i) > 1}]
     mu = {**json.loads(Path("content/music.json").read_text()), **J("music.json")}; bad += [f"The music \"{s['music']}\" in scene \"{s['id']}\" is not in content/music.json." for s in S if s.get("music") and s["music"] not in mu and s["music"] not in ("composed dread", "none")]
+    risky = sorted({s["music"] for s in S if s.get("music") in mu and mu[s["music"]].get("from") != "YouTube Audio Library"}); bad += [f"This music can get a copyright claim on YouTube: {', '.join(risky)}. Use only tracks from the YouTube Audio Library (see CLAUDE.md, Music)."] if risky else []
     M = J("media.json"); bad += [f"The picture \"{k}\" is not in media.json." for k in sorted({i for s in S for l in s["lines"] for m in l["marks"] if m["k"] in ("p", "f", "cards") for i in ([m["a"][0].split("@")[0]] if m["k"] != "cards" else m["a"][0].split())} - set(M))]
     left = re.findall(r"\[(?!~)[^\]]*$|\{[^}]*\}|TODO|\?\?\?", "\n".join(q for q in story.script(f).splitlines() if not q.startswith("#")), re.M); bad += [f"Something unfinished is still in the script: {left[0][:60]}"] if left else []
     n = sum(len(l["text"].split()) for s in S for l in s["lines"]); print(f"{ep.name}: {n} words, about {n / 135:.0f} minutes, {len(story.shots(S))} pictures")

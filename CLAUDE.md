@@ -59,7 +59,9 @@ Say a car, show a car. Say a phone, show a phone. A new picture every 2 to 4 sec
 - Plan 130 to 140 spoken words for a minute: 40 minutes is about 5,400 words. Length must come from story, never from repeating. If the proven facts carry only 25 minutes, make 25 minutes.
 - Think in acts of 6 to 8 minutes. Each act opens with a question, turns once, and ends on something the viewer must know next. Give a small answer every 2 to 3 minutes, and pay off the opening promise in the last act.
 - Needs about 600 pictures. Never show one picture more than twice. Change what is on screen every 2 to 5 seconds, slower in the sad parts.
-- Use at least 10 different music pieces, changing with the story. `003-dont-launch/music.json` has ten with their credits. More: incompetech.com and scottbuckley.com.au (both CC BY 4.0, credit needed).
+- **Music: only from the YouTube Audio Library** (YouTube Studio > Audio library, licence "YouTube Audio Library licence"). YouTube says it is the only music that never gets a Content ID claim. Never use Kevin MacLeod (incompetech.com), Scott Buckley, Pixabay or Mixkit music: free to use, but their tracks are registered with YouTube and the finished film gets a claim (this happened to Deepwater). The gate stops a film with any other music.
+- The music files wait in the private draft release `music`, never in this public repository. In `music.json` each track is `{"title", "artist", "file": "name in the release", "at": start second, "from": "YouTube Audio Library", "credit": ""}`. Use at least 10 different pieces, changing with the story.
+- Upload every film as Private or Unlisted first. Make it public only when YouTube's own check says there are no issues.
 - Only without `voice: Vincent`: the free Gemini voice allows about 10 takes a day, and a long film needs 8 or 9. If the limit stops it, run `["make"]` again the next day: finished takes are kept in the private draft `EPISODE-voice`.
 - Build the opening first: copy the folder as `NNN-opening`, keep only the scenes `open`, `title` and `end` in its `film.txt`, run `["make"]`, look at it, fix the style, and only then build the whole film.
 

@@ -36,8 +36,9 @@ Say to Claude: **"Make the next film."** It picks the story, proves every fact, 
 - One strong film a week. YouTube removes ads from channels that mass-produce.
 - Never use clips from other creators, TV or movies. Cropping or mirroring does not stop Content ID.
 - Never publish a script you have not read.
-- Copy the credits from `youtube.txt` into the description. The music licence depends on it.
+- Copy the whole `youtube.txt` into the description: it holds the credits.
+- Upload as Private first. Wait for YouTube's check, then publish.
 
 ## Made with
 
-Mixkit footage and sounds, public-domain films from the Prelinger Archives, NASA film and photos (public domain), music by Kevin MacLeod and Scott Buckley (CC BY 4.0), wyzowl/sfx-kit (CC0), Depth Anything V2 Small (Apache 2.0), CLIP and CLAP (open models that look and listen), fonts under the OFL, FFmpeg.
+Mixkit footage and sounds, public-domain films from the Prelinger Archives, NASA film and photos (public domain), music from the YouTube Audio Library (films before January 2027: Kevin MacLeod and Scott Buckley, CC BY 4.0, both registered with Content ID), wyzowl/sfx-kit (CC0), Depth Anything V2 Small (Apache 2.0), CLIP and CLAP (open models that look and listen), fonts under the OFL, FFmpeg.
