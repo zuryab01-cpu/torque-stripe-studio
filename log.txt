@@ -1,0 +1,28 @@
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf 239 pages
+kept letter
+kept kellymemo
+kept dunnmemo
+https://archive.org/download/needforchangeleg00unitrich/needforchangeleg00unitrich.pdf 214 pages
+kept kcover
+kept K11
+https://www.osti.gov/servlets/purl/5395798 1 pages
+PROBLEM: crop | epitaph | https://www.osti.gov/servlets/purl/5395798 | 115 | .10 .47 .92 .81 | Rogo -> page 114 not in document
+https://inldigitallibrary.inl.gov/TMI/GEND-030-V-1.pdf 172 pages
+kept ql0
+kept ql1
+kept ql2
+kept ql3
+kept ql4
+kept stello (1280, 1846)
+kept bwvessel (1280, 1088)
+kept carter1 (1267, 1024)
+kept carterp (1267, 1024)
+wait 429 10 .wikimedia.org/wikipedia/commons/5/58/TMI-2_control_room.png
+wait 429 10 .wikimedia.org/wikipedia/commons/5/58/TMI-2_control_room.png
+kept ctrlroom (597, 578)
+wait 429 10 dia.org/wikipedia/commons/9/91/Crane-clean-energy-center.jpg
+kept crane (624, 329)
+saved
+pages: ready
