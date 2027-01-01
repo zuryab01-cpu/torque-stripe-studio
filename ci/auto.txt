@@ -1,3 +1,4 @@
 # One line for each film: FOLDER film, or FOLDER pictures. Saving this file starts the lines in it.
-# Jan 1, 2027, 11:45 PM in Pakistan: Three Mile Island again, its six photos are now in the repository
+# Jan 2, 2027, 2:58 AM in Pakistan: both films with the last picture corrections and the new music
+007-texas-city film
 008-three-mile-island film

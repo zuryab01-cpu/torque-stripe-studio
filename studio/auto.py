@@ -236,7 +236,7 @@ def board(rows, path, n=6):
     for r, (q, L) in enumerate(rows):
         y = r * (h + 46); d.text((4, y + 3), f"ROW {r + 1}  [{q['key']}]  SAID: {q['say'][:110]}", fill="#fff", font=f); d.text((4, y + 23), f"WANTED: {(q.get('name') + ', ' if q.get('name') else '') + ' or '.join(q['a'])}"[:150], fill="#fb0", font=f)
         for i, c in enumerate(L[:n]):
-            if Path(c["file"]).exists(): I.paste(Image.open(c["file"]).resize((w - 4, h)), (i * w, y + 44))
+            if Path(c["file"] or "-").is_file(): I.paste(Image.open(c["file"]).resize((w - 4, h)), (i * w, y + 44))
             d.rectangle((i * w, y + 44, i * w + 24, y + 64), fill="#000"); d.text((i * w + 6, y + 45), str(i + 1), fill="#0f0", font=f)
     I.save(path, quality=82); return path
 
@@ -343,10 +343,11 @@ def choose(ep, F, O):
             got.append(c); shown.append(dict(_t=t, _s=same(c) if c["w"] == "real" and c["file"] else ""))
             if len(got) >= (2 if q["sec"] > 4.2 and c["w"] != "real" else 1): break
         first = q["key"] == ALL[0]["key"]
-        if not got and (first or gone >= 2):  # the film may not start in the dark, and one picture may not stay for ever
+        if not got and not num and (first or gone >= 2):  # the film may not start in the dark, and one picture may not stay for ever
             for c in sorted(L, key=lambda c: -c["rank"]):
                 if c.get("face") and (q["names"] or q["near"]) or used.get(tag(c), 0) >= 2 or (c["id"].startswith("ph:") and not c["url"]) or (c["id"][:2] != "ph" and not steady(c, need)): continue
                 got = [c]; flag(q, f"No picture really showed \"{q['a'][0]}\". The nearest one was used.", 3); break
+        if not got and num: P["auto"][q["key"]] = dict(h=q["h"], k="gone", a=[]); gone += 1; continue  # "KEY: 0" in swap.txt: the picture before it stays
         if not got:
             P["auto"][q["key"]] = dict(h=q["h"], k="gone", a=[]); gone += 1; flag(q, (f"The clips for \"{q['a'][0]}\" were too short or too dark" if unfit else f"No picture fitted \"{q['name'] or q['a'][0]}\"") + ", so the one before it stays on screen." + (" Nobody's caption proved the person." if q["name"] else ""), 2 if gone < 3 else 3); L = L + [c for c in more.get(q["key"], []) if c not in L][:12 - len(L)]; sheets[q["key"]] = L; left.append((q, L)); continue
         gone = 0; c = got[0]; done += 1; face = fc(c) if c["file"] else []; big = max(face, key=lambda z: z[2], default=None)
