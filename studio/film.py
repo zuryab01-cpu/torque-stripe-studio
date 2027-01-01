@@ -118,7 +118,7 @@ def soundtrack(P, ep_dir, work, S):
     for k, v in (json.loads(pack.read_text()) if pack.exists() else {}).items():
         if (CACHE / "pack" / v["file"]).exists(): pool[k] = dict(file=CACHE / "pack" / v["file"], sync=v["sync"])
     foley = {k: (sound.KIT / kit[z["kit"]] if z.get("kit") else file(z), z.get("lp")) for k, z in F["foley"].items()}; mu = {}
-    for k, v in M.items(): f = CACHE / "music" / f"m_{k}.ogg"; mu[k] = dict(v, file=f, at=0) if f.exists() else dict(v, file=get(v["url"], CACHE / "music" / (k + Path(v["url"]).suffix)))
+    for k, v in M.items(): f = CACHE / "music" / (v.get("file") or f"m_{k}.ogg"); mu[k] = dict(v, file=f, at=v.get("at", 0) if v.get("file") else 0) if f.exists() else dict(v, file=get(v["url"], CACHE / "music" / (k + Path(v["url"]).suffix)))
     t = next(q for q in P["scenes"] if q["id"] == "title"); x = music.compose(dict(dur=t["end"] + 3, scenes=[dict(start=.5, dur=t["start"], mood="dread", words=[]), dict(start=t["start"] + .5, dur=t["end"] - t["start"] + .6, mood="title", words=[])]), work); sf.write(work / "opening.wav", x, SR); mu["composed dread"] = dict(file=work / "opening.wav", at=0, gain=1)
     miss = sorted({e["a"][0] for e in P["sounds"]} - set(foley)); print("[sound] missing:", miss) if miss else None
     return sound.mix(P, work, sound.Library(pool), foley, mu, recorded(P, ep_dir, S))

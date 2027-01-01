@@ -4,6 +4,7 @@ if [ "$1" = test ]; then export NORELEASE=1; fi  # "make test" builds everything
 . ci/voice.sh
 E=content/episodes/$EPISODE; W=work/$EPISODE
 trap 'cp $W/check-*.jpg out/ 2>/dev/null || true' EXIT  # the sheets come even when a later step fails
+mkdir -p .cache/music; gh release download music -D .cache/music --clobber 2>/dev/null && echo "music: from the private draft" || echo "music: no private draft yet"
 python -u -m studio.film all "$E"
 [ -f "$E/thumbs.json" ] && python -m studio.thumb "$E"
 [ -f "$E/about.json" ] && python -m studio.pack "$E" > /dev/null
