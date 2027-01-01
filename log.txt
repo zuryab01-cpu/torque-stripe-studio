@@ -1,0 +1,76 @@
+setup: ready
+[voice] every part is recorded already, nothing to pay
+[voice] 8 parts by Vincent, all there
+nothing new to save
+setup: ready
+voice: ready
+music: from the private draft
+[plan] open-32938c.mp3: 272s, 749 words, aligned True
+[plan] stack-e97c6b.mp3: 291s, 766 words, aligned True
+[plan] ray-f066a9.mp3: 268s, 768 words, aligned True
+[plan] budget-3e1c4f.mp3: 262s, 734 words, aligned True
+[plan] night-0f9230.mp3: 267s, 745 words, aligned True
+[plan] gauge-3f1306.mp3: 285s, 777 words, aligned True
+[plan] names-e1a01e.mp3: 286s, 776 words, aligned True
+[plan] report-cb8552.mp3: 247s, 671 words, aligned True
+[real] downloading csb
+[real] downloading an20
+[real] downloading 4123_Birth_Of_An_Oilfield
+[real] downloading 2008-06-02-csb-safety-video-anatomy-of-a-disaster
+[real] downloading 0643_MS-3_04_01_02_00
+[real] downloading 200449_Gasoline_For_Everybody
+[real] downloading tx47
+[real] downloading oil50
+[real] downloading 201569_News_Footage_1954_Can_7
+[real] downloading 0036_East_Bay_Cities_Where_Air_Rail_and_Water_Meet_The_12_35_37_00
+[real] downloading 204519_Oil_Strike
+[real] downloading 204211_Home_Movie_005297
+[real] downloading Assignme1956
+[real] downloading 6164WonderfulWorldOfTupperwareThe00005007
+[real] downloading 0544_Cities_How_They_Grow_Second_Edition_14_19_59_02
+[real] downloading 0327_More_Power_to_You_05_30_42_00
+[real] downloading American1955_2
+[real] downloading 0738_Partners_in_Progress_22_31_21_00
+[real] downloading 0617_Waters_of_the_Commonwealth_M01995_19_01_01_00
+[real] downloading 0318_Progress_Parade_19_39_28_00
+[real] downloading 201006_Gas_Pool_205_outtakes
+[real] downloading 0772_Pearl_of_the_Orient_M03469_18_00_58_00
+[real] downloading 205740_Home_Movie_097295
+[real] downloading gas50
+[real] downloading 0320_Inside_Story_of_Modern_Gasoline_The_21_01_00_00
+[real] downloading Frontier1937
+[real] downloading an05
+[real] downloading 204988_San_Francisco_Bay
+[real] downloading 0817_Your_Name_Here_Story_The_Outtakes_05_02_25_00
+[real] downloading 0240_When_the_Circuit_Breaks_Americas_Energy_Crisis_11_24_08_00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/film.py", line 137, in <module>
+    P = json.loads(T.read_text()) if T.exists() else uncut(ep); S = sources(P, ep) if cmd != "plan" and (cmd != "sound" or any(q.get("sound") for q in P["shots"])) else {}
+                                                                    ^^^^^^^^^^^^^^
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/film.py", line 83, in sources
+    with ThreadPoolExecutor(6) as ex: S = dict(ex.map(one, J))
+                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/film.py", line 82, in <lambda>
+    J = list({j[1]: j for j in J}.values()); one = lambda j: (j[1], str(fetch(dict(j[2], id=j[1]), None) if j[0] == "m" else get(j[2]["url"], CACHE / "stock" / (re.sub(r"\W", "_", j[1]) + ".mp4"), j[2].get("alt"))))
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/torque-stripe-studio/torque-stripe-studio/studio/real.py", line 27, in fetch
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://dn710309.ca.archive.org/0/items/204988_San_Francisco_Bay/204988_San_Francisco_Bay_master.intros.mp4
