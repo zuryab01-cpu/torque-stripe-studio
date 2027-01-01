@@ -1,0 +1,22 @@
+name: Autopilot dev
+on:
+  push:
+    branches: [autopilot-dev]
+    paths: ["ci/dev.sh"]
+permissions: { contents: write, actions: read }
+jobs:
+  dev:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: mkdir -p out && bash -eo pipefail ci/dev.sh 2>&1 | tee out/log.txt
+      - if: always()
+        run: bash ci/report.sh autopilot-dev
