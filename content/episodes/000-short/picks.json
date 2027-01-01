@@ -1545,5 +1545,19 @@
 "requests": 20,
 "swaps_all": 15,
 "filled_all": 13
+},
+"told": {
+"letter.3.2": "It shows: crowded dining hall with people eating at tables.",
+"letter.3.3": "It shows: hand drawing a jack in the box cartoon doodle. Problem: screen.",
+"light.1.5": "It shows: large mechanical gears inside a machine.",
+"light.1.1": "It shows: 3D render of human silhouette in dark void. Problem: screen.",
+"light.1.4": "It shows: 3D render of human silhouette in dark void. Problem: screen.",
+"light.3.1": "It shows: close-up of industrial turbine blades.",
+"light.3.4": "It shows: high voltage transmission tower and power lines at night.",
+"light.3.5": "It shows: electrical transmission towers against the sky.",
+"light.4.3": "It shows: title card with words The Open Door. Problem: screen.",
+"light.5.3": "It shows: mechanical rollers and machinery in a factory.",
+"light.5.2": "It shows: padlocks hanging on a metal railing.",
+"light.6.5": "It shows: edge of a spiral notebook in dark lighting. Problem: dark."
 }
 }
