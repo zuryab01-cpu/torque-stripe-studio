@@ -1,0 +1,224 @@
+setup: ready
+[voice] every part is recorded already, nothing to pay
+[voice] 9 parts by Vincent, all there
+nothing new to save
+setup: ready
+voice: ready
+music: from the private draft
+[plan] open-e1562c.mp3: 255s, 690 words, aligned True
+[plan] dashboard-3d2dea.mp3: 261s, 768 words, aligned True
+[plan] light-9dc770.mp3: 255s, 722 words, aligned True
+[plan] night-ac3bd6.mp3: 216s, 600 words, aligned True
+[plan] hundred-0585d0.mp3: 199s, 555 words, aligned True
+[plan] core-2fc51f.mp3: 248s, 685 words, aligned True
+[plan] friday-000c33.mp3: 221s, 617 words, aligned True
+[plan] blame-73906c.mp3: 235s, 637 words, aligned True
+[plan] health-09cfd8.mp3: 251s, 672 words, aligned True
+[real] downloading aerial
+[real] downloading ctrl2
+[real] downloading obl1
+[real] downloading gold1
+[real] downloading trees
+[real] downloading navy
+[real] downloading np
+[real] downloading ap1
+[real] downloading tmi11
+[real] downloading besse
+[real] downloading besse80
+[real] downloading besse2
+[real] downloading obl2
+[real] downloading gold2
+[real] downloading ap2
+[real] downloading hand
+[real] downloading signs
+[real] downloading press1
+[real] downloading press2
+[real] downloading heli1
+[real] downloading strip
+[real] downloading heli2
+[real] downloading fallout
+[real] downloading tld
+[real] downloading nrctrailer
+[real] downloading survived
+[real] downloading hp
+[real] downloading coreend
+[real] downloading piping
+[real] downloading rally1
+[real] downloading epast
+[real] downloading epamap
+[real] downloading rally2
+[real] downloading rally3
+[real] downloading gold22b
+[real] downloading sim
+[real] downloading nrcstaff
+[real] downloading gold22a
+[film] 345 sources ready
+[photo] downloading the depth model
+[look] part002 done
+[look] part003 done
+[look] part001 done
+[look] part000 done
+[look] part006 done
+[look] part007 done
+[look] part005 done
+[look] part004 done
+[look] part011 done
+[look] part009 done
+[look] part010 done
+[look] part008 done
+[look] part013 done
+[look] part015 done
+[look] part014 done
+[look] part012 done
+[look] part017 done
+[look] part019 done
+[look] part016 done
+[look] part018 done
+[look] part021 done
+[look] part023 done
+[look] part020 done
+[look] part022 done
+[look] part025 done
+[look] part024 done
+[look] part027 done
+[look] part026 done
+[look] part029 done
+[look] part028 done
+[look] part031 done
+[look] part030 done
+[look] part033 done
+[look] part032 done
+[look] part035 done
+[look] part034 done
+[look] part037 done
+[look] part036 done
+[look] part039 done
+[look] part038 done
+[look] part040 done
+[look] part041 done
+[look] part042 done
+[look] part043 done
+[look] part045 done
+[look] part044 done
+[look] part046 done
+[look] part047 done
+[look] part048 done
+[look] part051 done
+[look] part049 done
+[look] part050 done
+[look] part052 done
+[look] part055 done
+[look] part054 done
+[look] part053 done
+[look] part056 done
+[look] part059 done
+[look] part057 done
+[look] part058 done
+[look] part060 done
+[look] part063 done
+[look] part061 done
+[look] part062 done
+[look] part064 done
+[look] part067 done
+[look] part066 done
+[look] part065 done
+[look] part068 done
+[look] part071 done
+[look] part070 done
+[look] part069 done
+[look] part074 done
+[look] part072 done
+[look] part075 done
+[look] part073 done
+[look] part079 done
+[look] part076 done
+[look] part078 done
+[look] part077 done
+[look] part083 done
+[look] part080 done
+[look] part082 done
+[look] part081 done
+[look] part087 done
+[look] part086 done
+[look] part084 done
+[look] part085 done
+[look] part091 done
+[look] part090 done
+[look] part088 done
+[look] part095 done
+[look] part089 done
+[look] part094 done
+[look] part092 done
+[look] part093 done
+[look] part099 done
+[look] part098 done
+[look] part096 done
+[look] part097 done
+[look] part103 done
+[look] part102 done
+[look] part100 done
+[look] part101 done
+[look] part107 done
+[look] part106 done
+[look] part104 done
+[look] part105 done
+[look] part111 done
+[look] part115 done
+[look] part110 done
+[look] part108 done
+[look] part109 done
+[look] part114 done
+[look] part112 done
+[look] part113 done
+picture done
+[sound] missing: ['breathing through mask', 'calm room tone', 'car engines starting street', 'distant heavy thud', 'dot matrix printer', 'kettle boiling', 'many alarms ringing', 'metal ratchet turning', 'page turning', 'pressure cooker hiss', 'printing press', 'steam hiss']
+[sound] {'lufs': -14.0, 'peak': -2.8, 'voice_over_music_db': np.float64(12.9), 'sounds': 590, 'different': 252, 'most_used': [('digital-radio', 10), ('writing-highlighter', 9), ('mechanical-ratchet-light', 8)], 'per_minute': 15.3}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/008-three-mile-island/thumbnail-1.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/008-three-mile-island/thumbnail-2.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/008-three-mile-island/thumbnail-3.jpg')]
+description: 4496 characters 
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.5-flash-lite: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+# He Warned Them in Writing. Then He Was on Shift at Three Mile Island.
+
+38:26 long, 637 pictures: 122 real, 482 stock or old film. 590 sounds.
+
+## Look at these spots
+
+1. **2:55** (`april.1.4`): The picture shows a coffee cup instead of a person named Ed.
+2. **4:41** (`dashboard.1.1`): The modern steering wheel clearly displays a Peugeot logo, which is anachronistic and irrelevant for a 1979 nuclear plant documentary.
+3. **5:02** (`dashboard.2.3`): No picture really showed "scattered papers floor". The nearest one was used. Not sure that this picture fits "scattered papers floor" (it shows: none).
+4. **5:05** (`dashboard.2.4`): The narrator says the words on the lights are too small to read, but a magnifying glass over a book is shown.
+5. **7:08** (`ohio.4.5`): The picture shows a glass of beer outdoors instead of a nuclear process.
+6. **10:02** (`light.4.1`): Using modern smartphones to illustrate a 1979 nuclear accident isachronistic.
+7. **10:06** (`light.4.2`): Modern touchscreen smartphone is out of place for 1979.
+8. **11:07** (`soda.2.3`): No picture really showed "water overflowing tank". The nearest one was used. Not sure that this picture fits "water overflowing tank" (it shows: ).
+9. **12:17** (`inspector.1.1`): Three Mile Island is in Pennsylvania, but the map explicitly points to Tennessee.
+10. **13:16** (`inspector.4.3`): This picture is almost black.
+11. **14:22** (`night.3.3`): The picture shows a rocket launch instead of operators learning in the navy.
+12. **15:49** (`four.3.2`): The picture is almost completely black, showing nothing relevant.
+13. **22:13** (`core.5.2`): This picture is almost black.
+14. **23:21** (`town.4.2`): The text mentions a radio station in Boston, but the Three Mile Island accident happened in Pennsylvania.
+15. **27:50** (`bubble.1.4`): Unrealistic CGI water bubbles are used to illustrate a nuclear reactor core.
+
+111 smaller doubts are in picks.json under "flags".
+
+- **Voice, from 4:41:** at 222s the voice jumps to another pitch: "If this had happened at full power, it's quite possible, per"
+- **Voice, from 9:18:** at 48s the voice jumps to another pitch: "That doesn't mean that the door is locked!"; at 56s the voice jumps to another pitch: "This valve wasn't on the list of parts that matter for safet"
+- **Voice, from 13:48:** at 144s the voice jumps to another pitch: "The plant is saving itself. If every man in that room had go"
+- **Voice, from 17:40:** at 124s the voice jumps to another pitch: "But they told me I should stay down here, she said."; at 174s the voice jumps to another pitch: "Right around then, on the telephone, a man from the reactor "; at 179s the voice jumps to another pitch: "right question."
+- **Voice, from 21:13:** at 72s the voice jumps to another pitch: "Now it's hard to talk, it's hard to hear."; at 125s the voice jumps to another pitch: "What nuclear emergency?"; at 127s the voice jumps to another pitch: "The mayor of Middletown, just up the river, calls the compan"
+- **Voice, from 25:39:** at 74s the voice jumps to another pitch: "What's going on?"; at 76s the voice jumps to another pitch: "They have no idea."; at 91s the voice jumps to another pitch: "Around noon, Governor Thornburg advises pregnant women and s"
+- **Voice, from 29:34:** at 142s the voice jumps to another pitch: "The equipment worked."; at 144s the voice jumps to another pitch: "The public was protected."
+
+- **Sound:** No free sound was close enough to: steam hiss, kettle boiling, pressure cooker hiss, page turning, many alarms ringing, dot matrix printer, metal ratchet turning, breathing through mask, distant heavy thud, car engines starting street, printing press, calm room tone. These moments have no effect of their own.
+
+## To change a picture
+
+Write a line in `content/episodes/008-three-mile-island/swap.txt` and save it. GitHub builds the film again.
+
+- `open.2.1: 3` takes picture 3 from the choice sheets
+- `open.2.1: old wooden door` searches for something else
+
+The choice sheets are on the branch `report-008-three-mile-island-choice`. The spots above are in spots.jpg.
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-3201a897b9cdddeee36f
+film: ready
