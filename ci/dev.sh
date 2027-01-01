@@ -13,3 +13,4 @@ one() { # NAME BEFORE AFTER
   python /tmp/keys.py $E/$1 /tmp/after out/keys-$1.json > /tmp/k; python -u -m studio.recheck test $E/$1 out/$1 $(cat /tmp/k); }
 one 008-three-mile-island b112c50 b0328b8
 one 007-texas-city ad4b005 da4e476
+# faster

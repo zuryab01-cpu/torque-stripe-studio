@@ -40,12 +40,14 @@ count = [0]
 # ---------- looking
 def grab(c, M):
     """The file of a candidate on this machine. Stock clips in their small size, real pictures as they are."""
-    from . import scout, film as cut, real; i = c["id"]
-    if i[:3] in ("ph:", "fm:"):
+    from . import scout, real; i = c["id"]
+    if i[:3] == "fm:": m = M.get(c["key"]) or c; return m["local"] if m.get("local") and Path(m["local"]).exists() else m.get("url")
+    if i[:3] == "ph:":
         m = dict(M.get(c["key"]) or c, id=c["key"])
         if not m.get("url") and c.get("nasa"): from . import nasa; m["url"] = c["url"] = nasa.asset(c["nasa"], ("~large.jpg", "~orig.jpg", "~medium.jpg")) or ""
         return Path(real.fetch(m, None)) if m.get("url") or m.get("local") else None
-    if i.startswith("ia:"): return Path(cut.get(c["url"], CACHE / "stock" / (re.sub(r"\W", "_", i) + ".mp4"), c.get("alt")))
+    if i == "cut:film": return c["path"]
+    if i.startswith("ia:"): f = CACHE / "stock" / (re.sub(r"\W", "_", i) + ".mp4"); return f if f.exists() else c["url"]
     p = scout.T / (re.sub(r"\W", "_", i) + ".mp4")
     if not p.exists():
         r = scout.get(c.get("small") or c["url"])
@@ -58,31 +60,34 @@ def window(c, sec):
     """Which seconds of the file will be on the screen: (start, length). The same sum as look.source."""
     need = sec + .67
     if c["id"][:3] == "fm:": return float(c["t"]), sec * float(c.get("sp", 1))
+    if c["id"] == "cut:film": return c["t"], c["n"]
     d = float(c.get("dur") or c.get("len") or 99)
     if c["id"][:3] == "ia:": return float(c["t"]), sec * min(1, max(.45, d / need))
     return max(0, min(c["t"] - min(1.2, need * .3), d - need - .1)), sec * (min(1, max(.5, (d - .15) / need)) if d < need + .2 else 1)
 
 
-def cuts(p, a, b):
+def frames(src, a, n):
+    """Five small pictures a second, from a file or straight from the address: a whole film is never downloaded for one look."""
+    import numpy as np; r = subprocess.run(["ffmpeg", "-v", "error", "-nostdin", *(["-rw_timeout", "40000000", "-user_agent", "Mozilla/5.0"] if "://" in str(src) else []), "-ss", f"{max(0, a):.2f}", "-t", f"{n:.2f}", "-i", str(src), "-vf", "fps=5,scale=400:225:force_original_aspect_ratio=increase,crop=400:225", "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=150).stdout; return np.frombuffer(r[:len(r) // 270000 * 270000], np.uint8).reshape(-1, 225, 400, 3)
+
+
+def cuts(src, a, b, F=None):
     """The seconds between a and b where the scene changes."""
-    import numpy as np; a = max(0, a); g = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(p), "-vf", "fps=5,scale=48:27,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout, np.uint8); g = g[:len(g) // 1296 * 1296].reshape(-1, 1296).astype(int)
-    return [round(a + (k + 1) / 5, 2) for k in np.where(np.abs(np.diff(g, axis=0)).mean(1) > 24)[0]] if len(g) > 1 else []
+    import cv2, numpy as np; F = frames(src, a, b - a) if F is None else F; g = [cv2.resize(cv2.cvtColor(f, cv2.COLOR_RGB2GRAY), (48, 27), interpolation=cv2.INTER_AREA).astype(int) for f in F]
+    return [round(max(0, a) + (k + 1) / 5, 2) for k, (x, y) in enumerate(zip(g, g[1:])) if np.abs(x - y).mean() > 24]
 
 
 def strip(c, sec, M):
     """What a viewer will see of it: one picture of a photo, three moments of a clip. None when it cannot be had."""
-    import cv2, numpy as np; from PIL import Image
-    try: p = grab(c, M)
+    import cv2; from PIL import Image
+    try:
+        p = grab(c, M)
+        if not p: return None
+        if c["id"][:3] == "ph:": im = cv2.imread(str(p)); return None if im is None else auto.crop(Image.fromarray(im[..., ::-1]), 640, 360)
+        a, n = window(c, sec); F = frames(p, a, n)
     except (SystemExit, Exception) as e: print("cannot get", c["id"], str(e)[:80], flush=True); return None
-    if p is None or not p.exists(): return None
-    if c["id"][:3] == "ph:":
-        im = cv2.imread(str(p)); return None if im is None else auto.crop(Image.fromarray(im[..., ::-1]), 640, 360)
-    a, n = window(c, sec); v = cv2.VideoCapture(str(p)); F = []
-    for s in (.06, .5, .94):
-        v.set(0, 1000 * (a + n * s)); ok, im = v.read()
-        if ok: F.append(auto.crop(Image.fromarray(im[..., ::-1]), 400, 225))
-    if not F: return None
-    I = Image.new("RGB", (404 * len(F), 225), "#fff"); [I.paste(f, (404 * i, 0)) for i, f in enumerate(F)]; c["_jump"] = cuts(p, a, a + n); c["_p"] = str(p); return I
+    if not len(F): return None
+    I = Image.new("RGB", (1212, 225), "#fff"); [I.paste(Image.fromarray(F[min(len(F) - 1, int(len(F) * s))]), (404 * i, 0)) for i, s in enumerate((.05, .5, .95))]; c["_jump"] = cuts(p, a, a + n, F); c["_p"] = str(p); return I
 
 
 def look(topic, L, M, kind="look", per=8):
@@ -152,8 +157,8 @@ def caption(c, M):
 # ---------- putting better ones in their place
 def moved(q, M):
     """A clip that jumps to another scene: the nearest stretch of the same film without a cut."""
-    c = q["c"]; p = Path(c.get("_p") or "-")
-    if c["id"][:3] not in ("fm:", "ia:") or not p.exists(): return None
+    c = q["c"]; p = c.get("_p")
+    if c["id"][:3] not in ("fm:", "ia:") or not p: return None
     a, n = window(c, q["sec"]); lo = max(0, a - 7); K = [lo] + cuts(p, lo, a + n + 9) + [a + n + 9]; best = None
     for x, y in zip(K, K[1:]):
         if y - x < n + .5: continue
@@ -248,6 +253,8 @@ def film(ep, O):
         for z in todo:
             q = z["of"]
             if "match" not in z: continue
+            for c in C.get(q["key"], []):
+                if c["id"] == z["c"]["id"]: c["m"] = z["match"] if not NEVER & set(z["problems"]) else 0; c.update({a: z["c"][a] for a in ("t", "dur") if a in z["c"] and a not in c})
             if not q.get("better"): q["better"] = z.get("better", "")
             if bad(z): continue
             if q["best"] is None or bad(q["best"]) and z["match"] >= 4 or z["match"] > q["best"]["match"] + (0 if fine(z) else 1): q["best"] = z
@@ -274,6 +281,50 @@ def why(q): return f"It shows: {q['sees']}" + (f". Problem: {', '.join(z for z i
 
 def dump(ep, P, M):
     for f, o in (("picks.json", P), ("media.json", M)): (ep / f).write_text(json.dumps(o, indent=0, ensure_ascii=False) + "\n")
+
+
+# ---------- after the film is drawn
+def known(ep, plan):
+    """The places whose pictures were all found good, and what was already said about the others in an earlier report."""
+    meta, P, M, L, gone = items(ep, plan); SEEN = P.get("seen", {}); no = {q["key"] for q in L if SEEN.get(sign(q["key"], q["c"], q["say"]), [0])[0] < GOOD} | set(P.get("doubts", {})); return {q["key"] for q in L} - no, P.get("told", {})
+
+
+def second(ep, plan, L, near, film):
+    """What the quick model doubts is shown once to the better free one (Flash, about 20 requests a day). Only what it doubts too stays on the list."""
+    if not L or not os.getenv("GEMINI_API_KEY"): return L
+    meta, P, M, I, gone = items(ep, plan); by = {q["key"]: q for q in I}; T = []
+    for g in L[:32]:
+        s = near(g["key"]); q = by.get(s["key"])
+        if q is None or any(z in " ".join(g["why"]) for z in ("easy to recognise", "stays for")): continue
+        T.append(dict({k: q[k] for k in ("before", "after", "want", "time", "names", "cap", "say")}, c=dict(id="cut:film", path=str(film), t=s["start"] + .1, n=max(.5, s["end"] - s["start"] - .2)), sec=0, g=g))
+    try: look(meta.get("topic", ""), T, M, kind="write")
+    except Tired as e: print("[recheck] no better eye today:", e, flush=True)
+    drop = [id(t["g"]) for t in T if fine(t) and t["match"] >= 7 and "happy" not in t["problems"]]; print(f"[recheck] the better eye looked at {sum('match' in t for t in T)} doubts and cleared {len(drop)}", flush=True)
+    for t in T:
+        if "match" in t and id(t["g"]) not in drop: t["g"]["why"] = [why(t)]; t["g"]["how"] = 3 if bad(t) else 2
+    return sorted((g for g in L if id(g) not in drop), key=lambda g: -g["how"])
+
+
+def sheet(rows, C, M, path, mm):
+    """The one sheet for the short check: each doubtful place with the picture of now and the numbered others."""
+    from PIL import Image, ImageDraw, ImageFont; f = ImageFont.truetype("DejaVuSans-Bold.ttf", 15); g = ImageFont.truetype("DejaVuSans.ttf", 14); w, h, n = 262, 147, 6; I = Image.new("RGB", (w * n, (h + 46) * len(rows)), "#111"); d = ImageDraw.Draw(I)
+    for r, (q, s, im, say) in enumerate(rows):
+        y = r * (h + 46); d.text((4, y + 3), f"{q['key']}   {mm(s['start'])}   SAID: {say[:130]}", fill="#fff", font=f); d.text((4, y + 23), ("DOUBT: " + " ".join(q["why"]))[:200], fill="#fb0", font=g); I.paste(Image.fromarray(im).resize((w - 4, h)), (0, y + 44)); d.rectangle((0, y + 44, 48, y + 64), fill="#a00"); d.text((5, y + 46), "NOW", fill="#fff", font=f); x = 1; now = (s.get("clip") or {}).get("id") or ("ph:" if s["k"] == "p" else "fm:") + str((s.get("a") or [""])[0]).split("@")[0]
+        L = [(j, c) for j, c in enumerate(C.get(q["key"], [])) if c.get("id") and c["id"] != now and c.get("m", 5) > 2]
+        for j, c in sorted(L, key=lambda z: (-z[1].get("m", 5), z[1].get("fit", 99), z[0])):
+            if x >= n: break
+            if "t" not in c and c["id"][:3] != "ph:": continue
+            i = strip(dict(c), 2, M)
+            if i is None: continue
+            i = i.crop((404, 0, 804, 225)) if i.width > 1000 else i; I.paste(i.resize((w - 4, h)), (x * w, y + 44)); d.rectangle((x * w, y + 44, x * w + 28, y + 64), fill="#000"); d.text((x * w + 7, y + 46), str(j + 1), fill="#0f0", font=f); x += 1
+    I.save(path, quality=80); return path
+
+
+def told(K):
+    """What the machine did by itself, in a few plain lines for the report."""
+    r = K.get("recheck")
+    if not r: return []
+    return ["", "## What Gemini did by itself", "", f"- looked at {r['seen']} pictures beside their words: {r['good']} were fine", f"- put a better one in {r['swapped']} places and filled {r['filled']} empty ones", f"- left {r['left_out']} out because nothing fitted"] + ([f"- {r['unseen']} pictures were not looked at, the free requests of today were used up"] if r.get("unseen") else [])
 
 
 def test(ep, O, *keys):

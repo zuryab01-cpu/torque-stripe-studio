@@ -60,7 +60,7 @@ def gate(ep):
     if not meta.get("checked"): bad.append("Nobody has signed the facts. After every fact was compared with its source, write \"checked: NAME, DATE\" at the top of film.txt.")
     if not (ep / "sources.md").exists(): bad.append("sources.md is missing: every fact with its link.")
     if not meta.get("title"): bad.append("The line \"title:\" is missing.")
-    if not meta.get("voice"): bad.append("The line \"voice: Vincent\" is missing (\"voice: free\" only for a test).")
+    if not meta.get("voice"): bad.append("The line \"voice: Gemini\" is missing (the free voice that records itself; \"voice: Vincent\" is recorded by hand).")
     for i in ("title", "end"): bad += [] if i in ids else [f"The scene \"== {i}\" is missing."]
     bad += [f"The scene \"{s['id']}\" needs \"| dur 6\"." for s in S if s["id"] in ("title", "end") and "dur" not in s] + [f"The scene name \"{i}\" is used twice." for i in {i for i in ids if ids.count(i) > 1}]
     mu = {**json.loads(Path("content/music.json").read_text()), **J("music.json")}; bad += [f"The music \"{s['music']}\" in scene \"{s['id']}\" is not in content/music.json." for s in S if s.get("music") and s["music"] not in mu and s["music"] not in ("composed dread", "none")]
@@ -331,6 +331,7 @@ def choose(ep, F, O):
         if num: order = [int(q["swap"]) - 1] if 0 < int(q["swap"]) <= len(L) else []
         elif fits is None: order = [i for i, c in enumerate(L) if c["score"] - (.3 if q["name"] and shows(q["name"], c.get("title", "") + " " + c.get("about", "")) else 0) > (.245 if c["w"] != "real" else .23)]
         else: order = sorted((f - 1 for f in fits), key=lambda i: q["k"] == "r" and L[i]["w"] != "real")  # a real picture that fits always comes before a stock clip
+        for z, i in enumerate(order if not num and fits is not None else []): L[i]["fit"] = z  # the order the second look liked them in
         got = []; unfit = 0
         if not num: twin = lambda c: next((z["_t"] for z in shown if c["w"] == "real" and near2(same(c), z["_s"])), tag(c))
         for i in order:
@@ -404,15 +405,16 @@ def check(ep, O):
         I = Image.new("RGB", (484 * cols, 312 * -(-len(L) // cols)), "#fff"); d = ImageDraw.Draw(I)
         for n, i in enumerate(L): x, y = n % cols * 484, n // cols * 312; I.paste(Image.fromarray(ims[i]), (x, y)); d.text((x + 3, y + 273), f"{SH[i]['key']}   {mm(SH[i]['start'])}", fill="#a30", font=F); d.text((x + 3, y + 291), say(SH[i])[:66], fill="#000", font=F)
         I.save(path, quality=82); return path
-    look = 0
+    from . import recheck; X = story.swaps(ep); known, told = recheck.known(ep, P) if "recheck" in K else (set(), {}); look = 0; EYE = [i for i, q in enumerate(SH) if q["key"] not in known and q["key"] not in X and q["k"] in ("p", "f", "s", "old", "cards")]  # what the recheck found good, or a person chose, is not looked at again
     if os.getenv("GEMINI_API_KEY"):
         from . import gemini
-        for a in range(0, len(SH), 12):
-            try: A = gemini.ask(CHECK.format(topic=meta.get("topic") or meta.get("title", "")), [tile(list(range(a, min(len(SH), a + 12))), wk / "look.jpg").read_bytes()], kind="look", temperature=0); look += 1
+        for a in range(0, len(EYE), 12):
+            try: A = gemini.ask(CHECK.format(topic=meta.get("topic") or meta.get("title", "")), [tile(EYE[a:a + 12], wk / "look.jpg").read_bytes()], kind="look", temperature=0); look += 1
             except (SystemExit, Exception) as e: print("last look stopped:", str(e)[:120]); break
             for w in (A.get("wrong", []) if isinstance(A, dict) else []):
                 if isinstance(w, dict) and w.get("key") in by: flags.append(dict(key=w["key"], why=str(w.get("why", ""))[:160], how=min(3, max(1, int(w.get("how", 2) or 2)))))
             time.sleep(4)
+    flags += [dict(key=k, why=v["why"], how=v["how"]) for k, v in K.get("doubts", {}).items() if v["how"] > 1]
     old = [dict(f) for f in K.get("flags", []) if f["how"] >= 2 or f["key"] == "sound" or "easy to recognise" in f["why"]]; vf = ep / "voice" / "check.json"; V = json.loads(vf.read_text()) if vf.exists() else {}; tk = json.loads((ep / "voice" / "takes.json").read_text()); at = {s["id"]: s["start"] for s in P["scenes"]}; voice = []
     for t in tk:
         v = V.get(t["file"], {})
@@ -420,12 +422,13 @@ def check(ep, O):
     if not V and meta.get("voice", "").lower() != "free": voice.append("**Voice:** the recordings were not compared with the script.")
     G = {}
     for f in flags + old: g = G.setdefault(f["key"], dict(key=f["key"], why=[], how=0)); g["why"] += [f["why"]] if f["why"] not in g["why"] else []; g["how"] = max(g["how"], f["how"])
-    snd = G.pop("sound", None); near = lambda k: by.get(k) or next((by[z] for z in reversed([z["key"] for z in SH if z["key"].rsplit(".", 1)[0] == k.rsplit(".", 1)[0]]) if z in by), None); L = sorted(G.values(), key=lambda g: -g["how"]); top = [g for g in L if near(g["key"])][:15]; top.sort(key=lambda g: near(g["key"])["start"])
-    if top: tile([SH.index(near(g["key"])) for g in top], O / "spots.jpg", 3)
+    snd = G.pop("sound", None); near = lambda k: by.get(k) or next((by[z] for z in reversed([z["key"] for z in SH if z["key"].rsplit(".", 1)[0] == k.rsplit(".", 1)[0]]) if z in by), None); L = sorted((g for g in G.values() if g["key"] not in X and told.get(g["key"]) != " ".join(g["why"])), key=lambda g: -g["how"]); L = recheck.second(ep, P, [g for g in L if near(g["key"])], near, film) if "recheck" in K else [g for g in L if near(g["key"])]; top = L[:12]; top.sort(key=lambda g: near(g["key"])["start"]); cf = O / "choices.json"; C = json.loads(cf.read_text()) if cf.exists() else {}
+    if top: recheck.sheet([(g, near(g["key"]), ims[SH.index(near(g["key"]))], say(near(g["key"]))) for g in top], C, json.loads((ep / "media.json").read_text()), O / "spots.jpg", mm)
+    if "recheck" in K: K["told"] = {**told, **{g["key"]: " ".join(g["why"]) for g in top}}; (ep / "picks.json").write_text(json.dumps(K, indent=0, ensure_ascii=False) + "\n")
     real = sum(q["k"] in ("p", "f", "cards") for q in SH); stock = sum(q["k"] in ("s", "old") for q in SH); snds = json.loads((wk / "sounds.json").read_text()) if (wk / "sounds.json").exists() else []; test = meta.get("voice", "").lower() == "free"
     R = [f"# {meta.get('title', ep.name)}", "", ("**TEST with the free voice. Not for publishing.**\n" if test else "") + f"{mm(P['dur'])} long, {len(SH)} pictures: {real} real, {stock} stock or old film. {len(snds)} sounds.", ""]
-    R += ["## Look at these spots", ""] + ([f"{n + 1}. **{mm(near(g['key'])['start'])}** (`{g['key']}`): {' '.join(g['why'])}" for n, g in enumerate(top)] or ["Nothing stood out."]) + ([f"\n{len(L) - len(top)} smaller doubts are in picks.json under \"flags\"."] if len(L) > len(top) else []) + ([""] + ["- " + v for v in voice] if voice else []) + (["", "- **Sound:** " + " ".join(snd["why"])] if snd else [])
-    R += ["", "## To change a picture", "", f"Write a line in `content/episodes/{ep.name}/swap.txt` and save it. GitHub builds the film again.", "", "- `open.2.1: 3` takes picture 3 from the choice sheets", "- `open.2.1: old wooden door` searches for something else", "", f"The choice sheets are on the branch `report-{ep.name}-choice`. The spots above are in spots.jpg." + ("" if look or not os.getenv("GEMINI_API_KEY") else " The second look at the finished film did not run: today's free limit was used up.")]
+    R += ["## The short check", "", "Open spots.jpg. Each row is one doubtful place: the picture that is in the film now, and the other choices with their numbers. Answer only with lines like these, and only for rows that need a change:", "", "- `KEY: 3` takes picture 3", "- `KEY: 0` leaves it out, the picture before it stays", "- `KEY: old wooden door` searches for something else", "", f"The lines go into `content/episodes/{ep.name}/swap.txt`. Saving that file builds the film again. Nothing else has to be read or looked at.", ""] + ([f"{n + 1}. **{mm(near(g['key'])['start'])}** (`{g['key']}`): {' '.join(g['why'])}" for n, g in enumerate(top)] or ["Nothing stood out."]) + ([f"\n{len(L) - len(top)} smaller doubts are in picks.json under \"flags\"."] if len(L) > len(top) else []) + ([""] + ["- " + v for v in voice] if voice else []) + (["", "- **Sound:** " + " ".join(snd["why"])] if snd else [])
+    R += recheck.told(K) + ([""] + ["The last look at the finished film did not run: today's free limit was used up."] if EYE and not look and os.getenv("GEMINI_API_KEY") else [])
     (O / "report.md").write_text("\n".join(R) + "\n"); print("\n".join(R))
 
 

@@ -5,6 +5,7 @@ on:
   push:
     branches: [main]
     paths: ["content/episodes/**/film.txt", "content/episodes/**/swap.txt", "ci/auto.txt"]
+  schedule: [{ cron: "25 8 * * *" }]  # films that wait for new free requests (ci/tomorrow.txt), right after the free limits start again
   workflow_dispatch:
     inputs:
       episode: { description: "Folder name of the film, for example 005-deepwater", required: true }
@@ -18,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
       - id: f
-        env: { EP: "${{ inputs.episode }}", WHAT: "${{ inputs.what }}", BEFORE: "${{ github.event.before }}" }
+        env: { EP: "${{ inputs.episode }}", CLOCK: "${{ github.event_name == 'schedule' }}", WHAT: "${{ inputs.what }}", BEFORE: "${{ github.event.before }}" }
         run: |
           python3 - <<'P'
           import json, os, re, subprocess
@@ -26,6 +27,10 @@ jobs:
           L = {}
           ok = lambda e: re.fullmatch(r"[A-Za-z0-9_-]+", e) and Path(f"content/episodes/{e}/film.txt").exists()
           if os.environ["EP"]: L[os.environ["EP"].strip()] = os.environ["WHAT"] or "film"
+          elif os.environ["CLOCK"] == "true":
+              for q in Path("ci/tomorrow.txt").read_text().splitlines():
+                  w = q.split()
+                  if len(w) > 1: L[w[0]] = "film"
           else:
               C = subprocess.run(["git", "diff", "--name-only", os.environ["BEFORE"], "HEAD"], capture_output=True, text=True).stdout.split()
               for f in C:
