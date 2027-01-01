@@ -6,6 +6,7 @@ crop | KEY | URL | PAGE | X0 Y0 X1 Y1 | credit | what it shows      a part of a 
 crop | KEY | URL | PAGE | image 2 | credit | what it shows          the second photo inside that page
   ("turn" after the numbers turns a sideways picture upright and softens an old photocopy; "pad" puts a drawing on a white 16:9 sheet, so that nothing is cut off)
 still | KEY | URL | SECOND | X0 Y0 X1 Y1 | credit | what it shows   one picture out of a free film, for cards and thumbnails
+see | KEY | 890-905, 1172-1190/2     the exact seconds of a film from media.json on a sheet (every second, or every 2), to find a start for [f: KEY@SECOND]
 keep | KEY | URL [URL2]     a free photo that media.json already has: this copy of it is saved in real/ (for sites that refuse too many downloads)
 film | KEY | URL | credit | title | licence     a free film for [f: KEY@SECOND], written into media.json
 Pages are counted from 1, as a PDF reader counts them."""
@@ -52,6 +53,17 @@ if __name__ == "__main__":
         a = [q.strip() for q in ln.split("|")]
         if len(a) < 3 or ln.startswith("#"): continue
         try:
+            if a[0] == "see":
+                from concurrent.futures import ThreadPoolExecutor
+                T = [round(float(x) + i * float(s or 1), 2) for x, y, s in re.findall(r"([\d.]+)-([\d.]+)(?:/([\d.]+))?", a[2]) for i in range(int((float(y) - float(x)) / float(s or 1)) + 1)]; u = M[a[1]]["url"]
+                def one(t):
+                    g = O / f"s-{a[1]}-{t}.jpg"; subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-y", "-ss", str(t), "-i", u, "-frames:v", "1", "-vf", "scale=300:-2", str(g)], timeout=600)
+                    im = Image.open(g).convert("RGB") if g.exists() else Image.new("RGB", (300, 170)); g.unlink(missing_ok=True); ImageDraw.Draw(im).rectangle([0, 0, 92, 24], fill="#000"); ImageDraw.Draw(im).text((4, 2), str(t), fill="#fd0", font=F); return im
+                with ThreadPoolExecutor(4) as ex: I = list(ex.map(one, T))
+                h = I[0].height
+                for p in range(0, len(I), 48):
+                    Z = Image.new("RGB", (8 * 304, 6 * (h + 4)), "#222"); [Z.paste(im, (i % 8 * 304, i // 8 * (h + 4))) for i, im in enumerate(I[p:p + 48])]; Z.crop((0, 0, 8 * 304, -(-len(I[p:p + 48]) // 8) * (h + 4))).save(O / f"see-{a[1]}-{p // 48 + 1}.jpg", quality=80)
+                print("seen", a[1], len(I), flush=True); continue
             if a[0] == "keep":
                 im = Image.open(io.BytesIO(patient(a[2].split()))).convert("RGB"); im.thumbnail((2560, 2560)); real = E / "real"; real.mkdir(exist_ok=True); im.save(real / f"{a[1]}.jpg", quality=90); q = f"{E.as_posix().lstrip('./')}/real/{a[1]}.jpg"; M[a[1]].update(local=q, url=f"https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/{q}"); new += 1; print("kept", a[1], im.size, flush=True); continue
             if a[0] == "film": M[a[1]] = dict(url=a[2], credit=a[3], title=a[4], licence=a[5], page="/".join(a[2].split("/")[:5]).replace("/download/", "/details/")); new += 1; continue
