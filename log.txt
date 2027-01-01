@@ -1,0 +1,4 @@
+[ WARN:0@0.213] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+second look 2 / 2
+CHOSEN: {'stock': 28, 'left out': 2} | second look on 2 of 30
+saved
