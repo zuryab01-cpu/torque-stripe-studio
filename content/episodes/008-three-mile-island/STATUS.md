@@ -1,4 +1,23 @@
-# Three Mile Island film: where it stands (December 28, 2026)
+# Three Mile Island film
+
+- **Paused by the owner on January 2, 2027, 3:00 AM in Pakistan.** Nobody checks pictures or builds this film again until the owner says so. Claude Duet is changing the studio so that Gemini checks the pictures on GitHub.
+
+## Done
+- Script, sources, voice (Vincent), sounds, report pages, thumbnails, titles, description, captions.
+- First full build (January 2, 1:18 AM, 38:26 long, OLD music: do not upload it). All 17 check sheets were looked at and about 115 pictures corrected.
+- 25 more pictures corrected through `swap.txt`, among them one with swastika armbands (`dunn.1.5`).
+- New music, only from the YouTube Audio Library (`content/music.json`).
+- The last build was started on January 2, 2:58 AM (commit 6360a19) with the new music and all corrections. The picture choice finished, and the film was still being built when this was written. It ends as a private draft under Releases.
+
+## Left
+1. Look at the newest report `report-008-three-mile-island-film`: `report.md`, `spots.jpg`, the check sheets. **Nobody has seen this film with the 115 + 25 new pictures yet.** Make sure `dunn.1.5` no longer shows swastikas.
+2. Check `log.txt`: "music: from the private draft", about -14 LUFS. Check that MUSIC in `youtube.txt` names only the YouTube Audio Library.
+3. The report of the first build names small jumps in the voice (parts that start at 4:41, 9:18, 13:48, 17:40, 21:13, 25:39, 29:34). Listen once. Not corrected.
+4. Upload as Private first, and wait for YouTube's check.
+
+---
+
+## Older notes (December, before the film was built)
 
 Read `CLAUDE.md` in the main folder first. Change this file when you finish a step.
 

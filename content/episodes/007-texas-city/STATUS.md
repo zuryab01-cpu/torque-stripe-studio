@@ -1,4 +1,23 @@
-# 007 Texas City: state of the film
+# 007 Texas City
+
+- **Paused by the owner on January 2, 2027, 3:00 AM in Pakistan.** Nobody checks pictures or builds this film again until the owner says so. Claude Duet is changing the studio so that Gemini checks the pictures on GitHub.
+
+## Done
+- Script, sources, voice (Vincent), sounds, thumbnails, titles, description, captions.
+- About 112 wrong pictures replaced, then 28 more through `swap.txt`. All 13 check sheets of the build of January 2, 2:35 AM were looked at. That build is 39:30 long and still has the OLD music: do not upload it.
+- New music, only from the YouTube Audio Library (`content/music.json`).
+- The last build was started on January 2, 2:58 AM (commit 6360a19) with the new music and all corrections. The picture choice finished, and the film was still being built when this was written. It ends as a private draft under Releases.
+
+## Left
+1. Look at the newest report `report-007-texas-city-film`: `report.md`, `spots.jpg`, the check sheets.
+2. The newest corrections were not looked at. Most important: `numbers.2.3` and `report.2.1` (new searches), and `hour.2.1` (should keep the picture before it).
+3. Check `log.txt`: "music: from the private draft", about -14 LUFS. Check that MUSIC in `youtube.txt` names only the YouTube Audio Library.
+4. The report names small jumps in the voice (in the parts that start at 0:00, 19:36 and 29:43). Listen once. Not corrected.
+5. Upload as Private first, and wait for YouTube's check.
+
+---
+
+## Older notes (December, before the film was built)
 
 **Now:** script, sources and picture plan are finished. Nothing is searched, recorded or built yet. It waits for its turn.
 
