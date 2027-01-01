@@ -25,3 +25,5 @@ minutes.5.1: 3
 refuse.4.1: 1
 paid.4.3: 5
 paid.4.5: 1
+hour.2.1: 0
+refuse.1.1: 5
