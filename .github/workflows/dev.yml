@@ -2,21 +2,109 @@ name: Autopilot dev
 on:
   push:
     branches: [autopilot-dev]
-    paths: ["ci/dev.sh"]
+    paths: ["ci/dev.txt"]
 permissions: { contents: write, actions: read }
+concurrency: { group: "dev-000-short", cancel-in-progress: false }
+env:
+  EPISODE: 000-short
+  SAVE_TO: autopilot-dev
+  GH_TOKEN: ${{ github.token }}
+defaults: { run: { shell: "bash -eo pipefail {0}" } }
 jobs:
-  dev:
+  turn:
+    name: Check the script, wait for a free search line
     runs-on: ubuntu-latest
-    timeout-minutes: 120
-    env:
-      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      GH_TOKEN: ${{ github.token }}
+    timeout-minutes: 350
+    outputs: { search: "${{ steps.n.outputs.search }}" }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+        with: { ref: autopilot-dev }
+      - name: Is the script finished and checked
+        if: true
+        run: mkdir -p out && python3 -m studio.auto gate "content/episodes/$EPISODE" 2>&1 | tee out/log.txt | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Say what is missing
+        if: failure()
+        run: bash ci/report.sh "$EPISODE-stopped"
+      - id: n
+        run: |
+          N=$(python3 -c "from studio import auto; import json, pathlib; e='content/episodes/$EPISODE'; m,S,A,Q=auto.wants(e); f=pathlib.Path(e,'sounds.json'); H=json.loads(f.read_text()) if f.exists() else {}; X={k['a'][0] for s in S for l in s['lines'] for k in l['marks'] if k['k']=='x'}-set(H.get('foley',{})); print(len(Q)+len(X)+(not H))")
+          echo "$N pictures and sounds to find"; echo "search=$([ "$N" -gt 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+      - name: Wait for the search line
+        if: steps.n.outputs.search == 'yes'
+        run: bash ci/lock.sh take
+  find:
+    name: Search
+    needs: turn
+    if: needs.turn.outputs.search == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: { fail-fast: false, matrix: { what: [real, old, stock, sounds] } }
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: autopilot-dev }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: mkdir -p out && bash -eo pipefail ci/dev.sh 2>&1 | tee out/log.txt
+      - if: matrix.what == 'old'
+        uses: actions/cache@v4
+        with: { path: .cache/oldfilms, key: "oldfilms-${{ github.run_id }}", restore-keys: "oldfilms-" }
+      - run: bash ci/auto-find.sh ${{ matrix.what }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "found-000-short-${{ matrix.what }}", path: found, retention-days: 1 }
+  choose:
+    name: Choose
+    needs: [turn, find]
+    if: always() && needs.turn.result == 'success' && needs.turn.outputs.search == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - run: echo "the searches are done"
+      - uses: actions/checkout@v4
+        with: { ref: autopilot-dev }
+      - name: Free the search line
+        if: always()
+        run: bash ci/lock.sh free
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "found-000-short-*", path: found }
+      - run: mkdir -p out && bash ci/auto-choose.sh 2>&1 | tee out/log.txt
       - if: always()
-        run: bash ci/report.sh autopilot-dev
+        run: bash ci/report.sh "$EPISODE-choice"
+  build:
+    name: Voice, film, last check, private draft
+    needs: [turn, choose]
+    if: always() && true && needs.turn.result == 'success' && (needs.choose.result == 'success' || needs.choose.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: autopilot-dev }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Voice
+        id: voice
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VOICE_API_KEY: ${{ secrets.VOICE_API_KEY }}
+          VOICE_API_URL: ${{ vars.VOICE_API_URL }}
+          VOICE_ID: ${{ vars.VOICE_ID }}
+        run: |
+          mkdir -p out; set +e; bash ci/auto-voice.sh 2>&1 | tee out/log.txt; c=${PIPESTATUS[0]}
+          [ "$c" = 75 ] && { echo "wait=yes" >> "$GITHUB_OUTPUT"; bash ci/tomorrow.sh wait 2>&1 | tee -a out/log.txt; exit "${PIPESTATUS[0]}"; }; exit "$c"
+      - name: Film
+        id: film
+        if: steps.voice.outputs.wait != 'yes'
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", AUTO: "1" }
+        run: |
+          set +e; bash ci/make.sh 2>&1 | tee -a out/log.txt; c=${PIPESTATUS[0]}
+          [ "$c" = 75 ] && { bash ci/tomorrow.sh wait 2>&1 | tee -a out/log.txt; exit "${PIPESTATUS[0]}"; }
+          [ "$c" = 0 ] && bash ci/tomorrow.sh done; exit "$c"
+      - name: Report
+        if: always()
+        run: |
+          [ -f out/report.md ] && cat out/report.md >> "$GITHUB_STEP_SUMMARY" || { echo "## The film is not finished yet"; grep -h "STOPPED\|WAITING\|Error\|SystemExit" out/log.txt | tail -5; } >> "$GITHUB_STEP_SUMMARY"
+          bash ci/report.sh "$EPISODE-film"

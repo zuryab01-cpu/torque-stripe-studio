@@ -1,0 +1,31 @@
+{
+"letter": {
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/letter.jpg",
+"local": "content/episodes/008-three-mile-island/real/letter.jpg",
+"credit": "President's Commission, staff report, 1979",
+"title": "The letter of Edward Frederick, May 3, 1978",
+"page": "https://tmi.dickinson.edu/wp-content/uploads/2017/09/191.pdf#page=228",
+"licence": "Printed in a US government report"
+},
+"ctrl2": {
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Control_room_Number_2._Nuclear_Regulatory_Commission_inspector_looking_at_meters._-_NARA_-_540034.tif/lossy-page1-1920px-Control_room_Number_2._Nuclear_Regulatory_Commission_inspector_looking_at_meters._-_NARA_-_540034.tif.jpg",
+"credit": "National Archives photo, April 1979",
+"title": "Control room Number 2. Nuclear Regulatory Commission inspector looking at meters. - NARA - 540034",
+"page": "https://commons.wikimedia.org/wiki/File:Control_room_Number_2._Nuclear_Regulatory_Commission_inspector_looking_at_meters._-_NARA_-_540034.tif",
+"licence": "Public domain"
+},
+"tmi11": {
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Three_Mile_Island_1979-04-11.jpg/1920px-Three_Mile_Island_1979-04-11.jpg",
+"credit": "U.S. government photo, April 11, 1979",
+"title": "Three Mile Island 1979-04-11",
+"page": "https://commons.wikimedia.org/wiki/File:Three_Mile_Island_1979-04-11.jpg",
+"licence": "Public domain"
+},
+"aerial": {
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Aerial_of_Three_Mile_Island_-_NARA_-_540012.tif/lossy-page1-1920px-Aerial_of_Three_Mile_Island_-_NARA_-_540012.tif.jpg",
+"credit": "National Archives photo, April 1979",
+"title": "Aerial of Three Mile Island - NARA - 540012",
+"page": "https://commons.wikimedia.org/wiki/File:Aerial_of_Three_Mile_Island_-_NARA_-_540012.tif",
+"licence": "Public domain"
+}
+}

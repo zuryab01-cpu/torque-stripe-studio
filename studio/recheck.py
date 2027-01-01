@@ -10,7 +10,7 @@ from . import auto, story
 from .config import CACHE, ROOT
 GOOD, POOR = 6, 3  # 6 and more stays, 3 and less goes, what lies between is doubtful
 NEVER = {"hate", "tv", "modern", "person", "jump", "screen", "dark"}  # these go even when the subject is right
-MOST = int(os.getenv("GEMINI_MOST") or 190)  # requests in one run; the free day has about 500
+MOST = int(os.getenv("GEMINI_MOST") or 280)  # requests in one run; the free day has about 500
 TIRED = 75  # the exit code for "today's free requests are used up, go on tomorrow"
 
 ASK = """You are the strict picture editor of a documentary about: {topic}. You get {n} numbered pictures. A wide strip shows three moments of ONE clip: its start, its middle and its end. A single picture is a photo.
@@ -18,7 +18,7 @@ For every picture first say what is really there. Only then compare it with the 
 SAID is what the narrator says while this picture is on the screen. BEFORE and AFTER only help you to understand. WANTED is what the editor asked for. TIME is when this part of the story happens, when it is known. NAMED is a real person in these words. CAPTION is what the archive says about a real picture, and it is true.
 "match", 0 to 10: 9 or 10 shows exactly the thing, 7 or 8 clearly belongs to it, 5 or 6 only has the right mood, 3 or 4 makes a viewer wonder why he sees this, 0 to 2 shows something else or the opposite. A symbol that every viewer understands at once is 7. Be honest: a different machine, building, job, place or number of people than the words say is 4 or less.
 "problems", a list with any of these words, or empty:
-"modern": something that did not exist or did not look like that in TIME: cars, clothes, phones, flat screens, computers, an e-cigarette, a face mask. Only when you can name the thing.
+"modern": something that did not exist or did not look like that in TIME: cars, clothes, phones, flat screens, computers, an e-cigarette, a face mask. Only when you can name the thing, and then write its name into "modern_thing". A real old film is never modern.
 "hate": a swastika, Nazi or other hate symbols, or people in Nazi uniform
 "tv": a TV station's logo, a news ticker, a news presenter, a reporter with a microphone, a burned-in subtitle or caption of a broadcaster
 "person": the clear face of an unknown person who looks as if he were the one in NAMED, and CAPTION does not prove it
@@ -27,8 +27,11 @@ SAID is what the narrator says while this picture is on the screen. BEFORE and A
 "happy": a cheerful advertising mood in a serious moment
 "dark": so dark or blurred that a viewer cannot tell what it is
 "better": three or four plain English words for a stock video search that would show SAID better. Things a camera can see, no names, no years.
-Answer in JSON: {{"pictures": [{{"n": 1, "sees": "at most ten words", "match": 0, "problems": [], "better": "words"}}]}}. One entry for each picture, {n} in all.
+Answer in JSON: {{"pictures": [{{"n": 1, "sees": "at most ten words", "match": 0, "problems": [], "modern_thing": "", "better": "words"}}]}}. One entry for each picture, {n} in all.
 """
+
+
+NEW = r"smart.?phone|cell.?phone|mobile phone|touch.?screen|flat.?screen|flat.?panel|\blcd\b|\bled\b|laptop|tablet|notebook computer|computer monitor|wireless|drone|e-?cig|vap(e|ing)|face mask|surgical mask|digital (display|screen|camera)|\bcnc\b|modern (car|suv|truck|vehicle|traffic|city|skyline|office|control|kitchen)|\bsuv\b|ear ?buds|selfie|solar panel|wind turbine|electric car"  # what a 1970s scene can never hold
 
 
 class Tired(Exception): pass
@@ -74,7 +77,8 @@ def frames(src, a, n):
 def cuts(src, a, b, F=None):
     """The seconds between a and b where the scene changes."""
     import cv2, numpy as np; F = frames(src, a, b - a) if F is None else F; g = [cv2.resize(cv2.cvtColor(f, cv2.COLOR_RGB2GRAY), (48, 27), interpolation=cv2.INTER_AREA).astype(int) for f in F]
-    return [round(max(0, a) + (k + 1) / 5, 2) for k, (x, y) in enumerate(zip(g, g[1:])) if np.abs(x - y).mean() > 24]
+    same = lambda x, y: np.corrcoef(*(cv2.GaussianBlur(np.histogram(z, 32, (0, 256))[0].astype(np.float32).reshape(1, -1), (5, 1), 0).ravel() for z in (x, y)))[0, 1]  # turning pages or a hand in front of the lens is no cut: the light stays the same
+    return [round(max(0, a) + (k + 1) / 5, 2) for k, (x, y) in enumerate(zip(g, g[1:])) if np.abs(x - y).mean() > 24 and np.abs(g[max(0, k - 1)] - g[min(len(g) - 1, k + 2)]).mean() > 24 and same(x, y) < .8]
 
 
 def strip(c, sec, M):
@@ -108,10 +112,14 @@ def look(topic, L, M, kind="look", per=8):
         try: A = gemini.ask(ASK.format(topic=topic, n=len(B)), parts, kind=kind, temperature=0); count[0] += 1
         except SystemExit as e: raise Tired(str(e)[:200])
         for a in (A.get("pictures", []) if isinstance(A, dict) else A if isinstance(A, list) else []):
-            try: q = B[int(a["n"]) - 1][0]; q.update(match=float(a.get("match", 5)), problems=[z for z in (a.get("problems") or []) if isinstance(z, str)], sees=str(a.get("sees", ""))[:90], better=str(a.get("better", ""))[:60])
+            try: q = B[int(a["n"]) - 1][0]; q.update(match=float(a.get("match", 5)), problems=[z for z in (a.get("problems") or []) if z in NEVER | {"happy"}], sees=str(a.get("sees", ""))[:90], better=str(a.get("better", ""))[:60])
             except (KeyError, ValueError, TypeError, IndexError): continue
             if q["c"].get("_jump") and "jump" not in q["problems"]: q["problems"].append("jump")  # measured, not guessed
             elif "jump" in q["problems"] and q["c"]["id"][:3] != "ph:" and not q["c"].get("_jump"): q["problems"].remove("jump")
+            real = q["c"]["id"][:3] in ("ph:", "fm:"); old = q["c"]["id"][:3] == "ia:"
+            if "modern" in q["problems"] and (old or not (q["time"] and int(q["time"]) < 1996) or not re.search(NEW, f"{a.get('modern_thing')} {q['sees']}", re.I)):
+                q["problems"].remove("modern"); q["match"] = q["match"] if old or real or not q["time"] or int(q["time"]) > 1995 else min(q["match"], 5)  # nothing was named that surely did not exist then
+            if "screen" in q["problems"] and real: q["problems"].remove("screen")  # the drawings in an official film belong to the story
             if "person" in q["problems"] and (not q["names"] or any(auto.shows(n, q["cap"]) for n in q["names"])): q["problems"].remove("person")
         print(f"looked at {min(i + per, len(L))} of {len(L)}", flush=True); time.sleep(4)
 
@@ -245,7 +253,7 @@ def film(ep, O):
             else: cand = fresh(q, used, q["tried"]); C.setdefault(q["key"], []).extend({k: v for k, v in c.items() if k != "about"} for c in cand)
             got = 0
             for c in cand:
-                if got >= (4 if n == 0 else 5) or not ready(c, q["sec"]): continue
+                if got >= (3 if n == 0 else 4) or not ready(c, q["sec"]): continue
                 got += 1; q["tried"].add(tag(c)); todo.append(dict({k: v for k, v in q.items() if k not in ("match", "problems", "sees", "better", "best", "c", "tried", "_im")}, id=f"{q['key']}#{n}{got}", c=c, cap=caption(c, M), of=q))
         print(f"[recheck] {step}: {len(todo)} for {len(open_)} places", flush=True)
         try: look(topic, todo, M)
@@ -265,8 +273,8 @@ def film(ep, O):
             b["c"].pop("_same", None); place(b, P, M, i); t = tag(b["c"]); used[t] = used.get(t, 0) + 1; last[t] = q["n"]; say["swapped" if was else "filled"] += 1; empty.discard(k); SEEN[sign(k, b["c"], q["say"])] = [b["match"], b["sees"]]
             if not fine(b): D[k] = dict(why=why(b), how=2)
         elif was:
-            ugly = NEVER & set(q["problems"]) or "missing" in q["problems"]; prev = [z for z in L if z["n"] < q["n"] and z["key"] not in empty][-2:]; long = sum(z["sec"] for z in prev[-1:]) + q["sec"] > 9 or not prev
-            if bad(q) and (ugly or not long) and prev: P["auto"][k] = dict(h=P["auto"][k]["h"], k="gone", a=[]); P["shots"].pop(k, None); empty.add(k); say["left_out"] += 1; SEEN["gone:" + k] = [0, ""]; D[k] = dict(why=f"Nothing fitted here, so the picture before it stays ({why(q)})", how=2 if not long else 3) if long else D.pop(k, None) or D.get(k) or dict(why="Nothing fitted, so the picture before it stays.", how=1)
+            ugly = NEVER & set(q["problems"]) or "missing" in q["problems"] or q["match"] <= 2; prev = [z for z in L if z["n"] < q["n"] and z["key"] not in empty][-2:]; long = sum(z["sec"] for z in prev[-1:]) + q["sec"] > 9 or not prev
+            if bad(q) and ugly and prev: P["auto"][k] = dict(h=P["auto"][k]["h"], k="gone", a=[]); P["shots"].pop(k, None); empty.add(k); say["left_out"] += 1; SEEN["gone:" + k] = [0, ""]; D[k] = dict(why=f"Nothing fitted here, so the picture before it stays ({why(q)})", how=2 if not long else 3) if long else D.pop(k, None) or D.get(k) or dict(why="Nothing fitted, so the picture before it stays.", how=1)
             else: D[k] = dict(why=why(q), how=3 if bad(q) else 2); SEEN[q["sig"]] = [q["match"], q["sees"]]
         else: SEEN["gone:" + k] = [0, ""]
     for k in [k for k, v in D.items() if v is None]: D.pop(k)
