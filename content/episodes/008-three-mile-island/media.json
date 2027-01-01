@@ -154,11 +154,12 @@
 "licence": "Public domain"
 },
 "stello": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/NRC_Stello_at_TMI-2_Press_Conference_%288618745533%29.jpg",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/stello.jpg",
 "credit": "NRC photo, CC BY 2.0, 1979",
 "title": "NRC Stello at TMI-2 Press Conference (8618745533)",
 "page": "https://commons.wikimedia.org/wiki/File:NRC_Stello_at_TMI-2_Press_Conference_(8618745533).jpg",
-"licence": "CC BY 2.0"
+"licence": "CC BY 2.0",
+"local": "content/episodes/008-three-mile-island/real/stello.jpg"
 },
 "nrctrailer": {
 "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/NRC_staff_at_TMI-2_Site_Trailer_%288618745799%29.jpg/1920px-NRC_staff_at_TMI-2_Site_Trailer_%288618745799%29.jpg",
@@ -189,18 +190,20 @@
 "licence": "CC BY 2.0"
 },
 "carter1": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/President_Carter_in_the_TMI-2_Control_Room.jpg",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/carter1.jpg",
 "credit": "NRC photo, April 1, 1979",
 "title": "President Carter in the TMI-2 Control Room",
 "page": "https://commons.wikimedia.org/wiki/File:President_Carter_in_the_TMI-2_Control_Room.jpg",
-"licence": "Public domain"
+"licence": "Public domain",
+"local": "content/episodes/008-three-mile-island/real/carter1.jpg"
 },
 "ctrlroom": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/5/58/TMI-2_control_room.png",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/ctrlroom.jpg",
 "credit": "U.S. Department of Energy photo, 1979",
 "title": "TMI-2 control room",
 "page": "https://commons.wikimedia.org/wiki/File:TMI-2_control_room.png",
-"licence": "Public domain"
+"licence": "Public domain",
+"local": "content/episodes/008-three-mile-island/real/ctrlroom.jpg"
 },
 "coreend": {
 "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Graphic_TMI-2_Core_End-State_Configuration.jpg/1920px-Graphic_TMI-2_Core_End-State_Configuration.jpg",
@@ -231,11 +234,12 @@
 "licence": "CC0"
 },
 "bwvessel": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/PCPOST_BabcockWilcox_Vessel.png",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/bwvessel.jpg",
 "credit": "Penn Central photo",
 "title": "PCPOST BabcockWilcox Vessel",
 "page": "https://commons.wikimedia.org/wiki/File:PCPOST_BabcockWilcox_Vessel.png",
-"licence": "Public domain"
+"licence": "Public domain",
+"local": "content/episodes/008-three-mile-island/real/bwvessel.jpg"
 },
 "sim": {
 "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Presentation_at_Three_Mile_Island_Nuclear_Plant_Simulator_%2828751374767%29.jpg/1920px-Presentation_at_Three_Mile_Island_Nuclear_Plant_Simulator_%2828751374767%29.jpg",
@@ -245,11 +249,12 @@
 "licence": "CC BY 2.0"
 },
 "crane": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Crane-clean-energy-center.jpg",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/crane.jpg",
 "credit": "NRC image",
 "title": "Crane-clean-energy-center",
 "page": "https://commons.wikimedia.org/wiki/File:Crane-clean-energy-center.jpg",
-"licence": "Public domain"
+"licence": "Public domain",
+"local": "content/episodes/008-three-mile-island/real/crane.jpg"
 },
 "tmi11": {
 "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Three_Mile_Island_1979-04-11.jpg/1920px-Three_Mile_Island_1979-04-11.jpg",
@@ -273,11 +278,12 @@
 "licence": "CC0"
 },
 "carterp": {
-"url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/President_Carter_in_the_TMI-2_Control_Room.jpg",
+"url": "https://raw.githubusercontent.com/zuryab01-cpu/torque-stripe-studio/main/content/episodes/008-three-mile-island/real/carterp.jpg",
 "credit": "NRC photo, April 1, 1979",
 "title": "President Carter in the TMI-2 Control Room (the panel behind him)",
 "page": "https://commons.wikimedia.org/wiki/File:President_Carter_in_the_TMI-2_Control_Room.jpg",
-"licence": "Public domain"
+"licence": "Public domain",
+"local": "content/episodes/008-three-mile-island/real/carterp.jpg"
 },
 "np": {
 "url": "https://archive.org/download/the-new-power/the-new-power-edit.ia.mp4",
