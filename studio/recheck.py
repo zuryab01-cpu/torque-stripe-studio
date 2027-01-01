@@ -40,12 +40,12 @@ count = [0]
 # ---------- looking
 def grab(c, M):
     """The file of a candidate on this machine. Stock clips in their small size, real pictures as they are."""
-    from . import scout, film, real; i = c["id"]
+    from . import scout, film as cut, real; i = c["id"]
     if i[:3] in ("ph:", "fm:"):
         m = dict(M.get(c["key"]) or c, id=c["key"])
         if not m.get("url") and c.get("nasa"): from . import nasa; m["url"] = c["url"] = nasa.asset(c["nasa"], ("~large.jpg", "~orig.jpg", "~medium.jpg")) or ""
         return Path(real.fetch(m, None)) if m.get("url") or m.get("local") else None
-    if i.startswith("ia:"): return Path(film.get(c["url"], CACHE / "stock" / (re.sub(r"\W", "_", i) + ".mp4"), c.get("alt")))
+    if i.startswith("ia:"): return Path(cut.get(c["url"], CACHE / "stock" / (re.sub(r"\W", "_", i) + ".mp4"), c.get("alt")))
     p = scout.T / (re.sub(r"\W", "_", i) + ".mp4")
     if not p.exists():
         r = scout.get(c.get("small") or c["url"])
@@ -87,7 +87,7 @@ def strip(c, sec, M):
 
 def look(topic, L, M, kind="look", per=8):
     """L: [{id, c, sec, say, ...}]. Fills in "match", "problems", "sees" and "better". Raises Tired when the free day is used up."""
-    import io; from . import gemini; from concurrent.futures import ThreadPoolExecutor
+    import io; from . import gemini, scout, film as _f, real as _r; from concurrent.futures import ThreadPoolExecutor  # loaded here once, before the threads start
     for i in range(0, len(L), per):
         with ThreadPoolExecutor(4) as ex: ims = list(ex.map(lambda q: strip(q["c"], q["sec"], M), L[i:i + per]))
         B = []
@@ -149,6 +149,133 @@ def caption(c, M):
     m = {**c, **M.get(c.get("key"), {})}; return " ".join(str(m.get(z) or "") for z in ("title", "about", "credit")).strip()
 
 
+# ---------- putting better ones in their place
+def moved(q, M):
+    """A clip that jumps to another scene: the nearest stretch of the same film without a cut."""
+    c = q["c"]; p = Path(c.get("_p") or "-")
+    if c["id"][:3] not in ("fm:", "ia:") or not p.exists(): return None
+    a, n = window(c, q["sec"]); lo = max(0, a - 7); K = [lo] + cuts(p, lo, a + n + 9) + [a + n + 9]; best = None
+    for x, y in zip(K, K[1:]):
+        if y - x < n + .5: continue
+        t = min(max(a, x + .25), y - n - .25)
+        if best is None or abs(t - a) < abs(best - a): best = t
+    return None if best is None or abs(best - a) < .1 else {**{k: v for k, v in c.items() if k[0] != "_"}, "t": round(best, 2), "_same": True}
+
+
+def others(q, C, used, last):
+    """The other choices for this place, the ones the chooser liked first."""
+    out = []
+    for c in sorted((c for c in C.get(q["key"], []) if isinstance(c, dict) and c.get("id")), key=lambda c: (c.get("fit", 99), -float(c.get("score", 0)))):
+        t = tag(c)
+        if t in q.get("tried", ()) or used.get(t, 0) >= 2 or abs(q["n"] - last.get(t, -999)) < 25: continue
+        if q["name"] and c["id"][:3] == "ph:" and not auto.shows(q["name"], caption(c, {})): continue
+        out.append(dict(c))
+    return out
+
+
+def fresh(q, used, tried):
+    """A small new search with better words: Pixabay, and for a real picture Wikimedia Commons too. It needs no search line."""
+    from . import scout; out = []; W = [z for z in dict.fromkeys([q.get("better", "")] + ([] if q.get("only") else list(q["a"][::-1]))) if z and len(z.split()) < 9][:2]
+    if q["kind"] == "r" and q["a"]: out += [dict(id="ph:" + m["key"], w="real", score=0, **{k: m.get(k, "") for k in ("key", "url", "credit", "title", "about", "page", "licence", "maker")}) for m in auto.enough(lambda z: auto.commons(z, n=4), q["a"][0], 2, 2)[:2]]
+    for w in W: out += [dict(c, w="stock", score=0) for c in scout.pixabay(w)[:4 if len(W) > 1 else 6]]
+    return [c for c in {c["id"]: c for c in out}.values() if tag(c) not in tried and used.get(tag(c), 0) < 2][:6]
+
+
+def tag(c): return f"{c['id']}@{int(float(c.get('t') or 0) // 4)}" if c["id"][:2] in ("ia", "fm") else c["id"]
+
+
+def ready(c, sec):
+    """Can it be used at all: long enough, bright enough, no cut."""
+    if c["id"][:3] == "ph:": return bool(c.get("url") or c.get("nasa"))
+    if c["id"][:3] in ("fm:", "ia:"): return True  # looked at when the strip is made
+    try:
+        if "t" not in c or "dur" not in c:
+            from . import scout; p = grab(c, {}); d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout or 0); c["dur"] = round(d, 1); c.setdefault("t", round(d / 2, 2))
+        return auto.steady(c, sec + .6)
+    except Exception as e: print("not usable", c["id"], str(e)[:60]); return False
+
+
+def place(q, P, M, n):
+    """Writes the winner into picks.json and media.json, in the same form as auto.choose."""
+    c = q["c"]; A = P["auto"][q["key"]]; h = A["h"]; t = tag(c)
+    if c["id"][:3] in ("ph:", "fm:"): M.setdefault(c["key"], {k: c[k] for k in ("url", "credit", "title", "page", "licence", "maker") if c.get(k)})
+    if c["id"][:3] == "ph:":
+        big = None
+        if q.get("_im") is not None: f = ROOT / "work" / "face.jpg"; f.parent.mkdir(exist_ok=True); q["_im"].save(f); big = max((z for z in auto.faces(f) if z[2] > .1), key=lambda z: z[2], default=None)
+        P["auto"][q["key"]] = dict(h=h, k="p", a=[c["key"], "in" if big else ("left", "arc", "right", "up", "in")[n % 5], f"{big[0]:.2f} {max(.2, min(.7, .25 + .34 * big[1])):.2f}" if big else ".5 .45"], tag=t)
+    elif c["id"][:3] == "fm:": P["auto"][q["key"]] = dict(h=h, k="f", a=[f"{c['key']}@{float(c['t']):g}", ".5"], tag=t)
+    else: P["auto"][q["key"]] = dict(h=h, k="old" if q["kind"] == "old" else "s", a=q["a"], tag=t); P["shots"][q["key"]] = [{**{k: c[k] for k in ("id", "title", "page", "small", "url", "maker", "license", "score", "t") if k in c}, "dur": c.get("dur") or c.get("len"), "ok": True}]
+
+
+def choices(ep, O):
+    """All numbered choices of this film: from the last choice sheets or from the last finished film, whichever is newer."""
+    f = O / "choices.json"; return json.loads(f.read_text()) if f.exists() else {}
+
+
+def film(ep, O):
+    ep, O = Path(ep), Path(O); O.mkdir(parents=True, exist_ok=True); plan = json.loads((ROOT / "work" / ep.name / "plan.json").read_text()); meta, P, M, L, gone = items(ep, plan); topic = meta.get("topic") or meta.get("title", ""); C = choices(ep, O); SEEN = P.setdefault("seen", {}); used, last = {}, {}; waits = False
+    for q in L: q["sig"] = sign(q["key"], q["c"], q["say"]); t = tag(q["c"]); used[t] = used.get(t, 0) + 1; last[t] = q["n"]
+    X = story.swaps(ep); new = [q for q in L if q["sig"] not in SEEN and q["key"] not in X]; gone = [q for q in gone if q["key"] not in X and "gone:" + q["key"] not in SEEN]; say = dict(seen=len(new), good=0, swapped=0, filled=0, left_out=0, doubtful=0)
+    print(f"[recheck] {len(L)} pictures, {len(new)} to look at, {len(gone)} empty places", flush=True)
+    try: look(topic, new, M)
+    except Tired as e: print("[recheck] stopped:", e, flush=True); waits = "limit for one run" not in str(e)
+    done = [q for q in new if "match" in q]; say["unseen"] = len(new) - len(done)
+    if waits and len(new) - len(done) > max(8, .1 * len(L)):  # keep what was seen, go on tomorrow
+        for q in done: q["sig"] in SEEN or (bad(q) or not fine(q)) or SEEN.__setitem__(q["sig"], [q["match"], q["sees"]])
+        dump(ep, P, M); print("[recheck] today's free requests are used up. The film goes on tomorrow by itself."); return TIRED
+    D = P["doubts"] = {k: v for k, v in P.get("doubts", {}).items() if k in {q["key"] for q in L} and k not in {q["key"] for q in done} and k not in X}; P["flags"] = [f for f in P.get("flags", []) if f["key"] not in {q["key"] for q in done} or f["key"] == "sound" or "easy to recognise" in f["why"]]
+    for q in done:
+        if fine(q): SEEN[q["sig"]] = [q["match"], q["sees"]]; say["good"] += 1
+    weak = [q for q in done if not fine(q)]
+    for q in [q for q in weak if q.get("sub")]:  # the second angle of a long picture: just leave it away
+        weak.remove(q); F = P["shots"].get(q["key"], []); keep = [c for c in F if c["id"] != q["c"]["id"]]
+        if keep and not q["hand"]: P["shots"][q["key"]] = keep
+    for q in [q for q in weak if q["hand"]]: weak.remove(q); SEEN[q["sig"]] = [q["match"], q["sees"]]; D[q["key"]] = dict(why=why(q), how=3 if bad(q) else 2, hand=True)
+    for q in weak + gone: q["tried"] = {tag(q["c"])} if "c" in q else set(); q["best"] = q if "match" in q else None
+    for n, step in enumerate(("the other choices", "a new search")):
+        todo = []
+        open_ = [q for q in weak + gone if not (q["best"] and fine(q["best"]))]
+        for q in sorted(open_, key=lambda q: (q["best"] or {"match": 0})["match"]):
+            if n == 0: m = moved(q, M) if "c" in q and "jump" in q.get("problems", []) else None; cand = ([m] if m else []) + others(q, C, used, last)
+            else: cand = fresh(q, used, q["tried"]); C.setdefault(q["key"], []).extend({k: v for k, v in c.items() if k != "about"} for c in cand)
+            got = 0
+            for c in cand:
+                if got >= (4 if n == 0 else 5) or not ready(c, q["sec"]): continue
+                got += 1; q["tried"].add(tag(c)); todo.append(dict({k: v for k, v in q.items() if k not in ("match", "problems", "sees", "better", "best", "c", "tried", "_im")}, id=f"{q['key']}#{n}{got}", c=c, cap=caption(c, M), of=q))
+        print(f"[recheck] {step}: {len(todo)} for {len(open_)} places", flush=True)
+        try: look(topic, todo, M)
+        except Tired as e: print("[recheck] no more looks today:", e, flush=True)
+        for z in todo:
+            q = z["of"]
+            if "match" not in z: continue
+            if not q.get("better"): q["better"] = z.get("better", "")
+            if bad(z): continue
+            if q["best"] is None or bad(q["best"]) and z["match"] >= 4 or z["match"] > q["best"]["match"] + (0 if fine(z) else 1): q["best"] = z
+    stay = 0; empty = {g["key"] for g in gone} | {k for k, v in P["auto"].items() if v["k"] == "gone"}; order = {q["key"]: i for i, q in enumerate(sorted(L + gone, key=lambda q: q["n"]))}
+    for i, q in enumerate(sorted(weak + gone, key=lambda q: q["n"])):
+        b = q["best"]; k = q["key"]; was = "c" in q
+        if b is not None and b is not q and used.get(tag(b["c"]), 0) < 2 and q["n"] - last.get(tag(b["c"]), -999) >= 25 or b is not None and b is not q and b["c"].get("_same"):
+            b["c"].pop("_same", None); place(b, P, M, i); t = tag(b["c"]); used[t] = used.get(t, 0) + 1; last[t] = q["n"]; say["swapped" if was else "filled"] += 1; empty.discard(k); SEEN[sign(k, b["c"], q["say"])] = [b["match"], b["sees"]]
+            if not fine(b): D[k] = dict(why=why(b), how=2)
+        elif was:
+            ugly = NEVER & set(q["problems"]) or "missing" in q["problems"]; prev = [z for z in L if z["n"] < q["n"] and z["key"] not in empty][-2:]; long = sum(z["sec"] for z in prev[-1:]) + q["sec"] > 9 or not prev
+            if bad(q) and (ugly or not long) and prev: P["auto"][k] = dict(h=P["auto"][k]["h"], k="gone", a=[]); P["shots"].pop(k, None); empty.add(k); say["left_out"] += 1; SEEN["gone:" + k] = [0, ""]; D[k] = dict(why=f"Nothing fitted here, so the picture before it stays ({why(q)})", how=2 if not long else 3) if long else D.pop(k, None) or D.get(k) or dict(why="Nothing fitted, so the picture before it stays.", how=1)
+            else: D[k] = dict(why=why(q), how=3 if bad(q) else 2); SEEN[q["sig"]] = [q["match"], q["sees"]]
+        else: SEEN["gone:" + k] = [0, ""]
+    for k in [k for k, v in D.items() if v is None]: D.pop(k)
+    live = {q["sig"] for q in L}; say["doubtful"] = sum(v["how"] > 1 for v in D.values()); say["requests"] = count[0]; P["recheck"] = {**say, "swaps_all": P.get("recheck", {}).get("swaps_all", 0) + say["swapped"], "filled_all": P.get("recheck", {}).get("filled_all", 0) + say["filled"]}
+    (O / "choices.json").write_text(json.dumps({k: [{a: b for a, b in c.items() if a[0] != "_"} for c in L] for k, L in C.items()})); dump(ep, P, M)
+    (O / "recheck.json").write_text(json.dumps([dict(key=q["key"], say=q["say"], was=(q["c"]["id"] if "c" in q else ""), sees=q.get("sees", ""), match=q.get("match"), problems=q.get("problems"), now=(q["best"]["c"]["id"] if q["best"] and q["best"] is not q else ""), now_sees=(q["best"]["sees"] if q["best"] and q["best"] is not q else ""), now_match=(q["best"]["match"] if q["best"] and q["best"] is not q else "")) for q in weak + gone], indent=0))
+    print("[recheck] done:", say, flush=True)
+
+
+def why(q): return f"It shows: {q['sees']}" + (f". Problem: {', '.join(z for z in q['problems'] if z in NEVER | {'happy', 'missing'})}" if set(q["problems"]) & (NEVER | {"happy", "missing"}) else "") + "."
+
+
+def dump(ep, P, M):
+    for f, o in (("picks.json", P), ("media.json", M)): (ep / f).write_text(json.dumps(o, indent=0, ensure_ascii=False) + "\n")
+
+
 def test(ep, O, *keys):
     ep, O = Path(ep), Path(O); O.mkdir(parents=True, exist_ok=True); meta, P, M, L, gone = items(ep); L = [q for q in L if not keys or q["key"] in keys]; print(len(L), "pictures to look at")
     try: look(meta.get("topic", ""), L, M)
@@ -157,4 +284,4 @@ def test(ep, O, *keys):
 
 
 if __name__ == "__main__":
-    c = sys.argv[1]; r = {"film": globals().get("film"), "test": test}[c](*sys.argv[2:]); sys.exit(r or 0)
+    c = sys.argv[1]; r = {"film": film, "test": test}[c](*sys.argv[2:]); sys.exit(r or 0)

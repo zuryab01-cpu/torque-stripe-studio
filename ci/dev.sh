@@ -1,6 +1,6 @@
 # measures the second check: pictures that were corrected by eye, mixed with pictures that were kept
 sudo apt-get update -qq >/dev/null 2>&1; sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null 2>&1
-pip install -q numpy requests pillow opencv-contrib-python-headless google-genai
+pip install -q -r requirements.txt
 cat > /tmp/keys.py <<'P'
 import sys, json, random; sys.path.insert(0, "."); from studio import story; from pathlib import Path
 a, b = Path(sys.argv[1]), Path(sys.argv[2]); R = {q["key"]: q for q in story.shots(story.read(a / "film.txt", raw=True)[1])}; R2 = {q["key"]: q for q in story.shots(story.read(b / "film.txt", raw=True)[1])}; A = json.loads((a / "picks.json").read_text())["auto"]; random.seed(4)
