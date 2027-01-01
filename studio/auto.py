@@ -243,6 +243,7 @@ def board(rows, path, n=6):
 
 JUDGE = """You choose pictures for a documentary about: {topic}. Each row of the sheet belongs to one sentence. SAID is what the narrator says while the picture is on screen. WANTED is what the picture should show. The numbered pictures are the choices.
 For every row decide which pictures really SHOW what is wanted or what is said, so that a viewer sees the same thing he hears. Be strict: a wrong object, a wrong place, a wrong century, a cartoon, a presenter, a logo, big text, or a happy advertising mood does not fit.
+Never choose, even when nothing else is there: swastikas, Nazi or other hate symbols; a green screen; social media signs; a virus or a pandemic face mask; a smartphone, a laptop or a flat screen when the story happens before 2007; the clear face of an actor when SAID speaks of one real person.
 Captions of the real pictures, by row and number:
 {caps}
 Answer in JSON: {{"rows": [{{"row": 1, "fits": [best number first, then others that also fit], "sure": 0 to 10, "sees": "what the best one shows, in five words"}}]}}. "fits" is an empty list when no picture fits. One entry for each row, {n} in all."""
