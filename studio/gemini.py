@@ -20,7 +20,7 @@ def client():
 
 def ask(prompt, images=(), kind="write", temperature=.6, tries=4):
     from google.genai import types
-    parts = [prompt] + [types.Part.from_bytes(data=b, mime_type="image/jpeg") for b in images]; last = None
+    parts = [prompt] + [b if isinstance(b, str) else types.Part.from_bytes(data=b, mime_type="image/jpeg") for b in images]; last = None  # words and pictures may take turns
     for m in [m for m in MODELS[kind] if m not in _dead]:
         for a in range(tries):
             try:

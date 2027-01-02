@@ -2,6 +2,7 @@
 
 engine "gemini": an acted voice with real emotion, free with the same Gemini key (10 requests a day; a film needs 5 to 8). Each part of the film gets its own direction.
 engine "kokoro": calm narrator voice, no key, no limits.
+"voice: Gemini" at the top of film.txt: the acted voice, recorded on GitHub by itself. When the free takes of a day are used up, the film goes on the next day.
 "voice: Vincent" at the top of film.txt: the film is recorded by hand in Voice Studio. Then no other voice is ever used; the build stops and says what is missing.
 Your own recordings always win: one file per line in <episode>/voice/<scene>_<n>.wav (001-based).
 Every line gets word times, so pictures and sounds can land on an exact word."""
@@ -137,7 +138,7 @@ def _speak(text, feel, voice):
                 x, sr = sf.read(io.BytesIO(base64.b64decode(r.output_audio.data)), dtype="float32", always_2d=True); print(f"[voice] {name}: {len(x) / sr:.0f}s", flush=True); return x.mean(1), sr
             except Exception as e:
                 last = str(e)
-                if "PerDay" in last or "per day" in last.lower(): raise SystemExit("The free acted voice is used up for today. The parts already recorded are kept. Run this again after midnight Pacific time.")
+                if "PerDay" in last or "per day" in last.lower(): print("[voice] The free acted voice is used up for today. The parts that are recorded are kept. It goes on after midnight Pacific time.", flush=True); raise SystemExit(75)  # 75 means: go on tomorrow
                 if "voice" not in last.lower(): break
         w = 25 * (a + 1); print(f"[voice] {last[:120]} (waiting {w}s)", flush=True); time.sleep(w)
     raise SystemExit("The acted voice did not answer: " + str(last)[:200])
@@ -217,7 +218,9 @@ def takes(ep_dir):
     """Records film.txt with the free Gemini voice: one take for each stretch of the same feeling. Finished takes are kept, so it can go on tomorrow if the daily limit is reached."""
     D = Path(ep_dir) / "voice"; D.mkdir(exist_ok=True); meta, S = story_read(ep_dir)
     free = meta.get("voice", "").lower() == "free"  # "voice: free" is only for tests: the calm backup voice
-    if meta.get("voice") and not free: return by_hand(ep_dir)
+    gem = meta.get("voice", "").lower() == "gemini"  # the normal choice for new films: the acted voice, without anybody
+    if gem and not os.getenv("GEMINI_API_KEY"): raise SystemExit("[voice] STOPPED: this film uses the free Gemini voice, and the secret GEMINI_API_KEY is missing. No other voice is put in its place.")
+    if meta.get("voice") and not free and not gem: return by_hand(ep_dir)
     if free: os.environ.pop("GEMINI_API_KEY", None)
     S = [s for s in S if any(l["text"] for l in s["lines"])]; G = []
     for s in S: G[-1].append(s) if G and G[-1][-1].get("feel") == s.get("feel") else G.append([s])

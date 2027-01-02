@@ -1,0 +1,71 @@
+[
+{
+"bg": {
+"p": "aerial",
+"fx": 0.5,
+"fy": 0.4,
+"z": 1.0
+},
+"words": [
+{
+"t": "He wrote it down.",
+"x": 36,
+"y": 300,
+"sz": 130
+},
+{
+"t": "They said thanks",
+"x": 36,
+"y": 450,
+"sz": 130,
+"box": "red"
+}
+]
+},
+{
+"bg": {
+"p": "ctrl2",
+"fx": 0.5,
+"fy": 0.4,
+"z": 1.0
+},
+"words": [
+{
+"t": "He wrote it down.",
+"x": 36,
+"y": 300,
+"sz": 130
+},
+{
+"t": "They said thanks",
+"x": 36,
+"y": 450,
+"sz": 130,
+"box": "red"
+}
+]
+},
+{
+"bg": {
+"p": "letter",
+"fx": 0.5,
+"fy": 0.4,
+"z": 1.0
+},
+"words": [
+{
+"t": "He wrote it down.",
+"x": 36,
+"y": 300,
+"sz": 130
+},
+{
+"t": "They said thanks",
+"x": 36,
+"y": 450,
+"sz": 130,
+"box": "red"
+}
+]
+}
+]

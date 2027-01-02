@@ -212,3 +212,12 @@ if __name__ == "__main__":
             if bad: print("[voice] once more:", bad, flush=True); record(ep, bad); listen(ep)
             keep(ep, ep / "voice" / "check.json", *([ep / "voice" / "spent.json"] if (ep / "voice" / "spent.json").exists() else []))
     elif c == "listen": listen(Path(sys.argv[2]))
+    elif c == "acted":  # the free Gemini voice: a take in which words are missing or changed is recorded once more, and the better one stays
+        from . import voice as V; ep = Path(sys.argv[2]); D = ep / "voice"; C = listen(ep); f = D / "check.json"; now = [t["file"] for t in json.loads((D / "takes.json").read_text())]
+        for n in [n for n in now if C.get(n, {}).get("wrong", 0) > .05 and not C[n].get("twice")][:2]:
+            old, was = (D / n).read_bytes(), C[n]; (D / n).unlink(); print("[voice] once more:", n, flush=True)
+            try: V.takes(ep); new = listen(ep)[n]; better = new["wrong"] < was["wrong"]
+            except SystemExit: better = False
+            if not better: (D / n).write_bytes(old); new = was
+            C = json.loads(f.read_text()); C[n] = {**new, "twice": True}; f.write_text(json.dumps(C, indent=1))
+        f.write_text(json.dumps({k: {**v, "ok": v["wrong"] < .05, "jumps": []} for k, v in json.loads(f.read_text()).items() if k in now}, indent=1))  # an actor may change his pitch

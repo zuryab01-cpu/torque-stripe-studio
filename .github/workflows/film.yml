@@ -50,6 +50,8 @@ jobs:
       - if: matrix.what == 'old'
         uses: actions/cache@v4
         with: { path: .cache/oldfilms, key: "oldfilms-${{ github.run_id }}", restore-keys: "oldfilms-" }
+      - uses: actions/cache@v4  # the small models that look and listen, so that they are not fetched for every film
+        with: { path: ~/.cache/huggingface, key: "models-${{ matrix.what == 'sounds' && 'ear' || 'eye' }}-1" }
       - run: bash ci/auto-find.sh ${{ matrix.what }}
       - uses: actions/upload-artifact@v4
         with: { name: "found-${{ inputs.episode }}-${{ matrix.what }}", path: found, retention-days: 1 }
@@ -86,16 +88,29 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Voice
+        id: voice
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           VOICE_API_KEY: ${{ secrets.VOICE_API_KEY }}
           VOICE_API_URL: ${{ vars.VOICE_API_URL }}
           VOICE_ID: ${{ vars.VOICE_ID }}
-        run: mkdir -p out && bash ci/auto-voice.sh 2>&1 | tee out/log.txt
+        run: |
+          mkdir -p out; set +e; bash ci/auto-voice.sh 2>&1 | tee out/log.txt; c=${PIPESTATUS[0]}
+          [ "$c" = 75 ] && { echo "wait=yes" >> "$GITHUB_OUTPUT"; bash ci/tomorrow.sh wait 2>&1 | tee -a out/log.txt; exit "${PIPESTATUS[0]}"; }; exit "$c"
       - name: Film
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", AUTO: "1" }
-        run: bash ci/make.sh 2>&1 | tee -a out/log.txt
+        id: film
+        if: steps.voice.outputs.wait != 'yes'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          AUTO: "1"
+        run: |
+          set +e; bash ci/make.sh 2>&1 | tee -a out/log.txt; c=${PIPESTATUS[0]}
+          [ "$c" = 75 ] && { bash ci/tomorrow.sh wait 2>&1 | tee -a out/log.txt; exit "${PIPESTATUS[0]}"; }
+          [ "$c" = 0 ] && bash ci/tomorrow.sh done; exit "$c"
       - name: Report
         if: always()
         run: |
-          [ -f out/report.md ] && cat out/report.md >> "$GITHUB_STEP_SUMMARY" || { echo "## The film was not finished"; grep -h "STOPPED\|Error\|SystemExit" out/log.txt | tail -5; } >> "$GITHUB_STEP_SUMMARY"
+          [ -f out/report.md ] && cat out/report.md >> "$GITHUB_STEP_SUMMARY" || { echo "## The film is not finished yet"; grep -h "STOPPED\|WAITING\|Error\|SystemExit" out/log.txt | tail -5; } >> "$GITHUB_STEP_SUMMARY"
           bash ci/report.sh "$EPISODE-film"

@@ -62,12 +62,21 @@ def pexels(q):
     return out
 
 
+def patient(f):
+    """The sites that hold the small models sometimes say "too many requests" to GitHub's machines. Wait and ask again, for up to a quarter of an hour."""
+    for i in range(8):
+        try: return f()
+        except Exception as e:
+            if i == 7 or not re.search(r"429|too many|rate limit|connection|timed? ?out|50[0234]", str(e), re.I): raise
+            print("the model is not there yet, waiting", 30 * (i + 1), "s:", str(e)[:80].replace("\n", " "), flush=True); time.sleep(30 * (i + 1))
+
+
 _m = None
 
 
 def clip():
     global _m
-    if _m is None: import torch, open_clip; torch.set_num_threads(os.cpu_count()); n, _, pp = open_clip.create_model_and_transforms("ViT-B-32", pretrained="laion2b_s34b_b79k"); _m = (torch, n.eval(), pp, open_clip.get_tokenizer("ViT-B-32"))
+    if _m is None: import torch, open_clip; torch.set_num_threads(os.cpu_count()); n, _, pp = patient(lambda: open_clip.create_model_and_transforms("ViT-B-32", pretrained="laion2b_s34b_b79k")); _m = (torch, n.eval(), pp, open_clip.get_tokenizer("ViT-B-32"))
     return _m
 
 

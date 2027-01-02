@@ -1,0 +1,6 @@
+# the short look after the first and after the second round
+light.6.5: 2
+light.5.2: 1
+light.3.2: 0
+light.4.3: hand turning key in door lock
+light.5.5: 0
