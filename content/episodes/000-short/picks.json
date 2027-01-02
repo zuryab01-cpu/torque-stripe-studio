@@ -1395,6 +1395,10 @@
 "bb65db61": [
 8.0,
 "A man using a wall-mounted public pay phone."
+],
+"604613f5": [
+4.0,
+"A hand unlocks a modern black door with keys."
 ]
 },
 "doubts": {
@@ -1405,10 +1409,6 @@
 "open.4.3": {
 "why": "It shows: Close-up of server or relay racks in equipment room..",
 "how": 2
-},
-"open.6.2": {
-"why": "Nothing fitted, so the picture before it stays.",
-"how": 1
 },
 "open.6.4": {
 "why": "It shows: Two disposable paper cups being placed on a table in a dark room..",
@@ -1422,10 +1422,6 @@
 "why": "It shows: Black and white clip shows a hand drawing diagrams with a pen on paper..",
 "how": 2
 },
-"light.1.1": {
-"why": "Nothing fitted here, so the picture before it stays.",
-"how": 1
-},
 "light.3.1": {
 "why": "It shows: Blurred out of focus circular bokeh lights against a dark background..",
 "how": 2
@@ -1434,20 +1430,20 @@
 "why": "It shows: A close up of a glowing round glass lightbulb..",
 "how": 2
 },
-"light.4.2": {
-"why": "Nothing fitted here, so the picture before it stays for 10 seconds.",
+"light.4.3": {
+"why": "It shows: A hand unlocks a modern black door with keys.",
 "how": 2
 }
 },
 "recheck": {
-"seen": 50,
-"good": 30,
-"swapped": 14,
-"filled": 4,
-"left_out": 1,
+"seen": 1,
+"good": 0,
+"swapped": 0,
+"filled": 0,
+"left_out": 0,
 "doubtful": 8,
 "unseen": 0,
-"requests": 24,
+"requests": 3,
 "swaps_all": 29,
 "filled_all": 17
 },
