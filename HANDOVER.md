@@ -11,13 +11,14 @@ You bring a script with checked facts. GitHub makes the film for nothing. You wa
    - Gemini: aistudio.google.com (the voice, and the eyes that check every picture)
 3. **Save the keys.** In your copy: **Settings > Secrets and variables > Actions > New repository secret**. The names must be exactly `PIXABAY_API_KEY`, `PEXELS_API_KEY` and `GEMINI_API_KEY`.
 4. **Change the channel name** in `config.json` (`channel` and `line`), and `callback_url` to the address of your copy.
+5. **Bring the music.** The music files may not stand in a public copy. In YouTube Studio open **Audio library** and download the tracks listed in `content/music.json` (title and artist stand there). Name each file like its `file` line. Then open **Releases**, make a draft with exactly the tag `music`, and drop the files in. Use no other music: it can bring a copyright claim.
 
 Never write a key into a file. Everything in the files can be read by anybody.
 
 ## Make a film
 
 1. Make a folder in `content/episodes`, for example `012-my-film`, with two files.
-   - `film.txt`: the script. Copy the form of `000-auto/film.txt`.
+   - `film.txt`: the script. Copy the form of `000-short/film.txt`.
    - `sources.md`: every fact with its link.
 2. Compare every fact with its source. This is the one thing the studio never does for you.
 3. Put these lines at the top of `film.txt` and save:
