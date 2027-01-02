@@ -688,21 +688,6 @@
 "dur": 25.3,
 "ok": true
 }
-],
-"light.5.5": [
-{
-"id": "pb:308208",
-"title": "mirror, symmetrical, infinite, tunnel, futuristic, abstract, light, patterns, reflection, glow, blue, purple, geometric, perspective, depth, architecture, interior, technology, space, clean",
-"page": "https://pixabay.com/videos/id-308208/",
-"small": "https://cdn.pixabay.com/video/2025/10/06/308208_tiny.mp4",
-"url": "https://cdn.pixabay.com/video/2025/10/06/308208_medium.mp4",
-"maker": "IgorKocka on Pixabay",
-"license": "Pixabay Content License",
-"score": 0.2835,
-"t": 1.3,
-"dur": 6.8,
-"ok": true
-}
 ]
 },
 "auto": {
@@ -1113,13 +1098,9 @@
 "tag": "pb:217092"
 },
 "light.5.5": {
-"h": "6d3498a6",
-"k": "s",
-"a": [
-"mirror reflection infinite",
-"two mirrors facing"
-],
-"tag": "pb:308208"
+"h": "d308dac8",
+"k": "gone",
+"a": []
 },
 "light.6.1": {
 "h": "9c8f1c6c",
@@ -1177,6 +1158,12 @@
 }
 },
 "flags": [
+{
+"key": "sound",
+"say": "",
+"why": "No free sound was close enough to: steam hiss, page turning. These moments have no effect of their own.",
+"how": 1
+},
 {
 "key": "sound",
 "say": "",
