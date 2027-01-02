@@ -1,0 +1,81 @@
+setup: ready
+setup: ready
+voice: ready
+voice: recorded and compared with the script
+setup: ready
+voice: ready
+music: from the private draft
+choices: from the last choice
+[plan] take1-07035a.wav: 77s, 171 words, aligned True
+[plan] take2-df3ef0.wav: 60s, 145 words, aligned True
+[plan] take3-718d74.wav: 94s, 267 words, aligned True
+[recheck] 55 pictures, 1 to look at, 0 empty places
+looked at 1 of 1
+[recheck] the other choices: 3 for 1 places
+looked at 3 of 3
+[recheck] a new search: 4 for 1 places
+looked at 4 of 4
+[recheck] done: {'seen': 1, 'good': 0, 'swapped': 0, 'filled': 0, 'left_out': 0, 'doubtful': 8, 'unseen': 0, 'requests': 3}
+saved
+[plan] take1-07035a.wav: 77s, 171 words, aligned True
+[plan] take2-df3ef0.wav: 60s, 145 words, aligned True
+[plan] take3-718d74.wav: 94s, 267 words, aligned True
+[real] downloading aerial
+[real] downloading ctrl2
+[real] downloading tmi11
+[film] 48 sources ready
+[photo] downloading the depth model
+[0;93m2027-01-02 00:35:16.063457797 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2027-01-02 00:35:48.345736168 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part002 done
+[look] part000 done
+[look] part001 done
+[look] part003 done
+[0;93m2027-01-02 00:36:37.876562211 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[look] part005 done
+[look] part006 done
+[look] part004 done
+[look] part007 done
+[look] part010 done
+[look] part009 done
+[look] part008 done
+[look] part011 done
+[look] part012 done
+picture done
+[sound] missing: ['page turning', 'steam hiss']
+[sound] {'lufs': -14.1, 'peak': -2.7, 'voice_over_music_db': np.float64(12.7), 'sounds': 68, 'different': 65, 'most_used': [('foley-card-slide', 2), ('writing-marker-tick', 2), ('pen writing on paper', 2)], 'per_minute': 16.3}
+film done
+[PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-short/thumbnail-1.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-short/thumbnail-2.jpg'), PosixPath('/home/runner/work/torque-stripe-studio/torque-stripe-studio/work/000-short/thumbnail-3.jpg')]
+description: 1788 characters 
+[gemini] gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 15s)
+[gemini] gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes  (waiting 30s)
+looked at 8 of 8
+[recheck] the better eye looked at 8 doubts and cleared 5
+# Test, The Light Went Dark
+
+4:10 long, 64 pictures: 7 real, 49 stock or old film. 68 sounds.
+
+## The short check
+
+Open spots.jpg. Each row is one doubtful place: the picture that is in the film now, and the other choices with their numbers. Answer only with lines like these, and only for rows that need a change:
+
+- `KEY: 3` takes picture 3
+- `KEY: 0` leaves it out, the picture before it stays
+- `KEY: old wooden door` searches for something else
+
+The lines go into `content/episodes/000-short/swap.txt`. Saving that file builds the film again. Nothing else has to be read or looked at.
+
+1. **1:48** (`letter.3.3`): It shows: hand drawing cartoon figure on white paper. Problem: happy.
+2. **2:51** (`light.3.1`): It shows: blurred bokeh circles of light in dark. Problem: dark.
+3. **2:59** (`light.3.3`): It shows: close up of clear glowing hanging light bulb.
+
+- **Sound:** No free sound was close enough to: steam hiss, page turning. These moments have no effect of their own.
+
+## What Gemini did by itself
+
+- looked at 1 pictures beside their words: 0 were fine
+- put a better one in 0 places and filled 0 empty ones
+- left 0 out because nothing fitted
+saved
+https://github.com/zuryab01-cpu/torque-stripe-studio/releases/tag/untagged-2b711eff818c9c28f3e7
+film: ready
